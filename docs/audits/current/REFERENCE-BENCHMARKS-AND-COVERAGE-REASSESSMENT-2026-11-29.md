@@ -133,3 +133,6 @@ The strongest overlap clusters include extraction, perception-verb infinitives, 
 
 
 A content-level comparison has also been added for all five deprecated orphan pages. Four are explicit legacy compatibility pages whose canonical targets already exist; the fifth, clothing-vs-possessive contrast, contains material not visibly preserved in the current body-parts canonical article and should be migrated before retirement. Redirect routing is still unverified, so no file was deleted or renamed.
+
+
+A route-generation check confirmed that deprecated status currently has no routing effect: the French dynamic topic route emits every content-collection entry, and astro.config.mjs has no redirects. Thus the five deprecated pages are still live static routes, not redirects. Any retirement must first migrate unique material, add explicit old→canonical redirects, then exclude deprecated entries from the route list and verify generated HTML under the GitHub Pages base path.
