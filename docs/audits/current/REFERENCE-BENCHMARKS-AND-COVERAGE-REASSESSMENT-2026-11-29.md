@@ -130,3 +130,6 @@ These are candidate overlap groups, not automatic merge decisions. Some pairs ma
 The 54 orphan files have now been classified individually in [REVERSE-CONTENT-DISPOSITION-2026-11-29.md](./REVERSE-CONTENT-DISPOSITION-2026-11-29.md). It records 49 `review` files and five `deprecated` files, candidate canonical owners, likely overlap clusters and safety rules for consolidation. This is a candidate disposition, not a blind mapping: every merge/deprecation still requires side-by-side content comparison and route/redirect verification.
 
 The strongest overlap clusters include extraction, perception-verb infinitives, nominal/verbless utterances, quotation, reported speech, complex/subordinate clauses and sentence structure/word order. The register explicitly warns that in-text `FR-xxx` mentions are cross-references, not canonical ownership.
+
+
+A content-level comparison has also been added for all five deprecated orphan pages. Four are explicit legacy compatibility pages whose canonical targets already exist; the fifth, clothing-vs-possessive contrast, contains material not visibly preserved in the current body-parts canonical article and should be migrated before retirement. Redirect routing is still unverified, so no file was deleted or renamed.
