@@ -180,3 +180,42 @@ Do not delete or merely filter the deprecated entries yet: that would turn their
 Astro's documented static-site redirect behavior uses generated HTML/meta refresh when no adapter is present; verify that output under the project's GitHub Pages deployment path rather than assuming server-side HTTP 301 behaviour. See https://v5.docs.astro.build/en/guides/routing/#redirects.
 
 No route or article code has been changed in this audit pass.
+
+
+## Content-level comparison: direct/indirect speech and quotation cluster
+
+A second content pass compared the orphan/review pages with the current canonical reported-speech and punctuation owners. This pass also checked the canonical matrix against legacy in-text FR identifiers.
+
+| Source page | Content observed | Canonical owner candidates | Disposition |
+|---|---|---|---|
+| `direct-speech.md` (2,854 chars; review; no canonical IDs) | Direct quotation as a separate utterance, preservation of person/deictic centre, relation between quoted speech and reporting frame, common errors and transformation algorithm. | `direct-indirect-speech-punctuation.md` (FR-057) for graphic boundaries; `reported-narrative.md` (FR-611) for direct/indirect discourse distinction and discourse centre. | Split by function. The direct-speech page has grammatical/deictic explanation beyond punctuation; migrate those sections to the reported-speech owner while keeping quotation marks, dashes and typography under FR-057/FR-620. |
+| `indirect-speech.md` (13,836 chars; review; no canonical IDs) | Broad tutorial with reported assertions, indirect questions, tense sequence, pronoun shift, temporal/spatial markers, modality and directives; legacy headings label units FR-485–494. | `reported-narrative.md` (FR-611), `reported-speech-sequence-of-tenses.md` (FR-614), `reported-speech-pronoun-shift.md` (FR-615), `reported-speech-time-markers.md` (FR-616), `reported-speech-place-markers.md` (FR-617), `reported-speech-conditionnel.md` (FR-618), `reported-speech-modality.md` (FR-619); other speech-act/question owners where appropriate. | This is a useful legacy synthesis, but it overlaps the canonical cluster and must be distributed by concept. Its FR-485–494 labels are stale and must not be used to assign current taxonomy IDs. |
+| `quotation.md` (2,857 chars; review; no canonical IDs) | Direct vs integrated quotation, source attribution, nested quotation and relation to indirect speech. | `quotation-punctuation.md` (FR-620); `direct-indirect-speech-punctuation.md` (FR-057); `reported-narrative.md` (FR-611). | Preserve grammatical integration/source-attribution material under the reported-speech/quotation explanation; move typographic rules to FR-620 and direct-vs-indirect punctuation contrasts to FR-057. |
+| `quoting.md` (1,918 chars; review; no canonical IDs) | Full vs integrated quotation, adaptation of form and Ukrainian contrast. | Same FR-620 / FR-057 / FR-611 owners. | Strong overlap with `quotation.md`; compare individual examples and unique Ukrainian contrast before consolidation. |
+| `direct-indirect-speech-punctuation.md` (2,054 chars; FR-057) | Punctuation differences between direct and indirect speech, quotation marks, dash/colon boundaries, Ukrainian contrast and mini-test. | FR-057. | Canonical owner exists and should retain punctuation-specific material; do not absorb the whole grammar of reported speech here. |
+| `quotation-punctuation.md` (2,879 chars; FR-620) | Colon, quotation marks, authorial speech after quotation, question/exclamation punctuation, nested quotes and spacing. | FR-620. | Canonical owner exists for typographic conventions; keep it distinct from the syntax/semantics of reported speech. |
+
+### Taxonomy collision discovered in the legacy indirect-speech page
+
+The legacy `indirect-speech.md` headings use identifiers FR-485 through FR-494 for direct/indirect speech, reported assertions, indirect questions, sequence of tenses, pronoun shift and related material. The current canonical matrix assigns those same identifiers to different subordinate-clause topics:
+
+- FR-485 → comparison clauses;
+- FR-486 → manner clauses;
+- FR-487 → restriction clauses;
+- FR-488 → quantity/measure clauses;
+- FR-489 → tense selection in subordinate clauses;
+- FR-490–494 → mood/temporal agreement and relative-clause topics.
+
+Therefore the FR labels embedded in `indirect-speech.md` are **stale identifiers, not canonical ownership evidence**. The file has `canonical_ids: []`; do not bulk-import its in-text IDs into frontmatter or the matrix.
+
+A related stale-reference warning appears in `reported-narrative.md`: its body mentions FR-609 alongside the current reported-speech IDs, while the canonical matrix maps FR-609 to number/quantifier agreement. Its frontmatter correctly declares only FR-611. The in-text FR-609 mention must be checked and corrected or removed during migration; it must not be treated as a reported-speech unit.
+
+### Content-migration implications
+
+1. Keep FR-057 (direct/indirect speech punctuation) and FR-620 (quotation punctuation) as distinct typographic owners.
+2. Use FR-611 as the broad reported-discourse owner, with FR-614–619 retaining their focused tense, pronoun, time, place, conditionnel and modality subtopics.
+3. Migrate indirect questions, reported directives and any unique discourse examples to the appropriate canonical question/speech-act owners; do not force them into FR-611 if the taxonomy has a more specific unit.
+4. Compare and preserve unique examples, source claims and Ukrainian contrasts from the four legacy pages before any retirement.
+5. Rebuild and validate the matrix after migration; never use stale in-text FR labels as a substitute for canonical taxonomy lookup.
+
+**No content, frontmatter, route or redirect code was changed in this comparison.** The overlap is confirmed at the concept level; migration and route retirement remain separate, pending implementation tasks.
