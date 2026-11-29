@@ -102,3 +102,32 @@ The following pairs/groups are strong candidates for consolidation based on iden
 **Classification pass:** complete for all 54 file paths.  
 **Content-by-content merge/deprecation:** pending.  
 **No French article content or frontmatter has been modified in this pass.**
+
+
+## Content-level comparison: four highest-confidence overlap clusters
+
+A first side-by-side comparison was performed on the full source files (including frontmatter and section headings) and the canonical matrix rows. The results below are stronger than title-only suspicion, but still do not authorize deletion: unique examples, wording, source claims and inbound links must be migrated first.
+
+| Cluster | Compared source files | Existing canonical matrix owner(s) | Evidence and disposition |
+|---|---|---|---|
+| Extraction | `extraction.md` (5,066 chars; detailed sections on questions, relatives, dont/prepositional dependencies, clefts, long dependencies, comparisons, dislocation vs extraction, inversion); `extraction-long-distance.md` (1,464 chars; short legacy overview) | FR-735 `extraction-constructions.md`; FR-688 `long-distance-dependencies.md` | Strong overlap confirmed. The long `extraction.md` contains a useful systematic overview; the short page is essentially a summary with FR cross-references. Merge the detailed explanation into FR-735 and distribute the true long-distance dependency material to FR-688. Preserve distinctions between extraction, inversion and dislocation. |
+| Perception verbs + infinitive | `perception-infinitive.md` (6,081 chars; 15 sections, including word order, negation/time, clitics, participle agreement and Ukrainian contrast); `perception-verbs-infinitive.md` (3,884 chars; 9 sections on core structure, expressed infinitive subject, que-clause alternative, time and pronouns) | FR-721 `perception-infinitive-complement.md` | Strong overlap confirmed. These are not identical: the longer article contains more detailed clitic/participle-agreement material; the shorter has a concise alternative treatment. Consolidate into FR-721, preserving any unique diagnostics/examples and checking the exact past-participle agreement claims against the grammar sources. |
+| Nominal / verbless utterances | `nominal-utterances.md` (4,995 chars; 15 sections, including phrase vs énoncé, nominal utterances, ellipsis, answer fragments, oral speech and Ukrainian contrast); `verbless-nominal-utterances.md` (1,534 chars; compact summary) | FR-733 `phrase-enonce.md`; FR-734 `elliptical-utterances.md` | Strong overlap confirmed. The long article has richer material, but its phrase/énoncé distinction belongs under FR-733 while verbless and elliptical utterance types belong under FR-734. Split by concept rather than merging the whole article into one owner. |
+| Quotation | `quotation.md` (2,857 chars; direct vs integrated quotation, source attribution, nested quotation and relation to indirect speech); `quoting.md` (1,918 chars; full/integrated quotation, editorial adaptation and Ukrainian contrast) | FR-620 `quotation-punctuation.md`; FR-057 `direct-indirect-speech-punctuation.md` | Strong overlap confirmed. Merge typographic conventions and quotation boundaries into FR-620; move direct/indirect speech mechanics to FR-057/FR-611 where appropriate. Retain the distinction between grammatical quotation and editorial typography. |
+
+### Canonical owner evidence
+
+The matrix explicitly maps:
+- FR-735 → `extraction-constructions.md`; FR-688 → `long-distance-dependencies.md`;
+- FR-721 → `perception-infinitive-complement.md`;
+- FR-733 → `phrase-enonce.md`; FR-734 → `elliptical-utterances.md`;
+- FR-620 → `quotation-punctuation.md`; FR-057 → `direct-indirect-speech-punctuation.md`.
+
+These canonical owner paths exist in the main tree. The four clusters therefore do not represent a lack of taxonomy IDs; they represent unclassified legacy/parallel content that the forward-only matrix excludes.
+
+### What this comparison does not establish
+
+- It does not certify that the canonical owner articles already contain every unique point from the orphan pages.
+- It does not authorize deleting the orphan pages or changing routes.
+- It does not prove that the cited source titles substantiate every detailed rule.
+- It does not resolve the other 46 orphan files. Their candidate dispositions remain provisional until similar content-level checks are performed.
