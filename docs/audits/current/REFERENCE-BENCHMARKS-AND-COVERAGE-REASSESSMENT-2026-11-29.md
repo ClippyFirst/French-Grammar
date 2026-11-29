@@ -96,3 +96,30 @@ The live `scripts/lib/canonical-coverage.mjs` explicitly returns `filesWithoutCa
 Thus the 740/740 forward mapping and the 54-file reverse gap can coexist without a failing QA gate. The current matrix is accurate for its stated direction, but the repository's definition of coverage needs a reverse disposition for every content file.
 
 **Recommended repair after file-by-file classification:** either assign canonical IDs to legitimate active pages, or add explicit lifecycle metadata for legacy/support pages and make the strict audit require every content file to have a non-empty canonical disposition (with a deliberate allowlist only where justified). Do not blindly make every empty `canonical_ids` array fail before the 54 files have been classified; some may be intentionally deprecated/support pages.
+
+
+## 9. File-by-file frontmatter census of the 54 unmapped files
+
+The frontmatter of all 54 reverse-mapping orphans was inspected. Every one has `canonical_ids: []`. Their current status split is:
+
+- **49 files marked `review`** — still represented as active editorial content, despite not belonging to any canonical topic in the generated matrix;
+- **5 files marked `deprecated`** — legacy content retained for migration compatibility.
+
+This confirms that the 54-file set is not simply a harmless collection of deprecated pages. The 49 active pages need a canonical home or an explicit non-canonical support classification.
+
+### Overlap clusters requiring editorial disposition
+
+The orphan set contains several likely duplicate/overlap clusters that need content comparison before merging or deprecation:
+
+- `extraction.md` / `extraction-long-distance.md`;
+- `direct-speech.md`, `indirect-speech.md`, `quotation.md`, `quoting.md`, plus reported-speech subtopic pages;
+- `nominal-utterances.md` / `verbless-nominal-utterances.md`;
+- `perception-infinitive.md` / `perception-verbs-infinitive.md`;
+- `avoir-beau.md` / the canonical concession and verbal-construction topics;
+- `questions.md` / canonical question-type and interrogative topics;
+- `y-en.md` / the canonical `y` and `en` topic cluster;
+- `word-order.md` / canonical word-order, clitic-order and information-structure topics.
+
+These are candidate overlap groups, not automatic merge decisions. Some pairs may represent useful levels of granularity or distinct reference tasks. Compare claims, examples, source locators, internal links and route usage before choosing one owner.
+
+**Revised disposition:** reverse-mapping gap confirmed across all 54 files; 49 active-review pages require explicit canonical mapping or support-page status, and five deprecated files should be checked for correct redirects/retirement.
