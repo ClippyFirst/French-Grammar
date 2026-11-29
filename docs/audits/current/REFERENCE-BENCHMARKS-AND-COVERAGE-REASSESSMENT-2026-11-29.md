@@ -1,0 +1,63 @@
+# Reference benchmarks and coverage reassessment — 2026-11-29
+
+**Repository:** `ClippyFirst/French-Grammar`  
+**Baseline branch:** `main`  
+**Baseline commit:** `1359e9c8a0673f2f77b13bbe416a24a2a716b04a`  
+**Audit work branch:** `audit/coverage-benchmark-2026-11-29`  
+**Status:** initial evidence register and reassessment checkpoint; **not** a completion certificate.
+
+## 1. Governing reference framework
+
+There is no single one-to-one French equivalent of PCIC that should be assumed to prescribe a complete grammar inventory. Use a triangulated benchmark:
+
+- Council of Europe, **CEFR Companion Volume (2020)**: https://www.coe.int/en/web/common-european-framework-reference-languages — communicative competence descriptors and mediation/pragmatic context; not a canonical French grammar syllabus.
+- **La Grande Grammaire du français** (2021) — comprehensive contemporary description of spoken and written French.
+- **Le Bon Usage** (Grevisse/Goosse) and **Grammaire méthodique du français** (Riegel, Pellat & Rioul) — reference coverage for syntax, morphology, agreement and usage.
+- **French Grammar and Usage** (2025 edition, as referenced in the repository's taxonomy audit) and **Advanced French Grammar** — learner-facing cross-checks, not sole authorities for contested linguistic claims.
+- For pronunciation and variation, use dedicated phonetics/phonology and sociolinguistic descriptions; do not infer spoken usage from written-standard rules.
+
+The repository's Undermind research workspace is a supporting research index, not a primary authority: https://app.undermind.ai/projects/80418e38-ab46-4cea-9b6c-0734cca58c2f?path=%2FFrench%20grammar%20coverage%20for%20Ukrainian%20learners
+
+## 2. Existing repository evidence
+
+- Current main contains 595 Markdown content files under the French content collection (re-count before later decisions).
+- `docs/grammar_taxonomy_canonical.md` contains 740 canonical IDs (`FR-001`–`FR-740`).
+- `docs/canonical_topic_article_matrix.md` reports 740/740 canonical topics mapped (100.0%), zero unmapped topics, zero multi-article topics and zero deprecated-file mappings. Its header says it is generated from `canonical_ids` in `src/content/fr/*.md` and the live taxonomy.
+- The count 740 is a canonical coverage-unit count, not a target of 740 URLs. One article may legitimately own multiple related units.
+- `docs/grammar_taxonomy_completeness_audit.md` (2026-09-25) judged the taxonomy broad enough as a scope benchmark and explicitly moved the remaining work to article mapping, depth review and content implementation.
+- `docs/GRAMMAR-REFERENCE-STANDARD.md` defines article depth, Ukrainian contrast, variety/register and separate structural, linguistic, contrastive and UX QA.
+- No open pull requests were returned in the live repository check on 2026-11-29. No recent main-branch Actions runs were returned in the checked workflow history; this is not evidence that the content passes CI.
+
+## 3. Required audit distinctions
+
+For every canonical ID, verify:
+1. the mapped article exists on the baseline commit;
+2. its content explicitly addresses the concept (not merely a keyword mention);
+3. its depth is appropriate: core, advanced/reference, usage/variation or Ukrainian-contrastive;
+4. examples, agreement, forms, exceptions and translations are correct;
+5. spoken/written medium and register are distinguished;
+6. regional claims (France, Québec, Belgium, Switzerland, African Francophonie, etc.) have evidence at the appropriate scope.
+
+The 100% generated matrix is a strong structural signal, **not** proof that all 740 units are sufficiently explained or linguistically verified.
+
+## 4. First-pass priorities
+
+1. Validate that the generated matrix is fresh and reproducible from current `canonical_ids`; inspect the audit script and compare the live matrix with its generated output.
+2. Sample and then systematically audit high-risk clusters: articles vs zero article (especially for Ukrainian L1), COD/COI and clitic order, `y/en`, participle agreement, tense/aspect, subjunctive/conditional, infinitive clauses, negation, relative constructions and valency.
+3. Ensure pronunciation/prosody coverage includes liaison, enchaînement, schwa, syllabification, intonation and phrase-level prosody, not only spelling.
+4. Check contemporary spoken French: ne omission, `on/nous`, dislocation, colloquial questions, fillers and repair phenomena; label register and geography carefully.
+5. Inspect Ukrainian contrast explanations without inventing stereotyped learner errors.
+6. Keep the canonical taxonomy stable; add units only for a demonstrated missing learner-facing phenomenon.
+
+## 5. Completion rule
+
+Do not call the repository grammar-complete solely because the matrix says 100%. Completion requires content-level disposition for all canonical IDs, source review for high-risk claims, reviewed examples/translations, appropriately scoped variation labels, and separate technical and user-facing QA evidence.
+
+## 6. Audit references
+
+- [CEFR Companion Volume](https://www.coe.int/en/web/common-european-framework-reference-languages)
+- [Canonical taxonomy](../grammar_taxonomy_canonical.md)
+- [Canonical topic/article matrix](../canonical_topic_article_matrix.md)
+- [Taxonomy completeness audit](../grammar_taxonomy_completeness_audit.md)
+- [Grammar Reference Standard](../GRAMMAR-REFERENCE-STANDARD.md)
+- [Undermind French grammar coverage research](https://app.undermind.ai/projects/80418e38-ab46-4cea-9b6c-0734cca58c2f?path=%2FFrench%20grammar%20coverage%20for%20Ukrainian%20learners)
