@@ -61,3 +61,26 @@ Do not call the repository grammar-complete solely because the matrix says 100%.
 - [Taxonomy completeness audit](../grammar_taxonomy_completeness_audit.md)
 - [Grammar Reference Standard](../GRAMMAR-REFERENCE-STANDARD.md)
 - [Undermind French grammar coverage research](https://app.undermind.ai/projects/80418e38-ab46-4cea-9b6c-0734cca58c2f?path=%2FFrench%20grammar%20coverage%20for%20Ukrainian%20learners)
+
+
+## 7. Detailed finding — 54 content files are outside the canonical matrix
+
+A fresh path-level reconciliation of the live main tree and `docs/canonical_topic_article_matrix.md` found:
+
+- 740 matrix links, corresponding to 740 unique canonical IDs;
+- 541 unique article paths linked by the matrix;
+- all 541 linked paths exist in the current source tree;
+- 595 Markdown files exist under `src/content/fr/`;
+- therefore **54 content files are not referenced by the canonical matrix**.
+
+This does not automatically mean 54 missing grammar topics: some may be legacy pages, duplicates, support material or intentionally non-canonical reference pages. But the matrix's 100% figure does not classify these files, and at least several inspected orphans are still marked `status: review` with `canonical_ids: []` (for example `questions.md`, `y-en.md`, `ne-dropping.md`, `word-order.md`). Another inspected orphan, `present-tense.md`, is explicitly deprecated. Thus the orphan set mixes different lifecycle states and cannot be ignored.
+
+**Required disposition for each of the 54 files:**
+- map it to one or more canonical IDs if it is active and contains unique learner-facing material;
+- mark it deprecated and point to the replacement if it is superseded;
+- classify it as a non-canonical support/reference page with an explicit reason if it should remain outside the topic matrix;
+- identify duplicate or contradictory explanations and select one canonical owner.
+
+The canonical matrix should ideally report both directions: canonical IDs without an article **and** content articles without a canonical disposition. Until then, “740/740 mapped” proves forward mapping only.
+
+**Disposition:** confirmed reverse-mapping gap; complete 54-file classification pending. No content files were changed in this checkpoint.
