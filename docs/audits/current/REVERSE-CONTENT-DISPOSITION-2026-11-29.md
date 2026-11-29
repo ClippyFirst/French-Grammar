@@ -151,3 +151,32 @@ All five files marked `status: deprecated` were compared with their current cano
 - The clothing page is a content migration item, not merely a stale URL. Its distinct clothing examples should be preserved in the FR-726 canonical owner before it is retired.
 - Redirect behavior is still unverified. The repository's route generation and Astro content collection must be checked before deleting or renaming any of these files.
 - The canonical target articles remain `status: review`; a deprecated legacy page does not justify upgrading the target's evidence/review status.
+
+
+## Route-generation verification — deprecated pages are currently live routes
+
+A source-level route audit was completed after inspecting the five deprecated pages:
+
+- `src/pages/fr/[category]/[topic].astro` calls `getCollection('fr')` and returns a static route for **every** collection entry, with no filter on `status`.
+- `src/content.config.ts` accepts `status: deprecated` as a valid value, but status is editorial metadata; it does not alter route generation.
+- `astro.config.mjs` has no configured redirects.
+
+Therefore, the five deprecated Markdown files are **not automatically redirects**. They are still emitted as ordinary pages by the current dynamic route. The same route logic also emits the 49 review/orphan pages even though they are absent from the canonical topic matrix.
+
+This confirms a real route/coverage discrepancy:
+- the forward canonical matrix excludes these pages;
+- the content collection and static route include them;
+- the deprecated label does not prevent users from reaching them as live URLs.
+
+### Consequence and safe next step
+
+Do not delete or merely filter the deprecated entries yet: that would turn their existing URLs into 404s unless redirects are configured. The safe implementation sequence is:
+1. finish content migration for any unique material (especially the clothing contrast and any unique present-tense exercises);
+2. explicitly define old-route → canonical-route redirects for deprecated pages;
+3. ensure the dynamic route excludes deprecated entries only after the redirects are in place;
+4. add a route-level regression test that checks both the old URL redirect and the canonical destination;
+5. run the full build and inspect the generated redirect HTML under the repository's GitHub Pages base path.
+
+Astro's documented static-site redirect behavior uses generated HTML/meta refresh when no adapter is present; verify that output under the project's GitHub Pages deployment path rather than assuming server-side HTTP 301 behaviour. See https://v5.docs.astro.build/en/guides/routing/#redirects.
+
+No route or article code has been changed in this audit pass.
