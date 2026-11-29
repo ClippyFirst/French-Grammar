@@ -131,3 +131,23 @@ These canonical owner paths exist in the main tree. The four clusters therefore 
 - It does not authorize deleting the orphan pages or changing routes.
 - It does not prove that the cited source titles substantiate every detailed rule.
 - It does not resolve the other 46 orphan files. Their candidate dispositions remain provisional until similar content-level checks are performed.
+
+
+## Content-level comparison: five deprecated files
+
+All five files marked `status: deprecated` were compared with their current canonical targets. The deprecated status is real frontmatter, but it does not by itself prove that redirect routing is configured or that every useful legacy example has been migrated.
+
+| Deprecated file | Current canonical target(s) | Comparison result | Safe disposition |
+|---|---|---|---|
+| `definite-articles.md` (3,768 chars) | `articles-definite.md` (FR-080, FR-084–086, FR-091) | Legacy file explicitly labels itself a migration-compatibility page and points to `articles-definite`. Current article is longer (6,382 chars), has current reviewed taxonomy IDs and covers reference, generic use, elision and contractions. | Keep old URL as a redirect/compatibility route; do not retain as a second live article. Verify redirect behavior before removal. |
+| `indefinite-articles.md` (3,866 chars) | `articles-indefinite.md` (FR-081, FR-097) | Legacy file points to `articles-indefinite`; current article is longer (4,902 chars) and has current ID ownership, plus specificity and contrasts with partitive forms. | Redirect only after route resolution is tested. |
+| `partitive-articles.md` (4,240 chars) | `articles-partitive.md` (FR-082) | Legacy page points to the canonical article; current article is longer (5,153 chars) and explicitly distinguishes partitive `du` from `de + le`, and mass from count interpretations. | Redirect only after route resolution is tested. |
+| `present-tense.md` (7,733 chars) | `present.md` (FR-330–336) | Legacy file points to `present`; current article is longer (9,600 chars), has seven explicit canonical units and systematic formation/use sections. The legacy file has a separate exercises section, so inspect whether any unique exercise material merits migration before final redirect. | Likely redirect; first compare and migrate any unique exercises/examples. |
+| `clothes-definite-contrast.md` (1,358 chars) | `body-parts-definite-contrast.md` (FR-726); `possessive-determiners.md` (FR-099) | The legacy page is not a generic article stub: it explains possessive vs definite determiner with clothing and body-part examples. The canonical FR-726 page currently focuses on body parts; the clothing-specific contrast is not visibly represented in its short body. | Merge the clothing examples and explanation into FR-726 (or an explicitly linked contrast subsection), then keep a redirect/alias if supported. Do not discard it as a duplicate without migration. |
+
+### Confirmed implications
+
+- Four files are explicit legacy compatibility pages with current canonical destinations. They should not be counted as four additional grammar topics.
+- The clothing page is a content migration item, not merely a stale URL. Its distinct clothing examples should be preserved in the FR-726 canonical owner before it is retired.
+- Redirect behavior is still unverified. The repository's route generation and Astro content collection must be checked before deleting or renaming any of these files.
+- The canonical target articles remain `status: review`; a deprecated legacy page does not justify upgrading the target's evidence/review status.
