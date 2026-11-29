@@ -1,0 +1,104 @@
+# French content-to-taxonomy reverse disposition — 2026-11-29
+
+**Baseline:** `main` at `1359e9c8a0673f2f77b13bbe416a24a2a716b04a`  
+**Work branch:** `audit/coverage-benchmark-2026-11-29`  
+**Source:** `docs/canonical_topic_article_matrix.md` and every Markdown file under `src/content/fr/`.
+
+## Executive result
+
+The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
+
+- **49** files have `status: review` and `canonical_ids: []`;
+- **5** files have `status: deprecated` and `canonical_ids: []`;
+- all 54 are therefore currently invisible to the matrix's forward coverage metric.
+
+This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
+
+## File-by-file disposition register
+
+The target paths below are **candidate canonical owners** based on the file's title, section structure, frontmatter, and the live taxonomy. They are not yet a claim that every sentence is duplicated or that the source can be deleted. Before any merge/deprecation, compare the full content, examples, sources, cross-links and runtime route usage. In-text `FR-xxx` references are cross-references, not canonical ownership declarations.
+
+| Orphan file | Current status | Candidate canonical owner(s) | Proposed disposition |
+|---|---|---|---|
+| `avoir-beau.md` | review | `concession.md` (FR-484) | Merge the construction-specific explanation/examples into the concession article; retain a redirect or support link only if it adds a distinct lookup use. |
+| `capital-letters.md` | review | `capitalization.md` (FR-048) | Consolidate spelling rules and Ukrainian contrast into the canonical capitalization article. |
+| `clothes-definite-contrast.md` | deprecated | `body-parts-definite-contrast.md` (FR-726); `article-vs-zero-ukrainian.md` (FR-697) | Verify historical contrastive material and migrate any unique examples; then keep deprecated redirect only. |
+| `complex-sentences.md` | review | `coordination.md` (FR-463–474), subordinate-clause owners (FR-475–494), `complex-sentence-punctuation.md` (FR-056) | Split/merge content by grammatical function; do not force coordination, subordination and punctuation into one article. |
+| `complex-verbal-expressions.md` | review | `verbal-periphrases.md` (FR-337–340, FR-719) | Compare construction inventory and consolidate unique examples/register notes. |
+| `conditionnel-reported.md` | review | `reported-speech-conditionnel.md` (FR-618); `conditionnel-evidential.md` (FR-608) | Move reported-speech and evidential uses to their respective canonical owners. |
+| `control-infinitive.md` | review | `infinitive-control.md` (FR-724); `infinitive-subordination.md` (FR-511) | Merge control diagnostics and Ukrainian contrast into the control article; cross-link infinitive subordination. |
+| `definite-articles.md` | deprecated | `articles-definite.md` (FR-080, FR-084–086, FR-091) | Preserve redirect to canonical definite-article article; verify no unique examples are lost. |
+| `direct-speech.md` | review | `direct-indirect-speech-punctuation.md` (FR-057); `reported-narrative.md` (FR-611) | Split punctuation from reporting mechanics; consolidate under the correct canonical owners. |
+| `extraction-long-distance.md` | review | `extraction-constructions.md` (FR-735); `long-distance-dependencies.md` (FR-688) | Merge distinct construction examples into the extraction article; retain a single canonical owner. |
+| `extraction.md` | review | `extraction-constructions.md` (FR-735) | Treat with `extraction-long-distance.md` as a duplicate/overlap cluster; compare depth and keep the stronger synthesis. |
+| `faire-infinitive.md` | review | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidate causative structure, argument realization and agreement examples. |
+| `grammatical-functions-cod-coi-complement.md` | review | `cod-coi-complements.md` (FR-010); `cod-coi-cc-position.md` (FR-445) | Merge terminology and diagnostic contrasts; preserve the distinction between grammatical function and word order. |
+| `hesitation-self-correction.md` | review | `spoken-disfluency.md` (FR-740) | Merge spoken examples and repair taxonomy into the canonical disfluency article. |
+| `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
+| `indirect-speech.md` | review | `reported-narrative.md` (FR-611); subordinate-clause owners (FR-485–494) | Decompose its material by reported narrative vs subordinate clause types; avoid assigning all referenced IDs to one article. |
+| `inversion.md` | review | `inversion-questions.md` (FR-426); `inversion-outside-questions.md` (FR-457) | Split question inversion from stylistic/information-structural inversion. |
+| `modality-reported.md` | review | `reported-speech-modality.md` (FR-619); `modality-possibility.md` (FR-602) | Merge reported modality into its dedicated owner; keep general modality separate. |
+| `movement-verbs-infinitive.md` | review | `verbal-periphrases.md` (FR-337–340); `infinitive-after-verb.md` (FR-508) | Compare with movement/periphrasis patterns; retain only unique construction contrasts in canonical article(s). |
+| `ne-dropping.md` | review | `spoken-ne-dropping.md` (FR-422) | Merge register, negation and spoken-corpus examples into the canonical spoken-negation article. |
+| `nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733); `ellipsis.md` (FR-458) | Consolidate phrase/utterance distinctions and ellipsis without duplicating the canonical definitions. |
+| `partitive-articles.md` | deprecated | `articles-partitive.md` (FR-082) | Preserve redirect; migrate any unique count/mass contrast. |
+| `passe-compose-vs-aspect.md` | review | `tense-vs-aspect.md` (FR-590); `tense-vs-aspect-ukrainian.md` (FR-705) | Merge aspectual contrasts and Ukrainian comparison into the two canonical layers. |
+| `perception-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Compare with the paired file below; consolidate into one canonical explanation. |
+| `perception-verbs-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Paired overlap cluster with `perception-infinitive.md`; retain strongest examples and precise complement diagnostics. |
+| `possession-body-parts-clothes.md` | review | `body-parts-definite-contrast.md` (FR-726); `possessive-determiners.md` (FR-099) | Preserve body-part and clothing contrasts in the canonical contrast article; cross-link possessives. |
+| `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
+| `pronominal-participe-agreement.md` | review | `pronominal-participle-agreement.md` (FR-555); `pronominal-agreement.md` (FR-168) | Merge diagnostic sequence and counterexamples; retain cross-links between general and pronominal agreement. |
+| `pronoun-shift-reported.md` | review | `reported-speech-pronoun-shift.md` (FR-615); `pronouns-personal.md` (FR-139) | Consolidate deictic/person shift under reported speech and cross-link personal pronouns. |
+| `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
+| `pronouns-indefinite.md` | review | `indefinite-pronouns.md` (FR-188) | Consolidate examples, polarity and negative concord notes. |
+| `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
+| `pronouns-subject.md` | review | `pronouns-personal.md` (FR-139) | Consolidate subject forms, on/nous and omission constraints into the personal-pronoun owner. |
+| `questions.md` | review | question owners FR-424–438; `inversion-questions.md` (FR-426); `indirect-questions.md` (FR-436) | Decompose by intonation, est-ce que, inversion, wh-forms, spoken questions and indirect questions; preserve distinct canonical owners. |
+| `quotation.md` | review | `quotation-punctuation.md` (FR-620); `direct-indirect-speech-punctuation.md` (FR-057) | Compare with `quoting.md`; consolidate typography and speech-reporting rules. |
+| `quoting.md` | review | `quotation-punctuation.md` (FR-620) | Paired overlap cluster with `quotation.md`; retain only material not already covered by the canonical punctuation article. |
+| `reading-rules.md` | review | `grapheme-phoneme.md` (FR-018); `vowels-consonants.md` (FR-019); pronunciation inventory | Split reading rules by grapheme correspondences, vowel/consonant patterns and connected speech; do not collapse phonetics into orthography. |
+| `register-variation.md` | review | `register-variation-parameters.md` (FR-016); `grammatical-variation.md` (FR-653); `norm-vs-variation.md` (FR-665) | Merge register/medium labels into FR-016 and retain usage-specific variation material under the appropriate canonical unit. |
+| `relative-clauses.md` | review | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structural, restrictive/non-restrictive and antecedent material among canonical owners. |
+| `reported-sequence.md` | review | `reported-speech-sequence-of-tenses.md` (FR-614); `temporal-concordance.md` (FR-601) | Consolidate tense-shift rules; distinguish sequence of tenses from general temporal concordance. |
+| `schwa-e-caduc.md` | review | `schwa.md` (FR-027) | Merge spoken variation, rhythm and deletion environments into the canonical schwa article. |
+| `semantic-gender.md` | review | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–063); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Consolidate semantic vs grammatical gender, person labels and Ukrainian contrast without conflating gender with biological sex. |
+| `sentence-structure.md` | review | `basic-word-order.md` (FR-441); `subject-predicate-object.md` (FR-009); `subject-predicate.md` (FR-443) | Merge the basic clause model; retain clause-level word order and information structure as separate advanced topics. |
+| `silent-final-consonants.md` | review | `final-silent-consonants.md` (FR-029); `liaison.md` (FR-030); `enchainement.md` (FR-031) | Merge final consonant patterns and liaison interaction; verify examples by phonological environment. |
+| `silent-final-vowels.md` | review | `final-silent-vowels.md` (FR-028); `schwa.md` (FR-027); `elision.md` (FR-032) | Separate final silent vowels from schwa and elision; merge by phenomenon, not by spelling resemblance. |
+| `singular-plural.md` | review | `regular-plural.md` (FR-068); `irregular-plurals.md` (FR-069–070) | Merge noun plural formation, exceptions and pronunciation links into the canonical number articles. |
+| `spatial-markers-reported.md` | review | `reported-speech-place-markers.md` (FR-617) | Consolidate deictic shift and contextual anchoring into the canonical reported-speech owner. |
+| `subordination.md` | review | subordinate-clause owners FR-475–494; `infinitive-subordination.md` (FR-511) | Distribute clause-type material among canonical owners; keep a short overview only if it provides a distinct navigational role. |
+| `temporal-conjunctions.md` | review | `time-clauses.md` (FR-482); `coordination.md` (FR-463–474); relevant temporal-connector owners | Separate subordinating temporal conjunctions from coordinating connectors and adverbials. |
+| `temporal-markers-reported.md` | review | `reported-speech-time-markers.md` (FR-616); `reported-speech-sequence-of-tenses.md` (FR-614) | Merge deictic time-marker changes and cross-link sequence of tenses. |
+| `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
+| `verbless-nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733) | Paired overlap cluster with `nominal-utterances.md`; merge the richer version and preserve useful contrastive examples. |
+| `word-order.md` | review | `basic-word-order.md` (FR-441); `svo-word-order.md` (FR-442); `object-pronoun-position.md` (FR-446) | Split neutral SVO, clitic placement and marked order/information structure into their canonical owners. |
+| `y-en.md` | review | `y-en-cod-coi.md` (FR-177); `y-en-infinitive.md` (FR-178); `y-en-spoken.md` (FR-179); `y-en-contrast.md` (FR-703) | Merge the overview and Ukrainian contrast; distribute infinitive and spoken-use sections to their dedicated owners. |
+
+## Confirmed overlap clusters
+
+The following pairs/groups are strong candidates for consolidation based on identical/near-identical titles and topic scope:
+
+1. `extraction.md` + `extraction-long-distance.md` → FR-735/FR-688.
+2. `perception-infinitive.md` + `perception-verbs-infinitive.md` → FR-721.
+3. `nominal-utterances.md` + `verbless-nominal-utterances.md` → FR-733/FR-734.
+4. `quotation.md` + `quoting.md` → FR-057/FR-620.
+5. `indirect-speech.md` plus `conditionnel-reported.md`, `modality-reported.md`, `pronoun-shift-reported.md`, `reported-sequence.md`, `spatial-markers-reported.md`, `temporal-markers-reported.md` → reported-speech canonical cluster FR-611, FR-614–619.
+6. `complex-sentences.md` + `subordination.md` + `relative-clauses.md` → subordinate/relative canonical cluster FR-475–506.
+7. `sentence-structure.md` + `word-order.md` → basic clause structure and word-order cluster FR-009, FR-441–450.
+8. `definite-articles.md`, `indefinite-articles.md`, `partitive-articles.md` are deprecated historical pages whose target canonical articles already exist.
+
+## Safety rules for the next consolidation pass
+
+- Do not bulk-assign every in-text `FR-xxx` mention to `canonical_ids`; these mentions may be cross-references.
+- Do not delete a deprecated page until route/redirect behavior is verified.
+- Do not mark a `review` page deprecated before its unique examples, sources and explanations have been merged or explicitly ruled out.
+- Preserve distinctions across spoken/written French and register; do not merge spoken evidence into a generic written-standard explanation.
+- Keep each canonical unit with one canonical owner, unless the taxonomy intentionally models a multi-page relation.
+- Regenerate the matrix after each consolidation batch and require both forward and reverse coverage checks.
+
+## Current disposition
+
+**Classification pass:** complete for all 54 file paths.  
+**Content-by-content merge/deprecation:** pending.  
+**No French article content or frontmatter has been modified in this pass.**
