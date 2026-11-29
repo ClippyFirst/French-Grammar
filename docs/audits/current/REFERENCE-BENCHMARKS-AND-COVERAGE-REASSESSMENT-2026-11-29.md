@@ -123,3 +123,10 @@ The orphan set contains several likely duplicate/overlap clusters that need cont
 These are candidate overlap groups, not automatic merge decisions. Some pairs may represent useful levels of granularity or distinct reference tasks. Compare claims, examples, source locators, internal links and route usage before choosing one owner.
 
 **Revised disposition:** reverse-mapping gap confirmed across all 54 files; 49 active-review pages require explicit canonical mapping or support-page status, and five deprecated files should be checked for correct redirects/retirement.
+
+
+## 10. Reverse content disposition register
+
+The 54 orphan files have now been classified individually in [REVERSE-CONTENT-DISPOSITION-2026-11-29.md](./REVERSE-CONTENT-DISPOSITION-2026-11-29.md). It records 49 `review` files and five `deprecated` files, candidate canonical owners, likely overlap clusters and safety rules for consolidation. This is a candidate disposition, not a blind mapping: every merge/deprecation still requires side-by-side content comparison and route/redirect verification.
+
+The strongest overlap clusters include extraction, perception-verb infinitives, nominal/verbless utterances, quotation, reported speech, complex/subordinate clauses and sentence structure/word order. The register explicitly warns that in-text `FR-xxx` mentions are cross-references, not canonical ownership.
