@@ -84,3 +84,15 @@ This does not automatically mean 54 missing grammar topics: some may be legacy p
 The canonical matrix should ideally report both directions: canonical IDs without an article **and** content articles without a canonical disposition. Until then, “740/740 mapped” proves forward mapping only.
 
 **Disposition:** confirmed reverse-mapping gap; complete 54-file classification pending. No content files were changed in this checkpoint.
+
+
+## 8. Audit-script behavior — why the reverse gap can coexist with 100%
+
+The live `scripts/lib/canonical-coverage.mjs` explicitly returns `filesWithoutCanonicalIds`, and the report prints that count. However:
+- `package.json` wires `npm run audit:canonical` to `node scripts/audit-canonical-coverage.mjs` without `--strict`;
+- the script's strict failure condition checks missing canonical IDs, invalid IDs, duplicate mappings, deprecated mappings and sequence gaps, but **does not include `filesWithoutCanonicalIds`**;
+- `generate-canonical-matrix.mjs` builds rows only from canonical IDs and therefore omits files with an empty `canonical_ids` array.
+
+Thus the 740/740 forward mapping and the 54-file reverse gap can coexist without a failing QA gate. The current matrix is accurate for its stated direction, but the repository's definition of coverage needs a reverse disposition for every content file.
+
+**Recommended repair after file-by-file classification:** either assign canonical IDs to legitimate active pages, or add explicit lifecycle metadata for legacy/support pages and make the strict audit require every content file to have a non-empty canonical disposition (with a deliberate allowlist only where justified). Do not blindly make every empty `canonical_ids` array fail before the 54 files have been classified; some may be intentionally deprecated/support pages.
