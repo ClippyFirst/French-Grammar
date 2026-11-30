@@ -411,3 +411,35 @@ This pass compared four orphan/review articles with the canonical personal, demo
 3. Keep clitic attachment to the finite verb distinct from attachment to the infinitive. The learner's decision is based on which predicate licenses the object, not simply on the nearest verb.
 4. Preserve the distinction between infinitive subject interpretation (FR-512/513) and pronoun placement within the two-verb group (FR-154–163 and COD/COI owners).
 5. All inspected canonical destinations remain `status: review`. The legacy pages also remain review and have no canonical IDs. No article, frontmatter, route, redirect or taxonomy file was changed in this comparison.
+
+
+## 14. Content-level comparison — infinitive control, perception and verbal periphrases
+
+This pass examined five additional review-status files and their canonical destinations. All five source files have `canonical_ids: []`; none should be attached to a canonical ID based on its filename or legacy headings alone.
+
+### Source-to-destination comparison
+
+| Review source | Source content | Canonical destination(s) | Assessment |
+|---|---|---|---|
+| `complex-verbal-expressions.md` (8,735 chars; review) | A broad map of periphrases and complex verbal constructions: aller + infinitif, venir de + infinitif, être en train de + infinitif, modal and phase constructions, differences from simple tense forms, negation and pronoun placement, tense/aspect, Ukrainian contrast, diagnostic algorithm and summary map. | `verbal-periphrases.md` (FR-719, FR-337–340); `futur-proche.md` (FR-361–362); `infinitive-after-verb.md` (FR-508); `pronouns-infinitive.md`. | The canonical periphrasis page covers the central aller/venir de/être en train de and modal families, but the legacy article provides a wider synthesis, algorithm and fuller contrastive explanations. Preserve that synthesis and any phase/aspect distinctions not present in the canonical owners; distribute construction-specific rules to their owners. |
+| `control-infinitive.md` (8,285 chars; review) | Detailed learner-facing account of shared vs separate infinitive subjects, subject reference, control after desire/attempt/intention predicates, faire and laisser, infinitive after prepositions, infinitive vs finite clause, Ukrainian contrast, an eight-step diagnostic algorithm, minimal pairs and common errors. | `infinitive-control.md` (FR-724); `infinitive-subordination.md` (FR-511); `causative-faire-infinitive.md` (FR-722 and related IDs); `perception-infinitive-complement.md` (FR-721); `laisser-infinitive.md`. | Strong thematic overlap, but the legacy article is substantially longer than the canonical FR-724 page and includes a practical algorithm and minimal pairs. Preserve those learner operations and examples. Move causative/perception details to their focused owners rather than overloading FR-724. |
+| `movement-verbs-infinitive.md` (4,163 chars; review) | Distinguishes literal movement + infinitive from constructional/future readings; covers aller, venir and other movement verbs, pronoun placement, temporal interpretation, Ukrainian contrast and a practical diagnostic. | `verbal-periphrases.md` (FR-719); `futur-proche.md` (FR-361–362); `infinitive-after-verb.md` (FR-508); `pronouns-infinitive.md`. | The canonical pages cover futur proche, core periphrases, verb government and clitic placement, but the movement-vs-construction diagnostic is a distinct semantic distinction. Preserve movement verbs beyond aller and the context-based tests; do not classify every movement verb + infinitive as futur proche. |
+| `perception-infinitive.md` (6,081 chars; review) | Full perception-construction tutorial: participant roles, who performs the infinitive event, contrast with que + finite clause, auditory perception, word order, negation/tense, clitics, past-participle agreement, Ukrainian contrast, analysis algorithm and test. | `perception-infinitive-complement.md` (FR-721); `infinitive-control.md` (FR-724); `causative-faire-infinitive.md` (FR-722); `pronouns-infinitive.md`; `participle-infinitive-agreement.md`. | The canonical FR-721 page is only about 1,405 characters and has a single main heading. It is not yet evidence that the legacy tutorial's participant diagnostics, agreement, clitic and production content have been retained. High-priority migration candidate. |
+| `perception-verbs-infinitive.md` (3,884 chars; review) | A second perception-verb tutorial with expressed infinitive agent, infinitive vs que-clause, temporal interpretation, pronoun placement, Ukrainian contrast and agreement warning. | Same destinations as `perception-infinitive.md`, especially FR-721, FR-724, FR-722 and the dedicated pronoun/agreement pages. | Strong overlap with the previous source, but the expressed-agent and temporal sections need a line-by-line comparison before deduplication. Consolidate both legacy pages into one coherent FR-721 owner and preserve distinct examples/diagnostics only once. |
+
+### Destination depth and migration priority
+
+The canonical FR-721 destination (`perception-infinitive-complement.md`) is markedly shorter than either legacy perception article. Its current body is a short orientation rather than a full construction treatment. The dedicated FR-724 control page and FR-722 causative page cover adjacent structures, but they do not automatically replace the specific perception-verb system. This cluster should be migrated before either legacy perception page is retired.
+
+The legacy `control-infinitive.md` likewise contains an eight-step decision procedure and minimal pairs not established as present in the shorter FR-724 destination. The canonical FR-511 infinitive-subordination page supplies important clause-level coverage, while FR-724 owns control and subject reference. The best destination is therefore a coordinated split with explicit cross-links, not a wholesale copy into one page.
+
+The periphrasis cluster has more substantial canonical coverage already: FR-719 is a high-depth synthesis, while FR-361–362 owns futur proche. Still, the 8,735-character legacy overview contains a more explicit diagnostic map and a wider phase/aspect comparison. Retain only what adds a distinct teaching function after claim-level comparison; avoid maintaining two parallel general overviews.
+
+### Recommended migration order
+
+1. **Perception cluster:** compare the two legacy perception pages line by line, consolidate unique claims/examples into FR-721 and link to FR-724/FR-722/FR-713 where needed.
+2. **Control cluster:** preserve the diagnostic algorithm and minimal pairs in FR-724; distribute subordinate-clause, causative and perception specifics to FR-511/FR-722/FR-721.
+3. **Movement verbs:** preserve the literal-motion vs constructional reading diagnostics in FR-508/FR-719, with links to FR-361–362 for futur proche.
+4. **General periphrases:** compare the legacy summary map and aspect/phase examples against FR-719, then keep one canonical synthesis.
+
+No article body, frontmatter, canonical ID, route or redirect was changed. These are content-disposition findings only; migration and retirement remain separate implementation work.
