@@ -107,25 +107,25 @@ export function repairSource(source) {
   return { source: current, changes: totalChanges };
 }
 
-if (import.meta.url !== pathToFileURL(process.argv[1]).href) process.exit(0);
-
-const files = collect(contentDir);
-const changed = [];
-let totalChanges = 0;
-for (const file of files) {
-  const source = fs.readFileSync(file.absolute, 'utf8');
-  const result = repairSource(source);
-  if (result.changes) {
-    const display = path.posix.join('src/content/fr', file.relative);
-    changed.push({ path: display, changes: result.changes });
-    totalChanges += result.changes;
-    if (write) fs.writeFileSync(file.absolute, result.source);
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const files = collect(contentDir);
+  const changed = [];
+  let totalChanges = 0;
+  for (const file of files) {
+    const source = fs.readFileSync(file.absolute, 'utf8');
+    const result = repairSource(source);
+    if (result.changes) {
+      const display = path.posix.join('src/content/fr', file.relative);
+      changed.push({ path: display, changes: result.changes });
+      totalChanges += result.changes;
+      if (write) fs.writeFileSync(file.absolute, result.source);
+    }
   }
-}
 
-console.log('=== MARKDOWN EMPHASIS FORMAT AUDIT ===');
-console.log('Files scanned: ' + files.length);
-console.log('Files with repairs: ' + changed.length);
-console.log('Formatting repairs: ' + totalChanges);
-for (const item of changed) console.log('- ' + item.path + ' → ' + item.changes);
-if (!write && changed.length) { console.log('Dry run only. Use --write to apply these repairs.'); process.exitCode = 1; }
+  console.log('=== MARKDOWN EMPHASIS FORMAT AUDIT ===');
+  console.log('Files scanned: ' + files.length);
+  console.log('Files with repairs: ' + changed.length);
+  console.log('Formatting repairs: ' + totalChanges);
+  for (const item of changed) console.log('- ' + item.path + ' → ' + item.changes);
+  if (!write && changed.length) { console.log('Dry run only. Use --write to apply these repairs.'); process.exitCode = 1; }
+}
