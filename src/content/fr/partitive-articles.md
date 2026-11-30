@@ -78,8 +78,8 @@ tags: []
 Перед голосним *de + le/la* елімінуються → **de l'**:
 
 <div class="example">
-  <p class="fr">de + **eau** → **d'eau** [do] → **de l'eau** [də.lo] — *вода*</p>
-  <p class="uk"> *de + **вода** → **d'вода** → **de l'вода** — *вода*</p>
+  <p class="fr">de + <strong>eau</strong> → <strong>d'eau</strong> [do] → <strong>de l'eau</strong> [də.lo] — <em>вода</em></p>
+  <p class="uk"> <em>de + <strong>вода</strong> → <strong>d'вода</strong> → <strong>de l'вода</strong> — вода</em></p>
 </div>
 
 ### Множина: des
@@ -87,8 +87,8 @@ tags: []
 Перед множиною *de + les* → **des**:
 
 <div class="example">
-  <p class="fr">de + **les** amis → **des** amis — *друзі* (декілька)**</p>
-  <p class="uk"> *de + **друзі** → **des** друзі — *друзі* (декілька)**</p>
+  <p class="fr">de + <strong>les</strong> amis → <strong>des</strong> amis — <em>друзі</em> (декілька)</p>
+  <p class="uk"> <em>de + <strong>друзі</strong> → <strong>des</strong> друзі — </em>друзі* (декілька)</p>
 </div>
 
 ## Використання
@@ -96,20 +96,20 @@ tags: []
 ### 1. З немодічними іменниками
 
 <div class="example">
-  <p class="fr">Je veux **du** fromage. → *Я хочу **трохи** сиру.*</p>
-  <p class="uk"> *Я хочу **трохи** сиру.* (без артикла у українській)**</p>
+  <p class="fr">Je veux <strong>du</strong> fromage. → <em>Я хочу <strong>трохи</strong> сиру.</em></p>
+  <p class="uk"> <em>Я хочу <strong>трохи</strong> сиру.</em> (без артикла у українській)</p>
 </div>
 
 <div class="example">
-  <p class="fr">Il n'y a pas **de** lait. → *Немає **молока**.*</p>
-  <p class="uk"> *Немає **молока**.*</p>
+  <p class="fr">Il n'y a pas <strong>de</strong> lait. → <em>Немає <strong>молока</strong>.</em></p>
+  <p class="uk"> <em>Немає <strong>молока</strong>.</em></p>
 </div>
 
 ### 2. З розделяними іменниками у невизначеній кількості
 
 <div class="example">
-  <p class="fr">Je mange **des** pommes. → *Я їм **декілька** яблук.* (а не всі)**</p>
-  <p class="uk"> *Я їм **декілька** яблук.*</p>
+  <p class="fr">Je mange <strong>des</strong> pommes. → <em>Я їм <strong>декілька</strong> яблук.</em> (а не всі)</p>
+  <p class="uk"> <em>Я їм <strong>декілька</strong> яблук.</em></p>
 </div>
 
 ## Порівняння
@@ -134,16 +134,16 @@ tags: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *Je veux une fromage* (спроба використати *une* з немодічним іменником)**</p>
-  <p class="right">✅ *Je veux **du** fromage.* (немодічний іменник → *du*)</p>
-  <p class="why">Сірка (*fromage*) є **немодічним** іменником (не лічильним).
+  <p class="wrong">❌ <em>Je veux une fromage</em> (спроба використати <em>une</em> з немодічним іменником)</p>
+  <p class="right">✅ <em>Je veux <strong>du</strong> fromage.</em> (немодічний іменник → <em>du</em>)</p>
+  <p class="why">Сир (<em>fromage</em>) є <strong>немодічним</strong> іменником (не лічильним).
     Перед ним завжди використовується **du/du/de la/de l'**, а не *un/une*.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ *Je ne mange pas du fromage* (партиційний артикл після не в запереченні)**</p>
-  <p class="right">✅ *Je ne mange **pas de** fromage.* (після *pas* → *de*, а не *du*)</p>
-  <p class="why">У запереченні після *ne...pas* партиційний артикл завжди стає *de*.
+  <p class="wrong">❌ <em>Je ne mange pas du fromage</em> (партиційний артикл після не в запереченні)</p>
+  <p class="right">✅ <em>Je ne mange <strong>pas de</strong> fromage.</em> (після <em>pas</em> → <em>de</em>, а не <em>du</em>)</p>
+  <p class="why">У запереченні після <em>ne...pas</em> партиційний артикл завжди стає <em>de</em>.
     Це обов'язкове правило французької мови.</p>
 </div>
 
