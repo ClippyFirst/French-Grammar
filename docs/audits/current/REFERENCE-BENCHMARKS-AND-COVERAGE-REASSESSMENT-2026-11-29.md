@@ -203,3 +203,11 @@ Across these two audited clusters, **23 article bodies and 757 literal placehold
 
 The earlier findings in §§13–15 remain historically accurate descriptions of the pre-recovery `main` snapshot; their source-integrity blockers are now **remediated on draft branches, pending review and integration**. Continue claim-level review and consolidation separately. Do not raise `status: review` or mark the content publication-ready solely because placeholders were restored.
 
+
+
+## 17. Question-cluster source recovery checkpoint — 2026-11-30
+
+[PR #8](https://github.com/ClippyFirst/French-Grammar/pull/8) restores 16 question-related article bodies from the clean pre-placeholder revision and removes **475** literal placeholder occurrences. Read-back confirms zero remaining tokens and exact preservation of current `main` frontmatter in every changed file. The branch changes no canonical IDs, routes, redirects, taxonomy or article statuses.
+
+With PR #7 (431 placeholders across 14 speech/quotation bodies) and PR #9 (326 across nine extraction/utterance bodies), the three recovery branches now restore **1,232 placeholders across 39 audited bodies**. All are draft and unmerged; historical recovery does not certify linguistic accuracy, coverage completeness, or publication readiness. The question overview and 15 focused owners still need claim-level review, overlap checks, and link/render verification.
+
