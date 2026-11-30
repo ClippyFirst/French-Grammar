@@ -190,3 +190,16 @@ A content-level comparison of `nominal-utterances.md`, `verbless-nominal-utteran
 A body-level comparison of `quotation.md`, `quoting.md`, FR-620 `quotation-punctuation.md` and FR-057 `direct-indirect-speech-punctuation.md` shows that quotation is a cross-topic task, not a one-page punctuation duplicate. FR-620 owns typographic quotation rules; FR-057 owns punctuation distinctions between direct and indirect speech. The broader source also discusses literal vs embedded quotation, author framing, nested quotation and deictic/pronoun/tense shifts, which must be routed to the relevant reported-speech owners after exact destination verification. The shorter `quoting.md` is largely duplicative.
 
 Literal `§§MDEMPH<number>§§` placeholders occur in `quotation.md` (26), `quoting.md` (6) and FR-620 (15); the inspected FR-057 body has none. This reinforces the source-integrity blocker recorded for extraction and nominal utterances. No article or route was modified.
+
+
+## 16. Source-integrity recovery checkpoint — 2026-11-30
+
+The two audited placeholder clusters now have separate historical-recovery PRs:
+
+- [PR #7 — speech and quotation recovery](https://github.com/ClippyFirst/French-Grammar/pull/7): 14 article bodies, **431** placeholders removed.
+- [PR #9 — extraction and utterance recovery](https://github.com/ClippyFirst/French-Grammar/pull/9): nine article bodies, **326** placeholders removed.
+
+Across these two audited clusters, **23 article bodies and 757 literal placeholders** have been restored from clean historical source revisions. Read-back checks confirm zero remaining tokens in the affected branch versions and exact preservation of current `main` frontmatter. Both PRs are draft and unmerged. Their source recovery does not certify linguistic accuracy, editorial ownership, internal-link behavior or rendered routes.
+
+The earlier findings in §§13–15 remain historically accurate descriptions of the pre-recovery `main` snapshot; their source-integrity blockers are now **remediated on draft branches, pending review and integration**. Continue claim-level review and consolidation separately. Do not raise `status: review` or mark the content publication-ready solely because placeholders were restored.
+
