@@ -82,7 +82,7 @@ sources: []
 **Помилка**: Писати **k** замість **c** у початковому звуковому значенні.
 
 <div class="mistake">
-  <p class="wrong">❌ *K*ent.*(не існує).* → *C*ent.*</p>
+  <p class="wrong">❌ <em>K</em>ent.<em>(не існує).</em> → <em>C</em>ent.</p>
   <p class="right">✅ Cent — тисяча.</p>
-  <p class="why">У французькій **c** перед *a, o, u* звучить [k], а **k** використовується лише у запозиченнях (kilo, etc.).</p>
+  <p class="why">У французькій <strong>c</strong> перед <em>a, o, u</em> звучить [k], а <strong>k</strong> використовується лише у запозиченнях (kilo, etc.).</p>
 </div>
