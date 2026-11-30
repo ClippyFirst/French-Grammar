@@ -1163,3 +1163,28 @@ The evidence supports a frontmatter-only ownership repair, followed by regenerat
 ### 29.5 Scope and status
 
 This investigation confirms a source-data ownership error introduced when the two quantity-agreement articles were first added, not a taxonomy change or matrix-generator bug. The recommended frontmatter correction has **not** been applied in this audit pass. No source article, frontmatter, canonical ID, generated matrix, route or redirect has been modified by this investigation.
+
+---
+
+## 29. Source-history recovery update — 2026-11-30
+
+The 431 literal placeholder occurrences enumerated in §28 were recoverable from Git history. A separate draft PR now restores the original article bodies:
+
+- [PR #7 — Recover 431 historical placeholders in French speech and quotation content](https://github.com/ClippyFirst/French-Grammar/pull/7)
+- 14 damaged article bodies restored from their clean historical source commits.
+- All 431 literal `§§MDEMPH<number>§§` tokens in the §28 inventory are absent from the restored branch versions.
+- Current `main` frontmatter was preserved; only article bodies were restored.
+- FR-057, which had no placeholders, was not changed.
+- No canonical IDs, routes, redirects, taxonomy or article statuses were changed.
+
+**Disposition update:** the §28 source-integrity blocker is resolved at the text-recovery level, pending review and integration of PR #7. It is not yet resolved at the linguistic/editorial level. Historical text must still be checked against current authoritative references, examples and variety/register conventions.
+
+**Remaining content work after recovery:**
+1. Fresh linguistic review of all 14 recovered bodies; historical recovery is not proof of correctness.
+2. Correct or remove the stale in-body FR-609 reference in `reported-narrative.md`; FR-609 is not a reported-speech ID.
+3. Compare the recovered composite `indirect-speech.md` overview against FR-611–FR-619 and distribute only unique learner-facing explanations, diagnostics and Ukrainian contrasts.
+4. Compare the restored `quotation.md` and `quoting.md` bodies with FR-057 and FR-620; retain the syntactic/discourse distinction and nested/source-attribution material without duplicating punctuation rules.
+5. Verify all internal links and rendered routes after restoration; no route or redirect decision is included in PR #7.
+6. Keep PR #5 (audit), PR #6 (canonical ownership), and PR #7 (historical text recovery) separate; none is merged by this update.
+
+This addendum records branch evidence as of the stated date. It does not change the historical findings above or certify the affected articles as publication-ready.
