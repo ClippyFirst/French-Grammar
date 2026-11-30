@@ -626,8 +626,8 @@
 | `FR-606` | [Модальність обов'язку](../content/fr/modality-obligation.md) |
 | `FR-607` | [Модальність дозволу](../content/fr/modality-permission.md) |
 | `FR-608` | [Евіденційна / дистанційна функція conditionnel](../content/fr/conditionnel-evidential.md) |
-| `FR-609` | [Узгодження після кількісних виразів](../content/fr/number-quantifier-agreement.md) |
-| `FR-610` | [Узгодження в конструкціях приблизної кількості](../content/fr/approximate-quantity-agreement.md) |
+| `FR-609` | [Пряма мова](../content/fr/direct-speech.md) |
+| `FR-610` | [Цитування](../content/fr/quotation.md) |
 | `FR-611` | [Непряма розповідь](../content/fr/reported-narrative.md) |
 | `FR-612` | [Непряме питання](../content/fr/indirect-question.md) |
 | `FR-613` | [Непрямий наказ і прохання](../content/fr/indirect-command-request.md) |

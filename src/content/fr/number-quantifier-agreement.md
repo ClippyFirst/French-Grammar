@@ -3,7 +3,7 @@ title_uk: "Узгодження після кількісних виразів"
 title_fr: "L’accord après les expressions de quantité"
 description_uk: "Як визначати число присудка після la plupart de, beaucoup de, un grand nombre de, une partie de та подібних кількісних конструкцій."
 category: "Узгодження"
-canonical_ids: ["FR-609"]
+canonical_ids: []
 prerequisites: ["subject-verb-agreement", "quantifiers"]
 related: ["collective-nouns-agreement", "quantifiers", "indefinite-quantity"]
 level: B2
