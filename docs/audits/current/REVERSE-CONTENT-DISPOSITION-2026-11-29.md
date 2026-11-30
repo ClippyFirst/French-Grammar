@@ -238,3 +238,60 @@ The following legacy/review articles were read at body level and compared with t
 3. The y/en article's strongest unique pedagogical value is its unified contrast among spatial reference, prepositional complements, quantity retention, partitive uses and clitic position. Canonical decomposition must preserve those distinctions rather than split examples into isolated pages without context.
 4. The word-order article overlaps with several separate canonical owners. Its treatment of information structure belongs with FR-717/FR-700, while ordinary clitic placement belongs with FR-446 and the pronoun-order family; neither should be confused with neutral SVO.
 5. No article, frontmatter, route, redirect or taxonomy file was changed in this comparison. Migration and route retirement remain separate implementation steps.
+
+
+## 12. Destination-page comparison — question, y/en and word-order clusters
+
+This pass inspected the actual canonical destination files, not only the legacy overview and matrix. All observations refer to the audit branch at the time of inspection.
+
+### Questions: FR-424–438
+
+The legacy questions.md has canonical_ids: [] and status: review. It is a substantial synthesis rather than an empty duplicate. Its internal headings cover the three main question strategies, t euphonique, interrogative forms, indirect questions, spoken questions and rhetorical questions.
+
+The sampled canonical destinations FR-424–438 exist and carry their respective single canonical IDs in frontmatter. The inspected FR-424–FR-438 files also remain status: review; their frontmatter identifies contemporary grammar sources and generally sets contrastive_uk: high. The destination cluster is therefore structurally decomposed, but not yet editorially closed.
+
+**Migration boundary:** retain the overview's comparison of intonation / est-ce que / inversion, the register and channel distinctions, a decision procedure for selecting a question strategy, and any examples or caveats that are absent from the smaller destination pages. Distribute each form-specific explanation to its canonical owner. The question-word pages also contain indirect-question material (for example quand and où); preserve those links and avoid duplicating the full FR-436 account.
+
+### Y/en: FR-176–179 and FR-703
+
+The legacy y-en.md has no canonical IDs and remains status: review. Its body provides a useful integrated map of spatial y, à + NP, de + NP, quantity retention, partitive substitution, clitic position and COD/COI distinctions.
+
+The canonical files FR-176–179 exist:
+- FR-176 y-en-combination.md;
+- FR-177 y-en-cod-coi.md;
+- FR-178 y-en-infinitive.md;
+- FR-179 y-en-spoken.md.
+
+FR-703 y-en-contrast.md is the dedicated high-depth Ukrainian-contrast owner. A metadata/content inconsistency was found in all four focused pages FR-176–179: their frontmatter says contrastive_uk: none, while their article bodies include sections explicitly labelled for Ukrainian contrast. This should be reconciled during migration/review; do not erase useful Ukrainian explanations merely to make metadata agree.
+
+The older overview's warning that à = y and de = en are not mechanical substitution rules is pedagogically important. Preserve it in the integrated overview or FR-703, and keep the focused pages responsible for combination order, COD/COI diagnostics, infinitive placement and spoken usage respectively. Do not let the dedicated contrastive page become an excuse to remove locally necessary Ukrainian explanations from a focused article.
+
+### Word order: correction to the previous candidate map
+
+The legacy word-order.md has no canonical IDs and remains status: review. It contains a real synthesis of neutral SVO, COI, clitic placement, negation, adverbs, circumstantial position, questions, infinitive chains, focus and dislocation, plus Ukrainian word-order contrast.
+
+The canonical matrix rows were re-read directly. The correct FR-441–450 destinations are:
+- FR-441 basic-word-order.md;
+- FR-442 svo-word-order.md;
+- FR-443 subject-predicate.md;
+- **FR-444 nominal-predicate.md;**
+- FR-445 cod-coi-cc-position.md;
+- FR-446 object-pronoun-position.md;
+- FR-447 adverb-position.md;
+- FR-448 circumstantial-position.md;
+- FR-449 noun-group-expansion.md;
+- FR-450 verb-group-expansion.md.
+
+The previous candidate list omitted FR-444. The correct owner is nominal-predicate.md, whose frontmatter declares FR-444 and whose body distinguishes the subject attribute from COD, including agreement and copular/quasi-copular constructions. Do not substitute subject-predicate-object.md: that file declares FR-009 in its frontmatter and belongs to a different canonical unit.
+
+The contrastive owner FR-700 word-order-contrast.md exists and directly addresses the difference between French linear syntax and Ukrainian case-marked information ordering; FR-717 remains the information-structure owner. The canonical FR-441–450 pages sampled in this pass are all status: review, not fully reviewed closure.
+
+**Migration boundary:** preserve the integrated diagnostic sequence from the legacy article and route each explanation to the right canonical owner. In particular, distinguish (a) neutral SVO, (b) subject/predicate and nominal predicate, (c) grammatical complement vs adjunct, (d) clitic placement, (e) adverb/circumstantial position, (f) phrase expansion and (g) marked information structure. Do not classify all fronting as the same syntactic operation.
+
+### Updated disposition
+
+1. These comparisons confirm that canonical destination files exist, but their review status means the matrix is not a content-quality certificate.
+2. The question overview's unique value is comparative/pedagogical; its content should be distributed without losing the overview-level decision logic.
+3. The y/en focused pages have a genuine contrastive_uk metadata mismatch with their body sections; FR-703 is the dedicated contrastive synthesis, not a reason to discard local contrast.
+4. The previous word-order mapping must include FR-444 → nominal-predicate.md; subject-predicate-object.md is FR-009 and must not be misassigned.
+5. No article, frontmatter, route, redirect or taxonomy file was changed. These findings define a migration/review backlog only.
