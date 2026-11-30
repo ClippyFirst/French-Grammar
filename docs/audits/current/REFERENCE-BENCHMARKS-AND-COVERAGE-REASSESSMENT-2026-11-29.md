@@ -136,3 +136,14 @@ A content-level comparison has also been added for all five deprecated orphan pa
 
 
 A route-generation check confirmed that deprecated status currently has no routing effect: the French dynamic topic route emits every content-collection entry, and astro.config.mjs has no redirects. Thus the five deprecated pages are still live static routes, not redirects. Any retirement must first migrate unique material, add explicit old→canonical redirects, then exclude deprecated entries from the route list and verify generated HTML under the GitHub Pages base path.
+
+
+### Reverse-content audit update — questions, y/en and word order
+
+A body-level comparison now covers three additional review/orphan articles:
+
+- `questions.md` contains a broad, useful synthesis of question formation, but its distinct content belongs across canonical owners FR-424–438, with Ukrainian contrast in FR-712/728. Preserve the three question strategies, register/channel distinctions, question-type diagnostics and unique examples.
+- `y-en.md` provides a substantial overview of spatial `y`, prepositional complements, quantity retention, partitive uses, clitic position and Ukrainian non-equivalence. Its canonical destinations are FR-176–179 and FR-703. Preserve its warning against mechanical `à = y` / `de = en` substitution.
+- `word-order.md` synthesizes neutral SVO, grammatical functions, clitics, adverbs, negation, infinitive chains, focus and dislocation. Its content must be distributed across FR-441–450 and the information-structure/contrastive owners FR-717 and FR-700.
+
+These articles have no canonical IDs in frontmatter. Their body-level headings and examples are evidence for migration, not proof that every destination already contains equivalent content. No content, route, redirect or taxonomy changes were made. The disposition table records the required migration boundaries.
