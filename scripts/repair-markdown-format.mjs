@@ -35,9 +35,9 @@ function protectInlineCode(line) {
 function protectValidEmphasis(value, parts) {
   return value
     .replace(/\*\*(\S(?:[^*\n]*?\S)?)\*\*/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!\*)\*(\S(?:[^*\n]*?\S)?)\*(?!\*)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/(?<!\*)\*(?!\*)(\S(?:[^*\n]*?\S)?)\*(?!\*)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
     .replace(/__(\S(?:[^_\n]*?\S)?)__/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!_)_(\S(?:[^_\n]*?\S)?)_(?!_)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; });
+    .replace(/(?<!_)_(?!_)(\S(?:[^_\n]*?\S)?)_(?!_)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; });
 }
 
 function restoreInlineCode(value, parts) {
