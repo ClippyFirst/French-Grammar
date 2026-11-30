@@ -475,3 +475,31 @@ This pass compared four unmapped review-status source files with their canonical
 5. Before retiring any source file, add and verify an explicit old-route redirect, check generated static routes under the configured base path, and ensure no unique content is lost.
 
 No article body, frontmatter, canonical ID, route, redirect or taxonomy file was changed. This is a content-level disposition update only.
+
+
+## 17. Content-level comparison — extraction and long-distance dependencies
+
+This pass compared the two unmapped review articles with the canonical FR-735 extraction owner and the separate FR-688 long-distance-dependency owner. Both legacy sources have empty `canonical_ids`; neither is a canonical owner declaration.
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `extraction.md` (review; empty canonical IDs) | A broad synthesis across interrogatives, relatives, prepositional relatives, clefts, comparatives and embedded long-distance dependencies. It explicitly separates extraction from inversion and interrogative strategy, warns that not every fronted phrase is extraction, and supplies a multi-step analysis algorithm and Ukrainian contrast. | Strong overlap with FR-735, but preserve the decision diagnostics (extraction vs inversion vs question strategy; extraction vs dislocation/topicalisation) and any unique Ukrainian examples if they are not already present in FR-735. |
+| `extraction-long-distance.md` (review; empty canonical IDs) | A short definition and compact examples for questions, relatives and clefts, with a brief Ukrainian contrast. It has no independent taxonomy or substantial diagnostic procedure beyond the broader extraction overview. | Near-duplicate of the extraction synthesis and FR-735. No independent canonical topic is justified by this file alone; retain only unique valid examples/wording after exact comparison. |
+| FR-735 `extraction-constructions.md` (review) | The canonical page already gives a structured account of questions, relatives, clefts, focus, valency preservation, embedded dependencies, restrictions and a practical algorithm. It is substantially more developed than the short orphan. | Primary canonical owner for extraction constructions. It is still status: review, so mapping does not certify linguistic closure. |
+| FR-688 `long-distance-dependencies.md` (review) | A distinct focused treatment of dependencies across intervening/embedded structures, agreement controllers, relative extraction, antecedent identification and reconstructing the underlying structure. | Keep separate from FR-735. It owns the learner task of tracking long-distance agreement/dependency and resisting nearest-noun errors, not the general taxonomy of extraction constructions. |
+
+### Data-integrity finding — unresolved placeholder tokens
+
+The literal token pattern `§§MDEMPH0§§` (with numbered variants) appears repeatedly in all four inspected bodies, including both canonical destinations. These strings occupy positions where grammatical examples, terms or connective prose should appear. They are not interpretable French examples and must not be copied into any migrated text or treated as evidence that a diagnostic/example is present.
+
+The audit therefore records two distinct issues:
+1. **Content disposition:** the short `extraction-long-distance.md` is largely duplicative; `extraction.md` contains useful synthesis/diagnostics that should be compared claim-by-claim with FR-735; FR-688 remains a separate owner.
+2. **Source integrity:** all four files contain unresolved placeholder tokens. Before any migration or editorial closure, determine whether the tokens are literal source content or a transformation artifact, restore/verify the underlying examples from authoritative source material, and re-run a rendered-page check. No guesswork replacement is permitted.
+
+### Migration controls
+
+- Do not assign FR-735 or FR-688 to either orphan frontmatter in this audit-only pass.
+- Preserve the extraction/inversion/interrogative-strategy distinction and the extraction/dislocation distinction if not already fully present in FR-735.
+- Do not merge FR-688 into FR-735: the agreement and nearest-controller diagnostics are a separate learner-facing task.
+- Do not retire either orphan until the placeholder issue is resolved, unique examples are reconciled and route/redirect behavior is verified.
+- No article body, frontmatter, route, redirect or taxonomy file was changed.
