@@ -1,7 +1,7 @@
 ---
-title_uk: "Велика літера"
+title_uk: "Капіталізація"
 title_fr: "La majuscule"
-description_uk: "Правила вживання великої літери у французькій: власні назви, дні й місяці, мови, назви осіб, посад та творів."
+description_uk: "У французькій капіталізація застосовується згідно з чіткими правилами: імена, назви, дні тижня, мови."
 category: fundamentals
 order: 9
 related: [fundamentals/punctuation, fundamentals/accents]
@@ -19,8 +19,7 @@ next: []
 variant: []
 aliases: []
 variety: []
-sources:
-  - "https://www.academie-francaise.fr/questions-de-langue"
+sources: []
 ---
 
 ## Коротко
