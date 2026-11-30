@@ -1287,3 +1287,14 @@ Together, PRs #7–#11 now restore **4,446 placeholder occurrences across 111 un
 - PR #11: 1,959 across 51 bodies.
 
 All five recovery PRs remain draft and unmerged. A pairwise diff audit confirms that PRs #7–#11 have no overlapping changed files. This resolves the inspected source-text corruption at the recovery-branch level only. It does not certify the restored articles linguistically, settle their overlap/disposition, verify rendered routes, or authorize status upgrades. The French PR workflow does not currently run on pull requests, so runtime/build verification remains outstanding.
+
+
+## 33. Historical source recovery update — negation, spoken French and subordination (2026-11-30)
+
+Two further disjoint recovery PRs now cover the negation/register and broader syntax clusters:
+
+- [PR #10 — Recover historical French negation and subordination text](https://github.com/ClippyFirst/French-Grammar/pull/10): 21 article bodies, **1,255** placeholders removed. All 21 branch files read back with zero tokens and exact preservation of current `main` frontmatter.
+- [PR #11 — Recover 1,959 historical placeholders across 51 French articles](https://github.com/ClippyFirst/French-Grammar/pull/11): 51 article bodies, **1,959** placeholders removed. Its description records zero remaining tokens, exact frontmatter preservation and a diff restricted to the 51 article files.
+
+PRs #7–#11 now cover **111 unique article bodies and 4,446 placeholder occurrences** (431 + 475 + 326 + 1,255 + 1,959). The five recovery PRs have disjoint file sets. All remain draft and unmerged; French CI/build/render checks have not run on their exact heads. Historical source restoration removes the identified marker corruption but does not establish linguistic accuracy, ownership, source currency, internal-link integrity or publication readiness. Keep article review statuses unchanged until those separate checks are complete.
+
