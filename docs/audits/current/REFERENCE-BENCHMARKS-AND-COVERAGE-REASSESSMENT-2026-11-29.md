@@ -236,3 +236,14 @@ The French recovery work now spans five disjoint draft PRs:
 
 These branches restore historical source text and preserve current frontmatter; they are not linguistic sign-off. All five PRs are draft and unmerged. No CI/build/render result exists on their exact heads because the repository's existing workflow does not run on pull requests. The original benchmark and content-coverage findings remain subject to claim-level review, editorial disposition, and route/link validation after the source text is restored.
 
+
+
+## 19. Embedded canonical-label cleanup checkpoint — 2026-11-30
+
+The source-recovery follow-ups also remove misleading legacy ID prefixes from two overview pages:
+
+- PR #7 removes FR-485–FR-494 from the 10 reported-speech overview headings in `indirect-speech.md`.
+- PR #10 removes FR-475–FR-484 from the 10 subordination overview headings in `subordination.md`.
+
+Both sets were checked against the live canonical taxonomy and did not match the topics those IDs currently identify. Descriptive headings and frontmatter remain; no canonical ownership IDs, taxonomy rows, routes or redirects were changed. FR-505/FR-506 in `relative-clauses.md` do match the current taxonomy and remain topical references, not ownership evidence. These corrections improve source integrity but do not settle the orphan pages' final keep/merge/deprecate dispositions.
+
