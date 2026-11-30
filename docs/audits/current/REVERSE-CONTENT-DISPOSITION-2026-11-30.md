@@ -1436,3 +1436,32 @@ The prior 49-review/5-deprecated census remains the baseline classification; the
 - [ ] Migrate unique material and classify every remaining file as canonical, support/reference or deprecated with a reason.
 
 This reconciliation is a structural inventory only. It does **not** claim the remaining 52 non-speech files have completed body-level comparison, does not authorize deleting any page, and does not verify redirects. The old register's candidate destinations remain hypotheses until the content-level checks are recorded.
+
+
+## Content-level comparison: extraction and long-distance dependency cluster
+
+**Files compared in full:** `extraction.md`, `extraction-long-distance.md`, canonical `extraction-constructions.md` (FR-735), and canonical `long-distance-dependencies.md` (FR-688). Canonical ownership was checked against the current matrix rows FR-624–626, FR-688, FR-710 and FR-735.
+
+| Source | Unique or distinguishing content | Destination and decision |
+|---|---|---|
+| `extraction.md` (review; no IDs) | Broad tutorial: interrogative fronting and its relation to `est-ce que`; relative `qui/que`; `dont` and prepositional relatives; clefts; long dependencies; comparatives; dislocation vs extraction; extraction vs inversion; Ukrainian contrast; diagnostic algorithm and quiz. | **Split, then retire as a separate page.** FR-735 is the broad conceptual owner. Move the `dont`/prepositional-relative details to FR-710 / the appropriate relative-pronoun owner, keep only a short cross-reference in FR-735; keep long embedded-dependency diagnostics under FR-688; keep cleft/dislocation distinctions linked to FR-624–628. The inversion and interrogative-strategy contrast should link to the question/inversion owners rather than be duplicated wholesale. Preserve the quiz only if its questions are not already present in FR-735. |
+| `extraction-long-distance.md` (review; no IDs) | Compact definition, two short examples, warning against linear proximity, Ukrainian contrast, and a list of FR cross-references. | **Merge its useful concise explanation into FR-735/FR-688, then retire.** It adds no distinct topic absent from the canonical owners; preserve its clearer example `Qui est-ce que tu as vu ?` only if useful as an additional interrogative pattern. |
+| `extraction-constructions.md` (FR-735) | Already covers interrogatives, relatives, clefts, focus vs dislocation, valency, long-distance dependencies, extraction constraints, Ukrainian contrast and an analysis algorithm. | **Retain as canonical owner.** It is the appropriate overview. Add only the unique coverage listed above where it improves the explanation without duplicating specialist articles. |
+| `long-distance-dependencies.md` (FR-688) | Specialist treatment of dependencies through inserted/embedded clauses, antecedent/function distinction, participle agreement across intervening phrases, recovery of nested structures, and Ukrainian contrast. | **Retain as canonical specialist owner.** Keep the focus on dependency across embedding and agreement diagnostics; do not broaden it into a second general extraction overview. |
+
+### Canonical mapping and cross-reference checks
+
+- FR-735 → `extraction-constructions.md`; FR-688 → `long-distance-dependencies.md`.
+- FR-624–626 are the dedicated cleft-construction owners; FR-627–628 cover dislocation/topicalization. These are cross-reference destinations, not IDs to assign to the extraction legacy pages.
+- FR-710 owns the Ukrainian contrast of relative pronouns. Its appearance in the old `extraction-long-distance.md` reference list is a related-topic pointer, not ownership evidence.
+- The old `extraction.md` mentions comparison clauses and exclamatives. Those are distinct canonical areas; do not import their IDs into FR-735 merely because the overview names them.
+
+### Migration checklist for this cluster
+
+- [ ] Add or verify in FR-735 the precise distinction between extraction, inversion, `est-ce que`, dislocation and simple fronting.
+- [ ] Verify that FR-735 links to the existing `dont`/prepositional-relative owners and FR-624–628 rather than duplicating their full lessons.
+- [ ] Check whether the old extraction quiz contributes any unique diagnostic items; migrate only those items.
+- [ ] Remove obsolete cross-reference claims only after all destinations are confirmed.
+- [ ] Retire both legacy routes only after redirect behavior is implemented and verified.
+
+**Disposition status:** comparison complete; content migration and route retirement pending. No article body, frontmatter, canonical ID or route was changed in this comparison. The two legacy pages remain in the 54-file reverse-gap inventory until their material is migrated and their routes safely retired.
