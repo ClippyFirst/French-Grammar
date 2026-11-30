@@ -32,22 +32,29 @@ function protectInlineCode(line) {
   return { value, parts };
 }
 
-function protectValidEmphasis(value, parts) {
+function protectValidEmphasis(value, parts, tokenPrefix) {
   return value
-    .replace(/\*\*(\S(?:[^*\n]*?\S)?)\*\*/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!\*)\*(?!\*)(\S(?:[^*\n]*?\S)?)\*(?!\*)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/__(\S(?:[^_\n]*?\S)?)__/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!_)_(?!_)(\S(?:[^_\n]*?\S)?)_(?!_)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; });
+    .replace(/\*\*(\S(?:[^*\n]*?\S)?)\*\*/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/(?<!\*)\*(?!\*)(\S(?:[^*\n]*?\S)?)\*(?!\*)/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/__(\S(?:[^_\n]*?\S)?)__/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/(?<!_)_(?!_)(\S(?:[^_\n]*?\S)?)_(?!_)/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; });
 }
 
 function restoreInlineCode(value, parts) {
   return value.replace(/§§MDINLINE(\d+)§§/g, (_, index) => parts[Number(index)]);
 }
 
-function restoreEmphasis(value, parts) {
+function restoreEmphasis(value, parts, tokenPrefix) {
+  const escapedPrefix = tokenPrefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\function restoreEmphasis(value, parts) {
   return value.replace(/§§MDEMPH(\d+)§§/g, (_, index) => {
     const part = parts[Number(index)];
     return part == null ? '' : restoreEmphasis(part, parts);
+  });
+}');
+  const tokenPattern = new RegExp(escapedPrefix + '(\\\\d+)§§', 'g');
+  return value.replace(tokenPattern, (token, index) => {
+    const part = parts[Number(index)];
+    return part == null ? token : restoreEmphasis(part, parts, tokenPrefix);
   });
 }
 
@@ -67,7 +74,9 @@ function repairHtmlInline(line) {
 export function repairLine(line) {
   const protectedLine = protectInlineCode(line);
   const emphasisParts = [];
-  let value = protectValidEmphasis(protectedLine.value, emphasisParts);
+  let emphasisTokenPrefix = '§§MDEMPH_INTERNAL_';
+  while (protectedLine.value.includes(emphasisTokenPrefix)) emphasisTokenPrefix += '_';
+  let value = protectValidEmphasis(protectedLine.value, emphasisParts, emphasisTokenPrefix);
   value = value
     .replace(/\*\*([ \t]+)([^*\n]*?)([ \t]+)\*\*/g, '**$2**')
     .replace(/\*\*([ \t]+)([^*\n]*?)\*\*/g, '**$2**')
@@ -81,7 +90,7 @@ export function repairLine(line) {
     .replace(/(?<!_)_([ \t]+)([^_\n]*?)([ \t]+)_(?!_)/g, '_$2_')
     .replace(/(?<!_)_([ \t]+)([^_\n]*?)_(?!_)/g, '_$2_')
     .replace(/(?<!_)_([^_\n]*?)([ \t]+)_(?!_)/g, '_$1_');
-  value = restoreEmphasis(value, emphasisParts);
+  value = restoreEmphasis(value, emphasisParts, emphasisTokenPrefix);
   value = restoreInlineCode(value, protectedLine.parts);
   return repairHtmlInline(value);
 }
