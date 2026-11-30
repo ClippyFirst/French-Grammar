@@ -32,16 +32,16 @@ tags: []
 
 ### Окремі форми
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *un étudiant → une étudiante*;
+- *un directeur → une directrice*;
+- *un acteur → une actrice*;
+- *un serveur → une serveuse*.
 
 ### Спільна форма
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *un journaliste → une journaliste*;
+- *un collègue → une collègue*;
+- *un ministre → une ministre*.
 
 У другій моделі саме оточення показує рід.
 
@@ -49,14 +49,14 @@ tags: []
 
 Для назви особи граматичний рід часто пов'язаний із тим, кого називають. Але не слід ототожнювати граматичний рід із біологічною статтю для всіх іменників.
 
-§§MDEMPH0§§ може позначати чоловіка або жінку.
+*une personne* може позначати чоловіка або жінку.
 
 ## 2. Узгодження
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Un journaliste français est arrivé.*  
+*Une journaliste française est arrivée.*
 
-Різниця проявляється не лише в §§MDEMPH0§§, а й у прикметнику та дієприкметнику.
+Різниця проявляється не лише в *un/une*, а й у прикметнику та дієприкметнику.
 
 ## 3. Назви посад і професій
 
@@ -68,13 +68,13 @@ tags: []
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§ → ✅ §§MDEMPH1§§  
+❌ *une directeur* → ✅ *une directrice*  
 ❌ «Усі професії отримують -e» → конкретні словотвірні моделі різні.
 
 ## Алгоритм
 
-§§MDEMPH0§§
+**назва особи → словникова форма → рід → детермінатив → узгодження.**
 
 ## Мінітест
 
-Чи змінюється іменник у §§MDEMPH1§§? §§MDEMPH0§§
+Чи змінюється іменник у *un journaliste / une journaliste*? **Ні; рід видно з детермінатива та узгодження.**

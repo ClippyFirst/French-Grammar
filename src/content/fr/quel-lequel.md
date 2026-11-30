@@ -26,32 +26,32 @@ tags: []
 ---
 # Quel / lequel
 
-§§MDEMPH0§§ супроводжує іменник:
+**Quel** супроводжує іменник:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Quel livre lis-tu ?**
+> **Quelle ville préfères-tu ?**
 
-§§MDEMPH0§§ замінює іменну групу:
+**Lequel** замінює іменну групу:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Lequel préfères-tu ?**
+> **Laquelle choisis-tu ?**
 
 ## Узгодження
 
-§§MDEMPH0§§ узгоджується з іменником:
+**Quel** узгоджується з іменником:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **quel livre**
+> **quelle question**
+> **quels livres**
+> **quelles questions**
 
-§§MDEMPH0§§ також має рід і число:
+**Lequel** також має рід і число:
 
-> §§MDEMPH0§§
+> **lequel, laquelle, lesquels, lesquelles**
 
 ## Контраст
 
-> §§MDEMPH0§§ — який/котрий + іменник.
-> §§MDEMPH0§§ — котрий із них, без повторення іменника.
+> **Quel livre ?** — який/котрий + іменник.
+> **Lequel ?** — котрий із них, без повторення іменника.
 
 Це класичний приклад різниці déterminant ↔ pronom.

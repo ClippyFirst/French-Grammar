@@ -26,29 +26,29 @@ tags: []
 ---
 # Combien
 
-§§MDEMPH0§§ питає про кількість або міру.
+**Combien** питає про кількість або міру.
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Combien de livres as-tu ?**
+> **Combien ça coûte ?**
+> **Combien de temps reste-t-il ?**
 
 ## Combien de + nom
 
-Після §§MDEMPH0§§ перед іменником використовується §§MDEMPH1§§:
+Після **combien** перед іменником використовується **de**:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **combien de personnes**
+> **combien de jours**
 
 Не:
 
-> §§MDEMPH0§§
+> *combien des personnes*
 
 як загальна модель питання про кількість.
 
 ## Ступінь
 
-У деяких контекстах §§MDEMPH0§§ питає про міру ознаки:
+У деяких контекстах **combien** питає про міру ознаки:
 
-> §§MDEMPH0§§
+> **Combien de temps as-tu attendu ?**
 
 Значення визначається іменником або конструкцією, яку воно модифікує.
