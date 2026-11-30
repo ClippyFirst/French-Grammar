@@ -183,3 +183,10 @@ A body-level comparison of `extraction.md`, `extraction-long-distance.md`, canon
 A content-level comparison of `nominal-utterances.md`, `verbless-nominal-utterances.md`, FR-733 `phrase-enonce.md`, FR-734 `elliptical-utterances.md` and FR-458 `ellipsis.md` confirms three distinct canonical tasks: phrase/énoncé terminology (FR-733), nominal/verbless/elliptical utterances (FR-734), and recoverable structural omission (FR-458). The longer orphan is a synthesis across all three; the shorter orphan is largely a duplicate. A verbless utterance is not automatically an ellipsis: only the latter requires a recoverable unexpressed component.
 
 **Repeated source-integrity blocker:** literal `§§MDEMPH<number>§§` placeholders appear in all five inspected bodies (50, 6, 63, 41 and 20 occurrences respectively). These markers replace examples or prose and prevent reliable claim-level comparison. The same issue was recorded in the extraction cluster. Verify and restore source material before migration, rendered-route verification or editorial closure. No article or route was modified.
+
+
+## 15. Reverse-content audit update — quotation and speech punctuation
+
+A body-level comparison of `quotation.md`, `quoting.md`, FR-620 `quotation-punctuation.md` and FR-057 `direct-indirect-speech-punctuation.md` shows that quotation is a cross-topic task, not a one-page punctuation duplicate. FR-620 owns typographic quotation rules; FR-057 owns punctuation distinctions between direct and indirect speech. The broader source also discusses literal vs embedded quotation, author framing, nested quotation and deictic/pronoun/tense shifts, which must be routed to the relevant reported-speech owners after exact destination verification. The shorter `quoting.md` is largely duplicative.
+
+Literal `§§MDEMPH<number>§§` placeholders occur in `quotation.md` (26), `quoting.md` (6) and FR-620 (15); the inspected FR-057 body has none. This reinforces the source-integrity blocker recorded for extraction and nominal utterances. No article or route was modified.
