@@ -23,3 +23,15 @@ test('does not alter frontmatter while repairing the body', () => {
   const result = repairSource(source);
   assert.equal(result.source, '---\ntitle: test\ntags: []\n---\n\nA **bold** phrase.');
 });
+
+test('preserves nested emphasis delimiters without leaking internal tokens', () => {
+  const source = '*Martin, **professeur**...*';
+  assert.equal(repairLine(source), source);
+});
+
+test('converts nested emphasis safely inside HTML blocks', () => {
+  assert.equal(
+    repairLine('<p>*Martin, **professeur**...*</p>'),
+    '<p><em>Martin, <strong>professeur</strong>...</em></p>'
+  );
+});
