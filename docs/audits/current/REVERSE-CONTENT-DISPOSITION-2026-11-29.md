@@ -1188,3 +1188,26 @@ The 431 literal placeholder occurrences enumerated in §28 were recoverable from
 6. Keep PR #5 (audit), PR #6 (canonical ownership), and PR #7 (historical text recovery) separate; none is merged by this update.
 
 This addendum records branch evidence as of the stated date. It does not change the historical findings above or certify the affected articles as publication-ready.
+
+---
+
+## 30. Question-cluster source-history recovery update — 2026-11-30
+
+The placeholder-damaged question overview and its 15 canonical owner pages were recoverable from the clean pre-corruption source commit. A separate draft PR now restores the affected bodies:
+
+- [PR #8 — Recover 475 historical placeholders in French question content](https://github.com/ClippyFirst/French-Grammar/pull/8)
+- 16 article bodies restored: `questions.md` plus the 15 canonical owners FR-424–FR-438.
+- All 475 literal `§§MDEMPH<number>§§` tokens listed in §24 were absent from the restored branch versions.
+- Current `main` frontmatter was preserved; only article bodies were restored from the clean historical commit.
+- No canonical IDs, routes, redirects, taxonomy or editorial statuses were changed.
+
+**Disposition update:** the §24 source-integrity blocker is resolved at the text-recovery level, pending review and integration of PR #8. It is not resolved at the linguistic/editorial level. The 15 canonical owner pages still require a fresh coverage review against their topic scope, Ukrainian learner contrasts and the broad `questions.md` overview.
+
+**Remaining work after recovery:**
+1. Verify that each FR-424–FR-438 page fully covers its assigned canonical topic; recovery restores the historical body but does not prove topic completeness.
+2. Reconcile the 343-placeholder overview with the 15 canonical pages. Retain only unique synthesis, navigation and diagnostics; do not assign all 15 IDs to `questions.md`.
+3. Check overlap boundaries for FR-436 indirect questions and FR-437 spoken questions against adjacent reported/colloquial question owners.
+4. Verify restored examples, punctuation and register claims against authoritative French references.
+5. Check internal links and rendered routes after restoration.
+
+PR #8 remains separate from PR #5 (audit), PR #6 (FR-609/610 ownership), and PR #7 (reported-speech/quotation recovery). None is merged by this update.
