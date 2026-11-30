@@ -1311,3 +1311,47 @@ The descriptive headings and current frontmatter remain intact; no `canonical_id
 
 These corrections remove misleading legacy labels but do not resolve the orphan disposition or replace the separate content-migration decisions in §27. The affected overview pages remain `review` and are not publication-certified.
 
+
+
+---
+
+## Live refresh — 2026-11-30, PR QA and recovered-content review
+
+### PR and workflow state
+
+- [PR #12](https://github.com/ClippyFirst/French-Grammar/pull/12) added the separate, read-only `.github/workflows/pr-qa.yml` workflow and was merged into `main`. Its exact-head PR QA run succeeded, including canonical-matrix freshness verification and `npm run qa`. The existing Pages deployment workflow was not modified.
+- The new workflow runs on `pull_request` targeting `main` and has read-only contents permission. It does not retroactively run on PRs that were already open when it was added.
+- PRs [#5](https://github.com/ClippyFirst/French-Grammar/pull/5) through [#11](https://github.com/ClippyFirst/French-Grammar/pull/11) remain open, draft and unmerged. All target the same `main` SHA `1359e9c8a0673f2f77b13bbe416a24a2a716b04a`; all currently report mergeable. Each has zero submitted reviews and zero inline review threads.
+- No PR QA run or combined status was returned for the exact current HEAD of any of PRs #5–#11 at the time of this refresh. The new workflow needs a new pull-request event or manual dispatch; no manual-dispatch action is available through the current GitHub connection. Do not create empty commits or close/reopen PRs merely to manufacture CI events.
+
+### Reverse-content and source-recovery state
+
+- The reverse-mapping audit still identifies 54 content files outside the 740-ID forward matrix: 49 marked `review` and 5 marked `deprecated`. This is not resolved by the recovery PRs; each active file still needs an explicit canonical or non-canonical disposition.
+- PRs #7–#11 report recovery of 4,446 historical placeholder occurrences across 111 unique article bodies. Their read-back/token-zero claims are recorded in their PR descriptions and audit history; this refresh did not independently re-read all 111 bodies. Historical recovery is source-integrity restoration, not linguistic approval, content-equivalence proof or publication readiness.
+- PR #6 corrects the FR-609/FR-610 ownership rows; the old quantitative-agreement pages have their former canonical IDs removed. Their remaining ownership/disposition should be checked against the live taxonomy before either page is retired or remapped.
+- The existing audit branch remains separate from the content-recovery branches. No article was deleted, redirected, remapped or status-upgraded in this refresh.
+
+### High-priority linguistic finding — capitalization article
+
+A direct read-back of `src/content/fr/capitalization.md` on PR #11 found a substantive inherited error. The recovered file is byte-identical to the clean historical snapshot `bce09b5e64a64e3679b2b2d0f90fda583783b975`, so this is not a new error introduced by the recovery operation; the historical article itself is wrong.
+
+The article currently states or implies that:
+- weekdays and months take initial capitals, with examples such as `Lundi` and `Mardi`;
+- French language names are capitalized;
+- functions and job titles such as `Président` and `Professeur` are capitalized in ordinary references;
+- titles of works are “always” capitalized without explaining the French title-specific rules.
+
+These claims are materially overgeneralized or false. The Académie française states that weekday and month names are common nouns and are lowercase except at the beginning of a sentence; language names are lowercase, while nouns naming people by nationality take capitals and related adjectives do not; functions and titles are generally lowercase, with specific exceptions; title capitalization follows French-specific rules rather than blanket English-style title case.
+
+Authoritative references:
+- Académie française, [Majuscules aux noms de jours et de mois](https://www.academie-francaise.fr/majuscules-aux-noms-de-jours-et-de-mois).
+- Académie française, [Questions de langue — adjectif ou nom de nationalité; majuscules](https://www.academie-francaise.fr/questions-de-langue).
+
+**Disposition:** P1/high-priority content blocker for PR #11's linguistic acceptance. Correct the canonical article with these source distinctions before treating the restored capitalization page as reviewed. The page currently remains `draft`; no correction or status upgrade was made in this audit.
+
+### Next audit actions
+
+1. Correct and source the capitalization article, then verify the exact PR head with the new PR QA workflow.
+2. Continue claim-level review of the 111 recovered bodies by risk cluster; prioritize reported speech, questions, negation/subordination and pronunciation/variation rather than bulk-promoting all pages.
+3. Complete explicit disposition of the 49 active and 5 deprecated reverse-mapping files.
+4. Verify internal links and rendered routes after recovery; do not infer this from a text-token scan or a successful build alone.
