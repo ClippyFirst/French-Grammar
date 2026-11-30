@@ -1465,3 +1465,18 @@ This reconciliation is a structural inventory only. It does **not** claim the re
 - [ ] Retire both legacy routes only after redirect behavior is implemented and verified.
 
 **Disposition status:** comparison complete; content migration and route retirement pending. No article body, frontmatter, canonical ID or route was changed in this comparison. The two legacy pages remain in the 54-file reverse-gap inventory until their material is migrated and their routes safely retired.
+
+
+## Migration evidence — 2026-11-30
+
+The unique overview diagnostics were migrated into extraction-constructions.md (FR-735), without changing its canonical ID or expanding FR-688:
+
+- explicit contrast between fronted questions with inversion, est-ce que, and in-situ questions;
+- dont and prepositional lequel examples, with detailed paradigms deferred to FR-710;
+- a warning that comparative que is not automatically extraction;
+- Ukrainian focus example «Саме Марія прийшла», explicitly not equated mechanically with a French cleft;
+- common-error checklist and five-item diagnostic quiz.
+
+**TDD evidence:** test/extraction-content-migration.test.mjs failed on the original FR-735 because the migrated examples and diagnostics were absent. After migration it passed on exact PR #13 HEAD 8a1dbd91a8c198fa6cd45842c38bec6fce947158. PR QA run 46523261566 succeeded: 44/44 Node tests, canonical matrix audit, repository QA, Astro build (633 pages), Pagefind indexing and alpha build audit.
+
+**Disposition status:** content comparison and migration for this cluster are complete. The legacy extraction.md and extraction-long-distance.md files have not been deleted, renamed, or redirected; route retirement remains pending, so they remain in the reverse-gap inventory until a separate safe-retirement step is completed.
