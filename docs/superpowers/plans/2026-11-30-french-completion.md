@@ -77,7 +77,7 @@
 
 **Files:** `src/content/fr/*.md`, `docs/audits/current/REVERSE-CONTENT-DISPOSITION-2026-11-29.md`.
 
-- [ ] Reconcile the 54-file baseline against the current PR #13 branch; FR-609/610 and capitalization migration may change the counts.
+- [x] Reconcile the 54-file baseline against the exact current PR #13 HEAD; membership changed after FR-609/610 ownership repair, while the total remains 54.
 - [ ] Compare each orphan with its proposed canonical destination at body, example, source, and link level.
 - [ ] Migrate unique claims/examples into the correct canonical owner; do not bulk-assign IDs.
 - [ ] Classify every remaining non-canonical file explicitly as support/reference or deprecated with a reason.
