@@ -211,3 +211,11 @@ The earlier findings in §§13–15 remain historically accurate descriptions of
 
 With PR #7 (431 placeholders across 14 speech/quotation bodies) and PR #9 (326 across nine extraction/utterance bodies), the three recovery branches now restore **1,232 placeholders across 39 audited bodies**. All are draft and unmerged; historical recovery does not certify linguistic accuracy, coverage completeness, or publication readiness. The question overview and 15 focused owners still need claim-level review, overlap checks, and link/render verification.
 
+
+
+## 18. Negation and subordination source recovery checkpoint — 2026-11-30
+
+[PR #10](https://github.com/ClippyFirst/French-Grammar/pull/10) restores 21 bodies and removes **1,255** literal placeholder occurrences: 471 across 17 negation/spoken-language articles and 784 across the four remaining complex-sentence/subordination overview pages. The composite `indirect-speech.md` (193 tokens) was already restored in PR #7 and is not counted again. Read-back confirms zero tokens and exact preservation of current `main` frontmatter in all 21 PR #10 files.
+
+Across PRs #7–#10, the recovery work now covers **60 audited article bodies and 2,487 placeholder occurrences**. All four PRs are draft and unmerged. These are source-recovery changes, not linguistic sign-off. Negation distinctions, clause-type/mood claims, stale embedded FR labels, overview-to-canonical migration, internal links and rendered routes remain open editorial/technical work.
+
