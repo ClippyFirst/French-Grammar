@@ -861,3 +861,53 @@ The 18 inspected files contain **699 literal placeholder tokens**: 101 across th
 - FR-009, FR-441 and FR-442 show substantial scope overlap; decide their pedagogical hierarchy only after the obscured examples and source claims are recovered.
 - Preserve the legacy overviews' diagnostic algorithms and Ukrainian contrast only where they add value beyond the specialist owners. Do not infer missing examples from placeholders.
 - No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 26. Content-level comparison — negation and spoken French
+
+This pass groups negation with the spoken/register system because the distribution of *ne*, negative operators and spoken reductions cannot be assessed independently of channel and register. It compares the two unmapped overview pages with 15 canonical owners spanning core negation, negative pronouns, scope, article choice, spoken *ne*-deletion, register and discourse phenomena.
+
+### 26.1 Unmapped source pages
+
+| Source | Content observed | Disposition |
+|---|---|---|
+| `ne-dropping.md` (3,146 chars; review; empty canonical IDs; **14 placeholders**) | A 131-line treatment of the full `ne + verbe + pas` pattern, omission of the first marker, retained negative force, register/channel, other negative operators, *ne explétif*, Ukrainian contrast, a diagnostic algorithm and a mini-test. It contains intact examples such as *Je ne sais pas / Je sais pas*, but other forms and explanations are placeholder-damaged. | Strong content-level overlap with FR-422 `spoken-ne-dropping.md` and FR-644 `ne-deletion.md`. The source is substantially longer and more pedagogical than either owner, but must be decomposed: oral distribution and register to the spoken-*ne* owner; general negative-system distinctions to FR-711; *ne explétif* only as a cross-reference to FR-421. Do not assign FR-644/422 together to the orphan. |
+| `pronouns-indefinite.md` (4,906 chars; review; empty canonical IDs; **87 placeholders**) | Broad overview of quelqu'un, quelque chose, personne, rien, chacun, aucun, plusieurs, certains, tout; pronoun vs determiner; agreement; positive/negative contrasts; Ukrainian learner diagnostics and exercises. | Split by function. The negative-pronoun material (personne, rien, aucun and their syntax) belongs with FR-414; the complete indefinite-pronoun system belongs with FR-188. Preserve the distinction between a negative pronoun and the same form as a noun (notably *personne*), and between pronoun and determiner uses. This is not a second general-negation article. |
+
+### 26.2 Canonical negation owners
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-711 `negation.md` (3,206 chars; **42 placeholders**) | Contrastive overview: `ne...pas`, negative words, *ne* without *pas*, restrictive `ne...que`, article change, clitic position and multiple negation. | General French–Ukrainian negation gateway. Its examples, formulas, algorithm and test are heavily obscured; the current text cannot establish that the overview's rules are fully recoverable. Keep it separate from the specialized owners below. |
+| FR-414 `negative-pronouns.md` (1,170 chars; **11 placeholders**) and FR-188 `indefinite-pronouns.md` (1,579 chars; **10 placeholders**) | FR-414 is the narrow negative-pronoun owner; FR-188 covers the broader indefinite-pronoun class, including positive and negative forms. | Preserve the negative subset without moving the whole indefinite system into FR-414. The unmapped overview is much richer but has 87 placeholders, so exact examples and contrastive material need recovery. |
+| FR-683 `multiple-negation.md` (3,704 chars; **47 placeholders**) | Co-occurring negative elements, concord vs scope, combinations of negative expressions, clitics and the special status of `ne...que`. | Owns the interaction of multiple negative components. Distinguish grammatical negative concord from a claim that two negatives cancel, and do not conflate it with the semantic scope article. |
+| FR-693 `negation-scope.md` (5,304 chars; **44 placeholders**) | Semantic scope of negation with frequency adverbs, quantifiers, other operators and syntactic-function diagnostics. | Keep as the semantic interpretation owner. A sentence with multiple negative elements (FR-683) and the scope of a single negative operator are related but different questions. |
+| FR-087 `articles-after-negation.md` (4,037 chars; **51 placeholders**) | Change of indefinite/partitive articles after negation, retention of definite articles, exceptions after `être`, minimal pairs and the possibility of `pas des` in particular contexts. | Keep the determiner consequence in its dedicated article. Do not state a blanket rule that every article becomes `de` after negation; preserve the listed exceptions and meaning contrasts. |
+| FR-421 `ne-expletif.md` (4,240 chars; **64 placeholders**) | Expletive *ne* after fear/avoidance predicates and in selected subordinate constructions; explicit contrast with ordinary negation and register. | A distinct non-negative use of *ne*. Cross-link from the omission overview, but never treat *ne explétif* as a subtype of spoken *ne*-deletion or ordinary negative marking. |
+
+### 26.3 Spoken-language and register owners
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-422 `spoken-ne-dropping.md` (1,371 chars; **11 placeholders**) and FR-644 `ne-deletion.md` (2,015 chars; **13 placeholders**) | Both describe omission of *ne* in spoken French, preservation of negative meaning by the remaining marker, and the contrast with formal writing. FR-422 is explicitly oral and linked to negation; FR-644 frames the phenomenon as deletion and register variation. | Substantial scope duplication. Decide whether FR-422 is the concise spoken-specific owner and FR-644 a broader register/variation treatment, or whether one should become a cross-link/gateway. Do not keep two near-identical rule explanations without a clear difference in audience or depth. |
+| FR-639 `standard-spoken-french.md` (4,561 chars; **18 placeholders**) and FR-642 `informal-register.md` (3,194 chars; **10 placeholders**) | FR-639 separates norm, register and channel; FR-642 surveys informal speech, *ne*-dropping, reductions, colloquial questions, fillers and lexical register. | FR-639 owns standard spoken French as a channel variety; FR-642 owns informal register as a social/pragmatic dimension. Informal is not synonymous with spoken, and spoken does not mean non-standard. |
+| FR-645 `oral-reductions.md` (2,917 chars; **8 placeholders**) and FR-652 `written-spoken-contrast.md` (2,994 chars; **3 placeholders**) | FR-645 treats phonetic/morphosyntactic reduction and listening comprehension; FR-652 compares channel differences across negation, questions, pronouns, reductions, planning and prosody. | Keep phonetic reduction separate from grammatical *ne*-deletion and orthographic élision. FR-652 is a comparative synthesis, not a replacement for the specialist owners. |
+| FR-650 `fillers.md` (2,736 chars; **13 placeholders**) and FR-740 `spoken-disfluency.md` (4,922 chars; **25 placeholders**) | FR-650 distinguishes discourse particles and fillers; FR-740 covers hesitation, repetition, self-repair, reformulation, interruption, fillers and prosody. | Preserve the lexical/discourse function of particles separately from speech-planning disfluencies. FR-740 may cross-link FR-650, but should not absorb its entire inventory. |
+
+### 26.4 Content-integrity finding — placeholder tokens
+
+The 17 inspected files contain **471 literal placeholder tokens**: 101 across the two unmapped source pages (`ne-dropping.md`: 14; `pronouns-indefinite.md`: 87) and 370 across 15 canonical owners. The largest concentrations are `ne-expletif.md` (64), `articles-after-negation.md` (51), `multiple-negation.md` (47), `negation-scope.md` (44) and `negation.md` (42). These are literal `§§MDEMPH…§§` occurrences, not estimates of missing words.
+
+The overview pages have substantial unique pedagogical structure, but the damaged examples prevent a reliable line-by-line migration check. Several canonical destinations are also heavily placeholder-damaged, so the presence of a canonical owner does not prove that the explanation or examples are editorially complete.
+
+### Key distinctions and migration controls
+
+- Ordinary `ne...pas` negation, omission of *ne* in spoken French, *ne explétif* and restrictive `ne...que` are four different phenomena.
+- Omission of *ne* does not automatically remove negative force; identify the remaining negative operator and the construction before interpreting polarity.
+- Keep FR-422 and FR-644's overlapping remit explicit. Do not duplicate the same rule and examples in both owners without a deliberate pedagogical distinction.
+- Negative pronouns (FR-414) are a subset of the broader indefinite-pronoun system (FR-188); *personne* also has a non-negative noun use.
+- Multiple negative elements (FR-683) and semantic scope (FR-693) are not interchangeable.
+- Article change after negation (FR-087) has conditions and exceptions; it is not a universal mechanical replacement rule.
+- Distinguish standard spoken French (FR-639), informal register (FR-642), phonetic reductions (FR-645), channel comparison (FR-652), discourse particles/fillers (FR-650) and disfluency (FR-740).
+- Preserve the Ukrainian contrast and listening-oriented algorithms only after recovering obscured examples from authoritative sources or recoverable history. Do not infer missing French forms from placeholder tokens.
+- No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
