@@ -503,3 +503,38 @@ The audit therefore records two distinct issues:
 - Do not merge FR-688 into FR-735: the agreement and nearest-controller diagnostics are a separate learner-facing task.
 - Do not retire either orphan until the placeholder issue is resolved, unique examples are reconciled and route/redirect behavior is verified.
 - No article body, frontmatter, route, redirect or taxonomy file was changed.
+
+
+## 18. Content-level comparison — nominal, verbless and elliptical utterances
+
+This pass compared two unmapped review articles with the canonical owners FR-733, FR-734 and FR-458. The source files both have empty `canonical_ids`; their in-body FR references are not ownership declarations.
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `nominal-utterances.md` (4,995 chars; review; empty canonical IDs) | Broad synthesis of phrase vs énoncé, nominal utterances, ellipsis, answer fragments, verbless constructions, spoken interaction, context, punctuation/intonation, Ukrainian contrast and a practical classification algorithm. | Its scope crosses FR-733 (phrase/énoncé distinction), FR-734 (nominal/non-verbal/elliptical utterances) and FR-458 (ellipsis). FR-734 is the primary destination for the utterance taxonomy; preserve any distinct classification algorithm and spoken examples after exact claim/example comparison. |
+| `verbless-nominal-utterances.md` (1,534 chars; review; empty canonical IDs) | Short summary of nominal and verbless utterances in dialogue, headings, signs and short answers; includes a few examples and Ukrainian contrast. | Strong overlap with `nominal-utterances.md` and FR-734. No separate canonical task is justified by this short duplicate; preserve only unique valid examples if any survive comparison. |
+| FR-733 `phrase-enonce.md` (5,341 chars; review) | Defines and distinguishes syntagme, phrase, proposition, énoncé and énonciation; explains that a verbless string may be a complete utterance in context. | Keep as the terminology/structural boundary owner. Do not move the entire nominal-utterance taxonomy here. |
+| FR-734 `elliptical-utterances.md` (5,820 chars; review) | Full treatment of non-verbal, nominal and elliptical utterances; distinguishes full sentence from utterance, nominal/verbless types, context recovery, dialogue, register, Ukrainian contrast and an analysis algorithm. | Primary canonical owner for nominal/verbless/elliptical utterances. Compare the source algorithm and unique examples against this page; the destination is already at least as broad in overall structure, but claim-level equivalence is not established. |
+| FR-458 `ellipsis.md` (3,385 chars; review) | General ellipsis in dialogue, coordination, recoverability and the distinction between ellipsis and incomplete/error forms. | Keep separate as the general structural omission owner. It is related to but not interchangeable with nominal/verbless utterances, which can be independently licensed without reconstructing an omitted verb. |
+
+### Taxonomy boundary
+
+The source's most useful distinction is that an utterance without a finite verb is not automatically an ellipsis: some nominal/verbless utterances are conventional, contextually complete constructions, while ellipsis requires a recoverable unexpressed component. Keep these categories distinct:
+- phrase/énoncé terminology and communicative realization — FR-733;
+- nominal, verbless and contextually complete utterances — FR-734;
+- recoverable structural omission — FR-458.
+
+Do not force every short reply, headline, sign or exclamation into an ellipsis analysis. Conversely, do not call every omitted argument a standalone nominal utterance.
+
+### Data-integrity finding — placeholder tokens
+
+Literal `§§MDEMPH<number>§§` tokens occur throughout the inspected bodies: `nominal-utterances.md` (50), `verbless-nominal-utterances.md` (6), FR-733 (63), FR-734 (41) and FR-458 (20). They occupy positions where examples, terms or prose should appear. They are not learner-facing French and cannot support content-equivalence claims.
+
+This repeats the source-integrity blocker already recorded for the extraction cluster. Verify whether the markers are literal source content or a transformation artifact, restore/verify intended material from authoritative sources, and run rendered-route checks before any migration or retirement. Do not invent replacement examples.
+
+### Migration controls
+
+- Treat `nominal-utterances.md` as a cross-topic synthesis, not as a duplicate of FR-734 alone.
+- Treat `verbless-nominal-utterances.md` as the lower-value duplicate candidate, but do not retire it before placeholder resolution and route verification.
+- Keep FR-733 and FR-734 distinct by the terminology-vs-construction boundary; keep FR-458 distinct by the recoverable-omission criterion.
+- No article body, frontmatter, canonical ID, route or redirect was changed.
