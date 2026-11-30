@@ -28,118 +28,118 @@ variant: []
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ позначають особу, предмет, кількість або групу без повної ідентифікації референта.
+**Pronoms indéfinis** позначають особу, предмет, кількість або групу без повної ідентифікації референта.
 
-До центральних форм належать §§MDEMPH0§§.
+До центральних форм належать **quelqu’un, personne, quelque chose, rien, chacun/chacune, aucun/aucune, plusieurs, certains/certaines, tout/tous/toutes**.
 
-Важливо відрізняти §§MDEMPH0§§ від §§MDEMPH1§§:
+Важливо відрізняти **займенник** від **déterminant**:
 
-> §§MDEMPH0§§ — займенник, іменника після нього немає.
+> **Quelqu’un est arrivé.** — займенник, іменника після нього немає.
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ визначає іменник.
+> **Quelques personnes sont arrivées.** — **quelques** визначає іменник.
 
 ## 1. Quelqu’un
 
-§§MDEMPH0§§ означає невизначену особу:
+**Quelqu’un** означає невизначену особу:
 
-> §§MDEMPH0§§
+> **Quelqu’un a laissé un message.**
 
-> §§MDEMPH0§§
+> **Je cherche quelqu’un qui parle français.**
 
-У граматичному узгодженні §§MDEMPH0§§ поводиться як займенник чоловічого роду:
+У граматичному узгодженні **quelqu’un** поводиться як займенник чоловічого роду:
 
-> §§MDEMPH0§§
+> **Quelqu’un est venu.**
 
 Стать реального референта може бути іншою, але форма займенника не змінюється.
 
 ## 2. Personne
 
-§§MDEMPH0§§ має дві різні ролі.
+**Personne** має дві різні ролі.
 
 ### Негативний займенник
 
-> §§MDEMPH0§§
+> **Personne n’est venu.**
 
-> §§MDEMPH0§§
+> **Je n’ai vu personne.**
 
 ### Іменник
 
-> §§MDEMPH0§§
+> **C’est une personne sympathique.**
 
-Тут §§MDEMPH0§§ — звичайний іменник жіночого роду, а не негативний займенник.
+Тут **personne** — звичайний іменник жіночого роду, а не негативний займенник.
 
 ## 3. Quelque chose
 
-> §§MDEMPH0§§
+> **J’ai quelque chose à te dire.**
 
-> §§MDEMPH0§§
+> **Quelque chose est tombé.**
 
 Після нього прикметник у стандартній конструкції має чоловічу форму:
 
-> §§MDEMPH0§§
+> **quelque chose d’intéressant**
 
 Не:
 
-❌ §§MDEMPH0§§
+❌ **quelque chose intéressante**
 
 ## 4. Rien
 
-> §§MDEMPH0§§
+> **Je ne comprends rien.**
 
-> §§MDEMPH0§§
+> **Rien n’est impossible.**
 
-У нейтральній стандартній конструкції негативний §§MDEMPH0§§ взаємодіє з §§MDEMPH1§§. У розмовній французькій §§MDEMPH2§§ часто опускається, але це реєстрова/медійна варіація, а не нове правило стандартної граматики.
+У нейтральній стандартній конструкції негативний **rien** взаємодіє з **ne**. У розмовній французькій **ne** часто опускається, але це реєстрова/медійна варіація, а не нове правило стандартної граматики.
 
 ## 5. Chacun / chacune
 
-§§MDEMPH0§§ позначає кожного окремого члена групи:
+**Chacun / chacune** позначає кожного окремого члена групи:
 
-> §§MDEMPH0§§
+> **Chacun a son rôle.**
 
-> §§MDEMPH0§§
+> **Chacune doit vérifier son résultat.**
 
 Форма узгоджується за родом:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **chacun**;
+- **chacune**.
 
 ## 6. Aucun / aucune
 
-> §§MDEMPH0§§
+> **Aucun candidat n’a répondu.**
 
-> §§MDEMPH0§§
+> **Je n’ai aucune idée.**
 
 У функції займенника:
 
-> §§MDEMPH0§§
+> **Aucun n’a accepté.**
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Aucun candidat n’a accepté.**
 
-Тут §§MDEMPH0§§ стоїть перед іменником; у другому реченні він сам заміщує іменникову групу.
+Тут **aucun** стоїть перед іменником; у другому реченні він сам заміщує іменникову групу.
 
 ## 7. Plusieurs
 
-§§MDEMPH0§§ може функціонувати без іменника:
+**Plusieurs** може функціонувати без іменника:
 
-> §§MDEMPH0§§
+> **Plusieurs sont venus.**
 
 Або перед іменником:
 
-> §§MDEMPH0§§
+> **Plusieurs étudiants sont venus.**
 
 У другому випадку слово виконує визначальну функцію, у першому — займенникову.
 
 ## 8. Certains / certaines
 
-> §§MDEMPH0§§
+> **Certains sont partis.**
 
-> §§MDEMPH0§§
+> **Certaines ont répondu.**
 
 Але:
 
-> §§MDEMPH0§§
+> **Certains étudiants sont partis.**
 
 Значення визначається контекстом; воно не дорівнює автоматично одному українському слову.
 
@@ -147,17 +147,17 @@ variant: []
 
 У займенниковому вживанні:
 
-> §§MDEMPH0§§
+> **Tout est prêt.**
 
-> §§MDEMPH0§§
+> **Tous sont venus.**
 
-> §§MDEMPH0§§
+> **Toutes sont prêtes.**
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Tous les étudiants sont venus.**
 
-Тут §§MDEMPH0§§ входить до іменникової групи, а не замінює її.
+Тут **tous** входить до іменникової групи, а не замінює її.
 
 ## 10. Ствердження та заперечення
 
@@ -165,8 +165,8 @@ variant: []
 
 | Ствердження | Заперечення |
 |---|---|
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
+| **Quelqu’un est venu.** | **Personne n’est venu.** |
+| **J’ai vu quelque chose.** | **Je n’ai rien vu.** |
 
 Це не означає, що кожне позитивне речення механічно має одну «негативну пару»: конструкція та значення визначають вибір.
 
@@ -174,51 +174,51 @@ variant: []
 
 | Займенник | Déterminant |
 |---|---|
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
+| **plusieurs sont partis** | **plusieurs étudiants sont partis** |
+| **certains sont partis** | **certains étudiants sont partis** |
+| **aucun n’a répondu** | **aucun étudiant n’a répondu** |
+| **tous sont prêts** | **tous les étudiants sont prêts** |
 
 Якщо елемент сам утворює референтну групу без іменника, він функціонує займенниково. Якщо стоїть перед іменником, він входить до іменникової групи як визначник.
 
 ## Для україномовного учня
 
-Українські §§MDEMPH0§§ не збігаються з французькими за граматичною будовою.
+Українські **хтось, ніхто, щось, нічого, кожен, жоден, кілька** не збігаються з французькими за граматичною будовою.
 
 Особливо важливо:
 
-- §§MDEMPH0§§ може бути іменником «людина» або негативним займенником «ніхто»;
-- §§MDEMPH0§§ у заперечній конструкції працює разом із синтаксичною системою заперечення;
-- §§MDEMPH0§§ можуть бути займенниками або визначниками залежно від позиції.
+- **personne** може бути іменником «людина» або негативним займенником «ніхто»;
+- **rien** у заперечній конструкції працює разом із синтаксичною системою заперечення;
+- **plusieurs, certains, aucun, tous** можуть бути займенниками або визначниками залежно від позиції.
 
-Корисне питання: §§MDEMPH0§§
+Корисне питання: **чи є після слова іменник, який воно визначає?**
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Personne est venu.**  
+✅ **Personne n’est venu.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Je ne vois personne pas.**  
+✅ **Je ne vois personne.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **quelque chose intéressante**  
+✅ **quelque chose d’intéressant**
 
-❌ повторювати §§MDEMPH0§§ після §§MDEMPH1§§, коли група вже зрозуміла.  
-✅ §§MDEMPH0§§
+❌ повторювати **étudiants** після **plusieurs**, коли група вже зрозуміла.  
+✅ **Plusieurs étudiants sont venus ; plusieurs ont répondu.**
 
 ## Практична перевірка
 
-1. §§MDEMPH0§§ a appelé ? (хтось)
-2. §§MDEMPH0§§ étudiants sont absents. (кілька)
-3. §§MDEMPH0§§ n’a répondu. (ніхто)
-4. J’ai §§MDEMPH0§§ à te dire. (щось)
-5. §§MDEMPH0§§ sont déjà partis. (усі)
+1. ___ a appelé ? (хтось)
+2. ___ étudiants sont absents. (кілька)
+3. ___ n’a répondu. (ніхто)
+4. J’ai ___ à te dire. (щось)
+5. ___ sont déjà partis. (усі)
 
-§§MDEMPH0§§ 1. §§MDEMPH1§§; 2. §§MDEMPH2§§; 3. §§MDEMPH3§§; 4. §§MDEMPH4§§; 5. §§MDEMPH5§§.
+**Відповіді:** 1. **Quelqu’un**; 2. **Plusieurs**; 3. **Personne**; 4. **quelque chose**; 5. **Tous**.
 
 ## Куди далі
 
-- §§MDEMPH0§§ — ширша система визначників.
-- §§MDEMPH0§§ — взаємодія personne, rien, jamais, plus та інших негативних форм.
-- §§MDEMPH0§§ — кількісні визначники та конструкції з de.
+- **Déterminant** — ширша система визначників.
+- **Заперечення** — взаємодія personne, rien, jamais, plus та інших негативних форм.
+- **Кількісні звороти** — кількісні визначники та конструкції з de.
