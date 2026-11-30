@@ -911,3 +911,110 @@ The overview pages have substantial unique pedagogical structure, but the damage
 - Distinguish standard spoken French (FR-639), informal register (FR-642), phonetic reductions (FR-645), channel comparison (FR-652), discourse particles/fillers (FR-650) and disfluency (FR-740).
 - Preserve the Ukrainian contrast and listening-oriented algorithms only after recovering obscured examples from authoritative sources or recoverable history. Do not infer missing French forms from placeholder tokens.
 - No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 27. Content-level comparison — complex sentences, subordination, relatives and reported speech
+
+This integrated pass compared five unmapped source pages with the relevant canonical owners across coordination, finite and infinitive subordination, relative clauses, temporal clauses and reported speech. It is a disposition audit only: the presence of a canonical owner does not establish that unique legacy content has already been migrated.
+
+### 27.1 Scope and content-integrity evidence
+
+| Unmapped source page | Size | Literal placeholder tokens | Main content observed |
+|---|---:|---:|---|
+| `complex-sentences.md` | 4,850 chars; 237 lines | **56** | Short system overview of coordination, subordination, complétive/relative/circumstantial clauses, `si` ambiguity, clause order, tense/mood and punctuation. |
+| `subordination.md` | 19,131 chars; 1,171 lines | **321** | Large synthesis of clause types, complement clauses, relative clauses, condition, cause, result, purpose, opposition, concession and temporal clauses; includes contrasts, exercises and learner diagnostics. |
+| `relative-clauses.md` | 19,280 chars; 791 lines | **309** | Extensive treatment of antecedents/referents, defining and non-restrictive relatives, `qui/que/dont/où`, prepositional relatives, `ce qui/ce que/ce dont`, ambiguity and Ukrainian contrasts. |
+| `indirect-speech.md` | 13,836 chars; 728 lines | **193** | Composite direct/indirect speech guide: statements, indirect questions, commands, tense and pronoun shifts, deixis, punctuation, free indirect discourse and transformation algorithm. |
+| `temporal-conjunctions.md` | 7,038 chars; 283 lines | **98** | Focused inventory of `quand/lorsque`, `dès que/aussitôt que`, `pendant que`, `avant que`, `après que`, `depuis que`, temporal relations and tense/mood choices. |
+
+The five unmapped pages contain **977 literal `§§MDEMPH…§§` tokens** in total. This is a count of visible placeholder tokens, not a count of missing words. The density is especially high in the long subordination and relative-clause overviews. Their examples and learner-facing contrasts cannot be treated as verified or migration-ready until the obscured forms are recovered from reliable sources or recoverable history.
+
+### 27.2 Complex-sentence overview and coordination
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-463–FR-474 `coordination.md` (15,475 chars; 943 lines; 266 placeholders) | Detailed coverage of coordination, juxtaposition, shared constituents, `et/ou/mais/donc/or/ni/car`, clause independence and the contrast with subordination. | This is the specialist owner for coordination. Preserve the distinction among coordination, subordination and juxtaposition; do not duplicate the full conjunction inventory in a second article. |
+| FR-475–FR-477 `subordinate-after-verb.md`, `subordinate-after-adjective.md`, `subordinate-after-noun.md` | Separate complement-clause environments selected by verbs, adjectives and nouns. | Keep valency/selection environments distinct. A general `complétive` overview may introduce them, but must not replace their governing-head diagnostics. |
+| FR-511 `infinitive-subordination.md` | Distinguishes infinitival dependent predication from finite subordinate clauses, including subject relations, infinitive complements and the boundary with verbal periphrases. | Retain as a separate non-finite layer. Do not fold infinitive subordination into the finite-clause overview or treat every V + infinitive as the same construction. |
+| FR-056 `complex-sentence-punctuation.md` | Dedicated punctuation owner, separate from clause classification. | Keep punctuation as a cross-cutting specialist topic rather than assigning all punctuation content to the complex-sentence overview. |
+
+`complex-sentences.md` is a useful short navigational/learning synthesis, not a missing single canonical topic. Its coordination, complement, relative, temporal, conditional, tense/mood and punctuation material should link to the relevant specialist owners. Preserve its practical sequence for parsing a long sentence if that diagnostic is not already present elsewhere; avoid reproducing each specialist rule.
+
+### 27.3 Subordination overview — stale in-body ID labels
+
+The long `subordination.md` overview has genuine synthesis value, but its internal `FR-475`–`FR-484` headings are **not reliable current taxonomy references**. They do not match the current matrix assignments:
+
+| Legacy heading inside `subordination.md` | Current matrix assignment | Finding |
+|---|---|---|
+| FR-475 — what subordination is | FR-475 = subordinate after a verb | Overview heading, not the canonical owner label. |
+| FR-476 — main types of subordinate clauses | FR-476 = subordinate after an adjective | Overview heading, not the canonical owner label. |
+| FR-477 — relative clauses | FR-477 = subordinate after a noun | Relative-clause material belongs with FR-492–FR-499. |
+| FR-478 — conditional clauses with `si` | FR-478 = cause | Misaligned label; condition is FR-481. |
+| FR-479 — causal clauses | FR-479 = consequence | Misaligned label; cause is FR-478. |
+| FR-480 — result clauses | FR-480 = purpose | Misaligned label; consequence is FR-479. |
+| FR-481 — purpose clauses | FR-481 = condition | Misaligned label; purpose is FR-480. |
+| FR-482 — opposition | FR-482 = temporal clauses | Misaligned label; opposition is FR-483. |
+| FR-483 — concession | FR-483 = opposition | Misaligned label; concession is FR-484. |
+| FR-484 — condition and time | FR-484 = concession | Mixed legacy section; condition/time require their own current owners. |
+
+Do not use these embedded labels as evidence for canonical ownership or bulk-edit `canonical_ids` from them. The actual specialist destinations are FR-478 `cause.md`, FR-479 `consequence.md`, FR-480 `purpose.md`, FR-481 `condition.md`, FR-482 `time-clauses.md`, FR-483 `opposition.md`, FR-484 `concession.md`, and FR-485–FR-488 for comparison, manner, restriction and quantity. FR-489–FR-491 separately own tense selection, mood selection and temporal relations between subordinate clauses.
+
+Recommended disposition: retain `subordination.md` as a concise system map only if its cross-category diagnostic and Ukrainian learner pathway remain useful after deduplication. Split any unique rule/example by grammatical function into its real canonical owner. Remove or correct stale in-body FR labels only in a separately approved content migration; this audit does not alter article text.
+
+### 27.4 Relative clauses — split by structural dimension
+
+The 19,280-character `relative-clauses.md` is substantially broader than any one canonical relative article. It contains distinct layers that should remain distributed:
+
+| Canonical owner | Responsibility to preserve from the overview |
+|---|---|
+| FR-492 `relative-clause-structure.md` | Clause boundary, relative marker, antecedent and the structural relation between the relative and its host. |
+| FR-493 `defining-relatives.md` | Restrictive identification of the antecedent; no comma-based parenthetical reading. |
+| FR-494 `nonrestrictive-relatives.md` | Supplementary information and punctuation, contrasted with defining relatives. |
+| FR-495–FR-499 `relative-qui.md`, `relative-que.md`, `relative-dont.md`, `relative-ou.md`, `relative-lequel.md` | The internal grammatical function and selection conditions of each relative form. |
+| FR-505 `relative-antecedent.md` | Antecedent vs referent, remote dependencies and referent identification. |
+| FR-506 `multiple-antecedents-relative.md` | Ambiguous or coordinated antecedents, agreement clues and restructuring to remove ambiguity. |
+| FR-686 `nested-relative-clauses.md` | Nested relative structures, where the overview's discussion of embedded clauses adds material beyond a simple antecedent/marker explanation. |
+
+The source's strongest reusable material is its diagnostic sequence: identify the relative clause, determine the marker's function inside it, locate the antecedent, then test the referent and possible competing antecedents. Preserve the contrasts involving `ce qui/ce que/ce dont`, prepositions, `dont` without duplicated `de`, and the difference between antecedent and grammatical function. Do not collapse all these dimensions into FR-492 or assign every relative-pronoun ID to the overview.
+
+### 27.5 Reported speech — composite legacy guide vs specialist owners
+
+`indirect-speech.md` has a broad teaching sequence, but its embedded labels FR-485–FR-494 are stale and collide with current subordinate-clause IDs. For example, its “FR-488 — indirect questions” is not current FR-488 (quantity clauses); indirect questions are FR-612. Its internal sequence should be treated as legacy section numbering, not canonical evidence.
+
+| Canonical owner | Responsibility |
+|---|---|
+| FR-611 `reported-narrative.md` | Integration of reported statements/narrative into the reporting clause. |
+| FR-612 `indirect-question.md` | Yes/no `si`, interrogative words and embedded question word order. |
+| FR-613 `indirect-command-request.md` | Orders and requests; `de + infinitif` vs `que + subjonctif`, including subject relations. |
+| FR-614 `reported-speech-sequence-of-tenses.md` | Temporal perspective and sequence of tenses; not a mechanical tense-substitution table. |
+| FR-615 `reported-speech-pronoun-shift.md` | Person/reference shifts determined by discourse participants, not automatic replacement of `je`. |
+| FR-616–FR-617 `reported-speech-time-markers.md`, `reported-speech-place-markers.md` | Time and spatial deixis relative to the new reporting centre. |
+| FR-618 `reported-speech-conditionnel.md` | Future viewed from a past reference point, distinguished from conditional meaning. |
+| FR-619 `reported-speech-modality.md` | Preservation and adjustment of epistemic/deontic modality and its source. |
+
+Recommended disposition: retain a concise reported-speech overview as a gateway and preserve the transformation algorithm, direct/indirect contrast, free-indirect-discourse note and integrated learner exercises only where they add value beyond FR-611–FR-619. Split indirect questions and commands to FR-612/613; do not bury them in the narrative owner. Keep direct-speech punctuation in FR-057 and quotation typography in FR-620 rather than treating punctuation as a reported-speech tense rule.
+
+### 27.6 Temporal conjunctions — one inventory, several separate grammatical decisions
+
+`temporal-conjunctions.md` substantially overlaps FR-482 `time-clauses.md`, but the unmapped page is a fuller conjunction inventory and temporal-relation explanation. Consolidate its unique contrasts for `quand/lorsque`, `dès que/aussitôt que`, `pendant que`, `avant que`, `après que` and `depuis que` into FR-482 after checking examples and the indicative/subjunctive claims.
+
+Do not collapse adjacent decisions into the conjunction article:
+- FR-489 owns selection of tense in a subordinate clause;
+- FR-490 owns indicative/subjunctive selection;
+- FR-491 owns temporal relations between subordinate clauses;
+- FR-481 owns conditional `si`, while FR-612 owns interrogative `si`;
+- FR-421 owns *ne explétif*, which may occur in a temporal clause after `avant que` but is not itself a temporal conjunction rule.
+
+The overview's warning that a conjunction does not mechanically determine one tense is useful and should be retained. The distinction between temporal `si`-free clauses, conditional `si` and interrogative `si` should remain explicit.
+
+### 27.7 Consolidated disposition and migration controls
+
+1. Keep `complex-sentences.md` as a short navigation/synthesis layer only if its parsing algorithm adds value; otherwise distribute its unique examples and link to specialist owners.
+2. Reduce `subordination.md` to a map of finite complement, relative and circumstantial clauses; correct its stale in-body FR labels only during an explicitly approved migration.
+3. Distribute `relative-clauses.md` across FR-492–FR-499, FR-505/506 and FR-686 by structural function; preserve the diagnostic algorithm and Ukrainian contrasts.
+4. Reduce `indirect-speech.md` to a gateway and move unique question, command, tense, person and deixis content to FR-612–FR-619; retain punctuation/quotation in their own owners.
+5. Consolidate `temporal-conjunctions.md` into FR-482 without absorbing FR-489–FR-491 or FR-421.
+6. Recover obscured examples before claiming content migration complete. Do not infer missing French forms from placeholder tokens.
+7. Do not change article bodies/frontmatter, canonical IDs, routes or redirects, and do not delete or rename source files as part of this audit-only pass.
+
+No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
