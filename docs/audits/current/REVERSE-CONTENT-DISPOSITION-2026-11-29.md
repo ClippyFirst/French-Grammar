@@ -755,3 +755,55 @@ None of the three unmapped source pages is a clean migration source: their combi
 - Preserve the boundary between pronunciation and prosody: FR-025/026/739 are related to oral reading but do not belong in a grapheme-to-phoneme merge.
 - Recover examples from authoritative sources or source history; do not infer any missing forms from placeholder tokens.
 - No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 24. Content-level comparison — questions and interrogative constructions
+
+This pass compared the unmapped `questions.md` overview with canonical FR-424–FR-438 and adjacent owners for spoken questions, Ukrainian contrast, prosody and multiple/embedded questions. The main finding is that the overview is a useful pedagogical synthesis, but its detailed topic coverage duplicates the canonical system and cannot be migrated safely while its examples remain placeholder-damaged.
+
+### 24.1 Unmapped overview and canonical topic owners
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `questions.md` (17,326 chars; 958 lines; review; empty canonical IDs; **343 placeholders**) | Fifteen numbered topic sections FR-424–438; three direct-question models; inversion and t euphonique; qui/que/quoi, quel/lequel and interrogative adverbs; prepositions; indirect questions; spoken and rhetorical questions; a choice algorithm, Ukrainian learner errors, minimal pairs and practice exercise. | Strong overview/synthesis candidate, not a single canonical topic. Keep only if it serves as a concise navigation/learning pathway after its examples and tables are recovered. Split substantive explanations into their exact owners; do not assign all 15 IDs to this file. |
+| FR-424 `questions-intonation.md` (**5 placeholders**) | Intonation with ordinary word order, spoken register and warning that inversion is not obligatory. | Correct owner for intonational questions. The orphan adds a useful three-model comparison but repeats the core rule. |
+| FR-425 `est-ce-que.md` (**10**) | Est-ce que as an interrogative marker while retaining ordinary clause order; elision before a vowel. | Correct owner. Preserve the point that it is not automatically incorrect, childish or restricted to speech. |
+| FR-426 `inversion-questions.md` (**6**) | Verb–subject-pronoun inversion, formal/written profile and alternatives. | Correct owner. Keep separate from FR-730 (inversion outside ordinary questions). |
+| FR-427 `t-euphonique.md` (**11**) | Conditions and hyphenated spelling of the linking -t- in inversion. | Correct narrow owner; do not generalize it into a universal hiatus-prevention rule. |
+| FR-428 `qui-que-quoi-questions.md` (**12**) | Interrogative pronouns by syntactic function, prepositional use and colloquial final quoi. | Correct owner. Preserve subject vs object diagnostics; these are not interchangeable lexical translations. |
+| FR-429 `quel-lequel.md` (**15**) | Determiner quel vs pronoun lequel and agreement. | Correct owner. Preserve the determiner/pronoun distinction and contracted forms after prepositions. |
+| FR-430 `combien.md` (**11**) | Quantity and combien de + noun. | Correct owner. |
+| FR-431 `comment.md` (**8**) | Manner and characteristic questions. | Correct owner; distinguish comment from quel in nominal characterization. |
+| FR-432 `pourquoi.md` (**9**) | Cause questions and response patterns. | Correct owner; preserve the distinction between pourquoi and pour quoi. |
+| FR-433 `quand.md` (**9**) | Time questions, spoken order and indirect-question context. | Correct owner; keep interrogative use distinct from temporal subordination. |
+| FR-434 `ou-interrogative.md` (**11**) | Place/direction questions and related indirect use. | Correct owner; preserve the role of verb and preposition rather than imposing a simple Ukrainian де/куди mapping. |
+| FR-435 `questions-prepositions.md` (**7**) | Preposition retention before interrogative forms, person/thing distinction, lequel and spoken alternatives. | Correct owner. Preserve the contrast with Ukrainian case/preposition structures. |
+| FR-436 `indirect-questions.md` (**10**) | Indirect-question embedding, ordinary word order, yes/no forms and outer-clause punctuation. | Matrix owner for FR-436. Strong overlap with FR-612 `indirect-question.md`; resolve ownership/content boundaries before any merge or retirement. |
+| FR-437 `spoken-questions.md` (**6**) | Spoken intonation, est-ce que, wh-word plus ordinary order and final quoi. | Correct owner for spoken question forms, but overlaps strongly with FR-646 `colloquial-questions.md`. Keep register/channel distinctions explicit. |
+| FR-438 `rhetorical-questions.md` (**2**) | Rhetorical force as pragmatic interpretation, not a separate morphological form. | Correct owner. Preserve the distinction between interrogative form and discourse function. |
+
+All 15 canonical owner pages exist, each has the expected single canonical ID and currently has `status: review`. Their current files are very short (968–1,287 characters each) and contain **132 literal placeholder tokens** in total. Their frontmatter has `contrast: []`; therefore the orphan's Ukrainian-learner explanations and contrastive diagnostics are not demonstrably represented by the canonical set as currently written.
+
+### 24.2 Adjacent owners and overlap boundaries
+
+| Adjacent owner | Content observed | Disposition |
+|---|---|---|
+| FR-646 `colloquial-questions.md` (**1 placeholder**) | A fuller synthesis of intonation, est-ce que, inversion, wh-word order, final quoi, Ukrainian contrast and choice by register; includes usable intact examples. | Strong overlap with FR-437 and the general overview. Preserve the intact examples and explicit Ukrainian contrast; decide whether FR-646 is the dedicated register-specific owner and FR-437 a concise gateway, or whether one should be consolidated. Do not duplicate both wholesale. |
+| FR-612 `indirect-question.md` (**30**) | More developed indirect-question treatment: direct/indirect pairs, si, interrogative-word retention, qui/que diagnostics, time perspective, common errors and algorithm. | Substantial overlap with FR-436. FR-612 is richer in scope, but both pages have placeholder damage. Establish whether FR-436 is an overview/entry point and FR-612 the deeper canonical owner, or consolidate after source recovery. |
+| FR-712/FR-728 `interrogative-adverbs.md` (**32**) | Explicit French–Ukrainian contrast across intonation, est-ce que, inversion, interrogative words, word order and spoken questions. | A contrastive companion, not another general question-form owner. Matrix maps both IDs to one file; preserve its unique Ukrainian comparison and avoid reassigning its IDs to `questions.md`. |
+| FR-684 `multiple-questions.md` (**26**) | Multiple interrogative elements, embedded questions and multiple levels of embedding, with Ukrainian contrast. | Adjacent advanced syntax, not a duplicate of the general overview or ordinary indirect-question article. Keep separate. |
+| FR-739 `prosody.md` (**9**) and FR-026 `intonation-contours.md` (**8**) | Prosody as discourse resource and intonation contours, including question contours and Ukrainian comparison. | Keep the prosodic/phonetic account separate from syntactic question formation. Cross-link FR-424 and FR-437 rather than merging prosody into question syntax. |
+
+The 15 FR-424–FR-438 owners contain **132** placeholders. The six adjacent files listed above add **106** more (FR-646: 1; FR-612: 30; FR-712/728: 32; FR-684: 26; FR-739: 9; FR-026: 8). Together with the 343 in `questions.md`, the 22 inspected files contain **581 literal placeholder tokens**. These are literal token counts, not estimates of missing words.
+
+### 24.3 Key distinctions to preserve
+
+- Intonation, est-ce que and inversion are three distinct direct-question constructions; inversion is not the only correct form and should not be presented as a universal requirement.
+- t euphonique is a narrowly conditioned orthographic/phonological element in inversion, not a general-purpose inserted consonant.
+- Qui/que/quoi must be distinguished by syntactic function and prepositional environment; quel is a determiner while lequel is a pronoun.
+- Pourquoi (cause) and pour quoi (purpose/what for) are not interchangeable.
+- A direct question and an indirect question differ in clause structure, inversion and punctuation; distinguish FR-436 from the richer FR-612 owner before consolidating.
+- Spoken/colloquial patterns (FR-437/FR-646) are not errors and should remain register-labelled rather than silently normalized to formal inversion.
+- Rhetorical force is pragmatic; multiple/embedded questions (FR-684) and prosody (FR-026/FR-739) are related but separate topics.
+- Preserve the overview's intact pedagogical value—choice algorithm, minimal pairs, Ukrainian learner diagnostics and practice structure—only after reconstructing its obscured examples from authoritative sources or recoverable history. Do not infer any missing examples from placeholders.
+- No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
