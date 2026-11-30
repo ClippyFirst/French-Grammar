@@ -45,13 +45,7 @@ function restoreInlineCode(value, parts) {
 }
 
 function restoreEmphasis(value, parts, tokenPrefix) {
-  const escapedPrefix = tokenPrefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\function restoreEmphasis(value, parts) {
-  return value.replace(/§§MDEMPH(\d+)§§/g, (_, index) => {
-    const part = parts[Number(index)];
-    return part == null ? '' : restoreEmphasis(part, parts);
-  });
-}');
-  const tokenPattern = new RegExp(escapedPrefix + '(\\\\d+)§§', 'g');
+  const tokenPattern = new RegExp(tokenPrefix + '(\d+)§§', 'g');
   return value.replace(tokenPattern, (token, index) => {
     const part = parts[Number(index)];
     return part == null ? token : restoreEmphasis(part, parts, tokenPrefix);
