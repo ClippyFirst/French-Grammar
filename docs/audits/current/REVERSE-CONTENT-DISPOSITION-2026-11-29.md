@@ -684,3 +684,65 @@ This pass compared three further reverse-content clusters with their canonical o
 - Keep FR-016, FR-653, FR-665, FR-666 and FR-639 separate by their learner task; do not collapse descriptive, normative, error-diagnostic and oral-standard coverage.
 - Placeholder-bearing canonical pages are not verified destinations. No examples or terms were guessed or reconstructed in this pass.
 - No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 23. Content-level comparison — reading rules and the pronunciation system
+
+This pass compared the unmapped `reading-rules.md` with canonical FR-018/FR-019 and the directly related pronunciation owners in the canonical matrix. The goal is to preserve a useful introductory reading guide without duplicating the specialist articles or conflating distinct phonological processes.
+
+### 23.1 Source overview and core phonological owners
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `reading-rules.md` (5,508 chars; review; empty canonical IDs; **62 placeholders**) | Broad learner-facing synthesis: grapheme/phoneme, vowel spellings, nasal vowels, semivowels, /ʁ/, syllable structure, schwa, silent final letters, homophones, liaison, loanwords, Ukrainian contrast and a reading algorithm. | Keep as an introductory map and practical reading workflow only if it adds navigation and synthesis beyond the specialist articles. Do not assign FR-018/019 or all pronunciation IDs to this one source. |
+| FR-018 `grapheme-phoneme.md` (1,615 chars; review; **10 placeholders**) | Defines grapheme vs phoneme, multiletter graphemes, silent letters and the Ukrainian orthography contrast. | Correct conceptual owner for the spelling–sound relation. The orphan's definitions and basic examples overlap strongly; retain only a short orientation in the overview. |
+| FR-019 `vowels-consonants.md` (1,651 chars; review; **7 placeholders**) | Classifies vowels and consonants, introduces /i, y, u/, nasal vowels, articulation and the distinction between sound and letter. | Correct owner for the segment classes. Do not let the overview reproduce the full phoneme inventory. |
+
+### 23.2 Specialized sound and syllable owners
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-020 `open-closed-vowels.md` (**24 placeholders**) | /e/–/ɛ/ and /o/–/ɔ/, phonetic openness vs spelling, contextual variation and the distinction from schwa. | Own the open/closed vowel contrasts; the overview may point to it but should not re-teach the contrasts. |
+| FR-021 `nasal-vowels.md` (**25**) | Nasal vowel categories, when written n/m is not a separate consonant, following-vowel constraints and nasalization in connected speech. | Own nasal-vowel correspondences. Preserve the important warning that n/m does not mechanically create a nasal vowel. |
+| FR-022 `semivowels.md` (**23**) | /j/, /w/, /ɥ/, their graphemic patterns and syllabic function; semivowel is not automatically a diphthong. | Own semivowel inventory and distribution. |
+| FR-023 `french-r.md` (**15**) | /ʁ/ articulation, variants, consonant clusters and contrast with Ukrainian /r/. | Own the French rhotic; the overview's brief reminder is sufficient. |
+| FR-024 `syllable-structure.md` (**14**) | Syllable onset/nucleus/coda, semivowels, schwa and final consonants. | Own syllabification. This is especially relevant to liaison/enchaînement, but should not be replaced by an orthographic letter-counting rule. |
+| FR-025 `stress-prosody.md` (**9**) and FR-026 `intonation-contours.md` (**8**) | Accentual/rhythmic groups, phrase-level prominence, intonational contours, question/continuation/focus and limits of punctuation as a pronunciation guide. | Keep as prosodic owners. They are related to reading aloud but are not grapheme-to-phoneme rules. |
+
+### 23.3 Connected speech and final letters
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-027 `schwa.md` (**10 placeholders**) | Variable /ə/, deletion, rhythm and the distinction between internal schwa and silent final -e. | Own schwa. Keep the distinction from a silent final vowel explicit. |
+| FR-028 `final-silent-vowels.md` (**10**) | Silent final vowels, especially final -e, and their continuing morphological/orthographic role. | Own final silent vowels; do not merge with schwa merely because both involve the letter e. |
+| FR-029 `final-silent-consonants.md` (**15**) | Typical silent final consonants, morphological information and their possible realization in liaison. | Own final consonant silence and its interaction with liaison. |
+| FR-030 `liaison.md` (**59**) | Conditions for obligatory, optional/style-sensitive and forbidden liaison; liaison consonant realization; explicit contrast with enchaînement. | Own liaison as the appearance of a normally silent final consonant in a licensed context. Its examples are heavily obscured; no example-level migration is certified. |
+| FR-031 `enchainement.md` (3,174 chars; **29**) | Consonantal and vocalic enchaînement; an already pronounced final consonant moves into the next syllabic contour; contrast with liaison. | Keep separate from FR-030. The source's clear diagnostic question—whether the consonant is already pronounced in isolation—is worth preserving. |
+| FR-032 `elision.md` (4,435 chars; **114**) | Elision in specified function words before a vowel sound / h muet, apostrophe spelling, exceptions such as `si`, and contrasts with liaison and enchaînement. | Own elision and apostrophe-related spelling. This is a distinct orthographic operation, not simply another kind of sound linking. |
+| FR-033/034 `h-muet-aspire.md` (4,629 chars; **82**) | The written h is not pronounced but has grammatical/phonological effects: h muet permits elision/liaison; h aspiré blocks them; dictionary lookup is needed. | Keep as the dedicated lexical gatekeeper for elision and liaison. Do not absorb its blocking rules into the generic reading overview. |
+
+### 23.4 Morphology, homophony and irregular correspondences
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-035 `grammatical-homophones.md` (**47 placeholders**) | Homophonous written forms with different grammatical functions (e.g. a/à, et/est, son/sont); parsing and spelling diagnostics. | Related consequence of French spelling, but not a general pronunciation rule. Keep under orthographic/grammatical homophony. |
+| FR-037 `verb-endings-pronunciation.md` (**19**) | Silent or homophonous verbal endings, including -er/-ez and -ent; morphology and subject/context disambiguate. | Own verb morphology's sound–spelling relation. |
+| FR-038 `grammatical-endings-plural-pronunciation.md` (**24**) | Often inaudible plural markers in nouns/adjectives/verbs, audible agreement effects and liaison. | Own grammatical endings and plural pronunciation. Do not reduce this to the general rule that all final letters are silent. |
+| FR-039 `loanword-pronunciation.md` (**1**) | Adaptation of loanword pronunciation, source-language influence, register/generation/region and real variation. | Own loanword-specific variation; preserve the source's warning against mechanically applying English or source-language reading. |
+| FR-040 `dictionary-pronunciation.md` (**8**) | When regular correspondences are insufficient; IPA/audio, lexical exceptions and variant labels. | Own dictionary verification and irregular correspondences. The overview's algorithm should direct learners here when prediction is uncertain. |
+
+### Content-integrity finding — placeholder tokens
+
+The 22 inspected files contain **615 literal placeholder tokens** in total: 62 in the unmapped `reading-rules.md` and 553 across 21 canonical destination files (counting the shared FR-033/034 owner once). The largest concentrations are FR-032 `elision.md` (114), FR-033/034 `h-muet-aspire.md` (82), FR-030 `liaison.md` (59), and FR-035 `grammatical-homophones.md` (47). These are literal token counts, not estimates of missing words.
+
+The source overview itself is not a clean migration source: its 62 tokens obscure key grapheme examples, vowel patterns, liaison examples and parts of the Ukrainian contrast. At the same time, the specialist pages also have enough placeholders to prevent reliable example-by-example equivalence checks. The structural ownership is clear from the matrix, but the actual migration content is not yet closed.
+
+### Migration controls
+
+- Retain `reading-rules.md` only as a concise orientation/reading workflow if its navigational value is demonstrated; otherwise move unique synthesis to the relevant owners before retirement.
+- Do not assign all pronunciation IDs to the overview. FR-018/019 define foundational categories; FR-020–024 describe specific sound classes and syllable structure; FR-027–034 describe connected-speech and final-letter phenomena; FR-035 and FR-037–040 cover orthographic/morphological and lexical consequences.
+- Preserve the three-way distinction: liaison introduces a normally silent consonant in a licensed context; enchaînement resyllabifies an already pronounced consonant; élision removes a vowel in specified forms and marks the change orthographically.
+- Keep schwa distinct from silent final -e, and distinguish phonological syllables from written letter sequences.
+- Preserve the boundary between pronunciation and prosody: FR-025/026/739 are related to oral reading but do not belong in a grapheme-to-phoneme merge.
+- Recover examples from authoritative sources or source history; do not infer any missing forms from placeholder tokens.
+- No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
