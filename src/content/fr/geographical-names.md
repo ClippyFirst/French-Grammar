@@ -55,8 +55,8 @@ sources: []
 Більшість міст називаються **без артикла**:
 
 <div class="example">
-  <p class="fr">à **Paris**, à **Lyon**, à **Marseille** (без артикла)**</p>
-  <p class="uk"> **у** Паріж, **у** Ліон, **у** Марсель (без артикла)**</p>
+  <p class="fr">à <strong>Paris</strong>, à <strong>Lyon</strong>, à <strong>Marseille</strong> (без артикла)</p>
+  <p class="uk"> <strong>у</strong> Паріж, <strong>у</strong> Ліон, <strong>у</strong> Марсель (без артикла)</p>
 </div>
 
 > ⚠️ Але деякі міста мають артикл: *le **Mans***, *la **Rochelle***, *la **Roche-sur-Yon***.
@@ -79,8 +79,8 @@ sources: []
 Острови часто мають артикл:
 
 <div class="example">
-  <p class="fr">**l'** Île de **la** Cité (Острови **Святої** України... уявні назви)**</p>
-  <p class="uk"> **Острови** **Святої** **України**...**</p>
+  <p class="fr"><strong>l'</strong> Île de <strong>la</strong> Cité (Острови <strong>Святої</strong> України... уявні назви)</p>
+  <p class="uk"> <strong>Острови</strong> <strong>Святої</strong> <strong>України</strong>...</p>
 </div>
 
 > ⚠️ *l'Île* (з великої літери) — це **l'** + *Île* (жіночий рід).
@@ -90,8 +90,8 @@ sources: []
 Річки називаються з **le**, озера — з **l'** або **le**:
 
 <div class="example">
-  <p class="fr">la **Seine**, le **Rhône**, l'**Essonne**</p>
-  <p class="uk"> **Сена**, **Рона**, **Есон**</p>
+  <p class="fr">la <strong>Seine</strong>, le <strong>Rhône</strong>, l'<strong>Essonne</strong></p>
+  <p class="uk"> <strong>Сена</strong>, <strong>Рона</strong>, <strong>Есон</strong></p>
 </div>
 
 ## Використання
@@ -99,20 +99,20 @@ sources: []
 ### 1. Вираження "у/в" з приєднанням
 
 <div class="example">
-  <p class="fr">Je vais **à Paris**. → *Я іду **в** Паріж.*</p>
-  <p class="uk"> *Я іду **в** Паріж*</p>
+  <p class="fr">Je vais <strong>à Paris</strong>. → <em>Я іду <strong>в</strong> Паріж.</em></p>
+  <p class="uk"> <em>Я іду <strong>в</strong> Паріж</em></p>
 </div>
 
 <div class="example">
-  <p class="fr">Nous sommes **au Canada**. → *Ми **у** Канаді.*</p>
-  <p class="uk"> *Ми **у** Канаді* (**у** + артикл **au** = до + le)**</p>
+  <p class="fr">Nous sommes <strong>au Canada</strong>. → <em>Ми <strong>у</strong> Канаді.</em></p>
+  <p class="uk"> <em>Ми <strong>у</strong> Канаді</em> (<strong>у</strong> + артикл <strong>au</strong> = до + le)</p>
 </div>
 
 ### 2. Вирази "з" з приєднанням
 
 <div class="example">
-  <p class="fr">C'est **de la** France. → *Це **з** Франції.*</p>
-  <p class="uk"> *Це **з** Франції* (**de** + **la** = **de la**)**</p>
+  <p class="fr">C'est <strong>de la</strong> France. → <em>Це <strong>з</strong> Франції.</em></p>
+  <p class="uk"> <em>Це <strong>з</strong> Франції</em> (<strong>de</strong> + <strong>la</strong> = <strong>de la</strong>)</p>
 </div>
 
 ## Порівняння
@@ -143,16 +143,16 @@ sources: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *à **la** Paris* (додавання жіночого артикла перед містом)**</p>
-  <p class="right">✅ *à **Paris***</p>
-  <p class="why">Перед більшістю міст у французькій **не використовується** артикл.
+  <p class="wrong">❌ <em>à <strong>la</strong> Paris</em> (додавання жіночого артикла перед містом)</p>
+  <p class="right">✅ <em>à <strong>Paris</strong></em></p>
+  <p class="why">Перед більшістю міст у французькій <strong>не використовується</strong> артикл.
     Слово *Paris* має чоловічий рід, але перед назвою міста артикл опускається.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ ***de** France* (опускання приєднання *en* перед Францією)**</p>
-  <p class="right">✅ ***en** France*</p>
-  <p class="why">Перед назвами країн жіночого роду використовується **en**,
+  <p class="wrong">❌ <em><strong>de</strong> France</em> (опускання приєднання <em>en</em> перед Францією)</p>
+  <p class="right">✅ <em><strong>en</strong> France</em></p>
+  <p class="why">Перед назвами країн жіночого роду використовується <strong>en</strong>,
     а не просто *de* або жодне артикла. *En France* означає 'у Франції'.</p>
 </div>
 
