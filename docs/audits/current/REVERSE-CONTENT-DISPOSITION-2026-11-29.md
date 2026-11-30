@@ -1298,3 +1298,16 @@ Two further disjoint recovery PRs now cover the negation/register and broader sy
 
 PRs #7–#11 now cover **111 unique article bodies and 4,446 placeholder occurrences** (431 + 475 + 326 + 1,255 + 1,959). The five recovery PRs have disjoint file sets. All remain draft and unmerged; French CI/build/render checks have not run on their exact heads. Historical source restoration removes the identified marker corruption but does not establish linguistic accuracy, ownership, source currency, internal-link integrity or publication readiness. Keep article review statuses unchanged until those separate checks are complete.
 
+
+
+## 34. Stale in-body taxonomy-label correction checkpoint (2026-11-30)
+
+The two overview pages identified in §§27.3 and 27.5 have now had their misleading embedded ID prefixes removed on their respective recovery branches:
+
+- [PR #7](https://github.com/ClippyFirst/French-Grammar/pull/7): removed the 10 legacy FR-485–FR-494 prefixes from `indirect-speech.md`. These IDs now belong to subordinate-clause and relative-clause topics, not reported speech.
+- [PR #10](https://github.com/ClippyFirst/French-Grammar/pull/10): removed the 10 legacy FR-475–FR-484 prefixes from `subordination.md`. The old heading sequence did not match the current taxonomy assignments.
+
+The descriptive headings and current frontmatter remain intact; no `canonical_ids`, taxonomy rows, routes or redirects were changed. `relative-clauses.md` retains FR-505/FR-506 in-body headings because those labels do match the live taxonomy; they remain topical references, not proof that the overview owns every relative-clause ID. `complex-sentences.md` and `temporal-conjunctions.md` had no corresponding stale FR-prefixed headings.
+
+These corrections remove misleading legacy labels but do not resolve the orphan disposition or replace the separate content-migration decisions in §27. The affected overview pages remain `review` and are not publication-certified.
+
