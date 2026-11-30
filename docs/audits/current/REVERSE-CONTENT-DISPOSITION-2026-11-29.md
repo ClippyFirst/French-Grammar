@@ -1243,3 +1243,9 @@ A third recovery PR now restores the broad French question overview and its focu
 
 Together, PRs #7, #8 and #9 restore **1,232 placeholder occurrences across 39 audited article bodies**. All three remain draft and unmerged. This resolves the identified source-text corruption in the speech/quotation, question, extraction and nominal-utterance clusters at the recovery-branch level only. Linguistic review, overlap disposition, internal-link validation and rendered-route checks remain separate work; no publication-readiness claim follows from restoration.
 
+
+
+## 32. Clarification — FR-609 reference in reported-narrative.md (2026-11-30)
+
+The in-body `FR-609` occurrence in `reported-narrative.md` is located only in its `Пов'язані теми` list alongside FR-614–FR-619. The live taxonomy identifies FR-609 as **Пряма мова** and FR-611–FR-619 as the indirect/reported-speech cluster. Because direct speech is a legitimate contrastive counterpart to reported narrative, this occurrence is a related-topic cross-reference, not a claim that FR-609 owns reported narrative. **Retain it as a cross-reference; do not remap or delete it as an ownership ID.** The earlier suggestion to remove it as stale is withdrawn. This does not change the article's `review` status or resolve its orphan disposition.
+
