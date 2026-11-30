@@ -1286,4 +1286,4 @@ Together, PRs #7–#11 now restore **4,446 placeholder occurrences across 111 un
 - PR #10: 1,255 across 21 bodies.
 - PR #11: 1,959 across 51 bodies.
 
-All five recovery PRs remain draft and unmerged. This resolves the inspected source-text corruption at the recovery-branch level only. It does not certify the restored articles linguistically, settle their overlap/disposition, verify rendered routes, or authorize status upgrades. The French PR workflow does not currently run on pull requests, so runtime/build verification remains outstanding.
+All five recovery PRs remain draft and unmerged. A pairwise diff audit confirms that PRs #7–#11 have no overlapping changed files. This resolves the inspected source-text corruption at the recovery-branch level only. It does not certify the restored articles linguistically, settle their overlap/disposition, verify rendered routes, or authorize status upgrades. The French PR workflow does not currently run on pull requests, so runtime/build verification remains outstanding.
