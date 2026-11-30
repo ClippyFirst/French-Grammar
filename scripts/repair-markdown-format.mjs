@@ -45,7 +45,10 @@ function restoreInlineCode(value, parts) {
 }
 
 function restoreEmphasis(value, parts) {
-  return value.replace(/§§MDEMPH(\d+)§§/g, (_, index) => parts[Number(index)]);
+  return value.replace(/§§MDEMPH(\d+)§§/g, (_, index) => {
+    const part = parts[Number(index)];
+    return part == null ? '' : restoreEmphasis(part, parts);
+  });
 }
 
 function repairHtmlInline(line) {
