@@ -219,3 +219,20 @@ With PR #7 (431 placeholders across 14 speech/quotation bodies) and PR #9 (326 a
 
 Across PRs #7–#10, the recovery work now covers **60 audited article bodies and 2,487 placeholder occurrences**. All four PRs are draft and unmerged. These are source-recovery changes, not linguistic sign-off. Negation distinctions, clause-type/mood claims, stale embedded FR labels, overview-to-canonical migration, internal links and rendered routes remain open editorial/technical work.
 
+
+
+## 18. Expanded source-integrity recovery checkpoint — 2026-11-30
+
+The French recovery work now spans five disjoint draft PRs:
+
+| PR | Cluster | Article bodies | Placeholders restored |
+|---|---|---:|---:|
+| [#7](https://github.com/ClippyFirst/French-Grammar/pull/7) | Speech and quotation | 14 | 431 |
+| [#8](https://github.com/ClippyFirst/French-Grammar/pull/8) | Questions | 16 | 475 |
+| [#9](https://github.com/ClippyFirst/French-Grammar/pull/9) | Extraction and utterances | 9 | 326 |
+| [#10](https://github.com/ClippyFirst/French-Grammar/pull/10) | Negation, spoken French and subordination | 21 | 1,255 |
+| [#11](https://github.com/ClippyFirst/French-Grammar/pull/11) | Remaining gender, word-order, pronunciation, register and reported-speech clusters | 51 | 1,959 |
+| **Total** | **Disjoint file sets** | **111** | **4,446** |
+
+These branches restore historical source text and preserve current frontmatter; they are not linguistic sign-off. All five PRs are draft and unmerged. No CI/build/render result exists on their exact heads because the repository's existing workflow does not run on pull requests. The original benchmark and content-coverage findings remain subject to claim-level review, editorial disposition, and route/link validation after the source text is restored.
+
