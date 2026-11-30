@@ -36,7 +36,11 @@ test('converts nested emphasis safely inside HTML blocks', () => {
   );
 });
 
-test('preserves pre-existing recovery markers as literal source text', () => {
-  const source = 'Keep §§MDEMPH0§§ unchanged.';
-  assert.equal(repairLine(source), source);
+test('preserves pre-existing recovery markers and internal-prefix collisions', () => {
+  for (const source of [
+    'Keep §§MDEMPH0§§ unchanged.',
+    'Keep §§MDEMPHINTERNAL0§§ unchanged.'
+  ]) {
+    assert.equal(repairLine(source), source);
+  }
 });
