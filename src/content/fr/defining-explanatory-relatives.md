@@ -28,38 +28,38 @@ tags: []
 
 Відносна частина може:
 
-- §§MDEMPH0§§: §§MDEMPH1§§
-- §§MDEMPH0§§: §§MDEMPH1§§
+- **обмежувати референцію**: *Les étudiants qui ont réussi continuent leurs études.*
+- **додавати пояснювальну інформацію**: *Paul, qui habite à Lyon, arrive demain.*
 
 Коми та контекст важливі, але різницю не слід зводити лише до пунктуації.
 
 ## 1. Визначальна relative
 
-§§MDEMPH0§§
+*Les étudiants qui ont réussi continuent.*
 
 Відносна частина допомагає визначити, про яких студентів ідеться.
 
 Без неї:
 
-§§MDEMPH0§§
+*Les étudiants continuent.*
 
 Референція може стати ширшою.
 
 ## 2. Пояснювальна relative
 
-§§MDEMPH0§§
+*Paul, qui habite à Lyon, arrive demain.*
 
-§§MDEMPH0§§ уже ідентифікований. Relative додає інформацію, а не вибирає Пола з кількох кандидатів.
+*Paul* уже ідентифікований. Relative додає інформацію, а не вибирає Пола з кількох кандидатів.
 
 Коми сигналізують таку інтерпретацію.
 
 ## 3. Порівняння
 
-§§MDEMPH0§§
+*Les étudiants qui ont réussi recevront un certificat.*
 
 → лише підгрупа.
 
-§§MDEMPH0§§
+*Les étudiants, qui ont réussi, recevront un certificat.*
 
 → за відповідної інтерпретації вся вже визначена група подається як така, що успішно склала.
 
@@ -94,8 +94,8 @@ tags: []
 
 ## Мінітест
 
-§§MDEMPH0§§ → визначальна інтерпретація.
+*Les livres qui sont sur la table sont à moi.* → визначальна інтерпретація.
 
-§§MDEMPH0§§ → пояснювальна.
+*Ce livre, qui est ancien, vaut cher.* → пояснювальна.
 
-§§MDEMPH0§§ → пояснювальна.
+*Marie, qui habite ici, travaille avec nous.* → пояснювальна.

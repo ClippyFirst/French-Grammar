@@ -30,26 +30,26 @@ tags: []
 
 ## Aucun / aucune
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je n'ai aucun problème.**
+> **Elle n'a aucune solution.**
 
-§§MDEMPH0§§ узгоджується за родом з іменником:
+**Aucun** узгоджується за родом з іменником:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **aucun problème**
+> **aucune solution**
 
 У стандартній конструкції він зазвичай стоїть в однині.
 
 ## Порівняння
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je n'ai pas de problème.**
+> **Je n'ai aucun problème.**
 
-Обидві конструкції заперечні, але §§MDEMPH0§§ виразніше підкреслює «жодного».
+Обидві конструкції заперечні, але **aucun** виразніше підкреслює «жодного».
 
 ## Визначник чи займенник
 
-> §§MDEMPH0§§ — déterminant;
-> §§MDEMPH0§§ — pronom.
+> **aucun problème** — déterminant;
+> **je n'en ai aucun** — pronom.
 
 Це різні синтаксичні ролі однієї форми.

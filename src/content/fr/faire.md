@@ -28,98 +28,98 @@ variant: []
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ — одне з найчастотніших французьких дієслів. Воно не має одного українського відповідника.
+**Faire** — одне з найчастотніших французьких дієслів. Воно не має одного українського відповідника.
 
 Основні моделі:
 
-- §§MDEMPH0§§ — виконувати / робити дію;
-- §§MDEMPH0§§ — займатися;
-- §§MDEMPH0§§ — описувати погоду;
-- §§MDEMPH0§§ — каузативна конструкція «змусити / організувати, щоб хтось щось зробив»;
+- **faire + nom** — виконувати / робити дію;
+- **faire + activité** — займатися;
+- **faire + météo** — описувати погоду;
+- **faire + infinitif** — каузативна конструкція «змусити / організувати, щоб хтось щось зробив»;
 - сталі словосполучення з власним значенням.
 
 ## 1. Présent
 
 | Особа | Форма |
 |---|---|
-| je | §§MDEMPH0§§ |
-| tu | §§MDEMPH0§§ |
-| il / elle / on | §§MDEMPH0§§ |
-| nous | §§MDEMPH0§§ |
-| vous | §§MDEMPH0§§ |
-| ils / elles | §§MDEMPH0§§ |
+| je | **fais** |
+| tu | **fais** |
+| il / elle / on | **fait** |
+| nous | **faisons** |
+| vous | **faites** |
+| ils / elles | **font** |
 
-Нерегулярність видно особливо у §§MDEMPH0§§ та §§MDEMPH1§§.
+Нерегулярність видно особливо у **faites** та **font**.
 
 ## 2. Основне значення: робити / виконувати
 
-> §§MDEMPH0§§ — Я роблю домашнє завдання.
+> **Je fais mes devoirs.** — Я роблю домашнє завдання.
 
-> §§MDEMPH0§§ — Вона пече / готує торт.
+> **Elle fait un gâteau.** — Вона пече / готує торт.
 
-> §§MDEMPH0§§ — Ми виконуємо вправу.
+> **Nous faisons un exercice.** — Ми виконуємо вправу.
 
-Переклад §§MDEMPH0§§ корисний лише як стартова опора. У реальному словосполученні український відповідник залежить від іменника.
+Переклад **faire = робити** корисний лише як стартова опора. У реальному словосполученні український відповідник залежить від іменника.
 
 ## 3. Активність і заняття
 
 Французька широко використовує:
 
-§§MDEMPH0§§
+**faire + activité**
 
-> §§MDEMPH0§§
+> **faire du sport**
 
-> §§MDEMPH0§§
+> **faire de la natation**
 
-> §§MDEMPH0§§
+> **faire du vélo**
 
-> §§MDEMPH0§§
+> **faire une promenade**
 
-Артикль та форма після §§MDEMPH0§§ залежать від конкретної іменникової конструкції. Не замінюйте автоматично будь-яке українське «займатися» одним французьким дієсловом.
+Артикль та форма після *faire* залежать від конкретної іменникової конструкції. Не замінюйте автоматично будь-яке українське «займатися» одним французьким дієсловом.
 
 ## 4. Погода
 
-Безособове §§MDEMPH0§§:
+Безособове **il fait**:
 
-> §§MDEMPH0§§
+> **Il fait beau.**
 
-> §§MDEMPH0§§
+> **Il fait mauvais.**
 
-> §§MDEMPH0§§
+> **Il fait chaud.**
 
-> §§MDEMPH0§§
+> **Il fait froid.**
 
-> §§MDEMPH0§§
+> **Il fait gris.**
 
 Порівняйте з:
 
-> §§MDEMPH0§§
+> **Il pleut.**
 
-> §§MDEMPH0§§
+> **Il neige.**
 
-Не всі погодні явища виражаються через §§MDEMPH0§§.
+Не всі погодні явища виражаються через *faire*.
 
 ## 5. Частотні конструкції
 
 ### faire attention à
 
-> §§MDEMPH0§§
+> **Fais attention à la voiture.**
 
 ### faire confiance à
 
-> §§MDEMPH0§§
+> **Je lui fais confiance.**
 
 ### faire partie de
 
-> §§MDEMPH0§§
+> **Elle fait partie de l'équipe.**
 
 ### faire connaissance avec
 
-> §§MDEMPH0§§
+> **Nous avons fait connaissance avec nos voisins.**
 
 ### faire peur à
 
-> §§MDEMPH0§§
+> **Ce film lui fait peur.**
 
 Ці конструкції варто вчити як словосполучення з керуванням.
 
@@ -127,19 +127,19 @@ variant: []
 
 Конструкція:
 
-§§MDEMPH0§§
+**faire + infinitif**
 
 може означати, що суб'єкт спричиняє виконання іншої дії:
 
-> §§MDEMPH0§§
+> **Je fais réparer ma voiture.**
 
 → Я організовую / доручаю відремонтувати автомобіль.
 
-> §§MDEMPH0§§
+> **Le professeur fait travailler les étudiants.**
 
 → Викладач змушує / спонукає студентів працювати.
 
-Тут §§MDEMPH0§§ не просто означає «робити». Воно створює каузативну конструкцію.
+Тут *faire* не просто означає «робити». Воно створює каузативну конструкцію.
 
 У складніших реченнях треба окремо визначати:
 
@@ -160,81 +160,81 @@ variant: []
 - організувати;
 - зробити так, щоб...
 
-Тому один французький §§MDEMPH0§§ може мати кілька природних українських перекладів.
+Тому один французький **faire + infinitif** може мати кілька природних українських перекладів.
 
-> §§MDEMPH0§§
+> **Je fais réparer mon vélo.**
 
-Не обов'язково означає, що §§MDEMPH0§§. Часто означає, що я забезпечую виконання ремонту іншою особою.
+Не обов'язково означає, що **я сам ремонтую велосипед**. Часто означає, що я забезпечую виконання ремонту іншою особою.
 
 ## 8. Faire у складених часах
 
 Як звичайне повнозначне дієслово:
 
-> §§MDEMPH0§§
+> **J'ai fait mes devoirs.**
 
-> §§MDEMPH0§§
+> **Elle a fait un gâteau.**
 
 Participe passé:
 
-> §§MDEMPH0§§
+> **fait**
 
-Не використовуйте §§MDEMPH0§§ лише тому, що дія має результат.
+Не використовуйте *être* лише тому, що дія має результат.
 
 ## 9. Інші основні форми
 
 | Час / спосіб | Форма від je |
 |---|---|
-| présent | §§MDEMPH0§§ |
-| imparfait | §§MDEMPH0§§ |
-| futur simple | §§MDEMPH0§§ |
-| conditionnel présent | §§MDEMPH0§§ |
-| passé composé | §§MDEMPH0§§ |
-| impératif | §§MDEMPH0§§ |
-| participe passé | §§MDEMPH0§§ |
+| présent | **je fais** |
+| imparfait | **je faisais** |
+| futur simple | **je ferai** |
+| conditionnel présent | **je ferais** |
+| passé composé | **j'ai fait** |
+| impératif | **fais, faisons, faites** |
+| participe passé | **fait** |
 
 Порівняйте:
 
-> §§MDEMPH0§§ — futur simple
+> **je ferai** — futur simple
 
-> §§MDEMPH0§§ — conditionnel présent
+> **je ferais** — conditionnel présent
 
 ## 10. Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je suis fait mes devoirs.*  
+✅ **J'ai fait mes devoirs.**
 
-❌ §§MDEMPH0§§ для значення «йому жарко».  
+❌ *Il est chaud* для значення «йому жарко».  
 У стандартній конструкції про відчуття:  
-✅ §§MDEMPH0§§
+✅ **Il a chaud.**
 
-❌ §§MDEMPH0§§ як універсальний відповідник «я вивчаю французьку».  
-Залежно від значення природніше §§MDEMPH0§§, §§MDEMPH1§§ тощо.
+❌ *Je fais du français* як універсальний відповідник «я вивчаю французьку».  
+Залежно від значення природніше **j'étudie le français**, **j'apprends le français** тощо.
 
-❌ перекладати кожне §§MDEMPH0§§ як «робити».  
+❌ перекладати кожне *faire* як «робити».  
 → Спочатку визначте словосполучення та його значення.
 
 ## 11. Для україномовного учня
 
-Особливо корисно запам'ятовувати §§MDEMPH0§§ разом із залежним компонентом:
+Особливо корисно запам'ятовувати **faire** разом із залежним компонентом:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **faire attention à**
+- **faire confiance à**
+- **faire partie de**
+- **faire peur à**
+- **faire du sport**
+- **faire + infinitif**
 
 Це зменшує ризик буквального перекладу.
 
 ## Практична перевірка
 
-1. Je §§MDEMPH1§§ mes devoirs. (§§MDEMPH0§§)
-2. Il §§MDEMPH0§§ beau aujourd'hui.
-3. Nous §§MDEMPH0§§ du sport.
-4. Elle §§MDEMPH0§§ réparer sa voiture.
-5. Vous §§MDEMPH0§§ attention.
+1. Je ___ mes devoirs. (*faire*)
+2. Il ___ beau aujourd'hui.
+3. Nous ___ du sport.
+4. Elle ___ réparer sa voiture.
+5. Vous ___ attention.
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§, 2 §§MDEMPH2§§, 3 §§MDEMPH3§§, 4 §§MDEMPH4§§, 5 §§MDEMPH5§§.
+**Відповіді:** 1 **fais**, 2 **fait**, 3 **faisons**, 4 **fait**, 5 **faites**.
 
 ## Куди далі
 

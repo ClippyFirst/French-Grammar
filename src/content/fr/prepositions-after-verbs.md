@@ -30,31 +30,31 @@ tags: []
 
 ## 1. Дієслово + à
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **penser à quelque chose**
+> **répondre à quelqu'un**
+> **réussir à faire quelque chose**
 
 Перед інфінітивом:
 
-> §§MDEMPH0§§
+> **Elle commence à travailler.**
 
 ## 2. Дієслово + de
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **parler de quelque chose**
+> **avoir besoin de quelque chose**
+> **décider de partir**
 
 Перед інфінітивом:
 
-> §§MDEMPH0§§
+> **Il essaie de comprendre.**
 
 ## 3. Дієслово без прийменника
 
 Частина дієслів безпосередньо приймає COD:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **lire un livre**
+> **attendre le train**
+> **écouter la musique**
 
 Тут українське «чекати на» не означає, що французька повинна мати прийменник.
 
@@ -62,8 +62,8 @@ tags: []
 
 Порівняйте:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **demander quelque chose à quelqu'un**
+> **parler à quelqu'un de quelque chose**
 
 Кількість додатків і прийменникова модель залежать від конкретного дієслова.
 
@@ -71,10 +71,10 @@ tags: []
 
 Модель може бути частиною словникової інформації:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **réussir à comprendre**
+> **éviter de répondre**
+> **continuer à travailler**
+> **arrêter de parler**
 
 Не слід переносити модель одного дієслова на інше за аналогією.
 
@@ -82,10 +82,10 @@ tags: []
 
 Запам'ятовуйте дієслово разом із моделлю:
 
-§§MDEMPH0§§
-§§MDEMPH0§§
-§§MDEMPH0§§
-§§MDEMPH0§§
+**penser à + nom / infinitif**
+**parler de + nom**
+**avoir besoin de + nom**
+**attendre + COD**
 
 Для рівня B1+ корисно фіксувати не лише переклад, а всю valence frame.
 
@@ -95,12 +95,12 @@ tags: []
 
 1. визначте дієслово;
 2. встановіть тип додатка;
-3. перевірте, чи керує дієслово §§MDEMPH0§§, §§MDEMPH1§§ або іншим прийменником;
+3. перевірте, чи керує дієслово **à**, **de** або іншим прийменником;
 4. не робіть висновок з української конструкції;
 5. перевірте можливу зміну значення при зміні керування.
 
 ## Мінітест
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → без прийменника перед COD.
+**Je pense ___ mon travail.** → **à**.
+**Je parle ___ mon travail.** → **de**.
+**J'attends ___ mon ami.** → без прийменника перед COD.

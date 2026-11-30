@@ -25,12 +25,12 @@ variant: []
 ---
 ## Швидка відповідь
 
-Прикметник може керувати інфінітивною конструкцією. Найчастіше зустрічаються моделі §§MDEMPH0§§ та §§MDEMPH1§§, але вони не взаємозамінні.
+Прикметник може керувати інфінітивною конструкцією. Найчастіше зустрічаються моделі **adjectif + de + infinitif** та **adjectif + à + infinitif**, але вони не взаємозамінні.
 
-- §§MDEMPH0§§ — Я радий вас бачити.
-- §§MDEMPH0§§ — Вона готова піти.
-- §§MDEMPH0§§ — Важко зрозуміти.
-- §§MDEMPH0§§ — Цей текст легко читати.
+- *Je suis heureux de vous voir.* — Я радий вас бачити.
+- *Elle est prête à partir.* — Вона готова піти.
+- *Il est difficile de comprendre.* — Важко зрозуміти.
+- *Ce texte est facile à lire.* — Цей текст легко читати.
 
 Вибір залежить від конкретної конструкції та її синтаксичного значення.
 
@@ -38,72 +38,72 @@ variant: []
 
 Частими є моделі:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *heureux de faire*;
+- *content de faire*;
+- *fier de faire*;
+- *désolé de faire*;
+- *surpris de faire*;
+- *capable de faire*.
 
-> §§MDEMPH0§§
+> *Elle est heureuse de venir.*
 
 → Вона рада прийти.
 
-> §§MDEMPH0§§
+> *Il est capable de résoudre le problème.*
 
 → Він здатний розв’язати проблему.
 
-Прийменник §§MDEMPH0§§ тут є частиною моделі прикметника.
+Прийменник *de* тут є частиною моделі прикметника.
 
 ## 2. Adjectif + à + infinitif
 
-Інші прикметники вживаються з §§MDEMPH0§§:
+Інші прикметники вживаються з *à*:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *prêt à faire*;
+- *apte à faire*;
+- *habile à faire*;
+- *facile à comprendre*;
+- *difficile à expliquer*.
 
-> §§MDEMPH0§§
+> *Elle est prête à partir.*
 
 → Вона готова піти.
 
-> §§MDEMPH0§§
+> *Ce texte est facile à comprendre.*
 
 → Цей текст легко зрозуміти.
 
-Не слід трактувати §§MDEMPH0§§ як звичайний прийменник напрямку.
+Не слід трактувати *à* як звичайний прийменник напрямку.
 
 ## 3. Чому de та à не можна вільно міняти
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Je suis heureux de partir.*
 
-> §§MDEMPH0§§
+> *Je suis prêt à partir.*
 
 Український переклад обох може містити інфінітив, але французьке керування різне.
 
 Так само:
 
-> §§MDEMPH0§§
+> *Il est capable de le faire.*
 
-> §§MDEMPH0§§
+> *Il est apte à le faire.*
 
-Тому корисно запам’ятовувати блоки §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§.
+Тому корисно запам’ятовувати блоки **heureux de + infinitif**, **prêt à + infinitif**, **capable de + infinitif**.
 
 ## 4. Хто виконує інфінітивну дію?
 
 У:
 
-> §§MDEMPH0§§
+> *Marie est heureuse de partir.*
 
-найприродніше §§MDEMPH0§§ є і носієм емоції, і виконавицею §§MDEMPH1§§.
+найприродніше *Marie* є і носієм емоції, і виконавицею *partir*.
 
 Але в:
 
-> §§MDEMPH0§§
+> *Ce livre est difficile à lire.*
 
 книга не читає сама себе. Інфінітив стосується особи, яка читає книгу.
 
@@ -113,61 +113,61 @@ variant: []
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Paul est heureux de venir.*
 
 → Поль радий прийти.
 
-> §§MDEMPH0§§
+> *Ce livre est difficile à lire.*
 
 → Цю книгу важко читати.
 
 У першому реченні підмет є носієм стану та типовим виконавцем інфінітива. У другому підмет є об’єктом оцінки, а виконавець читання не виражений.
 
-Тому конструкції з §§MDEMPH0§§ особливо важливо аналізувати за семантичними ролями.
+Тому конструкції з *à* особливо важливо аналізувати за семантичними ролями.
 
 ## 6. Особливий контраст facile / difficile
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Ce livre est facile à lire.*
 
-> §§MDEMPH0§§
+> *Il est facile de lire ce livre.*
 
 Обидві конструкції говорять про легкість читання, але синтаксична організація різна.
 
-У першій §§MDEMPH0§§ є тим, що оцінюється щодо читання.
+У першій *ce livre* є тим, що оцінюється щодо читання.
 
-У другій безособове §§MDEMPH0§§ не позначає конкретну особу, а інфінітивна конструкція називає ситуацію, яку оцінюють як легку.
+У другій безособове *il* не позначає конкретну особу, а інфінітивна конструкція називає ситуацію, яку оцінюють як легку.
 
 ## 7. Безособове il
 
 Дуже поширені:
 
-> §§MDEMPH0§§
+> *Il est important de vérifier les données.*
 
-> §§MDEMPH0§§
+> *Il est nécessaire de répondre rapidement.*
 
-> §§MDEMPH0§§
+> *Il est difficile de comprendre cette règle.*
 
-Тут §§MDEMPH0§§ не означає «він». Це безособовий підмет.
+Тут *il* не означає «він». Це безособовий підмет.
 
 Структурно можна уявити:
 
-§§MDEMPH0§§
+**Il est important [de vérifier les données].**
 
-Саме дія перевірки є змістом оцінки §§MDEMPH0§§.
+Саме дія перевірки є змістом оцінки *important*.
 
 ## 8. Infinitif vs que + особова форма
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Il est important de vérifier les données.*
 
-> §§MDEMPH0§§
+> *Il est important que Marie vérifie les données.*
 
-У другому варіанті окремо виражено виконавця §§MDEMPH0§§ і використано особову форму §§MDEMPH1§§.
+У другому варіанті окремо виражено виконавця *Marie* і використано особову форму *vérifie*.
 
-Отже, §§MDEMPH0§§ особливо зручний, коли окремого виконавця не потрібно виражати або його можна відновити з контексту.
+Отже, *de + infinitif* особливо зручний, коли окремого виконавця не потрібно виражати або його можна відновити з контексту.
 
 ## 9. Український контраст
 
@@ -183,10 +183,10 @@ variant: []
 
 | Українська модель | Французька модель |
 |---|---|
-| радий зробити | §§MDEMPH0§§ |
-| готовий зробити | §§MDEMPH0§§ |
-| здатний зробити | §§MDEMPH0§§ |
-| легко зробити | §§MDEMPH0§§ / безособова модель залежно від конструкції |
+| радий зробити | *heureux de faire* |
+| готовий зробити | *prêt à faire* |
+| здатний зробити | *capable de faire* |
+| легко зробити | *facile à faire* / безособова модель залежно від конструкції |
 
 Переклад дає значення, але не визначає прийменник.
 
@@ -194,15 +194,15 @@ variant: []
 
 У:
 
-> §§MDEMPH0§§
+> *Il est capable de répondre.*
 
-§§MDEMPH0§§ залежить від прикметника §§MDEMPH1§§.
+*de répondre* залежить від прикметника *capable*.
 
 У:
 
-> §§MDEMPH0§§
+> *Il travaille pour apprendre.*
 
-§§MDEMPH0§§ виражає мету.
+*pour apprendre* виражає мету.
 
 В обох є інфінітив, але функціональний зв’язок різний.
 
@@ -210,35 +210,35 @@ variant: []
 
 1. Знайди прикметник.
 2. Встанови, чи допускає він інфінітив.
-3. Визнач модель: §§MDEMPH0§§, §§MDEMPH1§§ або іншу.
+3. Визнач модель: *de + infinitif*, *à + infinitif* або іншу.
 4. Визнач, хто є виконавцем інфінітивної дії.
 5. Перевір, чи підмет є носієм стану, чи об’єктом оцінки.
-6. Якщо є безособове §§MDEMPH0§§, не перекладай його як особовий займенник.
-7. За потреби порівняй із §§MDEMPH0§§.
+6. Якщо є безособове *il*, не перекладай його як особовий займенник.
+7. За потреби порівняй із *que + особова форма*.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§
+❌ *Je suis prêt de partir.*
 
-✅ §§MDEMPH0§§
+✅ *Je suis prêt à partir.*
 
-❌ §§MDEMPH0§§
+❌ *Je suis heureux à venir.*
 
-✅ §§MDEMPH0§§
+✅ *Je suis heureux de venir.*
 
-❌ §§MDEMPH0§§ як автоматична заміна нейтральній конструкції §§MDEMPH1§§.
+❌ *Ce livre est facile de lire* як автоматична заміна нейтральній конструкції *Ce livre est facile à lire*.
 
-✅ §§MDEMPH0§§
+✅ *Ce livre est facile à lire.*
 
 ## Практична перевірка
 
-1. Je suis heureux §§MDEMPH0§§ vous voir.
-2. Elle est prête §§MDEMPH0§§ partir.
-3. Ce texte est facile §§MDEMPH0§§ comprendre.
-4. Il est important §§MDEMPH0§§ vérifier les chiffres.
-5. Il est capable §§MDEMPH0§§ résoudre le problème.
+1. Je suis heureux ___ vous voir.
+2. Elle est prête ___ partir.
+3. Ce texte est facile ___ comprendre.
+4. Il est important ___ vérifier les chiffres.
+5. Il est capable ___ résoudre le problème.
 
-§§MDEMPH0§§ 1 — §§MDEMPH1§§, 2 — §§MDEMPH2§§, 3 — §§MDEMPH3§§, 4 — §§MDEMPH4§§, 5 — §§MDEMPH5§§.
+**Відповіді:** 1 — *de*, 2 — *à*, 3 — *à*, 4 — *de*, 5 — *de*.
 
 ## Куди далі
 

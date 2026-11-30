@@ -30,23 +30,23 @@ tags: []
 
 ## ne ... pas
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je n'ai pas compris.**
+> **Elle n'est pas venue.**
 
-§§MDEMPH0§§ стоїть перед допоміжним дієсловом, §§MDEMPH1§§ — після нього.
+**Ne** стоїть перед допоміжним дієсловом, **pas** — після нього.
 
 ## jamais / plus
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je n'ai jamais vu Paris.**
+> **Il n'a plus travaillé ici.**
 
 ## rien
 
-> §§MDEMPH0§§
+> **Je n'ai rien compris.**
 
 ## personne
 
-> §§MDEMPH0§§
+> **Je n'ai vu personne.**
 
 Отже, не можна сформулювати правило «негативне слово завжди стоїть після participe passé». Його позиція залежить від конкретної конструкції.
 

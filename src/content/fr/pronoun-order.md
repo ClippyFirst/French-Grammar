@@ -30,34 +30,34 @@ aliases: []
 
 Перед дієсловом у звичайному реченні:
 
-§§MDEMPH0§§
+**me / te / se / nous / vous → le / la / les → lui / leur → y → en**
 
 Приклади:
 
-- §§MDEMPH0§§
+- **Je le lui donne.**
 - Я даю це йому.
-- §§MDEMPH0§§
+- **Je vous en parle.**
 - Я говорю вам про це.
 
-Французька має значно жорсткішу систему §§MDEMPH0§§, ніж українська, тому порядок краще вчити як систему позицій, а не як буквальний переклад.
+Французька має значно жорсткішу систему **клітичних займенників**, ніж українська, тому порядок краще вчити як систему позицій, а не як буквальний переклад.
 
 ## COD
 
-§§MDEMPH0§§ замінюють прямий додаток:
+**le, la, les** замінюють прямий додаток:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je vois Marie. → Je la vois.**
+- **Je prends les livres. → Je les prends.**
 
 ## COI
 
-§§MDEMPH0§§ замінюють типові непрямі додатки з §§MDEMPH1§§:
+**lui, leur** замінюють типові непрямі додатки з **à + особа**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je parle à Paul. → Je lui parle.**
+- **Je téléphone aux étudiants. → Je leur téléphone.**
 
-Але §§MDEMPH0§§ не автоматично означає §§MDEMPH1§§. Наприклад:
+Але **à + особа** не автоматично означає **lui / leur**. Наприклад:
 
-- §§MDEMPH0§§
+- **Je pense à Paul. → Je pense à lui.**
 
 Вибір залежить від валентності дієслова та типу конструкції.
 
@@ -65,10 +65,10 @@ aliases: []
 
 Типові комбінації:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je le lui donne.**
+- **Je les leur montre.**
+- **Je lui en parle.**
+- **Je vous y conduis.**
 
 Порядок визначається позицією кожного клітика, а не українським порядком слів.
 
@@ -76,86 +76,86 @@ aliases: []
 
 У складених часах об'єктні клітики стоять перед допоміжним дієсловом:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je le lui ai donné.**
+- **Nous les avons vus.**
 
-Якщо потрібне узгодження §§MDEMPH0§§, воно визначається окремими правилами, а не самим фактом наявності займенника.
+Якщо потрібне узгодження **participe passé**, воно визначається окремими правилами, а не самим фактом наявності займенника.
 
 ## Заперечення
 
 У звичайному реченні:
 
-§§MDEMPH0§§
+**ne + pronoms + verbe + pas**
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je ne le lui donne pas.**
+- **Je ne leur en parle pas.**
 
 У складеному часі заперечення оточує групу навколо допоміжного дієслова:
 
-- §§MDEMPH0§§
+- **Je ne le lui ai pas donné.**
 
 ## Два дієслова та інфінітив
 
 Якщо займенник належить інфінітиву, він зазвичай стоїть безпосередньо перед ним:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je vais le lui donner.**
+- **Je veux lui en parler.**
+- **Nous devons nous lever.**
 
-Але це не означає, що будь-який займенник у конструкції §§MDEMPH0§§ належить інфінітиву. Порівняйте:
+Але це не означає, що будь-який займенник у конструкції **verbe + infinitif** належить інфінітиву. Порівняйте:
 
-- §§MDEMPH0§§ — §§MDEMPH1§§ належить §§MDEMPH2§§.
-- §§MDEMPH0§§ — §§MDEMPH1§§ належить §§MDEMPH2§§.
+- **Je lui demande de venir.** — *lui* належить *demande*.
+- **Je veux lui parler.** — *lui* належить *parler*.
 
-Для складніших випадків із §§MDEMPH0§§ і дієсловами сприйняття див. [Займенники з інфінітивом](./pronouns-infinitive).
+Для складніших випадків із **faire, laisser** і дієсловами сприйняття див. [Займенники з інфінітивом](./pronouns-infinitive).
 
 ## Impératif affirmatif: окрема схема
 
-У §§MDEMPH0§§ клітики переходять §§MDEMPH1§§ й відділяються дефісами. Для типових комбінацій використовується окрема схема:
+У **стверджувальному impératif** клітики переходять **після дієслова** й відділяються дефісами. Для типових комбінацій використовується окрема схема:
 
-§§MDEMPH0§§
+**le / la / les → moi / toi / lui / nous / vous / leur → y → en**
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Donne-le-moi !**
+- **Donnez-le-lui !**
+- **Montrez-les-nous !**
+- **Parlez-lui-en !**
+- **Mets-y le livre !**
+- **Donne-m'en !**
 
-Форми §§MDEMPH0§§ і §§MDEMPH1§§ характерні для цієї позиції:
+Форми **me → moi** і **te → toi** характерні для цієї позиції:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Donne-moi le livre !**
+- **Lève-toi !**
 
 ### y та en у ствердному impératif
 
 Вони також стоять після дієслова:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Vas-y !**
+- **Parles-en !**
+- **Manges-en !**
+- **Va-t'en !**
 
-Для дієслів на §§MDEMPH0§§ та §§MDEMPH1§§ кінцеве §§MDEMPH2§§, якого немає у формі §§MDEMPH4§§ у звичайному ствердному impératif, з'являється перед §§MDEMPH3§§:
+Для дієслів на **-er** та **aller** кінцеве **-s**, якого немає у формі *tu* у звичайному ствердному impératif, з'являється перед **y/en**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Parle ! → Parles-en !**
+- **Va ! → Vas-y !**
 
 У заперечному наказі повертається звичайний порядок:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Ne me le donne pas !**
+- **Ne lui en parle pas !**
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je lui le donne.*  
+✅ **Je le lui donne.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je les lui donne pas.*  
+✅ **Je ne les lui donne pas.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Donne-moi-le.*  
+✅ **Donne-le-moi !**
 
 ## Метод запам’ятовування
 
@@ -163,8 +163,8 @@ aliases: []
 
 1. хто / що є COD?
 2. хто є COI?
-3. чи є конструкція місця або §§MDEMPH0§§, яку замінює §§MDEMPH1§§?
-4. чи є §§MDEMPH0§§, яку замінює §§MDEMPH1§§?
+3. чи є конструкція місця або **à + chose**, яку замінює **y**?
+4. чи є **de + chose / кількість**, яку замінює **en**?
 5. до якого дієслова належить кожен займенник?
 6. розташуйте займенники за схемою;
 7. окремо перевірте, чи це impératif affirmatif.
@@ -173,19 +173,19 @@ aliases: []
 
 ## Самоперевірка
 
-1. §§MDEMPH0§§ (§§MDEMPH1§§ + §§MDEMPH2§§)
-2. §§MDEMPH0§§ (§§MDEMPH1§§ + §§MDEMPH2§§)
-3. §§MDEMPH0§§ (§§MDEMPH1§§ + §§MDEMPH2§§)
-4. §§MDEMPH0§§ (§§MDEMPH1§§ + §§MDEMPH2§§)
-5. §§MDEMPH0§§ (§§MDEMPH1§§)
+1. **Je ___ ___ donne.** (*le* + *lui*)
+2. **Je ___ ___ parle.** (*leur* + *en*)
+3. **Je ne ___ ___ ai pas donné.** (*le* + *lui*)
+4. **Donne-___-___ !** (*le* + *moi*)
+5. **___-y !** (*aller, tu*)
 
 ### Відповіді
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
+1. **Je le lui donne.**
+2. **Je leur en parle.**
+3. **Je ne le lui ai pas donné.**
+4. **Donne-le-moi !**
+5. **Vas-y !**
 
 ## Куди далі
 

@@ -24,40 +24,40 @@ variant: []
 aliases: []
 tags: []
 ---
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Je vais à Paris.*  
+*Je parle de Paris.*  
+*Je commence à travailler.*  
+*J’essaie de comprendre.*
 
 ## 1. Базове значення
 
-§§MDEMPH0§§ часто кодує напрямок, адресата або непрямий зв’язок: §§MDEMPH2§§. §§MDEMPH1§§ часто виражає вихідну точку, належність або залежність: §§MDEMPH3§§.
+**À** часто кодує напрямок, адресата або непрямий зв’язок: *aller à Paris, parler à Marie*. **De** часто виражає вихідну точку, належність або залежність: *venir de Paris, le livre de Marie*.
 
 ## 2. Керування дієслів
 
 Прийменник часто визначається дієсловом:
 
-§§MDEMPH0§§;
-§§MDEMPH0§§;
-§§MDEMPH0§§;
-§§MDEMPH0§§.
+*penser à quelque chose*;
+*parler de quelque chose*;
+*répondre à une question*;
+*avoir besoin de quelque chose*.
 
 Тому переклад українського «про» не є достатнім критерієм.
 
 ## 3. Перед інфінітивом
 
-§§MDEMPH0§§;
-§§MDEMPH0§§;
-§§MDEMPH0§§;
-§§MDEMPH0§§.
+*commencer à travailler*;
+*réussir à comprendre*;
+*essayer de travailler*;
+*éviter de répondre*.
 
 Це лексичне керування конкретного дієслова.
 
 ## 4. Належність
 
-§§MDEMPH0§§ — книга Поля.
+*le livre de Paul* — книга Поля.
 
-Конструкції з §§MDEMPH0§§ мають інші функції: §§MDEMPH1§§ можливе в окремих контекстах, але не є простою універсальною заміною §§MDEMPH2§§.
+Конструкції з **à** мають інші функції: *un livre à Paul* можливе в окремих контекстах, але не є простою універсальною заміною *de*.
 
 ## 5. Алгоритм
 
@@ -69,10 +69,10 @@ tags: []
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je pense ___ ce problème.* → **à**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je parle ___ ce problème.* → **de**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je commence ___ travailler.* → **à**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*J’essaie ___ comprendre.* → **de**.

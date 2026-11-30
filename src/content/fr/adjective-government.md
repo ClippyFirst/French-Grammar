@@ -30,23 +30,23 @@ tags: []
 
 ## 1. Adjectif + de
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **fier de son travail**
+> **capable de répondre**
+> **heureux de venir**
 
 ## 2. Adjectif + à
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **prêt à partir**
+> **difficile à comprendre**
+> **utile à connaître**
 
-У §§MDEMPH0§§ інфінітив описує властивість предмета, а не просто дію мовця.
+У **Ce texte est difficile à comprendre** інфінітив описує властивість предмета, а не просто дію мовця.
 
 ## 3. Інші прийменники
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **favorable à la proposition**
+> **proche de la gare**
+> **responsable de ce projet**
 
 Прийменник визначається конкретною моделлю.
 
@@ -54,11 +54,11 @@ tags: []
 
 Замість лише:
 
-§§MDEMPH0§§
+**favorable = сприятливий**
 
 корисніше:
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
+**favorable à + nom** → *favorable à la réforme*.
 
 Так учень одразу бачить керування.
 
@@ -68,6 +68,6 @@ tags: []
 
 ## Мінітест
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → §§MDEMPH1§§.
+**être favorable ___ une idée** → **à**.
+**être capable ___ agir** → **de**.
+**être proche ___ la gare** → **de**.

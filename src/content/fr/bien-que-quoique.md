@@ -26,20 +26,20 @@ tags: []
 ---
 # bien que / quoique
 
-§§MDEMPH0§§ та §§MDEMPH1§§ вводять допустову підрядну частину.
+**Bien que** та **quoique** вводять допустову підрядну частину.
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Bien qu'il soit tard, il continue.**
+> **Quoiqu'elle soit fatiguée, elle travaille.**
 
-Після цих конструкцій використовується §§MDEMPH0§§.
+Після цих конструкцій використовується **subjonctif**.
 
 Допустовість створює контраст між очікуванням і фактом:
 
-> §§MDEMPH0§§
+> **Bien qu'il pleuve, nous sortons.**
 
 Не плутайте її з причиною:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
+> **Je sors bien qu'il pleuve.**
 
 У першому випадку дощ пояснює дію; у другому він створює обставину, яка не перешкоджає дії.

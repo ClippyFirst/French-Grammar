@@ -28,43 +28,43 @@ variant: []
 
 ## Швидка відповідь
 
-У французькій прийменник часто є частиною §§MDEMPH0§§:
+У французькій прийменник часто є частиною **керування дієслова**:
 
-> §§MDEMPH0§§
+> **penser à quelqu'un**
 
-> §§MDEMPH0§§
+> **parler de quelque chose**
 
-> §§MDEMPH0§§
+> **essayer de comprendre**
 
-> §§MDEMPH0§§
+> **réussir à comprendre**
 
-Не вибирайте §§MDEMPH0§§ чи §§MDEMPH1§§ лише за українським перекладом.
+Не вибирайте **à** чи **de** лише за українським перекладом.
 
 ## 1. Дієслово + à + іменник
 
-> §§MDEMPH0§§
+> **Je pense à mon travail.**
 
-> §§MDEMPH0§§
+> **Elle répond à la question.**
 
 Прийменник належить конструкції.
 
 ## 2. Дієслово + de + іменник
 
-> §§MDEMPH0§§
+> **Il parle de son projet.**
 
-> §§MDEMPH0§§
+> **Je me souviens de cette histoire.**
 
-Інше дієслово може вимагати §§MDEMPH0§§.
+Інше дієслово може вимагати **à**.
 
 ## 3. Дієслово + infinitif
 
-> §§MDEMPH0§§
+> **commencer à travailler**
 
-> §§MDEMPH0§§
+> **réussir à comprendre**
 
-> §§MDEMPH0§§
+> **essayer de comprendre**
 
-> §§MDEMPH0§§
+> **éviter de répondre**
 
 Ці моделі треба вчити як лексичну граматику.
 
@@ -74,9 +74,9 @@ variant: []
 
 ## 5. Український контраст
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **залежати від** → **dépendre de**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **думати про** → **penser à**
 
 Формально різні українські прийменники не дозволяють передбачити французький.
 
@@ -90,9 +90,9 @@ variant: []
 
 ## Перевірка
 
-1. penser §§MDEMPH0§§ quelqu'un
-2. parler §§MDEMPH0§§ quelqu'un
-3. essayer §§MDEMPH0§§ comprendre
-4. réussir §§MDEMPH0§§ comprendre
+1. penser ___ quelqu'un
+2. parler ___ quelqu'un
+3. essayer ___ comprendre
+4. réussir ___ comprendre
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§.
+**Відповіді:** 1 **à**; 2 **à**; 3 **de**; 4 **à**.

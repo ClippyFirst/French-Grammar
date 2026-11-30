@@ -30,20 +30,20 @@ tags: []
 
 ## au point que
 
-> §§MDEMPH0§§
+> **Il était épuisé au point qu'il ne pouvait plus marcher.**
 
 Підрядна частина показує наслідок ступеня виснаження.
 
 ## tellement que
 
-> §§MDEMPH0§§
+> **Il a tellement travaillé qu'il est épuisé.**
 
-§§MDEMPH0§§ підсилює інтенсивність, а §§MDEMPH1§§ вводить результат.
+**Tellement** підсилює інтенсивність, а **que** вводить результат.
 
 Порівняйте з метою:
 
-> §§MDEMPH0§§
+> **Je parle lentement pour que tu comprennes.**
 
 і результатом:
 
-> §§MDEMPH0§§
+> **Je parle tellement vite que tu ne comprends pas.**

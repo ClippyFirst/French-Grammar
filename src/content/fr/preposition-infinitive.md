@@ -30,47 +30,47 @@ tags: []
 
 ## 1. à + infinitif
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **commencer à travailler**
+> **réussir à comprendre**
+> **être prêt à partir**
 
-Тут §§MDEMPH0§§ часто є частиною керування.
+Тут **à** часто є частиною керування.
 
 ## 2. de + infinitif
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **essayer de comprendre**
+> **décider de partir**
+> **éviter de répondre**
 
-Так само §§MDEMPH0§§ може бути лексично зумовленим.
+Так само **de** може бути лексично зумовленим.
 
 ## 3. pour + infinitif
 
-§§MDEMPH0§§ часто виражає мету:
+**Pour + infinitif** часто виражає мету:
 
-> §§MDEMPH0§§
+> **Je viens pour parler.**
 
 Інфінітивна дія є цільовою щодо головної дії.
 
 ## 4. sans + infinitif
 
-§§MDEMPH0§§ виражає невиконання супровідної дії:
+**Sans + infinitif** виражає невиконання супровідної дії:
 
-> §§MDEMPH0§§
+> **Il est parti sans dire au revoir.**
 
 ## 5. avant de / après + infinitif
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Avant de partir, ferme la porte.**
+> **Après avoir mangé, il est sorti.**
 
-§§MDEMPH0§§ вводить інфінітив. Для завершеної попередньої дії після §§MDEMPH1§§ типовою є форма §§MDEMPH2§§.
+**Avant de** вводить інфінітив. Для завершеної попередньої дії після **après** типовою є форма **infinitif passé**.
 
 ## 6. Керування чи обставина?
 
 Порівняйте:
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ керується дієсловом.
-> §§MDEMPH0§§ — §§MDEMPH1§§ виражає мету.
+> **Je commence à lire.** — **à** керується дієсловом.
+> **Je viens pour lire.** — **pour** виражає мету.
 
 Обидві конструкції містять прийменник та інфінітив, але їхня граматична функція різна.
 

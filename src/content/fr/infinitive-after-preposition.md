@@ -27,23 +27,23 @@ variant: []
 
 Інфінітив може залежати від прийменника. Найважливіші моделі:
 
-- §§MDEMPH0§§ — мета;
-- §§MDEMPH0§§ — відсутність супровідної дії;
-- §§MDEMPH0§§ — передування;
-- §§MDEMPH0§§ — попередня дія;
-- §§MDEMPH0§§ — часто частина керування попереднього слова.
+- **pour + infinitif** — мета;
+- **sans + infinitif** — відсутність супровідної дії;
+- **avant de + infinitif** — передування;
+- **après + infinitif passé** — попередня дія;
+- **à / de + infinitif** — часто частина керування попереднього слова.
 
 Однаковий інфінітив може входити до різних конструкцій, тому функцію потрібно визначати за всім словосполученням.
 
 ## 1. pour + infinitif
 
-Найтиповіше §§MDEMPH0§§ виражає мету:
+Найтиповіше *pour + infinitif* виражає мету:
 
-> §§MDEMPH0§§
+> *Je travaille pour apprendre le français.*
 
 → Я працюю, щоб вивчати французьку.
 
-> §§MDEMPH0§§
+> *Elle est venue pour nous aider.*
 
 → Вона прийшла, щоб нам допомогти.
 
@@ -51,33 +51,33 @@ variant: []
 
 ## 2. sans + infinitif
 
-§§MDEMPH0§§ показує, що одна дія відбувається без іншої:
+*sans + infinitif* показує, що одна дія відбувається без іншої:
 
-> §§MDEMPH0§§
+> *Il est parti sans prévenir.*
 
 → Він пішов, не попередивши.
 
-> §§MDEMPH0§§
+> *Elle a répondu sans réfléchir.*
 
 → Вона відповіла, не замислившись.
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Il est parti sans parler.*
 
-> §§MDEMPH0§§
+> *Il n’est pas parti.*
 
 Перше означає відсутність супровідної дії, друге — заперечення самої події.
 
 ## 3. avant de + infinitif
 
-§§MDEMPH0§§ виражає подію, що передує іншій:
+*Avant de + infinitif* виражає подію, що передує іншій:
 
-> §§MDEMPH0§§
+> *Avant de partir, elle a fermé la porte.*
 
 → Перед тим як піти, вона зачинила двері.
 
-> §§MDEMPH0§§
+> *Réfléchissez avant de répondre.*
 
 → Подумайте, перш ніж відповідати.
 
@@ -87,13 +87,13 @@ variant: []
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Avant de partir, Marie ferme la porte.*
 
-> §§MDEMPH0§§
+> *Avant que Paul parte, Marie ferme la porte.*
 
 У першому випадку інфінітивна конструкція природно читається як така, що стосується Marie.
 
-У другому окремий виконавець §§MDEMPH0§§ виражений явно, тому використано §§MDEMPH1§§.
+У другому окремий виконавець *Paul* виражений явно, тому використано *avant que + особова форма*.
 
 Це не просто різні переклади одного українського «перед тим як», а різні синтаксичні моделі.
 
@@ -101,53 +101,53 @@ variant: []
 
 Для попередньої дії використовується infinitif passé:
 
-> §§MDEMPH0§§
+> *Après avoir terminé son travail, il est parti.*
 
 → Після того як він закінчив роботу, він пішов.
 
-> §§MDEMPH0§§
+> *Après être arrivée, Marie a téléphoné.*
 
 → Після того як Марі приїхала, вона зателефонувала.
 
 Формула:
 
-§§MDEMPH0§§
+**après + avoir / être + participe passé**
 
 Простий інфінітив тут не є стандартною заміною:
 
-> ❌ §§MDEMPH0§§
+> ❌ *Après terminer son travail...*
 
-> ✅ §§MDEMPH0§§
+> ✅ *Après avoir terminé son travail...*
 
 ## 6. à + infinitif
 
-§§MDEMPH0§§ має кілька функцій.
+*À + infinitif* має кілька функцій.
 
-Якщо §§MDEMPH0§§ входить до керування дієслова:
+Якщо *à* входить до керування дієслова:
 
-> §§MDEMPH0§§
+> *Il apprend à conduire.*
 
-> §§MDEMPH0§§
+> *Elle réussit à comprendre.*
 
 В інших конструкціях:
 
-> §§MDEMPH0§§
+> *Il n’y a rien à faire.*
 
-Тут §§MDEMPH0§§ входить до іншої синтаксичної моделі.
+Тут *à faire* входить до іншої синтаксичної моделі.
 
 Тому «à + infinitif» не слід вчити як одну універсальну функцію.
 
 ## 7. de + infinitif
 
-Так само §§MDEMPH0§§ може бути частиною різних структур:
+Так само *de + infinitif* може бути частиною різних структур:
 
-> §§MDEMPH0§§
+> *J’essaie de comprendre.*
 
-> §§MDEMPH0§§
+> *Elle est heureuse de venir.*
 
-> §§MDEMPH0§§
+> *Avant de partir, elle ferme la porte.*
 
-У першому випадку §§MDEMPH0§§ входить до керування §§MDEMPH1§§; у другому — до моделі прикметника; у третьому — до складеної часової конструкції §§MDEMPH2§§.
+У першому випадку *de* входить до керування *essayer*; у другому — до моделі прикметника; у третьому — до складеної часової конструкції *avant de*.
 
 Одна форма не означає одну функцію.
 
@@ -155,37 +155,37 @@ variant: []
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Je viens pour parler à Marie.*
 
 → Я приходжу, щоб поговорити з Марі.
 
-> §§MDEMPH0§§
+> *Je viens pour que Marie me parle.*
 
 → Я приходжу, щоб Марі поговорила зі мною.
 
-У першому випадку інфінітив природно пов’язаний із тим самим учасником. У другому окремий виконавець §§MDEMPH0§§ виражений явно.
+У першому випадку інфінітив природно пов’язаний із тим самим учасником. У другому окремий виконавець *Marie* виражений явно.
 
-Тому §§MDEMPH0§§ не є просто «довшим pour + infinitif».
+Тому *pour que + особова форма* не є просто «довшим pour + infinitif».
 
 ## 9. Інфінітив після прийменника не завжди є обставиною
 
 У:
 
-> §§MDEMPH0§§
+> *Il est capable de répondre.*
 
-§§MDEMPH0§§ залежить від прикметника.
-
-У:
-
-> §§MDEMPH0§§
-
-§§MDEMPH0§§ виражає мету.
+*de répondre* залежить від прикметника.
 
 У:
 
-> §§MDEMPH0§§
+> *Il travaille pour apprendre.*
 
-§§MDEMPH0§§ виражає відсутність супровідної дії.
+*pour apprendre* виражає мету.
+
+У:
+
+> *Il part sans prévenir.*
+
+*sans prévenir* виражає відсутність супровідної дії.
 
 Отже, прийменник не визначає функцію автоматично. Потрібно знайти головний компонент усієї конструкції.
 
@@ -202,11 +202,11 @@ variant: []
 
 | Значення | Французька |
 |---|---|
-| мета | §§MDEMPH0§§ |
-| відсутність дії | §§MDEMPH0§§ |
-| передування | §§MDEMPH0§§ |
-| попередня дія | §§MDEMPH0§§ |
-| керування | §§MDEMPH0§§ |
+| мета | *pour + infinitif* |
+| відсутність дії | *sans + infinitif* |
+| передування | *avant de + infinitif* |
+| попередня дія | *après + infinitif passé* |
+| керування | *V/Adj + à/de + infinitif* |
 
 Переклад допомагає зрозуміти функцію, але не вибирає французький прийменник.
 
@@ -217,36 +217,36 @@ variant: []
 3. Знайди головне слово, від якого залежить конструкція.
 4. Встанови функцію: керування, мета, час, відсутність дії тощо.
 5. Визнач виконавця інфінітива.
-6. Перевір, чи потрібна форма §§MDEMPH0§§.
-7. Після §§MDEMPH0§§ перевір, чи виражена попередність через infinitif passé.
+6. Перевір, чи потрібна форма *que + особове дієслово*.
+7. Після *après* перевір, чи виражена попередність через infinitif passé.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§
+❌ *Avant partir, elle est sortie.*
 
-✅ §§MDEMPH0§§
+✅ *Avant de partir, elle est sortie.*
 
-❌ §§MDEMPH0§§
+❌ *Après avoir parti...*
 
-✅ §§MDEMPH0§§
+✅ *Après être parti...*
 
-❌ §§MDEMPH0§§
+❌ *Je viens sans de parler.*
 
-✅ §§MDEMPH0§§
+✅ *Je viens sans parler.*
 
-❌ §§MDEMPH0§§
+❌ *Je travaille pour que apprendre.*
 
-✅ §§MDEMPH0§§
+✅ *Je travaille pour apprendre.*
 
 ## Практична перевірка
 
-1. Il est parti §§MDEMPH0§§ prévenir.
-2. §§MDEMPH0§§ de sortir, vérifiez la porte.
-3. §§MDEMPH0§§ avoir mangé, ils sont partis.
-4. Elle vient §§MDEMPH0§§ aider.
-5. Il apprend §§MDEMPH0§§ conduire.
+1. Il est parti ___ prévenir.
+2. ___ de sortir, vérifiez la porte.
+3. ___ avoir mangé, ils sont partis.
+4. Elle vient ___ aider.
+5. Il apprend ___ conduire.
 
-§§MDEMPH0§§ 1 — §§MDEMPH1§§, 2 — §§MDEMPH2§§, 3 — §§MDEMPH3§§, 4 — §§MDEMPH4§§, 5 — §§MDEMPH5§§.
+**Відповіді:** 1 — *sans*, 2 — *avant*, 3 — *après*, 4 — *pour*, 5 — *à*.
 
 ## Куди далі
 
