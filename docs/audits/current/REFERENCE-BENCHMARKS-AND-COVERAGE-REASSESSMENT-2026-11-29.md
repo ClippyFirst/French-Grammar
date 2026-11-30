@@ -147,3 +147,14 @@ A body-level comparison now covers three additional review/orphan articles:
 - `word-order.md` synthesizes neutral SVO, grammatical functions, clitics, adverbs, negation, infinitive chains, focus and dislocation. Its content must be distributed across FR-441–450 and the information-structure/contrastive owners FR-717 and FR-700.
 
 These articles have no canonical IDs in frontmatter. Their body-level headings and examples are evidence for migration, not proof that every destination already contains equivalent content. No content, route, redirect or taxonomy changes were made. The disposition table records the required migration boundaries.
+
+
+## 11. Destination-level verification — questions, y/en and word order
+
+A body/frontmatter comparison was completed for the legacy overview articles and their canonical destination pages.
+
+- **Questions (FR-424–438):** the canonical destination pages exist and carry their individual IDs, but remain status: review. The legacy questions.md has no canonical IDs and still contains useful synthesis: comparison of intonation, est-ce que and inversion; register/channel selection; question-word diagnostics; and Ukrainian contrast. Preserve this decision-level overview while distributing individual rules to the focused owners.
+- **Y/en (FR-176–179, FR-703):** all four focused pages exist. Their frontmatter declares contrastive_uk: none, despite body sections explicitly containing Ukrainian contrast. FR-703 is the dedicated high-depth contrastive owner, but local contrast in focused explanations may still be pedagogically necessary. Reconcile the metadata/content mismatch during migration; do not delete the body content mechanically.
+- **Word order (FR-441–450):** the matrix's exact mapping includes FR-444 → nominal-predicate.md. This was omitted from the earlier candidate list and is now corrected in the reverse-disposition register. The similarly named subject-predicate-object.md is FR-009, not FR-444. The contrastive owner FR-700 and information-structure owner FR-717 remain separate from the neutral word-order pages.
+
+The sampled destination pages remain status: review. Canonical mapping proves ownership/path existence, not reviewed linguistic closure. No article or frontmatter changes were made.
