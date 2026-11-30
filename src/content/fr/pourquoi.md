@@ -26,21 +26,21 @@ tags: []
 ---
 # Pourquoi
 
-§§MDEMPH0§§ питає про причину або мотив:
+**Pourquoi** питає про причину або мотив:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Pourquoi es-tu parti ?**
+> **Pourquoi est-ce qu'il vient ?**
 
 Типова відповідь може містити причинний конектор:
 
-> §§MDEMPH0§§
+> **Parce qu'il était fatigué.**
 
 ## Порядок слів
 
-§§MDEMPH0§§ може поєднуватися з інтонаційним питанням, §§MDEMPH1§§ або інверсією:
+**Pourquoi** може поєднуватися з інтонаційним питанням, **est-ce que** або інверсією:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Pourquoi tu pars ?**
+> **Pourquoi est-ce que tu pars ?**
+> **Pourquoi pars-tu ?**
 
 Перший варіант особливо типовий для розмовного мовлення; третій має більш формальну структуру.
