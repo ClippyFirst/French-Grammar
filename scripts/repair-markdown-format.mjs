@@ -68,8 +68,8 @@ function repairHtmlInline(line) {
 export function repairLine(line) {
   const protectedLine = protectInlineCode(line);
   const emphasisParts = [];
-  let emphasisTokenPrefix = '§§MDEMPH_INTERNAL_';
-  while (protectedLine.value.includes(emphasisTokenPrefix)) emphasisTokenPrefix += '_';
+  let emphasisTokenPrefix = '§§MDEMPHINTERNAL';
+  while (protectedLine.value.includes(emphasisTokenPrefix)) emphasisTokenPrefix += 'X';
   let value = protectValidEmphasis(protectedLine.value, emphasisParts, emphasisTokenPrefix);
   value = value
     .replace(/\*\*([ \t]+)([^*\n]*?)([ \t]+)\*\*/g, '**$2**')
