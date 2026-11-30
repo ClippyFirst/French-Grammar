@@ -3,7 +3,7 @@ title_uk: "Узгодження в конструкціях приблизної
 title_fr: "L’accord dans les expressions de quantité approximative"
 description_uk: "Як працює узгодження після environ, près de, plus d’un, moins de deux та інших виразів приблизної кількості."
 category: "Узгодження"
-canonical_ids: ["FR-610"]
+canonical_ids: []
 prerequisites: ["subject-verb-agreement", "quantifiers"]
 related: ["number-quantifier-agreement", "quantifiers", "approximate-quantity"]
 level: B2
