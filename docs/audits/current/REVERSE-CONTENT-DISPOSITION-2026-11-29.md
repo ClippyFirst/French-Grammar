@@ -1018,3 +1018,93 @@ The overview's warning that a conjunction does not mechanically determine one te
 7. Do not change article bodies/frontmatter, canonical IDs, routes or redirects, and do not delete or rename source files as part of this audit-only pass.
 
 No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 28. Content-level comparison — direct speech, quotation and reported-speech specialists
+
+### 28.1 Scope and source-integrity inventory
+
+This integrated pass compares three unmapped overview pages, the composite reported-speech guide, both punctuation destinations, and the nine specialist reported-speech pages. The matrix and taxonomy were read before disposition; all inspected article bodies were compared by their actual frontmatter, section structure and remaining visible content rather than by filename alone.
+
+| File | Role | Characters | Lines | Literal `§§MDEMPH…§§` tokens |
+|---|---|---:|---:|---:|
+| `direct-speech.md` | Unmapped direct-speech overview | 2,854 | 100 | 31 |
+| `quotation.md` | Unmapped quotation/citation overview | 2,857 | 111 | 26 |
+| `quoting.md` | Short unmapped quotation guide | 1,918 | 74 | 6 |
+| `indirect-speech.md` | Composite reported-speech overview | 13,836 | 728 | 193 |
+| `direct-indirect-speech-punctuation.md` | FR-057 | 2,054 | 71 | 0 |
+| `quotation-punctuation.md` | FR-620 | 2,879 | 111 | 15 |
+| `reported-narrative.md` | FR-611 | 2,784 | 114 | 28 |
+| `indirect-question.md` | FR-612 | 2,410 | 127 | 30 |
+| `indirect-command-request.md` | FR-613 | 2,560 | 115 | 30 |
+| `reported-speech-sequence-of-tenses.md` | FR-614 | 1,884 | 67 | 7 |
+| `reported-speech-pronoun-shift.md` | FR-615 | 2,073 | 72 | 19 |
+| `reported-speech-time-markers.md` | FR-616 | 1,691 | 74 | 9 |
+| `reported-speech-place-markers.md` | FR-617 | 1,800 | 68 | 13 |
+| `reported-speech-conditionnel.md` | FR-618 | 1,690 | 67 | 13 |
+| `reported-speech-modality.md` | FR-619 | 1,911 | 71 | 11 |
+| **Total** | **15 bodies** | **55,201** | **1,950** | **431** |
+
+The placeholder tokens are literal source markers, not recoverable text or a count of missing words. They obscure examples and sometimes the grammatical forms needed to verify the claims. The clean FR-057 page is the exception; FR-620 and every other inspected page except FR-057 contain placeholders. Recover examples from reliable source history or authoritative material before asserting that affected examples have been checked or migrated. Do not infer French forms from token positions.
+
+### 28.2 Distinct content layers — do not collapse them into one article
+
+**Direct speech (`direct-speech.md`).** The useful core is the independent perspective of the quoted speaker: quoted first/second person, temporal and spatial deixis, authorial frame vs quoted utterance, and the distinction between a full utterance and quotation marks used for a word or metalinguistic expression. Its algorithm (locate the author frame, identify the quoted speaker, resolve pronouns/deixis from that speaker's centre, and only then transform to indirect speech) is a good gateway diagnostic. It is not a punctuation-only duplicate of FR-057 or FR-620. Keep this synthesis associated with the direct-speech canonical topic once the ID discrepancy in §28.3 is resolved.
+
+**Quotation (`quotation.md`, `quoting.md`).** The longer page distinguishes autonomous verbatim quotation, syntactically embedded quotation, nested quotation, authorial framing and quotation vs reported content. The short `quoting.md` largely repeats the same distinction and a five-step procedure; it does not establish a separate canonical learning unit. Preserve the longer page's unique discussion of quotation as a syntactic/discourse operation, including nested quotation and the difference between quoted source and reporting author. The short guide is a consolidation candidate only after checking whether any non-duplicated example or instruction survives placeholder recovery.
+
+**FR-057 — direct/indirect speech punctuation.** This page owns the boundary between authorial frame and quoted block, French guillemets/dashes, colon introduction, and the absence of quotation marks when reported content is syntactically embedded. Its short diagnostic sequence explicitly says to decide direct vs indirect speech first, then check punctuation, and analyze tense/pronouns separately. Keep it as the cross-cutting punctuation owner; do not absorb reported-speech transformations into it.
+
+**FR-620 — quotation punctuation.** This is the more typographic owner: colon before a full quotation, guillemets, spacing, authorial words after a quotation, punctuation inside/outside the quoted material, nested quotation marks and question/exclamation punctuation. Keep typography and punctuation here, distinct from the syntactic/discourse distinction in the direct-speech overview and from FR-057's direct-vs-indirect boundary. Check the exact punctuation examples against an authoritative French editorial style before closure; 15 placeholders currently obstruct that check.
+
+**Reported speech.** Keep a concise `indirect-speech.md` gateway only if it preserves the integrated transformation procedure, direct/indirect minimal pairs, free indirect discourse, Ukrainian learner contrasts and integrated exercises. The individual rules belong to the focused owners below:
+- FR-611: integration of reported statements/narrative, reference resolution, temporal perspective, deixis and modality as an integrated narrative task.
+- FR-612: embedded yes/no questions with interrogative `si`, interrogative words and embedded word order; distinguish interrogative `si` from conditional `si`.
+- FR-613: reported orders/requests, including `de + infinitif` vs `que + subjonctif`, determined by verb government and the identity of the actor.
+- FR-614: sequence of tenses and temporal relations after a past reporting verb; avoid a mechanical replacement table.
+- FR-615: personal and possessive pronoun/reference shifts; resolve referents rather than replacing every `je` automatically.
+- FR-616: temporal deixis (e.g. `aujourd’hui/demain/hier/maintenant`) relative to the new reporting centre; shifts are contextual, not obligatory substitutions.
+- FR-617: spatial deixis and motion verbs (`ici/là/venir/aller`) relative to speaker, addressee and narrator locations.
+- FR-618: `conditionnel` as future viewed from a past reference point, distinguished from conditional meaning.
+- FR-619: preservation and adjustment of epistemic/deontic modality and its source; do not turn a reported possibility or obligation into an unqualified fact.
+
+The composite guide contains useful content beyond the narrow specialist pages: free indirect discourse, a seven-step transformation algorithm, integrated minimal pairs, Ukrainian contrasts, common-error diagnostics and practice. Retain these only in a concise navigation/overview article where they are not already reproduced in the specialist owners. Its FR-485–FR-494 headings are stale legacy numbering, not current canonical IDs.
+
+### 28.3 Canonical-ID conflict: FR-609 and FR-610 must be reconciled before assignment
+
+A direct comparison of `docs/grammar_taxonomy_canonical.md` and the generated `docs/canonical_topic_article_matrix.md` exposes a significant inconsistency:
+
+| ID | Canonical taxonomy label | Current generated matrix destination |
+|---|---|---|
+| FR-609 | Пряма мова | `number-quantifier-agreement.md` |
+| FR-610 | Цитування | `approximate-quantity-agreement.md` |
+| FR-611 | Непряма розповідь | `reported-narrative.md` |
+| FR-612 | Непряме питання | `indirect-question.md` |
+| FR-613 | Непрямий наказ / прохання | `indirect-command-request.md` |
+| FR-614–FR-619 | Reported-speech specialist topics | Corresponding specialist pages listed above |
+| FR-620 | Пунктуація цитування | `quotation-punctuation.md` |
+
+The frontmatter confirms that `direct-speech.md`, `quotation.md` and `quoting.md` currently have empty `canonical_ids`; they are not current matrix destinations. The generated matrix assigns FR-609/610 to quantity-agreement pages even though the taxonomy catalog labels those IDs as direct speech and quotation. Therefore:
+1. Do not assign FR-609 or FR-610 to direct-speech/quotation files based on the taxonomy label alone.
+2. Do not treat the quantity-agreement pages as linguistically owning direct speech/quotation merely because they currently occupy the generated matrix rows.
+3. Reconcile the source-of-truth taxonomy, the two quantity-agreement article frontmatters and the matrix-generation pipeline in a separately scoped taxonomy correction. Then regenerate and verify the matrix before assigning IDs or editing article frontmatter.
+4. The current matching rows FR-611–FR-620 and FR-057 can be used as current destinations, subject to the normal content review; the FR-609/610 collision is an explicit exception.
+
+This also corrects the earlier reverse-audit shorthand in §15 that described FR-609/610 as already established quotation owners. The taxonomy names them that way, but the generated matrix currently does not.
+
+### 28.4 Stale in-body labels in the composite guide
+
+The legacy `indirect-speech.md` headings FR-485–FR-494 describe the following material: direct speech, indirect speech, reported statements, indirect questions, sequence of tenses, pronouns, time/place deixis, commands/requests, punctuation/free indirect discourse, and a transformation algorithm. These labels collide with current canonical assignments elsewhere in the catalog and matrix; they must not be interpreted as current IDs.
+
+The correct current destinations are FR-611–FR-619 for reported-speech content, FR-057 for direct/indirect punctuation, and FR-620 for quotation punctuation. Free indirect discourse and the integrated transformation algorithm should be retained as synthesis where they add value; do not invent a new canonical ID or repurpose an unrelated one. Remove/correct legacy labels only in a separately approved content migration.
+
+### 28.5 Consolidated disposition and migration controls
+
+1. Preserve `direct-speech.md` as a direct-speech overview/gateway candidate; its key contribution is speaker-centred reference and deixis, not just punctuation. Resolve the FR-609 catalog/matrix collision before adding a canonical ID.
+2. Preserve unique content in `quotation.md`; treat `quoting.md` as a likely duplicate/consolidation candidate, not a separate canonical topic. Resolve FR-610 before any ID assignment.
+3. Keep FR-057 and FR-620 separate: the former owns direct-vs-indirect punctuation boundaries; the latter owns quotation typography and punctuation.
+4. Keep FR-611–FR-619 as specialist owners. Retain a shorter `indirect-speech.md` only for its integrated procedure, free-indirect-discourse note, Ukrainian contrasts and exercises that are not already present elsewhere.
+5. Correct the earlier §15 shorthand: FR-609/610 are taxonomy labels but currently map to quantity-agreement files in the generated matrix. Treat this as a taxonomy/matrix consistency defect requiring its own approved repair.
+6. Recover the 431 obscured literal placeholders from reliable material before content migration or linguistic sign-off. No missing French form should be guessed.
+7. No article body, frontmatter, canonical ID, route or redirect was changed in this audit pass. No file was deleted or renamed.
+
