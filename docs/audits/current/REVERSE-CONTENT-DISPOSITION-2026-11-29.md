@@ -538,3 +538,24 @@ This repeats the source-integrity blocker already recorded for the extraction cl
 - Treat `verbless-nominal-utterances.md` as the lower-value duplicate candidate, but do not retire it before placeholder resolution and route verification.
 - Keep FR-733 and FR-734 distinct by the terminology-vs-construction boundary; keep FR-458 distinct by the recoverable-omission criterion.
 - No article body, frontmatter, canonical ID, route or redirect was changed.
+
+
+## 19. Content-level comparison — quotation, quoting and speech punctuation
+
+This pass compared two unmapped review articles with canonical FR-620 (quotation punctuation) and FR-057 (direct/indirect speech punctuation). The two source files have empty `canonical_ids`; the body-level references do not establish ownership.
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `quotation.md` (2,857 chars; review; empty canonical IDs) | Broader citation tutorial: verbatim vs embedded quotation, source/speaker framing, quotation inside quotation, direct vs indirect transmission, deictic/pronoun/tense changes, Ukrainian contrast and an algorithm. | This is not just a punctuation duplicate. Split its content by function: typographic rules to FR-620; direct/indirect speech punctuation to FR-057; reporting/deixis and grammatical transformation to the relevant reported-speech owners (FR-609/611/612 after body-level verification). Preserve the distinction between literal quotation and syntactically integrated report. |
+| `quoting.md` (1,918 chars; review; empty canonical IDs) | Shorter guide to full vs embedded quotation, colon use, preserving wording in verbatim citation, French guillemets and a five-step algorithm. | Strong overlap with `quotation.md` and the typographic/quotation owners. It appears to be a compact duplicate, not an independent canonical topic. Retain only unique editorial-style guidance/examples after exact comparison. |
+| FR-620 `quotation-punctuation.md` (2,879 chars; review) | French guillemets, spaces, colon before full quotation, embedded quotation, author comments, dialogue dash, question/exclamation punctuation and typography. | Primary owner for quotation typography and punctuation. It does not alone close the broader syntax/deixis of reported speech. |
+| FR-057 `direct-indirect-speech-punctuation.md` (2,054 chars; review) | Clear distinction between direct and indirect speech, guillemets/dash, colon, punctuation boundary, Ukrainian contrast and practical algorithm. | Primary owner for the punctuation contrast between direct and indirect speech. It contains explicit examples and no placeholder tokens in the inspected body. |
+
+### Boundary and migration findings
+
+1. **Quotation as a linguistic operation** is broader than punctuation. Distinguish verbatim citation, embedded/mention quotation, author framing, nested quotation and reported speech.
+2. **FR-620** owns typography of quotation; **FR-057** owns direct/indirect speech punctuation. Do not force the whole source into either page.
+3. Changes to pronouns, deixis and tense in indirect speech belong with reported-speech owners, not merely quotation punctuation. Their exact destination must be checked before migration.
+4. The shorter `quoting.md` largely duplicates the broader `quotation.md`; compare examples before deciding which material to retain.
+5. FR-620 and the two orphan sources contain literal `§§MDEMPH<number>§§` tokens (15, 26 and 6 occurrences respectively); FR-057 does not in the inspected body. This extends the previously recorded source-integrity blocker. Do not copy placeholder strings or infer the missing examples.
+6. No article body, frontmatter, canonical ID, route or redirect was changed. Migration and retirement remain separate work requiring restored examples and route verification.
