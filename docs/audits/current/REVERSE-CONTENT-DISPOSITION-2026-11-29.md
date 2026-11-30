@@ -634,3 +634,53 @@ Additionally, the FR-445 body contains **29 literal backslash-n sequences** (`\\
 - Preserve noun- and adverb-complement subtypes and the limited/non-universal status of pronoun-substitution tests if those points are not already present in FR-010.
 - Keep FR-445 separate for position, clitic placement and valency-selected vs freer locative/circumstantial complements.
 - No article body, frontmatter, canonical ID, route or redirect was changed. The source remains review-only pending placeholder recovery and a precise content comparison.
+
+
+## 22. Content-level comparison — capitalization, gender and grammatical variation
+
+This pass compared three further reverse-content clusters with their canonical owners. The purpose is to distinguish recoverable duplicate material from genuinely different learner tasks. Placeholder counts are literal source tokens, not inferred missing-word counts.
+
+### 22.1 Capitalization
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `capital-letters.md` (2,122 chars; review; empty canonical IDs; **0 placeholders**) | A compact, coherent Ukrainian-language guide to lowercase weekdays/months and language names, noun vs adjective nationality forms (`un Français` vs `un auteur français`), proper names, official names, and a Ukrainian transfer warning. | Preserve as a clean source of examples and explanations for FR-048. It is substantively overlapping, but materially more intact than the destination; do not retire or redirect it until the canonical body is reconstructed and compared. |
+| FR-048 `capitalization.md` (4,063 chars; draft; **67 placeholders**) | Broader outline: proper names, weekdays, languages/nationalities, titles, work titles, official documents, exceptions and errors. Many examples and even rule statements are obscured by placeholders. | Correct canonical owner, but not content-closed. Recover the 67 tokens from authoritative source/history, then integrate the orphan's clean nationality and weekday/month contrasts where absent. |
+
+**Finding:** this is a high-confidence canonical/source pair, but the clean orphan is currently the more reliable source for several basic examples. The destination's broader scope (titles and work titles) should be retained rather than replacing it wholesale.
+
+### 22.2 Semantic gender and noun gender
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `semantic-gender.md` (2,767 chars; review; empty canonical IDs; **19 placeholders**) | Conceptual distinction between grammatical gender and referent sex; inanimate nouns; person-denoting nouns with separate vs invariant forms; agreement and pronoun choice; animal naming; Ukrainian contrast. | Decompose by function. General grammatical-category statements belong in FR-014; lexical noun gender and agreement diagnostics in FR-059/060; person-denoting morphology and professional titles in FR-063; cross-linguistic contrast in FR-696. Preserve the conceptual distinction explicitly; do not assign this entire overview to a single owner. |
+| FR-014 `grammatical-gender-number.md` (1,607 chars; review; **13 placeholders**) | Short foundational definition of gender and number as morphological categories and their effect on determiners, adjectives, pronouns and agreement. | Correct owner for the general grammatical category; too short and placeholder-damaged to assume it preserves the source's semantic-gender distinction in adequate detail. |
+| FR-059/060 `noun-gender.md` (3,425 chars; review; **46 placeholders**) | Lexical gender, learning nouns with determiners, Ukrainian mismatch, suffix heuristics, -e counterexamples, person nouns and agreement. | Correct lexical owner; compare the source's inanimate-vs-person distinction and the limits of semantic inference. FR-059 and FR-060 currently resolve to the same page. |
+| FR-061 `gender-patterns.md` (5,036 chars; review; **55 placeholders**) | Statistical suffix patterns, counterexamples, person nouns, borrowings/proper names, Ukrainian contrast and practical testing. | Separate owner for probabilistic morphological patterns. Do not conflate suffix productivity with semantic gender. |
+| FR-062 `irregular-gender.md` (2,077 chars; review; **19 placeholders**) | Lexical exceptions, unreliable endings, borrowings and dictionary lookup. | Separate owner for lexical unpredictability; related to FR-061 but not a duplicate of the semantic distinction. |
+| FR-063 `person-gender.md` (1,946 chars; review; **16 placeholders**) | Separate vs shared person-noun forms, determiner/adjective/participle agreement, professions and institutional usage. | Correct owner for person-denoting nouns and gendered occupational forms. |
+| FR-696 `fr-gender-vs-ukrainian-gender.md` (6,174 chars; review; **74 placeholders**) | Extended Ukrainian contrast: no French neuter, lexical gender mismatches, person nouns, professions, opaque endings, borrowings, pronouns/agreement and learner diagnostics. | Correct contrastive owner. Preserve the contrastive examples and avoid duplicating them wholesale in FR-014 or FR-059. |
+
+**Finding:** the seven inspected pages in this gender cluster contain **242** literal placeholder tokens. The source overview is conceptually useful, but the destination system already separates its content across four distinct grammatical functions (FR-014, FR-059–063, FR-696). Migration should therefore be selective, not a wholesale merge. In particular, grammatical gender must not be equated with biological sex; for inanimate nouns it is a grammatical classification, while person-denoting nouns may encode referent properties lexically or through agreement.
+
+### 22.3 Register, channel, regional and grammatical variation
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `register-variation.md` (2,345 chars; review; empty canonical IDs; **11 placeholders**) | General framework: register, spoken/written channel, regional variation, frequency vs normative status, Ukrainian learner labels and a four-step diagnostic. | Strong overlap with FR-016. Preserve any missing explicit channel/register distinctions, but do not merge the whole page into FR-653: it is a broad orientation, not a deep account of grammatical variation. |
+| FR-016 `register-variation-parameters.md` (1,645 chars; review; **2 placeholders**) | Short framework distinguishing register, channel, regional/social variation and norm. | Primary owner for the general parameters. Compare the source's genre and frequency/normativity explanation before retiring the orphan. |
+| FR-653 `grammatical-variation.md` (3,256 chars; review; **8 placeholders**) | Functional variation, *ne…pas* vs spoken omission, *nous/on*, register, region, channel, frequency and a test for whether a form is a variant. | Dedicated owner for contemporary grammatical variation. The examples and warning that *on* is not a mechanical substitute for *nous* are substantive; retain these distinctions. |
+| FR-665 `norm-vs-variation.md` (3,145 chars; review; **9 placeholders**) | Distinguishes norm, variant, frequency, region and genre; explains evidence needed to call a form a variant. | Keep as a separate evaluative/diagnostic owner, not a duplicate of FR-653's descriptive variation overview. |
+| FR-666 `variation-vs-error.md` (4,269 chars; review; **12 placeholders**) | Distinguishes standard, regional, register, oral, nonstandard, individual error and calque/interference; stresses evidence and contextual fit. | Keep separate from FR-665: its focus is the boundary between variation and error, not the general definition of norm. |
+| FR-639 `standard-spoken-french.md` (4,561 chars; review; **18 placeholders**) | Defines standard spoken French and distinguishes oral usage from incorrectness and from regional identity. | Adjacent but distinct channel-specific owner. Do not collapse oral standard into general register or variation. |
+
+**Finding:** the two reviewed source/canonical general-overview pages contain **13** placeholders (11 in the orphan and 2 in FR-016). Across the six canonical pages FR-016, FR-653, FR-665, FR-666 and FR-639 (five destinations), there are **49** placeholders. The concepts are adjacent but not interchangeable: FR-016 supplies the parameter framework; FR-653 describes grammatical alternation; FR-665 evaluates norm and variation; FR-666 distinguishes variation from error; FR-639 focuses on standard spoken usage.
+
+### Cross-cluster migration controls
+
+- Reconstruct FR-048 from authoritative material before retiring the clean `capital-letters.md` source; preserve its intact examples and the destination's broader title/work-title scope.
+- Split `semantic-gender.md` by grammatical function; do not make FR-014 a dumping ground for lexical noun gender, person morphology or contrastive Ukrainian material.
+- Preserve the distinction between grammatical gender and referent sex, and between suffix tendencies (FR-061) and lexical exceptions (FR-062).
+- Keep FR-016, FR-653, FR-665, FR-666 and FR-639 separate by their learner task; do not collapse descriptive, normative, error-diagnostic and oral-standard coverage.
+- Placeholder-bearing canonical pages are not verified destinations. No examples or terms were guessed or reconstructed in this pass.
+- No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
