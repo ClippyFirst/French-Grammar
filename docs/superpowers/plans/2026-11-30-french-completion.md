@@ -83,6 +83,10 @@
 - [ ] Classify every remaining non-canonical file explicitly as support/reference or deprecated with a reason.
 - [ ] Record each disposition and source-integrity limitation.
 
+
+
+**Progress note (2026-11-30):** The extraction cluster was compared and migrated: unique diagnostics from extraction.md are now preserved in FR-735; FR-688 remains a focused specialist article. Regression test test/extraction-content-migration.test.mjs demonstrated RED→GREEN. Exact-head PR QA run 46523261566 passed (44/44 tests and full repository QA/build). The two legacy extraction pages remain present pending safe redirect/route retirement. Task 4 as a whole remains open.
+
 ### Task 5: Consolidate reported speech, quotation, and direct-speech material
 
 **Files:** direct/indirect speech, quotation, reporting subtopic pages, FR-057 and FR-611–FR-619 owners.
