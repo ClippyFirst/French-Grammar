@@ -295,3 +295,57 @@ The contrastive owner FR-700 word-order-contrast.md exists and directly addresse
 3. The y/en focused pages have a genuine contrastive_uk metadata mismatch with their body sections; FR-703 is the dedicated contrastive synthesis, not a reason to discard local contrast.
 4. The previous word-order mapping must include FR-444 → nominal-predicate.md; subject-predicate-object.md is FR-009 and must not be misassigned.
 5. No article, frontmatter, route, redirect or taxonomy file was changed. These findings define a migration/review backlog only.
+
+
+## 13. Content-level comparison — subordination, relatives and pronunciation
+
+This pass compared four substantial legacy/review articles and four pronunciation/orthography articles with their current canonical destinations. The files remain outside the forward matrix because their frontmatter has `canonical_ids: []`; several have valuable synthesis and exercises that are not reproduced in the shorter canonical owners.
+
+### Complex-sentence and subordination cluster
+
+| Legacy/review source | Content observed | Canonical destinations | Disposition |
+|---|---|---|---|
+| `complex-sentences.md` (4,850 chars; review; no canonical IDs) | Integrated overview of coordination/subordination, complement and relative clauses, temporal/conditional/causal/purpose/concessive clauses, clause order, tense/mood agreement, punctuation, Ukrainian contrast, a practical analysis algorithm and common errors. | `coordination.md` (FR-463–474); `subordinate-after-verb.md` (FR-475), `subordinate-after-adjective.md` (FR-476), `subordinate-after-noun.md` (FR-477); clause-type owners FR-478–494; `complex-sentence-punctuation.md` (FR-056). | Preserve as a compact overview only if it adds navigation and a useful decision procedure. Distribute form-specific rules to the canonical owners. Its main value is synthesis and the learner-facing algorithm, not a new canonical grammar unit. |
+| `subordination.md` (19,131 chars; review; no canonical IDs) | Long tutorial with clause taxonomy, que ambiguity, relative clauses, si conditions, cause/result/purpose/opposition/concession/time, mood selection, comparison tables, Ukrainian contrast, stepwise analysis algorithm, minimal pairs and exercises with answers. | FR-475–477 are subordinate-after-verb/adjective/noun; FR-478 cause; FR-479 consequence; FR-480 purpose; FR-481 condition; FR-482 temporal clauses; FR-483 opposition; FR-484 concession; FR-485–488 comparison/manner/restriction/quantity; FR-489 tense selection; FR-490 mood selection; FR-491 temporal agreement; FR-492–494 relative-clause structure/types. | Decompose by actual grammatical function, but preserve the overview, the eight-step analysis algorithm, minimal pairs and exercises somewhere in the canonical cluster. The current short destination pages do not, by themselves, demonstrate that this pedagogical synthesis has been retained. |
+| `relative-clauses.md` (19,280 chars; review; no canonical IDs) | Broad relative-clause tutorial: antecedent vs referent, restrictive/non-restrictive relatives, qui/que/dont/où/ce qui/ce que/ce dont, prepositional relatives, multiple antecedents, agreement cues, ambiguity, punctuation, Ukrainian contrast, production/analysis algorithms and exercises. Body headings FR-505/506 align by topic with those two current units, but frontmatter declares no IDs. | FR-492 `relative-clause-structure.md`; FR-493 `defining-relatives.md`; FR-494 `nonrestrictive-relatives.md`; FR-495–504 relative pronoun and construction owners; FR-505 `relative-antecedent.md`; FR-506 `multiple-antecedents-relative.md`. | Split by unit while preserving the integrated antecedent/referent diagnostics, ambiguity tests, punctuation examples, Ukrainian contrast and both algorithms. The body labels FR-505/506 are topic-consistent, but must still be checked against the matrix; they do not establish frontmatter ownership. |
+| `temporal-conjunctions.md` (7,038 chars; review; no canonical IDs) | Connector-focused inventory of quand/lorsque, dès que/aussitôt que, pendant que, avant que, après que and depuis que; future context and futur antérieur; simultaneity, succession, anteriority and duration; contrast with conditional/interrogative si; Ukrainian contrast and mini-test. | FR-482 `time-clauses.md`; FR-489 `tense-selection-subordinate.md`; relevant tense pages and `si-clauses.md`. | Preserve the connector-by-connector contrasts, the time-relation map and the si diagnostics. FR-482 is the structural clause owner; it should not be assumed to contain every connector nuance or all the tense-perspective teaching in this legacy page. |
+
+### Critical stale-ID collision in `subordination.md`
+
+The legacy article labels its own headings FR-475–FR-484, but those labels do **not** match the current canonical matrix. Examples of the collision:
+
+- legacy FR-475 = “what subordination is”; canonical FR-475 = subordinate after a verb;
+- legacy FR-476 = “main types of subordinate clauses”; canonical FR-476 = subordinate after an adjective;
+- legacy FR-477 = relative clauses; canonical FR-477 = subordinate after a noun;
+- legacy FR-478 = conditional clauses; canonical FR-478 = cause;
+- legacy FR-479 = cause; canonical FR-479 = consequence;
+- legacy FR-480 = consequence; canonical FR-480 = purpose;
+- legacy FR-481 = purpose; canonical FR-481 = condition;
+- legacy FR-482 = opposition; canonical FR-482 = temporal clauses;
+- legacy FR-483 = concession; canonical FR-483 = opposition;
+- legacy FR-484 = condition/time; canonical FR-484 = concession.
+
+These are stale in-body labels, not harmless alternative names. The source has `canonical_ids: []`; none of these identifiers may be copied into its frontmatter or used as mapping evidence. Reassign by concept using the live matrix, and remove/correct stale labels only as part of an explicitly reviewed migration. This is a second confirmed stale-ID collision in the reverse audit, alongside the earlier FR-485–494 collision in `indirect-speech.md`.
+
+### Relative-clause destination check
+
+The current destinations FR-492–494 and FR-505–506 exist and are all still `status: review`. The focused pages are much shorter than the 19,280-character legacy synthesis. They divide the taxonomy correctly into structure, defining/non-restrictive interpretation, antecedent/reference and multiple antecedents, but the legacy page also covers relative pronouns, prepositional government, punctuation, ambiguity diagnostics, Ukrainian contrast and exercises. These topics have separate canonical owners FR-495–504 and must be checked during migration; do not merge the entire legacy article into FR-492 or assume its material is redundant.
+
+The canonical FR-503 page (`relative-subjunctive.md`) separately covers indicative/subjunctive selection in relatives. The legacy overview's brief mention of mood is not a replacement for that focused owner.
+
+### Pronunciation and reading-rule cluster
+
+| Legacy/review source | Content observed | Canonical destinations | Disposition |
+|---|---|---|---|
+| `reading-rules.md` (5,508 chars; review; no canonical IDs) | Integrated introduction to grapheme/phoneme, vowel and nasal-vowel spellings, semivowels, /ʁ/, syllable structure, schwa, final vowels/consonants, homophones/morphology, liaison, loanwords, Ukrainian contrast and a reading algorithm. | FR-018 `grapheme-phoneme.md`; FR-019 `vowels-consonants.md`; FR-027 `schwa.md`; FR-028 `final-silent-vowels.md`; FR-029 `final-silent-consonants.md`; FR-030 `liaison.md`; FR-031 `enchainement.md`; FR-032 `elision.md`. | Treat as a cross-topic reading/pronunciation overview, not as a duplicate of one canonical article. Preserve the integrated decoding algorithm and loanword caveats; distribute each phonological phenomenon to its specific owner. |
+| `schwa-e-caduc.md` (1,829 chars; review; no canonical IDs) | Short explanation of [ə], variable realization/deletion, fast speech, distinction from every unstressed written e, Ukrainian contrast, and a short link to rhythm. | FR-027 `schwa.md`. | Strong overlap confirmed. The canonical article already explains positional variability, deletion, spelling and syllabic consequences. Compare the unique rhythm/register note and examples before consolidation; do not retain two parallel general definitions. |
+| `silent-final-consonants.md` (2,203 chars; review; no canonical IDs) | Silent-final consonant patterns, morphology retained in spelling, liaison, mnemonic caveat, Ukrainian contrast and practical algorithm. | FR-029 `final-silent-consonants.md`; FR-030 `liaison.md`; FR-031 `enchainement.md`. | Strong overlap confirmed. The canonical FR-029 article already covers typical silent endings, exceptions, grammatical information and liaison. Preserve any unique examples, mnemonic limitations and contrastive diagnostics; route liaison/enchaînement explanations to their own owners. |
+| `silent-final-vowels.md` (2,760 chars; review; no canonical IDs) | Final e and other silent vowels, orthographic/morphological information, liaison, loanwords, Ukrainian contrast, algorithm and mini-test. | FR-028 `final-silent-vowels.md`; FR-027 `schwa.md`; FR-032 `elision.md`. | Strong overlap confirmed. The canonical FR-028 page already covers final e, morphology and non-universality. Preserve any unique loanword, liaison and test material; keep final silent vowels distinct from schwa and elision. |
+
+### Cross-cluster findings and migration controls
+
+1. The subordination legacy article contains a **confirmed FR-475–484 stale-label collision**. It must be mapped by topic, not by its own in-text numbers.
+2. The relative-clause legacy article is a broad synthesis spanning FR-492–506, not a one-to-one duplicate of any single canonical page. FR-505/506 headings are aligned by topic but frontmatter remains empty.
+3. The complex-sentence and temporal-conjunction overviews contain algorithms, contrastive explanations and exercises that may not survive a page-by-page split unless explicitly preserved.
+4. The reading-rules overview should retain an integrated decoding path even while its individual phenomena are owned by separate canonical pages.
+5. All inspected canonical destinations remain `status: review`; their existence is not editorial closure. No article, frontmatter, route, redirect or taxonomy file was changed in this comparison.
