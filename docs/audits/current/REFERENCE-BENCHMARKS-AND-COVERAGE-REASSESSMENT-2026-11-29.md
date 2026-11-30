@@ -169,3 +169,10 @@ The broad reading-rules article has a distinct integrated decoding function: it 
 The schwa orphan substantially overlaps the deeper canonical FR-027 article. The silent-final orphans contain some additional learner heuristics and practice, but their rules belong under FR-028/029 and the separate liaison/enchaînement/élision owners FR-030–032. The migration must preserve distinct phonological processes and correct any example that suggests a written final vowel itself creates liaison.
 
 All inspected canonical targets remain status: review. No article, frontmatter, route, redirect or taxonomy changes were made. The remaining action is selective migration followed by explicit redirect and generated-route verification, not bulk deletion or status changes.
+
+
+## 13. Reverse-content audit update — extraction and long-distance dependencies
+
+A body-level comparison of `extraction.md`, `extraction-long-distance.md`, canonical FR-735 `extraction-constructions.md` and FR-688 `long-distance-dependencies.md` confirms that the two legacy files are not equal in value. The short `extraction-long-distance.md` largely duplicates the FR-735 synthesis; `extraction.md` contributes useful diagnostic framing (extraction vs inversion vs interrogative strategy; extraction vs dislocation/topicalisation) that should be preserved only where not already covered. FR-688 remains a separate focused owner for long-distance agreement/dependency tracking and nearest-noun errors.
+
+**Critical content-integrity issue:** literal `§§MDEMPH<number>§§` placeholders occur throughout all four inspected bodies, including the canonical destinations. They replace examples/terms and prevent reliable learner-facing or claim-level review of affected passages. Treat this as a source-integrity blocker: verify the underlying intended examples from authoritative source material before migration or closure. Do not invent replacements. No grammar article or route was modified.
