@@ -1249,3 +1249,20 @@ Together, PRs #7, #8 and #9 restore **1,232 placeholder occurrences across 39 au
 
 The in-body `FR-609` occurrence in `reported-narrative.md` is located only in its `Пов'язані теми` list alongside FR-614–FR-619. The live taxonomy identifies FR-609 as **Пряма мова** and FR-611–FR-619 as the indirect/reported-speech cluster. Because direct speech is a legitimate contrastive counterpart to reported narrative, this occurrence is a related-topic cross-reference, not a claim that FR-609 owns reported narrative. **Retain it as a cross-reference; do not remap or delete it as an ownership ID.** The earlier suggestion to remove it as stale is withdrawn. This does not change the article's `review` status or resolve its orphan disposition.
 
+
+
+---
+
+## 33. Historical source recovery update — negation and subordination clusters (2026-11-30)
+
+A fourth recovery PR now restores the remaining inspected negation/spoken-language and complex-sentence/subordination bodies:
+
+- [PR #10 — Recover historical French negation and subordination text](https://github.com/ClippyFirst/French-Grammar/pull/10)
+- 21 article bodies restored from the clean pre-placeholder revision `d9d3fca5e16b5154882056d1bbcb0aec04ae16a9`.
+- **1,255** literal placeholder occurrences removed: 471 across 17 negation/spoken-language files and 784 across the four remaining complex-sentence/subordination overview files.
+- `indirect-speech.md` (193 tokens) is excluded from PR #10 because it was already restored in PR #7.
+- Read-back confirms zero remaining tokens in all 21 branch versions and exact preservation of current `main` frontmatter.
+- No canonical IDs, article statuses, routes, redirects, taxonomy or filenames were changed.
+
+Together, PRs #7–#10 restore **2,487 placeholder occurrences across 60 audited article bodies**. All four recovery PRs remain draft and unmerged. This is source-integrity recovery only: the negation and subordination claims still need linguistic review, stale embedded taxonomy labels need a separate disposition, and no overview migration, redirect, route change or status upgrade is authorized by these recovery branches.
+
