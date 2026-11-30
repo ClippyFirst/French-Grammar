@@ -349,3 +349,36 @@ The canonical FR-503 page (`relative-subjunctive.md`) separately covers indicati
 3. The complex-sentence and temporal-conjunction overviews contain algorithms, contrastive explanations and exercises that may not survive a page-by-page split unless explicitly preserved.
 4. The reading-rules overview should retain an integrated decoding path even while its individual phenomena are owned by separate canonical pages.
 5. All inspected canonical destinations remain `status: review`; their existence is not editorial closure. No article, frontmatter, route, redirect or taxonomy file was changed in this comparison.
+
+
+## 14. Content-level comparison — infinitives, verbal constructions and verb classes
+
+This pass compared five further review articles with their canonical destinations. The most important correction concerns `verb-groups.md`: its subject is the traditional morphological conjugation groups, not the syntactic verb phrase.
+
+| Legacy/review source | Content observed | Canonical destination candidates | Disposition |
+|---|---|---|---|
+| `control-infinitive.md` (8,285 chars; review; no canonical IDs) | Extensive explanation of shared vs distinct infinitive subjects, control after desire/attempt/intention predicates, faire/laisser causatives, infinitive after prepositions, infinitive vs finite clause, Ukrainian contrast, common errors, minimal pairs and a practical algorithm. | FR-724 `infinitive-control.md`; FR-511 `infinitive-subordination.md`; FR-722 / FR-535 `causative-faire-infinitive.md`; relevant perception/laisser owners. | FR-724 is the primary owner, but the legacy article is substantially longer than the 3,433-character canonical page. Preserve the control diagnostics, the distinction between control and any arbitrary infinitive, shared/different subject contrasts, minimal pairs and algorithm. Split causative and infinitive-subordination material to their own owners. |
+| `faire-infinitive.md` (5,866 chars; review; no canonical IDs) | Dedicated tutorial on causative structure, causer/causee roles, omitted agent, distinction from lexical faire, clitic placement, tense, past-participle agreement, perception and laisser contrasts, Ukrainian comparison, algorithm and test. | FR-722 `causative-faire-infinitive.md`; FR-514 and FR-532–535 are also mapped to this canonical article. | Strong overlap confirmed. The canonical destination is longer (7,419 chars) and includes the broader FR-535 periphrastic-causative system. Still compare unique examples and diagnostics before retirement; preserve any specific agreement, clitic or Ukrainian contrast absent from the canonical version. |
+| `movement-verbs-infinitive.md` (4,163 chars; review; no canonical IDs) | Movement predicates followed by infinitive; distinguishes literal movement from constructional meaning; separate sections for aller, venir, other movement verbs, pronouns, Ukrainian contrast and limits of the rule. | `verbal-periphrases.md` (FR-337–340, FR-719); `infinitive-after-verb.md` (FR-508); futur proche owners. | No one-to-one canonical owner identified. Preserve the distinction between literal motion + infinitive, prospective/periphrastic readings and lexical government. Do not automatically fold every movement verb into futur proche or classify it as a verbal periphrasis without checking the construction. |
+| `complex-verbal-expressions.md` (8,735 chars; review; no canonical IDs) | Broad map of aller + infinitive, venir de + infinitive, être en train de, modal + infinitive, phase constructions, differences from simple tense, negation/clitic position, time, Ukrainian contrast, classification algorithm and summary table. | FR-719 `verbal-periphrases.md`; FR-337–340 periphrasis family; modal and infinitive owners. | The canonical FR-719 page is shorter (4,613 chars) and covers the core periphrasis families, but the legacy page includes a wider phase/aspect and diagnostic synthesis. Compare every construction and preserve unique examples, the distinction from idioms/simple tenses, negation/clitic placement and the recognition algorithm. |
+| `verb-groups.md` (3,643 chars; review; no canonical IDs) | Traditional French I/II/III conjugation groups; regular -er and selected -ir patterns, heterogeneous III group, why “III group = irregular” is imprecise, être/avoir/aller/faire, and the distinction between morphology, transitivity, government and auxiliary selection; Ukrainian contrast and diagnostic procedure. | FR-291 `verb-types.md` is the correct canonical owner for morphological verb groups. FR-313 `irregular-verbs.md` and FR-314 `verb-patterns-ir-oir-re.md` provide deeper model families. | Correct the previous candidate mapping. FR-007 `verb-phrase.md` and FR-450 `verb-group-expansion.md` concern the syntactic groupe verbal, not conjugation classes. The current FR-291 owner is only 1,426 characters and provides a very concise three-group outline; the orphan contains valuable explanatory depth and should be compared/migrated into FR-291 rather than mapped to FR-007/450. |
+
+### Correction — conjugation groups are not the syntactic verb phrase
+
+The earlier file-by-file register suggested `verb-groups.md` → `verb-phrase.md` (FR-007) and `verb-group-expansion.md` (FR-450). This is a category error:
+
+- `verb-groups.md` explains the traditional morphological conjugation groups I, II and III.
+- `verb-types.md` declares FR-291 and explicitly contains a section “Морфологічні групи”; it is the correct canonical owner.
+- `verb-phrase.md` declares FR-007 and explains the syntactic groupe verbal: verb nucleus, auxiliaries, modal elements, complements, negation and pronouns.
+- `verb-group-expansion.md` declares FR-450 and explains syntactic expansion of the verb phrase through complements and modifiers.
+
+The concepts are related by terminology but not interchangeable. The FR-291 page is a genuine owner, though much shorter than the orphan. The orphan's deeper distinctions and examples should be retained in FR-291 if migration proceeds. Do not assign FR-007 or FR-450 to the orphan's conjugation-group content.
+
+### Updated migration findings
+
+1. The infinitive-control orphan contains useful synthesis beyond the focused FR-724 article; compare at example/claim level before retirement.
+2. The faire-infinitive destination appears structurally richer than the orphan, but exact unique examples and agreement/clitic claims still need reconciliation.
+3. Movement verbs + infinitive should not be treated as automatically equivalent to futur proche or to all verbal periphrases.
+4. The broad complex-verbal-expressions page has overview and diagnostic value beyond the current FR-719 summary; preserve phase/aspect distinctions and the algorithm.
+5. The verb-groups candidate mapping is corrected to FR-291. FR-007 and FR-450 are syntactic phrase topics and must not be used as conjugation-group owners.
+6. All inspected canonical destinations remain `status: review`. No article, frontmatter, route, redirect or taxonomy file was changed in this comparison.
