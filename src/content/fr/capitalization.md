@@ -1,7 +1,7 @@
 ---
 title_uk: "Капіталізація"
 title_fr: "La majuscule"
-description_uk: "Практичний довідник про вживання великої літери у французькій мові: власні назви, дні й місяці, мови, національності, посади та назви творів."
+description_uk: "У французькій капіталізація застосовується згідно з чіткими правилами: імена, назви, дні тижня, мови."
 category: fundamentals
 order: 9
 related: [fundamentals/punctuation, fundamentals/accents]
@@ -119,7 +119,7 @@ sources: []
 |---|---|---|
 | Lundi, Janvier | lundi, janvier | Дні та місяці — з малої |
 | le Français (назва мови) | le français | Назви мов — з малої |
-| une Française étudiante (коли йдеться про прикметник) | une étudiante française | Прикметник національності — з малої |
+| une étudiante Française | une étudiante française | Прикметник національності — з малої |
 | le Professeur Martin | le professeur Martin | Назви посад зазвичай з малої |
 | La Condition Humaine | *La Condition humaine* | Не застосовуйте англійське Title Case |
 
