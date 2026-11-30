@@ -1108,3 +1108,58 @@ The correct current destinations are FR-611–FR-619 for reported-speech content
 6. Recover the 431 obscured literal placeholders from reliable material before content migration or linguistic sign-off. No missing French form should be guessed.
 7. No article body, frontmatter, canonical ID, route or redirect was changed in this audit pass. No file was deleted or renamed.
 
+
+
+## 29. Root-cause investigation — FR-609/FR-610 canonical-ID collision
+
+### 29.1 Source-of-truth and historical verification
+
+The live catalog is unambiguous in the current branch:
+
+- FR-609 = Пряма мова
+- FR-610 = Цитування
+- FR-611 onward = reported-speech topics
+
+This is not a recent taxonomy rename. The same FR-609/FR-610 labels are present in `docs/grammar_taxonomy_canonical.md` at both original article-addition commits:
+- `66386dd12b` — `Add FR-609 article: agreement after quantity expressions` (2026-09-26)
+- `7fb594d0e9` — `Add FR-610 article: approximate quantity agreement` (2026-09-26)
+
+The quantity articles were therefore created with IDs that already belonged to direct speech and quotation in the catalog. The catalog did not subsequently repurpose those IDs.
+
+### 29.2 Generator diagnosis
+
+The generator is behaving as implemented, not misparsing the taxonomy:
+
+- `scripts/generate-canonical-matrix.mjs` reads the live catalog IDs from `docs/grammar_taxonomy_canonical.md`.
+- It scans `src/content/fr/*.md` and reads each article's `canonical_ids` frontmatter.
+- It emits the matrix rows by joining those two inputs.
+- `scripts/lib/canonical-coverage.mjs` parses the live catalog and frontmatter IDs; it does not infer ownership from titles or article content.
+
+Consequently, the generated matrix faithfully exposes incorrect frontmatter assignments. There is no evidence of a generator defect or stale generated output. Changing the generator would conceal, not repair, the source-data error.
+
+### 29.3 Article-level ownership evidence
+
+| Article | Current ID | Content responsibility | Disposition |
+|---|---|---|---|
+| `number-quantifier-agreement.md` | FR-609 | Agreement with `la plupart`, `beaucoup de`, `une partie de`, `une majorité de`, `la moitié de`, `un groupe de` | FR-609 is invalid for this article. Its material overlaps the existing FR-549 `quantity-agreement.md`; keep it outside the canonical matrix pending content-level deduplication/ownership review. |
+| `approximate-quantity-agreement.md` | FR-610 | Agreement in `environ`, `près de`, `plus d’un`, `moins de`, `une trentaine de`, `le nombre de` | FR-610 is invalid for this article. Its scope is a specialized agreement treatment adjacent to FR-572 `approximate-quantity.md`; retain it as an unmapped review article pending content-level consolidation. |
+| `direct-speech.md` | none | Speaker-centred perspective, pronoun/deixis interpretation, authorial frame vs quoted utterance | Content responsibility matches FR-609. |
+| `quotation.md` | none | Verbatim and embedded quotation, nesting, quotation/source distinction and authorial framing | Content responsibility matches FR-610. |
+| `quantity-agreement.md` | FR-549 | General agreement with quantitative groups | Existing canonical owner; do not create a duplicate mapping from the overlapping FR-609 article. |
+| `approximate-quantity.md` | FR-572 | Approximate-quantity expressions and their forms/meaning | Existing canonical owner; do not create a duplicate mapping from the overlapping FR-610 article. |
+
+The current direct-speech and quotation articles are review-status content and contain unresolved literal placeholders (31 and 26 respectively, as recorded in §28). Assigning canonical ownership does not constitute linguistic sign-off; those examples still require recovery and review.
+
+### 29.4 Recommended narrowly scoped correction
+
+The evidence supports a frontmatter-only ownership repair, followed by regeneration of the matrix:
+
+1. Remove the erroneous `FR-609` from `number-quantifier-agreement.md` and erroneous `FR-610` from `approximate-quantity-agreement.md`; leave both articles present and review-status, without assigning them replacement canonical IDs at this stage.
+2. Assign `FR-609` to `direct-speech.md` and `FR-610` to `quotation.md`.
+3. Regenerate `docs/canonical_topic_article_matrix.md` using the existing script; do not hand-edit the generated output.
+4. Run canonical coverage tests/audits and verify exactly one destination for each of FR-609 and FR-610, with no duplicate or missing canonical IDs introduced.
+5. Keep this correction in a separate narrowly scoped branch/PR. Do not add article-body edits, recover placeholders, consolidate the quantity articles, change routes, or merge either PR as part of this correction.
+
+### 29.5 Scope and status
+
+This investigation confirms a source-data ownership error introduced when the two quantity-agreement articles were first added, not a taxonomy change or matrix-generator bug. The recommended frontmatter correction has **not** been applied in this audit pass. No source article, frontmatter, canonical ID, generated matrix, route or redirect has been modified by this investigation.
