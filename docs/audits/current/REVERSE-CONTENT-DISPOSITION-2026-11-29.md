@@ -592,6 +592,15 @@ This pass compared the two large unmapped overview pages and six unmapped specia
 | FR-619 `reported-speech-modality.md` | Possibility, necessity, epistemic stance, source of evaluation and Ukrainian contrasts. | Correct owner; compare desire/subjonctif and explicit modality-type distinctions in the orphan. |
 | FR-608 `conditionnel-evidential.md` | Evidential/distance use and the distinction from ordinary conditional meaning. | Adjacent but distinct owner for the evidential portion of `conditionnel-reported.md`; do not collapse into FR-618. |
 
+### 23.5 Paired legacy pages on silent final letters
+
+| Unmapped source | Content observed | Disposition |
+|---|---|---|
+| `silent-final-consonants.md` (2,203 chars; review; empty canonical IDs; **13 placeholders**) | Typical silent final consonants, morphology retained in spelling, liaison, the limited mnemonic “CaReFuL”, Ukrainian contrast and a practical diagnostic. | Strong overlap with FR-029 and FR-030. Preserve the warning that the mnemonic is only a heuristic and that liaison is conditional; compare any unique word pairs before retirement. |
+| `silent-final-vowels.md` (2,760 chars; review; empty canonical IDs; **17 placeholders**) | Final -e, silent letters with morphological value, feminine-form contrasts, interaction with liaison and loanword exceptions. | Strong overlap with FR-028, with links to FR-027/029/030/032. Preserve the distinction among written form, morphology, isolated pronunciation and connected speech. Its liaison example itself concerns a consonant, so do not use it as evidence that a final vowel becomes pronounced. |
+
+Both legacy pages are damaged by placeholders and cannot be used to certify example-level completeness. Their useful content is mostly explanatory reinforcement rather than a separate canonical topic.
+
 ### Content-integrity finding — placeholder tokens
 
 The exact literal placeholder counts in this subcluster are:
@@ -733,9 +742,9 @@ This pass compared the unmapped `reading-rules.md` with canonical FR-018/FR-019 
 
 ### Content-integrity finding — placeholder tokens
 
-The 22 inspected files contain **615 literal placeholder tokens** in total: 62 in the unmapped `reading-rules.md` and 553 across 21 canonical destination files (counting the shared FR-033/034 owner once). The largest concentrations are FR-032 `elision.md` (114), FR-033/034 `h-muet-aspire.md` (82), FR-030 `liaison.md` (59), and FR-035 `grammatical-homophones.md` (47). These are literal token counts, not estimates of missing words.
+The 24 inspected files contain **645 literal placeholder tokens** in total: 92 across three unmapped source pages (`reading-rules.md` 62, `silent-final-consonants.md` 13, `silent-final-vowels.md` 17) and 553 across 21 canonical destination files (counting the shared FR-033/034 owner once). The largest concentrations are FR-032 `elision.md` (114), FR-033/034 `h-muet-aspire.md` (82), FR-030 `liaison.md` (59), and FR-035 `grammatical-homophones.md` (47). These are literal token counts, not estimates of missing words.
 
-The source overview itself is not a clean migration source: its 62 tokens obscure key grapheme examples, vowel patterns, liaison examples and parts of the Ukrainian contrast. At the same time, the specialist pages also have enough placeholders to prevent reliable example-by-example equivalence checks. The structural ownership is clear from the matrix, but the actual migration content is not yet closed.
+None of the three unmapped source pages is a clean migration source: their combined 92 tokens obscure key grapheme examples, vowel patterns, liaison examples and parts of the Ukrainian contrast. At the same time, the specialist pages also have enough placeholders to prevent reliable example-by-example equivalence checks. The structural ownership is clear from the matrix, but the actual migration content is not yet closed.
 
 ### Migration controls
 
