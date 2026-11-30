@@ -1181,7 +1181,7 @@ The 431 literal placeholder occurrences enumerated in §28 were recoverable from
 
 **Remaining content work after recovery:**
 1. Fresh linguistic review of all 14 recovered bodies; historical recovery is not proof of correctness.
-2. Correct or remove the stale in-body FR-609 reference in `reported-narrative.md`; FR-609 is not a reported-speech ID.
+2. Retain the in-body FR-609 mention in `reported-narrative.md` as a related-topic cross-reference to direct speech; see §32. The earlier suggestion to correct or remove it is withdrawn.
 3. Compare the recovered composite `indirect-speech.md` overview against FR-611–FR-619 and distribute only unique learner-facing explanations, diagnostics and Ukrainian contrasts.
 4. Compare the restored `quotation.md` and `quoting.md` bodies with FR-057 and FR-620; retain the syntactic/discourse distinction and nested/source-attribution material without duplicating punctuation rules.
 5. Verify all internal links and rendered routes after restoration; no route or redirect decision is included in PR #7.
@@ -1266,3 +1266,24 @@ A fourth recovery PR now restores the remaining inspected negation/spoken-langua
 
 Together, PRs #7–#10 restore **2,487 placeholder occurrences across 60 audited article bodies**. All four recovery PRs remain draft and unmerged. This is source-integrity recovery only: the negation and subordination claims still need linguistic review, stale embedded taxonomy labels need a separate disposition, and no overview migration, redirect, route change or status upgrade is authorized by these recovery branches.
 
+---
+
+## 34. Historical source recovery update — remaining inspected content clusters (2026-11-30)
+
+A fifth recovery PR now restores the remaining inspected French content bodies not already covered by PR #10:
+
+- [PR #11 — Recover 1,959 historical placeholders across 51 French articles](https://github.com/ClippyFirst/French-Grammar/pull/11)
+- 51 unique article bodies restored from clean pre-corruption source snapshots.
+- **1,959** literal placeholder occurrences removed.
+- 17 files overlapping PR #10 were removed from PR #11's diff and remain covered only by PR #10.
+- All 51 retained files were read back with zero remaining `§§MDEMPH<number>§§` tokens.
+- Current `main` frontmatter was preserved; no canonical IDs, routes, redirects, taxonomy, filenames or article statuses changed.
+
+Together, PRs #7–#11 now restore **4,446 placeholder occurrences across 111 unique article bodies**:
+- PR #7: 431 across 14 bodies.
+- PR #8: 475 across 16 bodies.
+- PR #9: 326 across 9 bodies.
+- PR #10: 1,255 across 21 bodies.
+- PR #11: 1,959 across 51 bodies.
+
+All five recovery PRs remain draft and unmerged. This resolves the inspected source-text corruption at the recovery-branch level only. It does not certify the restored articles linguistically, settle their overlap/disposition, verify rendered routes, or authorize status upgrades. The French PR workflow does not currently run on pull requests, so runtime/build verification remains outstanding.
