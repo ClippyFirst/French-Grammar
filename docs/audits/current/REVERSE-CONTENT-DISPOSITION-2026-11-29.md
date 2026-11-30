@@ -443,3 +443,35 @@ The periphrasis cluster has more substantial canonical coverage already: FR-719 
 4. **General periphrases:** compare the legacy summary map and aspect/phase examples against FR-719, then keep one canonical synthesis.
 
 No article body, frontmatter, canonical ID, route or redirect was changed. These are content-disposition findings only; migration and retirement remain separate implementation work.
+
+
+## 16. Destination-level comparison — reading rules, schwa and final letters
+
+This pass compared four unmapped review-status source files with their canonical destinations. The sources all have empty canonical-ID arrays; their in-body references and headings are not ownership declarations.
+
+### Source-to-destination comparison
+
+| Review source | Unique teaching content observed | Canonical destination(s) | Disposition |
+|---|---|---|---|
+| reading-rules.md | Integrated decoding overview: grapheme vs phoneme, vowel and consonant graphemes, nasal vowels, semivowels, French /ʁ/, syllable, schwa, final letters, morphological homophones, liaison, loanwords, Ukrainian contrast and a seven-step reading algorithm. | grapheme-phoneme.md (FR-018); vowels-consonants.md (FR-019); schwa.md (FR-027); final-silent-vowels.md (FR-028); final-silent-consonants.md (FR-029); liaison.md (FR-030); enchainement.md (FR-031); elision.md (FR-032); relevant orthography/morphology owners. | Keep a concise cross-topic reading guide as a non-canonical support/overview page if it provides the integrated decoding algorithm. Distribute phenomenon-specific rules and examples to canonical owners; do not assign all IDs to the overview or delete it as a duplicate. |
+| schwa-e-caduc.md | Short explanation of variable realization, deletion in rapid speech, distinction from any orthographic e, rhythm and Ukrainian contrast; includes a brief listening activity. | schwa.md (FR-027). | Strong overlap. The canonical page already explains variability, context, deletion, syllable count and final-e distinction. Preserve any useful listening task or wording that adds an independent learner operation, then retire/redirect only after route verification. |
+| silent-final-consonants.md | Common silent-final patterns, morphological information retained in spelling, liaison, the CaReFuL mnemonic caveat, Ukrainian contrast and a practical algorithm. | final-silent-consonants.md (FR-029); liaison.md (FR-030); enchainement.md (FR-031). | The canonical FR-029 page covers the core rule, liaison and morphology, but the source's explicit mnemonic warning and compact diagnostic algorithm should be checked for migration. Keep liaison/enchaînement mechanics in their dedicated owners. |
+| silent-final-vowels.md | Final -e, orthography/morphology, interaction with liaison, loanword caution, Ukrainian contrast, a five-step algorithm and a mini-test. | final-silent-vowels.md (FR-028); schwa.md (FR-027); liaison.md (FR-030); elision.md (FR-032). | The canonical FR-028 page covers the basic final-e and morphology contrast but is shorter. Preserve the loanword caution and any valid test/diagnostic material; correct the source's broad liaison example so it does not imply that a final vowel itself becomes a liaison consonant. Keep schwa, liaison and élision distinct. |
+
+### Destination-depth findings
+
+- FR-018 and FR-019 are short foundations, not comprehensive inventories of French grapheme–phoneme correspondences or the vowel/consonant system. The legacy reading guide has broader breadth and an integrated decoding procedure, but it is not a substitute for detailed canonical inventories.
+- FR-027 is more developed than the orphan schwa overview. The latter's unique value is mainly a compact listening/practice prompt, not a separate grammar topic.
+- FR-028 and FR-029 have canonical owners, but their orphan counterparts contain some extra learner-facing heuristics and practice. These should be migrated selectively rather than copied wholesale.
+- Liaison (FR-030), enchaînement (FR-031) and élision (FR-032) are separate processes. The reading guide correctly names all three, but its summary must not collapse them into one generic connected-speech rule.
+- The four canonical destinations inspected remain status: review. Their IDs establish matrix ownership, not verified linguistic closure.
+
+### Migration and route controls
+
+1. Preserve the reading guide's cross-topic algorithm only if it remains a distinct navigation/decoding task after the canonical articles are strengthened.
+2. Move the schwa listening activity, silent-final mnemonic caveat and final-vowel loanword/test material to the most relevant canonical pages after checking exact claims and examples.
+3. Correct any misleading liaison example before migration; a final written vowel is not itself a liaison consonant.
+4. Do not add canonical IDs to the legacy files merely because they mention the corresponding topics.
+5. Before retiring any source file, add and verify an explicit old-route redirect, check generated static routes under the configured base path, and ensure no unique content is lost.
+
+No article body, frontmatter, canonical ID, route, redirect or taxonomy file was changed. This is a content-level disposition update only.
