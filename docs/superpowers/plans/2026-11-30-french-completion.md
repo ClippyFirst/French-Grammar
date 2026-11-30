@@ -1,0 +1,158 @@
+# French Grammar Repository Completion Implementation Plan
+
+> **For agentic workers:** Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox syntax for tracking.
+
+**Goal:** Bring French-Grammar to a defensible, source-backed, technically verified completion state without losing historical content or changing main without approval.
+
+**Architecture:** Preserve the 740-ID taxonomy and canonical URLs. Reconcile the 595-file content tree in both directions, migrate unique legacy material into canonical owners, and retire superseded routes only after redirect/build verification. Separate structural QA, claim-level linguistic review, and release/deployment verification.
+
+**Tech Stack:** Astro, Markdown content collections, Node.js 24, GitHub Actions, canonical coverage scripts, Pagefind.
+
+**Spec:** `docs/GRAMMAR-REFERENCE-STANDARD.md`, `docs/grammar_taxonomy_canonical.md`, and the reverse-disposition evidence in PR #5.
+
+## Global Constraints
+
+- Keep the 740 canonical topic IDs stable unless evidence requires a taxonomy change.
+- Do not delete or rename content before unique material is migrated and redirects are verified.
+- Do not treat in-body FR-xxx mentions as canonical ownership.
+- Do not infer linguistic correctness from green CI or a generated 100% matrix.
+- Preserve spoken/written, register, and regional distinctions.
+- Do not merge, close, retarget, or publish PRs without explicit approval.
+- Keep source claims and examples traceable to appropriate references.
+- Work on PR branches; verify exact HEADs with the repository QA workflow.
+
+## Review Focus
+
+- A canonical ID can be mapped to the wrong page while forward coverage remains 100%.
+- An orphan page can contain unique learner-facing explanations despite overlapping titles.
+- Deprecated pages can remain live because the dynamic route currently emits every collection entry.
+- Ukrainian contrast metadata can contradict useful content already present in the article.
+- A green build can coexist with dependency vulnerabilities or a non-triggering deployment workflow.
+
+---
+
+### Task 1: Restore all 591 damaged article bodies and repair Markdown tooling
+
+**Status:** complete on PR #13 branch, pending integration into main.
+
+**Files:** `src/content/fr/*.md`, Markdown repair scripts/tests, recovery-marker audit.
+
+- [x] Restore source text from the pre-damage snapshot and preserve later legitimate changes.
+- [x] Add regression coverage for nested emphasis and temporary-marker collisions.
+- [x] Verify zero unresolved recovery markers across 595 files.
+- [x] Verify Markdown normalization is idempotent and requires zero repairs.
+- [x] Verify exact PR HEAD CI.
+
+**Evidence:** PR #13 recovery branch; 43/43 tests now pass after follow-up tasks; exact CI run 46518785225 succeeded.
+
+### Task 2: Correct canonical ownership for FR-609 and FR-610
+
+**Status:** complete on PR #13 branch.
+
+**Files:** `src/content/fr/number-quantifier-agreement.md`, `approximate-quantity-agreement.md`, `direct-speech.md`, `quotation.md`, `docs/canonical_topic_article_matrix.md`, `test/canonical-ownership.test.mjs`.
+
+- [x] Add a failing regression test proving FR-609/610 owners.
+- [x] Verify the test fails on the incorrect frontmatter.
+- [x] Move FR-609 to direct speech and FR-610 to quotation; remove them from quantity pages.
+- [x] Regenerate/synchronize the canonical matrix.
+- [x] Verify the full QA workflow.
+
+**Evidence:** RED observed on run 46518065731; GREEN 42/42 tests and full QA on run 46518255812.
+
+### Task 3: Migrate Ukrainian-L1 capitalization contrast
+
+**Status:** content migration complete on PR #13 branch; legacy-route disposition remains in Task 8.
+
+**Files:** `src/content/fr/capitalization.md`, `test/reverse-content-migration.test.mjs`.
+
+- [x] Add a failing test for contrastive metadata and required examples.
+- [x] Verify RED against the current canonical article.
+- [x] Add an explicit Ukrainian contrast distinguishing national nouns from adjectives and correcting the false claim about weekday/month capitalization.
+- [x] Set `contrastive_uk: high` and add Académie française source metadata.
+- [x] Verify exact PR HEAD QA.
+
+**Evidence:** Local RED/GREEN on the focused content test; 43/43 tests and full QA on run 46518785225. Académie française confirms lowercase weekdays/months and the noun/adjective distinction for nationalities.
+
+### Task 4: Complete reverse disposition of 54 legacy/orphan files
+
+**Files:** `src/content/fr/*.md`, `docs/audits/current/REVERSE-CONTENT-DISPOSITION-2026-11-29.md`.
+
+- [ ] Reconcile the 54-file baseline against the current PR #13 branch; FR-609/610 and capitalization migration may change the counts.
+- [ ] Compare each orphan with its proposed canonical destination at body, example, source, and link level.
+- [ ] Migrate unique claims/examples into the correct canonical owner; do not bulk-assign IDs.
+- [ ] Classify every remaining non-canonical file explicitly as support/reference or deprecated with a reason.
+- [ ] Record each disposition and source-integrity limitation.
+
+### Task 5: Consolidate reported speech, quotation, and direct-speech material
+
+**Files:** direct/indirect speech, quotation, reporting subtopic pages, FR-057 and FR-611–FR-619 owners.
+
+- [ ] Preserve direct-speech deixis, quotation syntax, punctuation, typography, reported tense, pronoun, time/place, and modality distinctions.
+- [ ] Resolve stale in-body FR-475–494 labels without treating cross-references as ownership.
+- [ ] Compare every example and source before migration.
+- [ ] Add focused tests for ownership and migrated unique material.
+
+### Task 6: Consolidate questions, y/en, word order, and pronunciation overviews
+
+**Files:** `questions.md`, `y-en.md`, `word-order.md`, `reading-rules.md`, schwa and silent-ending pages, canonical owners FR-018–040, FR-424–450, FR-703 and related contrastive pages.
+
+- [ ] Preserve learner diagnostics and Ukrainian contrast while splitting material by actual canonical function.
+- [ ] Keep liaison, enchaînement, élision, schwa, syllable, segmental, and prosodic processes distinct.
+- [ ] Resolve metadata/content mismatches such as contrastive body content paired with `contrastive_uk: none`.
+- [ ] Verify examples and pronunciation claims against specialist sources.
+
+### Task 7: Consolidate syntax, valency, morphology, and variation overlap clusters
+
+**Files:** extraction, perception infinitives, nominal/verbless utterances, complex sentences, subordination, relatives, infinitive control, causatives, verbal periphrases, gender, number, register and variation articles.
+
+- [ ] Split overview material across canonical owners rather than merging unrelated concepts.
+- [ ] Preserve unique diagnostics, agreement patterns, examples, and regional/register boundaries.
+- [ ] Validate high-risk claims against reference grammars and specialist sources.
+- [ ] Keep canonical IDs unique and regenerate the matrix after each batch.
+
+### Task 8: Retire the five deprecated legacy pages safely
+
+**Files:** `astro.config.mjs`, `src/pages/fr/[category]/[topic].astro`, deprecated content files, route/build tests.
+
+- [ ] Migrate unique material from `clothes-definite-contrast.md` before retirement.
+- [ ] Confirm canonical destinations for definite articles, indefinite articles, partitives, present tense, and clothing/body-part contrast.
+- [ ] Add explicit old-route → canonical-route redirects that respect the GitHub Pages base path.
+- [ ] Exclude retired entries from generated dynamic routes only after redirect rules are in place.
+- [ ] Test generated redirect HTML and confirm all target pages exist under `/French-Grammar/`.
+
+### Task 9: Make reverse coverage enforceable
+
+**Files:** `scripts/lib/canonical-coverage.mjs`, `scripts/audit-canonical-coverage.mjs`, `scripts/generate-canonical-matrix.mjs`, tests.
+
+- [ ] Add explicit lifecycle disposition for canonical, support/reference, and deprecated files.
+- [ ] Require every content file to have a justified disposition in strict QA.
+- [ ] Report both canonical IDs without owners and files without dispositions.
+- [ ] Test duplicate IDs, empty IDs, unknown dispositions, deprecated mappings, and support-page rationale.
+- [ ] Rebuild the matrix from source and verify deterministic output.
+
+### Task 10: Resolve technical release blockers
+
+**Files:** `package.json`, lockfile, `.github/workflows/pr-qa.yml`, `.github/workflows/deploy-pages.yml`, deployment and audit docs.
+
+- [ ] Investigate the 10 npm vulnerabilities reported by CI (including one critical); fix compatible dependencies or document a justified exception.
+- [ ] Resolve the deployment workflow mismatch: repository default branch is `main`, while the deploy workflow currently listens to `master`.
+- [ ] Remove self-mutating formatter commits from the deploy path; formatting must be validated before deployment.
+- [ ] Keep publishing manual until the owner explicitly approves a release.
+- [ ] Verify production build, Pagefind, sitemap, canonical URLs, redirects, and deployment artifact.
+
+### Task 11: Complete linguistic and user-facing QA
+
+**Files:** canonical content corpus, source/claim audit records, browser QA report.
+
+- [ ] Give every canonical ID a dated content disposition: sufficient, partial, missing, duplicate, support-only, or research required.
+- [ ] Review high-risk claims, examples, Ukrainian translations, and regional/register labels against cited sources.
+- [ ] Verify all article status labels reflect actual review scope; do not mass-upgrade statuses.
+- [ ] Test desktop/mobile, keyboard, zoom, accessible names, tables, search, navigation, Pagefind, SEO and GitHub Pages base paths.
+- [ ] Record unverified claims and limitations explicitly.
+
+### Task 12: Final integration and release readiness
+
+- [ ] Re-check PR dependencies, base/head, changed files, review state and exact-head CI.
+- [ ] Perform whole-branch review and fix Critical/Important findings with RED→GREEN tests.
+- [ ] Prepare a release checklist and remaining-risk statement.
+- [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.
