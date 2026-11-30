@@ -35,3 +35,8 @@ test('converts nested emphasis safely inside HTML blocks', () => {
     '<p><em>Martin, <strong>professeur</strong>...</em></p>'
   );
 });
+
+test('preserves pre-existing recovery markers as literal source text', () => {
+  const source = 'Keep §§MDEMPH0§§ unchanged.';
+  assert.equal(repairLine(source), source);
+});
