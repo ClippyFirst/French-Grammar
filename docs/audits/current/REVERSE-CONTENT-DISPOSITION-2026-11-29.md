@@ -1227,3 +1227,19 @@ A second recovery PR now restores the extraction and nominal/verbless-utterance 
 
 Together with PR #7, the two recovery branches now restore **757 placeholder occurrences across 23 audited article bodies** (431 in the speech/quotation cluster and 326 in the extraction/utterance clusters). This is a source-integrity recovery milestone only. PRs #7 and #9 remain separate draft PRs; the affected articles still require linguistic/editorial review, content-overlap decisions and rendered-route checks. Do not mark the topics verified or publication-ready from historical recovery alone.
 
+
+
+---
+
+## 31. Historical source recovery update — question content (2026-11-30)
+
+A third recovery PR now restores the broad French question overview and its focused canonical owners:
+
+- [PR #8 — Recover 475 historical placeholders in French question content](https://github.com/ClippyFirst/French-Grammar/pull/8)
+- 16 article bodies restored from the clean historical revision `d9d3fca5e16b5154882056d1bbcb0aec04ae16a9`.
+- **475** literal placeholder occurrences removed.
+- Read-back checks confirm zero remaining tokens in all 16 branch versions and exact preservation of current `main` frontmatter.
+- No canonical IDs, routes, redirects, taxonomy, article status or metadata were changed.
+
+Together, PRs #7, #8 and #9 restore **1,232 placeholder occurrences across 39 audited article bodies**. All three remain draft and unmerged. This resolves the identified source-text corruption in the speech/quotation, question, extraction and nominal-utterance clusters at the recovery-branch level only. Linguistic review, overlap disposition, internal-link validation and rendered-route checks remain separate work; no publication-readiness claim follows from restoration.
+
