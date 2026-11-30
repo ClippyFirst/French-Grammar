@@ -546,7 +546,7 @@ This pass compared two unmapped review articles with canonical FR-620 (quotation
 
 | Source / destination | Content observed | Disposition |
 |---|---|---|
-| `quotation.md` (2,857 chars; review; empty canonical IDs) | Broader citation tutorial: verbatim vs embedded quotation, source/speaker framing, quotation inside quotation, direct vs indirect transmission, deictic/pronoun/tense changes, Ukrainian contrast and an algorithm. | This is not just a punctuation duplicate. Split its content by function: typographic rules to FR-620; direct/indirect speech punctuation to FR-057; reporting/deixis and grammatical transformation to the relevant reported-speech owners (FR-609/611/612 after body-level verification). Preserve the distinction between literal quotation and syntactically integrated report. |
+| `quotation.md` (2,857 chars; review; empty canonical IDs) | Broader citation tutorial: verbatim vs embedded quotation, source/speaker framing, quotation inside quotation, direct vs indirect transmission, deictic/pronoun/tense changes, Ukrainian contrast and an algorithm. | This is not just a punctuation duplicate. Split its content by function: typographic rules to FR-620; direct/indirect speech punctuation to FR-057; reporting/deixis and grammatical transformation to the relevant reported-speech owners (FR-611/612/614–619 after body-level verification; FR-609 is an unrelated quantifier-agreement topic). Preserve the distinction between literal quotation and syntactically integrated report. |
 | `quoting.md` (1,918 chars; review; empty canonical IDs) | Shorter guide to full vs embedded quotation, colon use, preserving wording in verbatim citation, French guillemets and a five-step algorithm. | Strong overlap with `quotation.md` and the typographic/quotation owners. It appears to be a compact duplicate, not an independent canonical topic. Retain only unique editorial-style guidance/examples after exact comparison. |
 | FR-620 `quotation-punctuation.md` (2,879 chars; review) | French guillemets, spaces, colon before full quotation, embedded quotation, author comments, dialogue dash, question/exclamation punctuation and typography. | Primary owner for quotation typography and punctuation. It does not alone close the broader syntax/deixis of reported speech. |
 | FR-057 `direct-indirect-speech-punctuation.md` (2,054 chars; review) | Clear distinction between direct and indirect speech, guillemets/dash, colon, punctuation boundary, Ukrainian contrast and practical algorithm. | Primary owner for the punctuation contrast between direct and indirect speech. It contains explicit examples and no placeholder tokens in the inspected body. |
@@ -559,3 +559,54 @@ This pass compared two unmapped review articles with canonical FR-620 (quotation
 4. The shorter `quoting.md` largely duplicates the broader `quotation.md`; compare examples before deciding which material to retain.
 5. FR-620 and the two orphan sources contain literal `§§MDEMPH<number>§§` tokens (15, 26 and 6 occurrences respectively); FR-057 does not in the inspected body. This extends the previously recorded source-integrity blocker. Do not copy placeholder strings or infer the missing examples.
 6. No article body, frontmatter, canonical ID, route or redirect was changed. Migration and retirement remain separate work requiring restored examples and route verification.
+
+
+
+## 20. Content-level comparison — direct and indirect speech / reported-speech subcluster
+
+This pass compared the two large unmapped overview pages and six unmapped specialist pages with the canonical reported-speech owners. The canonical destinations are already represented in the matrix; this is a content-disposition and integrity problem, not a request to create a new broad topic or assign IDs by reference.
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `indirect-speech.md` (13,836 chars; review; empty canonical IDs) | Composite guide spanning direct speech, indirect speech, declaratives, indirect questions, sequence of tenses, pronouns, temporal/spatial deixis, commands/requests, punctuation, free indirect speech, an algorithm, minimal pairs, exercises and Ukrainian contrasts. It contains section labels FR-485–FR-494, but those IDs map in the canonical matrix to comparison, manner, restriction, quantity, subordinate tense/mood, temporal agreement and relative-clause topics — not reported speech. | Decompose across FR-611–FR-619 and FR-612/FR-613 as appropriate; punctuation belongs to FR-057/FR-620. Do not assign FR-485–FR-494 to this page or treat the in-body labels as valid ownership. Preserve the distinct explanation of *discours indirect libre* and any unique minimal pairs/exercises only after the missing examples are restored and claim-level comparison is complete. |
+| `direct-speech.md` (2,854 chars; review; empty canonical IDs) | Explains the speaker's perspective in direct speech, author frame vs quoted utterance, and the distinction between a genuine quoted utterance and quotation marks used for mention/metalinguistic reference. | Not merely a duplicate of punctuation. Compare its perspective and quote-vs-mention diagnostics with FR-057, FR-620 and FR-611; preserve any unique grammatical explanation in the appropriate owner. |
+| `conditionnel-reported.md` (2,157 chars; review; empty canonical IDs) | Combines *futur dans le passé*, conditionnel passé and evidential/distance uses. | Split the temporal function into FR-618 and the evidential/distance function into FR-608. Keep the distinction explicit: conditionnel in reported speech is not automatically evidential, and evidential conditionnel is not simply *futur dans le passé*. |
+| `modality-reported.md` (2,299 chars; review; empty canonical IDs) | Covers necessity, possibility, desire, doubt/assumption, subjonctif and distance, with emphasis on preserving the source and strength of modality. | Candidate material for FR-619. Compare whether the canonical page adequately distinguishes deontic, epistemic and volitional readings and preserves the original speaker's commitment; do not merge with FR-608's evidential conditionnel. |
+| `pronoun-shift-reported.md` (2,239 chars; review; empty canonical IDs) | Covers je/tu/nous/vous, object pronouns, tonic forms and referent-based shifts. | FR-615 is the canonical owner. The canonical page currently foregrounds personal/possessive reference; verify object and tonic-pronoun coverage before disposition. |
+| `reported-sequence.md` (2,414 chars; review; empty canonical IDs) | More detailed sequence-of-tenses treatment organised by simultaneity, anteriority, posteriority, absolute vs relative time and why a simple conversion table is insufficient. | FR-614 is the reported-speech owner. Compare the temporal-relation framework with FR-614 and preserve any distinct absolute/relative-time diagnostics. Do not substitute generic FR-600 `sequence-of-tenses.md`: FR-600 concerns tense choice in subordinate clauses more broadly, not specifically reported speech. |
+| `spatial-markers-reported.md` (2,151 chars; review; empty canonical IDs) | Covers ici/là/là-bas, spatial centre retention, prepositional phrases and the deictic role of venir/aller. | FR-617 is the canonical owner. Preserve the important non-mechanical point that a spatial marker may remain unchanged when the original and reporting centres coincide; compare coverage of motion verbs and prepositional phrases. |
+| `temporal-markers-reported.md` (2,366 chars; review; empty canonical IDs) | Covers demain, hier, aujourd'hui, maintenant, the distinction between speech time and event time, and calendar expressions. | FR-616 is the canonical owner. Preserve the speech-time/event-time distinction and any unique calendar examples after restoration and comparison. |
+
+### Canonical destination comparison
+
+| Canonical owner | Current observed scope | Audit finding |
+|---|---|---|
+| FR-611 `reported-narrative.md` | Integration, referent-based pronouns, non-mechanical tense choice, deixis, negation/modality and transformation algorithm. | Appropriate general narrative owner, but it does not visibly cover the *discours indirect libre* subsection in the composite orphan. |
+| FR-612 `indirect-question.md` | *Si*, interrogative words, qui/que and word-order differences, tense perspective. | Dedicated owner; its content is structurally distinct from FR-611. |
+| FR-613 `indirect-command-request.md` | Shared vs distinct actor, *de + infinitif*, *que + subjonctif*, dire de vs dire que, pronouns and negative directives. | Dedicated owner; preserve the distinction between directive and reported assertion. |
+| FR-614 `reported-speech-sequence-of-tenses.md` | Typical tense correspondences, current truths, temporal reference point and an algorithm. | Correct owner; compare the source's richer simultaneity/anteriority/posteriority and absolute/relative-time treatment. |
+| FR-615 `reported-speech-pronoun-shift.md` | Personal and possessive forms, referent recovery, addressee and nous/vous. | Correct owner; object and tonic forms in the orphan need explicit coverage verification. |
+| FR-616 `reported-speech-time-markers.md` | aujourd'hui/demain/hier/maintenant and conditional replacement based on a changed reference point. | Correct owner; verify calendar expressions and speech-time/event-time distinctions. |
+| FR-617 `reported-speech-place-markers.md` | ici, spatial centre, venir/aller and context-dependent shifts. | Correct owner; verify là/là-bas and prepositional phrase coverage. |
+| FR-618 `reported-speech-conditionnel.md` | Futur to conditionnel présent, future relative to a past point and contrast with conditional meaning. | Correct owner for temporal *futur dans le passé*; conditionnel passé and evidential material in the orphan require separate review. |
+| FR-619 `reported-speech-modality.md` | Possibility, necessity, epistemic stance, source of evaluation and Ukrainian contrasts. | Correct owner; compare desire/subjonctif and explicit modality-type distinctions in the orphan. |
+| FR-608 `conditionnel-evidential.md` | Evidential/distance use and the distinction from ordinary conditional meaning. | Adjacent but distinct owner for the evidential portion of `conditionnel-reported.md`; do not collapse into FR-618. |
+
+### Content-integrity finding — placeholder tokens
+
+The exact literal placeholder counts in this subcluster are:
+
+- **365** across the eight unmapped source pages: `indirect-speech.md` (193), `direct-speech.md` (31), `conditionnel-reported.md` (17), `modality-reported.md` (22), `pronoun-shift-reported.md` (30), `reported-sequence.md` (25), `spatial-markers-reported.md` (22), `temporal-markers-reported.md` (25).
+- **160** across the nine inspected canonical destinations FR-611–FR-619: 28, 30, 30, 7, 19, 9, 13, 13 and 11 respectively.
+- **525 total tokens across 17 inspected pages.**
+
+These tokens obscure French examples and sometimes the grammatical forms that the prose is explaining. Consequently, the audit can establish scope and intended ownership, but cannot certify example-level equivalence, correctness or migration readiness. The adjacent generic FR-600 page also contains five placeholder tokens and an apparently misplaced practical algorithm about modality; that separate page-level inconsistency should be reviewed independently rather than silently folded into FR-614.
+
+### Migration controls
+
+- Do not copy, repair or infer any missing example from a placeholder token. Verify intended material against the authoritative source or recoverable source history.
+- Do not assign FR-485–FR-494 to `indirect-speech.md`; the matrix maps those IDs to unrelated subordinate-clause topics.
+- Preserve *discours indirect libre* as a distinct narrative phenomenon if no current canonical owner already covers it.
+- Keep FR-608 evidential conditionnel distinct from FR-618 *futur dans le passé*; keep generic FR-600 distinct from FR-614 reported-speech sequence.
+- Compare object/tonic pronouns, motion verbs, prepositional spatial phrases, calendar expressions, and absolute/relative temporal reference before closing each source file.
+- No article body, frontmatter, canonical ID, route or redirect was changed. Content migration and retirement remain pending placeholder recovery and route verification.
