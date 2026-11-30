@@ -1211,3 +1211,19 @@ The placeholder-damaged question overview and its 15 canonical owner pages were 
 5. Check internal links and rendered routes after restoration.
 
 PR #8 remains separate from PR #5 (audit), PR #6 (FR-609/610 ownership), and PR #7 (reported-speech/quotation recovery). None is merged by this update.
+
+
+---
+
+## 30. Historical source recovery update — extraction and utterance clusters (2026-11-30)
+
+A second recovery PR now restores the extraction and nominal/verbless-utterance cluster:
+
+- [PR #9 — Recover historical French extraction and utterance text](https://github.com/ClippyFirst/French-Grammar/pull/9)
+- Nine article bodies restored from the clean pre-placeholder revision `d9d3fca5e16b5154882056d1bbcb0aec04ae16a9`.
+- **326** literal placeholder occurrences removed across the nine files.
+- All nine files were read back with zero remaining `§§MDEMPH<number>§§` tokens; their current `main` frontmatter was preserved exactly.
+- The PR changes no canonical IDs, article statuses, routes, redirects, taxonomy or filenames.
+
+Together with PR #7, the two recovery branches now restore **757 placeholder occurrences across 23 audited article bodies** (431 in the speech/quotation cluster and 326 in the extraction/utterance clusters). This is a source-integrity recovery milestone only. PRs #7 and #9 remain separate draft PRs; the affected articles still require linguistic/editorial review, content-overlap decisions and rendered-route checks. Do not mark the topics verified or publication-ready from historical recovery alone.
+
