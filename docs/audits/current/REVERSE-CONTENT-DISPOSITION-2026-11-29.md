@@ -807,3 +807,57 @@ The 15 FR-424–FR-438 owners contain **132** placeholders. The six adjacent fil
 - Rhetorical force is pragmatic; multiple/embedded questions (FR-684) and prosody (FR-026/FR-739) are related but separate topics.
 - Preserve the overview's intact pedagogical value—choice algorithm, minimal pairs, Ukrainian learner diagnostics and practice structure—only after reconstructing its obscured examples from authoritative sources or recoverable history. Do not infer any missing examples from placeholders.
 - No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
+
+
+## 25. Content-level comparison — inversion and the word-order system
+
+This pass treats inversion and word order as one connected cluster rather than auditing isolated files. It compares two unmapped overviews (`inversion.md`, `word-order.md`) with canonical owners for question inversion, non-question inversion, neutral clause order, complements, clitics, adverbs, circumstantials, presentatives, dislocation, topicalization, clefts and intonation.
+
+### 25.1 Unmapped overview pages
+
+| Source | Content observed | Disposition |
+|---|---|---|
+| `inversion.md` (4,573 chars; review; empty canonical IDs; **44 placeholders**) | Broad inversion guide: question inversion and wh-inversion, t euphonique, inversion after adverbs, narrative/reporting inversion, information structure, dislocation contrast, Ukrainian comparison, algorithm and test. | Do not attach FR-426 and FR-730/457 together. Split the question-inversion material to FR-426 and non-question inversion to FR-730/457. Retain an overview only if it provides a concise decision path across both owners. Its examples and much of its test are obscured. |
+| `word-order.md` (5,256 chars; review; empty canonical IDs; **57 placeholders**) | SVO, COI, clitics, negation, adverbs, fronted circumstantials, postverbal subjects, c'est/il est, two-verb constructions, focus, dislocation and Ukrainian contrast; includes a diagnostic algorithm. | Treat as a navigation/diagnostic overview, not an owner for all word-order IDs. Split substantive rules among FR-009, FR-441–448, FR-451–456 and FR-459/460/627/628/649, with separate cross-links to FR-426/457/730 and FR-624. |
+
+### 25.2 Inversion owners and the boundary with marked order
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-426 `inversion-questions.md` (1,150 chars; **6 placeholders**) | Direct question inversion, verb before subject pronoun, third-person forms, and the fact that inversion is one of several question strategies. | Own question inversion. Its current article is extremely short and its examples are obscured; the legacy overview may contain additional wh-inversion and t-euphonique diagnostics worth recovering. |
+| FR-730/FR-457 `inversion-outside-questions.md` (2,847 chars; **20 placeholders**) | Exclamatives, parenthetical/reporting inversion, inversion with je, t euphonique, and Ukrainian contrast. | Own non-ordinary-question inversion. The legacy `inversion.md` overlaps directly but has additional sections on adverb-triggered and narrative inversion and information structure; compare these subtypes before any migration. |
+| FR-628 `topicalization.md` (6,596 chars; **83 placeholders**) | Topic vs syntactic function, left topicalization with/without resumptive clitic, topic/focus, frame-setting and Ukrainian contrast. | Keep topicalization distinct from subject inversion; fronting a topic does not itself put the subject after the verb. |
+| FR-459/460/627 `dislocation.md` (3,917 chars; **29 placeholders**) | Left/right dislocation, resumptive pronouns, topic/contrast/newness, register and comparison with topicalization. | Keep dislocation distinct from inversion and from topicalization without a resumptive pronoun. |
+| FR-649 `subject-dislocation.md` (3,091 chars; **7 placeholders**) | Subject repetition/dislocation, left/right placement, theme/focus and diagnostic algorithm. | Related specialized subject-dislocation owner; determine its exact boundary with FR-459/460/627 before consolidating. |
+| FR-624 `cleft-constructions.md` (3,911 chars; **55 placeholders**) | Cleft structures, qui/que, focus and contrast. | A separate focus construction, not a subtype of inversion or ordinary word-order permutation. |
+
+### 25.3 Neutral order and constituent placement owners
+
+| Canonical owner | Content observed | Disposition |
+|---|---|---|
+| FR-009 `subject-predicate-object.md` (4,245 chars; **46 placeholders**) | Core S–V–O model, subject and object positions, prepositional complements, question/negation links and Ukrainian comparison. | Foundational clause-order owner; keep its broad explanatory role distinct from the shorter FR-441/442 layers pending a redundancy review. |
+| FR-441 `basic-word-order.md` (1,984 chars; **8 placeholders**) and FR-442 `svo-word-order.md` (1,965 chars; **11 placeholders**) | Neutral subject-before-verb order and SVO as a useful default, with caveats for clitics, marked order and passive. | Strong overlap with FR-009 and with each other. Review whether FR-441 is a gateway and FR-442 a focused SVO treatment, or whether one can be reduced after unique examples are recovered. |
+| FR-443 `subject-predicate.md` (2,146 chars; **14 placeholders**) | Grammatical subject, predicate scope, agreement and the distinction between predicate and verb form. | Keep as grammatical-function analysis, not a duplicate of linear SVO order. |
+| FR-445 `cod-coi-cc-position.md` (2,028 chars; **13 placeholders**) | Different positions of nominal COD, prepositional COI, clitic objects and circumstantials; valency vs adjunct diagnostics. | Own complement placement and function; cross-link FR-446 for clitics. |
+| FR-446 `object-pronoun-position.md` (2,022 chars; **19 placeholders**) | Clitic order, compound tenses, infinitives and imperative placement. | Keep as the dedicated clitic-position system; do not reduce it to the general SVO rule. |
+| FR-447 `adverb-position.md` (1,868 chars; **10 placeholders**) and FR-448 `circumstantial-position.md` (1,795 chars; **9 placeholders**) | Position of adverbs vs circumstantial constituents. | Separate lexical/structural adverb placement from the more flexible placement of circumstantials. These are relevant to the legacy overview's adverb-triggered inversion but do not themselves own inversion. |
+| FR-451/452/453/455/456 `presentatives.md` (15,456 chars; **260 placeholders**) | c'est/ce sont, il est, c'est vs il est, voici/voilà, presentative vs descriptive functions and Ukrainian comparison. | Keep as a distinct presentative/predicative construction system. The legacy word-order overview's brief c'est/il est section should link here, not duplicate the extensive owner. |
+
+### 25.4 Intonation and prosodic boundary
+
+FR-026 `intonation-contours.md` (2,666 chars; **8 placeholders**) describes the interaction of question type, prosodic grouping, focus and contour. It is relevant to the interpretation of question forms but is not a syntactic inversion owner. Preserve the distinction between syntactic word order and intonational marking.
+
+### 25.5 Content-integrity finding — placeholder tokens
+
+The 18 inspected files contain **699 literal placeholder tokens**: 101 across the two unmapped overviews (`inversion.md`: 44; `word-order.md`: 57) and 598 across 16 canonical owner files. These counts are literal token occurrences, not estimates of missing words. The largest concentration is FR-451/452/453/455/456 `presentatives.md` (260), followed by FR-628 `topicalization.md` (83), FR-009 `subject-predicate-object.md` (46), FR-624 `cleft-constructions.md` (55), and the inversion and dislocation owners. The placeholder damage prevents reliable example-by-example equivalence checks.
+
+### Key distinctions and migration controls
+
+- Direct question inversion (FR-426) is not the same as inversion outside ordinary questions (FR-730/457); the legacy `inversion.md` mixes both.
+- Inversion, topicalization, dislocation and clefting are distinct mechanisms. Do not treat every non-SVO surface order as inversion.
+- Neutral SVO is a baseline, not a universal surface template. Clitic objects precede the finite verb; full nominal objects generally follow it; imperative and infinitive environments have their own clitic placement rules.
+- Distinguish complements selected by a verb from circumstantial adjuncts; distinguish adverbs from circumstantial phrases.
+- Keep presentative identification/appearance constructions separate from inversion and from ordinary predication.
+- FR-009, FR-441 and FR-442 show substantial scope overlap; decide their pedagogical hierarchy only after the obscured examples and source claims are recovered.
+- Preserve the legacy overviews' diagnostic algorithms and Ukrainian contrast only where they add value beyond the specialist owners. Do not infer missing examples from placeholders.
+- No article body, frontmatter, canonical ID, route or redirect was changed. No file was deleted or renamed.
