@@ -45,7 +45,7 @@ function restoreInlineCode(value, parts) {
 }
 
 function restoreEmphasis(value, parts, tokenPrefix) {
-  const tokenPattern = new RegExp(tokenPrefix + '(\d+)§§', 'g');
+  const tokenPattern = new RegExp(tokenPrefix + '(\\d+)§§', 'g');
   return value.replace(tokenPattern, (token, index) => {
     const part = parts[Number(index)];
     return part == null ? token : restoreEmphasis(part, parts, tokenPrefix);
