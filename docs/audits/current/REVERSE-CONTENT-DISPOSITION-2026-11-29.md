@@ -610,3 +610,27 @@ These tokens obscure French examples and sometimes the grammatical forms that th
 - Keep FR-608 evidential conditionnel distinct from FR-618 *futur dans le passé*; keep generic FR-600 distinct from FR-614 reported-speech sequence.
 - Compare object/tonic pronouns, motion verbs, prepositional spatial phrases, calendar expressions, and absolute/relative temporal reference before closing each source file.
 - No article body, frontmatter, canonical ID, route or redirect was changed. Content migration and retirement remain pending placeholder recovery and route verification.
+
+
+## 21. Content-level comparison — COD, COI and complement functions
+
+This pass compared the unmapped `grammatical-functions-cod-coi-complement.md` with canonical FR-010 `cod-coi-complements.md` and the adjacent FR-445 `cod-coi-cc-position.md`. The source has empty `canonical_ids`; its content does not justify assigning FR-445 wholesale.
+
+| Source / destination | Content observed | Disposition |
+|---|---|---|
+| `grammatical-functions-cod-coi-complement.md` (2,690 chars; review; empty canonical IDs) | Explains COD as a direct verbal complement, COI as preposition-governed, and *complément* as a wider relation including complements of nouns, adverbs and verbs. Adds pronoun-substitution diagnostics, COD/COI contrasts, Ukrainian case-governance cautions, an algorithm and a mini-test. | Strong overlap with FR-010. FR-010 is the primary owner. Before disposition, verify whether its broad *complément* section explicitly retains the source's noun- and adverb-complement examples and the warning that pronoun substitution is only a diagnostic, not a universal test. Preserve those details if absent. |
+| FR-010 `cod-coi-complements.md` (2,324 chars; review) | Covers COD, COI, *complément* as a broad term, why a prepositional phrase is not automatically COI, Ukrainian contrast, a practical algorithm and a mini-test. | Correct canonical owner for the function/valency distinction. The source is substantially overlapping, but the source's explicit noun/adverb complement subtypes may be more developed; exact example equivalence cannot be established while placeholders remain. |
+| FR-445 `cod-coi-cc-position.md` (2,028 chars; review) | Focuses on constituent position: nominal COD/COI after the verb vs clitic pronouns before it, freer adverbial placement, and the distinction between a valency-selected locative and a freer circumstance. | Keep as a separate position/word-order owner. It is related to FR-010 but answers a different learner question. Do not merge its positioning material into the generic COD/COI definition. |
+
+### Data-integrity finding — placeholders and escaped line breaks
+
+The three inspected pages contain **75** literal placeholder tokens: source `grammatical-functions-cod-coi-complement.md` (40), canonical FR-010 (22), and adjacent FR-445 (13). The source and FR-010 are therefore not ready for example-level equivalence or migration decisions.
+
+Additionally, the FR-445 body contains **29 literal backslash-n sequences** (`\\n`) in the content itself, rather than actual line breaks at those positions. This is distinct from the placeholder issue and may affect rendered formatting or expose raw escape text. Verify the source representation and rendered route before changing it; do not blindly replace the sequences without checking whether they are intentionally escaped.
+
+### Migration controls
+
+- Treat FR-010 as the canonical owner for COD/COI/complement function and valency.
+- Preserve noun- and adverb-complement subtypes and the limited/non-universal status of pronoun-substitution tests if those points are not already present in FR-010.
+- Keep FR-445 separate for position, clitic placement and valency-selected vs freer locative/circumstantial complements.
+- No article body, frontmatter, canonical ID, route or redirect was changed. The source remains review-only pending placeholder recovery and a precise content comparison.
