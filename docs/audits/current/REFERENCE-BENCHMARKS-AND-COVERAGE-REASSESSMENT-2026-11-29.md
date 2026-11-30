@@ -158,3 +158,14 @@ A body/frontmatter comparison was completed for the legacy overview articles and
 - **Word order (FR-441–450):** the matrix's exact mapping includes FR-444 → nominal-predicate.md. This was omitted from the earlier candidate list and is now corrected in the reverse-disposition register. The similarly named subject-predicate-object.md is FR-009, not FR-444. The contrastive owner FR-700 and information-structure owner FR-717 remain separate from the neutral word-order pages.
 
 The sampled destination pages remain status: review. Canonical mapping proves ownership/path existence, not reviewed linguistic closure. No article or frontmatter changes were made.
+
+
+## 12. Reverse-content audit update — pronunciation and reading-rule cluster
+
+A body-level comparison was completed for four additional orphan/review files: reading-rules.md, schwa-e-caduc.md, silent-final-consonants.md and silent-final-vowels.md.
+
+The broad reading-rules article has a distinct integrated decoding function: it combines grapheme/phoneme recognition, vowels, nasal vowels, semivowels, /ʁ/, syllables, schwa, silent endings, morphological homophones, connected-speech processes, loanwords, Ukrainian contrast and a practical reading algorithm. It should not be deleted as a simple duplicate of short canonical pages; retain it as a concise support/overview guide if that cross-topic task remains useful.
+
+The schwa orphan substantially overlaps the deeper canonical FR-027 article. The silent-final orphans contain some additional learner heuristics and practice, but their rules belong under FR-028/029 and the separate liaison/enchaînement/élision owners FR-030–032. The migration must preserve distinct phonological processes and correct any example that suggests a written final vowel itself creates liaison.
+
+All inspected canonical targets remain status: review. No article, frontmatter, route, redirect or taxonomy changes were made. The remaining action is selective migration followed by explicit redirect and generated-route verification, not bulk deletion or status changes.
