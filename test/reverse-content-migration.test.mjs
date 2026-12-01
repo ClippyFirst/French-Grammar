@@ -18,6 +18,6 @@ test('canonical capitalization article preserves the Ukrainian-L1 contrast from 
 
 test('reported-narrative preserves the direct-speech referent ambiguity diagnostic', () => {
   const source = fs.readFileSync(path.join(contentDir, 'reported-narrative.md'), 'utf8');
-  assert.match(source, /Paul a dit\s*:\s*[«"]Il viendra demain/);
+  assert.match(source, /Paul a dit\s*:\s*[«"]\s*Il viendra demain/);
   assert.match(source, /il[^\n]*(?:не можна|не слід|не треба)[^\n]*(?:Поля|мовця|референт)/i);
 });
