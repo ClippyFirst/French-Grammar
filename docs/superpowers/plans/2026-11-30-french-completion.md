@@ -178,3 +178,6 @@
 
 
 **Progress record (2026-12-01):** Completed one bounded Task 4 reverse-disposition check comparing FR-731 `concessive-avoir-beau.md` with FR-484 `concession.md`. The canonical matrix assigns distinct identities: broad concession overview vs focused `avoir beau` specialist article. FR-731 contains useful focused schema/examples and is not an orphan to merge or retire. Disposition: retain as canonical specialist owner; no content, ID, route or status changed. This corrects classification only and does not close Task 4.
+
+
+**Progress record (2026-12-01):** Completed one bounded Task 4 body-level disposition for legacy `conditionnel-reported.md`. Its temporal-backshift content is covered by canonical FR-618; its journalistic/evidential distancing content belongs to FR-608. No distinct learner-facing claim remains without an owner. Recommend deprecated classification after Task 8 link/route checks; legacy file, route and status remain unchanged. Task 4 remains open.
