@@ -743,7 +743,7 @@
 | `FR-723` | [Laisser + infinitif: дозволова конструкція](../content/fr/laisser-infinitive.md) |
 | `FR-724` | [Суб'єкт інфінітива та контроль](../content/fr/infinitive-control.md) |
 | `FR-725` | [Неповні дієслівні парадигми](../content/fr/defective-verbs.md) |
-| `FR-726` | [Присвійність, означений артикль і частини тіла](../content/fr/body-parts-definite-contrast.md) |
+| `FR-726` | [Присвійні детермінативи й означений артикль: тіло та одяг](../content/fr/body-parts-definite-contrast.md) |
 | `FR-727` | [Присвійність, означений артикль, частини тіла та одяг](../content/fr/possession-body-clothes.md) |
 | `FR-728` | [Французькі interrogatives ↔ українські способи формування питань](../content/fr/interrogative-adverbs.md) |
 | `FR-729` | [Окличні конструкції у французькій](../content/fr/exclamatives.md) |
