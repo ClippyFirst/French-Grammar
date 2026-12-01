@@ -1541,3 +1541,17 @@ Compared the complete legacy `src/content/fr/indirect-speech.md` body with canon
 The legacy overview also has two areas that are not fully mirrored in the inspected canonical bodies: (1) a concise introduction to `discours indirect libre` with a narrative example, and (2) a broad end-to-end transformation checklist plus integrated exercise set. These may be valuable as a learner-facing overview, but this pass did not validate their full distinctiveness against every canonical reported-speech page or migrate them.
 
 **Disposition: retain temporarily as support/reference; not a separate canonical owner and not yet deprecated.** Its specialist content is mostly distributed among FR-611/612/618 and the directive/direct-speech pages, while the free-indirect-discourse and integrated practice material need a targeted follow-up. Keep the legacy file and route intact. No canonical ID, status, route, redirect or article body changed. The legacy frontmatter currently has `canonical_ids: []` and an empty `related` list; metadata/navigation linkage remains an open Task 8 item. Its sources include pinpoint Académie française and Cambridge references, but this comparison is not a claim-level validation of every example.
+
+### Reverse-disposition refinement — indirect-speech.md: unique narrative and practice material (2026-12-01)
+
+A second, narrower comparison checked the full legacy `src/content/fr/indirect-speech.md` against the current canonical `reported-narrative.md` (FR-611), `indirect-question.md` (FR-612) and `reported-speech-conditionnel.md` (FR-618).
+
+- The legacy overview's main transformation checklist is substantially duplicated by FR-611's ordered transformation algorithm and error list.
+- Its embedded-question practice items are now represented by FR-612's direct/indirect contrasts, including `est-ce que` → `si` and the neutral embedded word order.
+- Its future-in-the-past and futur antérieur practice items are represented by FR-618.
+- The integrated exercises remain a convenient practice sequence, but their example claims are not, by themselves, evidence of a missing canonical grammar topic.
+- The one clearly distinct conceptual item in the legacy overview is its short introduction to `discours indirect libre`, with a narrative example. FR-611 explains syntactic integration, referents, tense perspective and deixis but does not explain free indirect discourse.
+
+**Disposition refined:** retain `indirect-speech.md` temporarily as a support/reference page, not a separate canonical owner and not yet deprecated. Treat the free-indirect-discourse paragraph as a distinct literary/narrative topic whose long-term owner and scope still need a source-pinned decision; treat the exercise sequence as optional practice material rather than a unique grammar claim. Keep the file and route intact until Task 8 verifies inbound links and redirect behaviour. No content, frontmatter, canonical ID, status or route changed.
+
+This is a reverse-content comparison, not independent validation of every example or of the Cambridge source's full treatment.
