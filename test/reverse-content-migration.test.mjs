@@ -46,3 +46,12 @@ test('concession canonical owner preserves avoir beau tense contrasts from the l
   assert.match(source, /J[’']ai beau travailler/);
   assert.match(source, /інфінітив/);
 });
+
+
+test('FR-618 preserves the futur antérieur to conditionnel passé contrast from the legacy article', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'reported-speech-conditionnel.md'), 'utf8');
+  assert.match(source, /J[’']aurai terminé avant midi/);
+  assert.match(source, /Il a dit qu[’']il aurait terminé avant midi/);
+  assert.match(source, /futur antérieur/);
+  assert.match(source, /conditionnel passé/);
+});
