@@ -188,3 +188,7 @@ undefined
 ## Progress record — 2026-12-01: refine indirect-speech legacy disposition
 
 Completed a second bounded Task 4 comparison of legacy `indirect-speech.md` with canonical FR-611, FR-612 and FR-618. The transformation checklist and most exercise claims are already represented by the specialist pages; the integrated exercise sequence remains useful practice, while the clearest distinct concept is the short `discours indirect libre` introduction, not currently explained in FR-611. Retain the legacy page temporarily as support/reference until the free-indirect-discourse owner/scope and Task 8 inbound-link/route checks are resolved. No article, metadata, status, ID or route changed. Detailed comparison is in `REVERSE-CONTENT-DISPOSITION-2026-11-30.md`.
+
+## Progress record — 2026-12-01: migrate free indirect discourse to FR-611
+
+Moved the unique `discours indirect libre` concept from legacy `indirect-speech.md` into FR-611 `reported-narrative.md`, with a three-way contrast, original example, qualified explanation of narrative perspective and source locators (Le Robert; Sorbonne Université ÉLIS 2023). Added a regression test; RED was observed before the migration and exact-head PR QA passed afterward (run 46653671890 on `5506be8`). FR-611 stays in `review`; the legacy page remains untouched until Task 8 inbound-link and route/redirect checks support a separate disposition. No canonical IDs, review statuses, routes or pages were deleted.
