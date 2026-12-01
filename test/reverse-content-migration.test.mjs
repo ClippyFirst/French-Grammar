@@ -25,6 +25,6 @@ test('reported-narrative preserves the direct-speech referent ambiguity diagnost
 test('indirect-question canonical owner distinguishes embedded si from direct est-ce que', () => {
   const source = fs.readFileSync(path.join(contentDir, 'indirect-question.md'), 'utf8');
   assert.match(source, /Je demande s'il vient/);
-  assert.match(source, /не переносіть до підрядної частини всю форму \\*\\*est-ce que\\*\\*/i);
+  assert.match(source, /не переносіть до підрядної частини всю форму \*\*est-ce que\*\*/i);
   assert.match(source, /нейтральному стандартному письмі уникайте/i);
 });
