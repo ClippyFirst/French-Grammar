@@ -17,7 +17,7 @@ order: 100
 depth: medium
 canonical_ids: []
 prerequisites: []
-related: []
+related: [reported-narrative]
 contrast: []
 next: []
 variant: []
