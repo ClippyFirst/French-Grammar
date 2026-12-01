@@ -1513,3 +1513,15 @@ Compared the full `avoir-beau.md` orphan with canonical `concession.md` (FR-484)
 Compared `src/content/fr/concessive-avoir-beau.md` (FR-731) with `src/content/fr/concession.md` (FR-484). The two pages overlap in explaining the concessive meaning of `avoir beau + infinitif`, but the canonical matrix explicitly assigns them separate IDs and routes: FR-484 is the broad concession overview; FR-731 is the focused `avoir beau` specialist page. The specialist page contributes a concise construction schema, additional person/tense examples (`Il a beau essayer`, `Ils auront beau protester`) and Ukrainian translation alternatives. The canonical overview now contains the expanded tense paradigm and learner warning migrated from the separate legacy `avoir-beau.md` file; this does not make FR-731 an orphan or justify collapsing its distinct canonical identity.
 
 **Disposition:** retain FR-731 as a canonical specialist article, not as a reverse-gap/orphan candidate. Do not migrate or delete it. A future navigation refinement may link FR-731 and FR-484 explicitly, but that is separate from content migration and route retirement. No IDs, statuses, routes, or content files were changed in this check.
+
+
+## Reverse-disposition check — conditionnel-reported.md (2026-12-01)
+
+Compared the legacy `conditionnel-reported.md` body with canonical FR-618 `reported-speech-conditionnel.md` and FR-608 `conditionnel-evidential.md`.
+
+- The legacy page's core *futur dans le passé* contrast (`Il a dit qu'il viendrait`) is covered in FR-618.
+- Its generic *conditionnel passé* illustration is now made more precise in FR-618 by the direct/indirect pair `J'aurai terminé avant midi` → `Il a dit qu'il aurait terminé avant midi`, with the source's temporal interpretation explained.
+- Its journalistic distancing example (`Le ministre aurait annoncé sa démission`) belongs to FR-608, which separately explains evidential/distance function and cautions that conditionnel does not mean the claim is false.
+- Its warning that conditionnel is not invariably conditional meaning is covered in both canonical explanations, each within its own scope.
+
+**Disposition:** the legacy file contributes no distinct learner-facing claim that lacks a canonical owner; its material is represented across FR-618 (reported-speech temporal backshift) and FR-608 (evidential/distance function). Recommend classifying this legacy source as deprecated after the remaining link/route checks in Task 8; do not delete it, alter its route, or change its status in this pass. This is a body-level disposition only; inbound-link integrity and source-metadata consolidation remain open.
