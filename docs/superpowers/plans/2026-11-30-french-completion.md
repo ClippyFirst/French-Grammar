@@ -181,3 +181,4 @@
 
 
 **Progress record (2026-12-01):** Completed one bounded Task 4 body-level disposition for legacy `conditionnel-reported.md`. Its temporal-backshift content is covered by canonical FR-618; its journalistic/evidential distancing content belongs to FR-608. No distinct learner-facing claim remains without an owner. Recommend deprecated classification after Task 8 link/route checks; legacy file, route and status remain unchanged. Task 4 remains open.
+undefined
