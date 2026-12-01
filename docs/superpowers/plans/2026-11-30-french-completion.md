@@ -184,3 +184,7 @@
 undefined
 
 **Progress record (2026-12-01):** Completed a bounded reverse-disposition check of legacy `indirect-speech.md` against FR-611, FR-612, FR-618 and the direct-speech/directive owners. Most core grammar is distributed across specialist canonical pages. The legacy overview still contributes a concise `discours indirect libre` introduction and integrated transformation checklist/exercises that need targeted comparison/migration. Retain it temporarily as support/reference; do not deprecate or retire its route yet. No article, metadata, ID or route changed.
+
+## Progress record — 2026-12-01: refine indirect-speech legacy disposition
+
+Completed a second bounded Task 4 comparison of legacy `indirect-speech.md` with canonical FR-611, FR-612 and FR-618. The transformation checklist and most exercise claims are already represented by the specialist pages; the integrated exercise sequence remains useful practice, while the clearest distinct concept is the short `discours indirect libre` introduction, not currently explained in FR-611. Retain the legacy page temporarily as support/reference until the free-indirect-discourse owner/scope and Task 8 inbound-link/route checks are resolved. No article, metadata, status, ID or route changed. Detailed comparison is in `REVERSE-CONTENT-DISPOSITION-2026-11-30.md`.
