@@ -1567,3 +1567,8 @@ Migrated the distinct `discours indirect libre` explanation from the legacy over
 ## Progress record — 2026-12-01: direct-speech reverse-disposition correction
 
 A live check of `docs/canonical_topic_article_matrix.md` confirms that `src/content/fr/direct-speech.md` is the canonical owner of FR-609, alongside separate canonical owners FR-610 (`quotation.md`), FR-611 (`reported-narrative.md`), FR-057 (direct/indirect-speech punctuation) and FR-620 (quotation punctuation). The prior reverse-disposition table incorrectly listed `direct-speech.md` among orphan candidates. Corrected that classification: FR-609 is not an orphan and should remain canonical. Its conceptual overlap does not justify merging or retiring it; keep direct-speech deixis/perspective distinct from citation framing and punctuation. No article, ID, route, status or link changed.
+
+
+## Progress record — 2026-12-01: link reported-pronoun support to FR-611
+
+The prior reverse-disposition check found that `pronoun-shift-reported.md` remains a useful B1 support/reference page for canonical FR-611, but its frontmatter had an empty `related` list. Added reciprocal generated-navigation metadata: the support page now links to `reported-narrative`, and FR-611 links back to `pronoun-shift-reported`. The page remains support/reference (`canonical_ids: []`); FR-611 remains the sole canonical owner of FR-611. No canonical ID, status, route, redirect or article-body claim changed. Exact-head QA is pending.
