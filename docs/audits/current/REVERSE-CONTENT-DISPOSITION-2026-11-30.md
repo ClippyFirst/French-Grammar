@@ -1489,3 +1489,10 @@ A bounded part of the reported-speech cluster has now been migrated. The legacy 
 A regression test was added first and observed failing on the pre-migration content (PR QA run [46598837055](https://github.com/ClippyFirst/French-Grammar/actions/runs/46598837055): 44 passed, 1 failed at the new assertion). The canonical paragraph was then added; a follow-up test run exposed a test-regex assumption that omitted the normal space after the French opening guillemet. The test was corrected to accept that spacing, and exact content/test HEAD `cbd93f3248c827315c3a389b8bc9e53693f5ac0c` passed PR QA [run 46599135629](https://github.com/ClippyFirst/French-Grammar/actions/runs/46599135629): 45/45 tests, 0 failures; canonical matrix check also passed.
 
 This is one narrow migration, not completion of Task 5 or Task 4. The broader direct/indirect speech, question, directive, quotation-typography and FR-614–619 material remains to be compared and migrated. No legacy page was deleted, renamed or redirected; no canonical IDs or main content were changed.
+
+
+### Migration follow-up — embedded yes/no questions (2026-12-01)
+
+A second bounded reported-speech diagnostic has been preserved in canonical FR-612, `indirect-question.md`: the form `est-ce que` belongs to the direct question and should not simply be carried intact into a neutral standard written indirect question. The page now contrasts *Est-ce qu'il vient ?* with *Je demande s'il vient*, and explains that the embedded yes/no question uses *si*. The wording is scoped to neutral standard writing and does not claim that the direct-question form *est-ce que* is itself invalid.
+
+A regression test was added first and failed on the old FR-612 body (QA run [46602751192](https://github.com/ClippyFirst/French-Grammar/actions/runs/46602751192): 45 passed, 1 failed at the new indirect-question assertion). The canonical paragraph and tightened assertion are now present; exact final-head QA remains to be checked. No legacy route was retired and no canonical ID changed.
