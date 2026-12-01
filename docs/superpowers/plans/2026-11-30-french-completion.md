@@ -160,3 +160,6 @@
 - [ ] Perform whole-branch review and fix Critical/Important findings with RED→GREEN tests.
 - [ ] Prepare a release checklist and remaining-risk statement.
 - [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.
+
+
+**Progress note (2026-12-01):** One bounded reported-speech migration is complete: the unique third-person referent ambiguity diagnostic from legacy `direct-speech.md` is preserved in canonical FR-611 `reported-narrative.md`. The regression test was observed RED on run 46598837055, then GREEN on exact content/test HEAD `cbd93f3248c827315c3a389b8bc9e53693f5ac0c` with 45/45 tests and canonical matrix verification passing (run 46599135629). The legacy page remains intact pending the rest of Task 5 and Task 8 route disposition. Task 5 remains open; no claim of full reported-speech consolidation is made.
