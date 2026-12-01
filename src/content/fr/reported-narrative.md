@@ -12,7 +12,7 @@ contrastive_uk: high
 formula: true
 toc: true
 featured: false
-sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
+sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)", "Le Robert — Discours indirect libre. https://dictionnaire.lerobert.com/guide/discours-indirect-libre", "Sorbonne Université, ÉLIS (2023) — Discours indirect libre. https://celiso.paris-sorbonne.fr/wp-content/uploads/2023/06/G-ELIS_2023_Volume8_BOURGET_VF.pdf#page=6"]
 reviewed_at: "2026-09-26"
 order: 100
 depth: medium
@@ -89,7 +89,29 @@ tags: []
 
 Зміна *demain → le lendemain* пояснюється зміною точки відліку, а не самою наявністю лапок.
 
-## 5. Заперечення та модальність
+## 5. Discours indirect libre
+
+**Le discours indirect libre (DIL)** — вільна непряма мова — це спосіб передати слова або думки персонажа всередині оповіді, не оформлюючи їх як звичайну підрядну конструкцію з *que* чи *si*. Він поєднує риси непрямої мови (часова й особова перспектива оповіді) з виразними рисами прямої мови (питання, оклики, вигуки, розмовні слова).
+
+На відміну від звичайної непрямої передачі, DIL **не потребує обов'язкового дієслова введення та підрядного сполучника**. Проте контекст оповіді має допомогти читачеві встановити, чия саме перспектива звучить. Часто виникає подвійна перспектива: граматично веде оповідач, але оцінка, питання або емоція належать персонажеві. Це літературний наративний прийом, а не механічна операція «прибрати *que*».
+
+Порівняйте три способи:
+
+| Тип | Приклад |
+|---|---|
+| Discours direct | *Paul pensa : « Pourquoi a-t-elle encore laissé la lumière allumée ? »* |
+| Discours indirect | *Paul se demanda pourquoi elle avait encore laissé la lumière allumée.* |
+| Discours indirect libre | *Paul referma la porte. Pourquoi avait-elle encore laissé la lumière allumée ?* |
+
+У третьому прикладі друга фраза не залежить від *se demanda* через *pourquoi*. Вона зберігає питальну форму думки персонажа, але часовий план *avait laissé* узгоджується з минулою перспективою оповіді.
+
+**Важливо:** DIL не завжди легко відмежувати від звичайної авторської розповіді. Інтерпретація спирається на попередній контекст, лексику, оцінність, дейксис та інтонаційно-пунктуаційні ознаки. Не кожне окличне чи питальне речення в минулому є вільною непрямою мовою.
+
+Для українськомовного читача корисно запам'ятати: у DIL може залишатися емоційність персонажа, хоча граматична форма вже належить оповіді. Це не тотожне ані дослівній цитаті, ані звичайному *il/elle dit que...*.
+
+Джерела для поглиблення: [Le Robert — *discours indirect libre*](https://dictionnaire.lerobert.com/guide/discours-indirect-libre); [Sorbonne Université, ÉLIS (2023)](https://celiso.paris-sorbonne.fr/wp-content/uploads/2023/06/G-ELIS_2023_Volume8_BOURGET_VF.pdf#page=6).
+
+## 6. Заперечення та модальність
 
 Інші граматичні властивості висловлення зберігаються, якщо дозволяє нова синтаксична структура:
 
