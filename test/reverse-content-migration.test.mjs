@@ -28,3 +28,12 @@ test('indirect-question canonical owner distinguishes embedded si from direct es
   assert.match(source, /не переносіть до підрядної частини всю форму \*\*est-ce que\*\*/i);
   assert.match(source, /нейтральному стандартному письмі уникайте/i);
 });
+
+
+test('FR-726 preserves the clothing determiner contrast from the deprecated legacy page', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'body-parts-definite-contrast.md'), 'utf8');
+  assert.match(source, /son manteau/);
+  assert.match(source, /le manteau sur le dos/);
+  assert.match(source, /назвами одягу/);
+  assert.match(source, /не означає, що французька повинна мати/);
+});
