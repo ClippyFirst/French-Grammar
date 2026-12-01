@@ -195,3 +195,8 @@ Moved the unique `discours indirect libre` concept from legacy `indirect-speech.
 
 
 **Progress record (2026-12-01):** Checked the live French dynamic article route before considering any legacy-page retirement. `src/pages/fr/[category]/[topic].astro` implements `getStaticPaths()` by returning every entry from `getCollection('fr')`; there is no current lifecycle filter or redirect branch in this route. Therefore `indirect-speech.md` continues to generate a public route while it remains in the collection, even though its role is support/reference rather than canonical ownership. This is not an inbound-link audit and does not justify deprecation or deletion. Keep the legacy file and route intact until inbound references are enumerated and a base-path-safe redirect/exclusion change can be tested together. No route, file, metadata or status changed.
+
+
+## Progress record — 2026-12-01: FR-609 reverse-disposition correction
+
+Corrected the disposition table after verifying the live canonical matrix: `direct-speech.md` owns FR-609 and is not an orphan. Keep its direct-speech perspective/deixis distinct from FR-610 citation framing, FR-611 reported narrative, FR-057 speech punctuation and FR-620 quotation punctuation. No content or route change; see `REVERSE-CONTENT-DISPOSITION-2026-11-30.md`.
