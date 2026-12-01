@@ -41,8 +41,8 @@ test('FR-726 preserves the clothing determiner contrast from the deprecated lega
 
 test('concession canonical owner preserves avoir beau tense contrasts from the legacy page', () => {
   const source = fs.readFileSync(path.join(contentDir, 'concession.md'), 'utf8');
-  assert.match(source, /J'avais beau chercher/);
-  assert.match(source, /J'aurai beau chercher/);
-  assert.match(source, /J'ai beau travailler/);
+  assert.match(source, /J[’']avais beau chercher/);
+  assert.match(source, /J[’']aurai beau chercher/);
+  assert.match(source, /J[’']ai beau travailler/);
   assert.match(source, /інфінітив/);
 });
