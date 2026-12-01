@@ -55,3 +55,12 @@ test('FR-618 preserves the futur antérieur to conditionnel passé contrast from
   assert.match(source, /futur antérieur/);
   assert.match(source, /conditionnel passé/);
 });
+
+
+test('FR-611 preserves the distinct free-indirect-discourse explanation from the legacy overview', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'reported-narrative.md'), 'utf8');
+  assert.match(source, /discours indirect libre/i);
+  assert.match(source, /sans (?:verbe introducteur|subordination)/i);
+  assert.match(source, /deux voix|double perspective/i);
+  assert.match(source, /Pourquoi avait-elle encore laissé la lumière allumée/);
+});
