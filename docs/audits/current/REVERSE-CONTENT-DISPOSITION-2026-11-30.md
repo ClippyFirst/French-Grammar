@@ -1525,3 +1525,10 @@ Compared the legacy `conditionnel-reported.md` body with canonical FR-618 `repor
 - Its warning that conditionnel is not invariably conditional meaning is covered in both canonical explanations, each within its own scope.
 
 **Disposition:** the legacy file contributes no distinct learner-facing claim that lacks a canonical owner; its material is represented across FR-618 (reported-speech temporal backshift) and FR-608 (evidential/distance function). Recommend classifying this legacy source as deprecated after the remaining link/route checks in Task 8; do not delete it, alter its route, or change its status in this pass. This is a body-level disposition only; inbound-link integrity and source-metadata consolidation remain open.
+
+
+## Reverse-disposition check — pronoun-shift-reported.md (2026-12-01)
+
+Compared the full legacy/support body `src/content/fr/pronoun-shift-reported.md` with canonical FR-611 `reported-narrative.md`. FR-611 already covers referent-sensitive subject-pronoun interpretation (`je`, third-person ambiguity), temporal perspective and deixis. The B1 page adds a more explicit learner-facing sequence for `tu` as addressee, `nous/vous` reference, object-pronoun shifts (`m' / t'` → `l'` in `Marie m'a dit : « Je t'aiderai. »` → `Marie m'a dit qu'elle l'aiderait.`), and the distinction between tonic forms and neutral reporting. These are useful diagnostic details not fully developed in FR-611.
+
+**Disposition:** retain as a support/reference page for the FR-611 reported-narrative owner and related pronoun topics (not a separate canonical topic and not deprecated). It should remain explicitly linked as a specialist learner aid; the current frontmatter has `canonical_ids: []` and empty `related`, so navigation/metadata linkage remains an open follow-up. Both pages remain `review`; the source list is bibliographic rather than pinpointed, so this comparison does not validate every linguistic claim. No IDs, routes, statuses or article bodies were changed.
