@@ -1480,3 +1480,12 @@ The unique overview diagnostics were migrated into extraction-constructions.md (
 **TDD evidence:** test/extraction-content-migration.test.mjs failed on the original FR-735 because the migrated examples and diagnostics were absent. After migration it passed on exact PR #13 HEAD 8a1dbd91a8c198fa6cd45842c38bec6fce947158. PR QA run 46523261566 succeeded: 44/44 Node tests, canonical matrix audit, repository QA, Astro build (633 pages), Pagefind indexing and alpha build audit.
 
 **Disposition status:** content comparison and migration for this cluster are complete. The legacy extraction.md and extraction-long-distance.md files have not been deleted, renamed, or redirected; route retirement remains pending, so they remain in the reverse-gap inventory until a separate safe-retirement step is completed.
+
+
+### Migration follow-up — direct-speech referent diagnostic (2026-12-01)
+
+A bounded part of the reported-speech cluster has now been migrated. The legacy `direct-speech.md` contained a useful warning not present in the FR-611 destination: a third-person pronoun inside a direct quotation does not automatically refer to the person introducing the quotation. The example `Paul a dit : « Il viendra demain. »` may refer to a third man; if `il` denotes Antoine, a contextually shifted indirect report can name Antoine explicitly. This diagnostic is now preserved in `reported-narrative.md` (FR-611), alongside the existing speaker/deictic-centre explanation.
+
+A regression test was added first and observed failing on the pre-migration content (PR QA run [46598837055](https://github.com/ClippyFirst/French-Grammar/actions/runs/46598837055): 44 passed, 1 failed at the new assertion). The canonical paragraph was then added; a follow-up test run exposed a test-regex assumption that omitted the normal space after the French opening guillemet. The test was corrected to accept that spacing, and exact content/test HEAD `cbd93f3248c827315c3a389b8bc9e53693f5ac0c` passed PR QA [run 46599135629](https://github.com/ClippyFirst/French-Grammar/actions/runs/46599135629): 45/45 tests, 0 failures; canonical matrix check also passed.
+
+This is one narrow migration, not completion of Task 5 or Task 4. The broader direct/indirect speech, question, directive, quotation-typography and FR-614–619 material remains to be compared and migrated. No legacy page was deleted, renamed or redirected; no canonical IDs or main content were changed.
