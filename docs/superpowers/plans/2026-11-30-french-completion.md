@@ -199,3 +199,8 @@ Moved the unique `discours indirect libre` concept from legacy `indirect-speech.
 ## Progress record — 2026-12-01: FR-609 reverse-disposition correction
 
 Corrected the disposition table after verifying the live canonical matrix: `direct-speech.md` owns FR-609 and is not an orphan. Keep its direct-speech perspective/deixis distinct from FR-610 citation framing, FR-611 reported narrative, FR-057 speech punctuation and FR-620 quotation punctuation. No content or route change; see `REVERSE-CONTENT-DISPOSITION-2026-11-30.md`.
+
+
+## Progress record — 2026-12-01: reported-pronoun support navigation
+
+Completed the metadata/navigation follow-up identified in the reverse-disposition audit. Added reciprocal generated related-topic links between support page `pronoun-shift-reported.md` and canonical FR-611 `reported-narrative.md`. The support page retains `canonical_ids: []`; no duplicate canonical identity was introduced. No article-body claims, routes, redirects or review statuses changed. Exact-head QA is pending.
