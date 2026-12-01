@@ -21,3 +21,10 @@ test('reported-narrative preserves the direct-speech referent ambiguity diagnost
   assert.match(source, /Paul a dit\s*:\s*[«"]\s*Il viendra demain/);
   assert.match(source, /il[^\n]*(?:не можна|не слід|не треба)[^\n]*(?:Поля|мовця|референт)/i);
 });
+
+test('indirect-question canonical owner distinguishes embedded si from direct est-ce que', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'indirect-question.md'), 'utf8');
+  assert.match(source, /Je demande s'il vient/);
+  assert.match(source, /est-ce que[^\\n]*(?:не слід|не варто|не вбудов)/i);
+  assert.match(source, /нейтральн[^\\n]*(?:письм|стандарт)/i);
+});
