@@ -35,5 +35,5 @@ test('FR-726 preserves the clothing determiner contrast from the deprecated lega
   assert.match(source, /son manteau/);
   assert.match(source, /le manteau sur le dos/);
   assert.match(source, /назвами одягу/);
-  assert.match(source, /не означає, що французька повинна мати/);
+  assert.match(source, /не означає, що французька обов'язково потребує/);
 });
