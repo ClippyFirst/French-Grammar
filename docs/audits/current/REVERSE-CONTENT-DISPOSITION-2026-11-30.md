@@ -1576,19 +1576,19 @@ The prior reverse-disposition check found that `pronoun-shift-reported.md` remai
 
 ## 2026-12-02 focused comparison — control-infinitive.md against FR-724
 
-Rechecked the complete legacy `src/content/fr/control-infinitive.md` (8,285 characters) against canonical FR-724 `infinitive-control.md` (3,433 characters) and adjacent FR-511 `infinitive-subordination.md` (4,104 characters). The canonical page is the correct primary owner for control relations; FR-511 remains the separate owner for non-finite subordination and clause structure. Neither page alone is a complete replacement for the legacy learner treatment.
+Rechecked the complete legacy \`src/content/fr/control-infinitive.md\` (8,285 characters) against canonical FR-724 \`infinitive-control.md\` (3,433 characters) and adjacent FR-511 \`infinitive-subordination.md\` (4,104 characters). The canonical page is the correct primary owner for control relations; FR-511 remains the separate owner for non-finite subordination and clause structure. Neither page alone is a complete replacement for the legacy learner treatment.
 
-**Shared content already present in FR-724:** shared vs separately expressed infinitive participants; contrast with a finite `que)-clause; perception and causative examples; and Ukrainian-L1 comparison. The overlap is real, so the legacy article should not become a second canonical control overview.
+**Shared content already present in FR-724:** shared vs separately expressed infinitive participants; contrast with a finite \`que\)-clause; perception and causative examples; and Ukrainian-L1 comparison. The overlap is real, so the legacy article should not become a second canonical control overview.
 
 **Distinct legacy teaching material not demonstrated in FR-724/FR-511:**
 
-- explicit `PRO) notation as an analytical representation, with a warning that it is not pronounced or inserted into the sentence;
-- a broader organized set of control predicates, including `promettre), `décider) and `refuser), rather than only a small illustrative set;
-- a dedicated `laisser + infinitif) explanation contrasting the permitter with the infinitive-event participant;
-- prepositional infinitives (`avant de), `pour), `sans)) and a warning that the shared-subject tendency must not be generalized into an absolute rule;
-- the information-structural/word-order contrast `J'entends Paul chanter) vs `J'entends chanter Paul), including the warning not to infer roles from linear position alone;
+- explicit \`PRO\` notation as an analytical representation, with a warning that it is not pronounced or inserted into the sentence;
+- a broader organized set of control predicates, including \`promettre\`, \`décider\` and \`refuser\`, rather than only a small illustrative set;
+- a dedicated \`laisser + infinitif\` explanation contrasting the permitter with the infinitive-event participant;
+- prepositional infinitives (\`avant de\`, \`pour\`, \`sans\`) and a warning that the shared-subject tendency must not be generalized into an absolute rule;
+- the information-structural/word-order contrast \`J'entends Paul chanter\` vs \`J'entends chanter Paul\`, including the warning not to infer roles from linear position alone;
 - an eight-step diagnostic algorithm, common-error taxonomy and a broader minimal-pair set.
 
 The legacy source also contains perception/causative material that belongs in the dedicated FR-721/FR-722 owners rather than being copied wholesale into FR-724. The adjacent FR-511 page explains infinitival subordination, non-finite predication, clitic position, negation and past infinitives; it does not replace the control-specific diagnostic sequence above.
 
-**Disposition:** retain `control-infinitive.md` intact as a high-value support/migration candidate. Before any migration or retirement, validate the legacy examples and theoretical claims against pinpoint sources, add regression assertions for the unique diagnostics, and decide whether the PRO notation belongs in this learner reference. Then migrate only the validated control material to FR-724 and any construction-specific material to FR-721/FR-722/FR-511. Keep the legacy route and frontmatter unchanged until Task 8 independently verifies inbound references and safe route/redirect behaviour. This comparison changes no learner-facing content, metadata, canonical ID, route, redirect or review status.
+**Disposition:** retain \`control-infinitive.md\` intact as a high-value support/migration candidate. Before any migration or retirement, validate the legacy examples and theoretical claims against pinpoint sources, add regression assertions for the unique diagnostics, and decide whether the PRO notation belongs in this learner reference. Then migrate only the validated control material to FR-724 and any construction-specific material to FR-721/FR-722/FR-511. Keep the legacy route and frontmatter unchanged until Task 8 independently verifies inbound references and safe route/redirect behaviour. This comparison changes no learner-facing content, metadata, canonical ID, route, redirect or review status.
