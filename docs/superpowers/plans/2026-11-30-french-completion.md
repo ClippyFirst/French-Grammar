@@ -273,3 +273,17 @@ Reviewed the five `next` edges and two explicit Markdown links targeting `indire
 - `voir-croire.md` → explicit link: weak but defensible adjacency because the article treats *croire que* and reports the proposition believed; the body does not develop reporting transformations. Treat as optional related reading, not a pedagogical next step.
 
 **Disposition:** the five `next` edges are not equally strong: three are clearly useful continuations (future-in-the-past, nested complements, questions), while deixis and multiple questions are optional transfer links. Both explicit links are contextually defensible but should be styled as related resources, not prerequisites. Preserve all current metadata in this audit pass; no learner-facing links or routes changed. This is a recommendation for a later, separately scoped navigation edit, not a silent bulk rewrite.
+
+
+## 2026-12-02 follow-up — distinguish indirect-question transfer from reporting dependency
+
+A second read of the two less-obvious `next` sources confirms that their edges are useful but should remain non-prescriptive:
+
+- `multiple-questions.md` explicitly teaches an embedded interrogative (`Je me demande qui viendra`) and multi-level embedding (`Sais-tu pourquoi Marie demande qui viendra ?`). Its next link to `indirect-speech` is a valid transfer route for indirect-question structure, but the article does not depend on the broader reported-speech system. Keep it as optional continuation, not prerequisite.
+- `nested-complement-clauses.md` explicitly distinguishes nested complement dependencies and includes a reported-speech section (`Elle a dit qu'il croyait que nous partirions`), with separate reporting and embedded perspective centres. Its next link to `indirect-speech` is substantively strong.
+- `futur-dans-passe.md` directly demonstrates `Il a dit qu’il partirait le lendemain`; the edge is strongly coherent.
+- `questions.md` already teaches direct vs indirect questions and gives a direct/indirect contrast; its edge remains strongly coherent.
+
+This supports the earlier classification of three strong continuations (future-in-the-past, nested complements, general questions) and two optional transfer routes (deixis and multiple questions). The explicit links from `dire-lire-ecrire` and `voir-croire` remain contextual resources, not prerequisites: the former includes `dire que` and `dire de + infinitif`; the latter includes `croire que` but no reported-speech transformation.
+
+**Disposition:** no bulk navigation edit. Keep current metadata and routes until a separate UI-aware navigation change can ensure `next` is presented as a suggestion rather than a required sequence. No learner-facing content, canonical ID or review status changed.
