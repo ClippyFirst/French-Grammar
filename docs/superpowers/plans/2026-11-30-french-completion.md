@@ -258,3 +258,18 @@ Inspected the six specialist pages named by the inbound-link audit, including th
 Also inspected `quoting.md`: it explicitly contrasts verbatim quotation with indirect report and likewise declares `indirect-speech` as a prerequisite. This is a seventh inbound prerequisite edge, not one of the six specialist pages above. The quotation page is a genuine adjacent owner for direct quotation mechanics; it does not teach covert attribution or echoic mention.
 
 **Disposition:** preserve the legacy `indirect-speech` overview and all prerequisite edges. This strengthens the case against retiring the route. It does not settle the 5 next-step or 30 related/contrast edges; those still require sentence-level review before any navigation cleanup. No route, link, canonical ID or learner-facing content changed.
+
+
+## 2026-12-02 follow-up — sentence-level review of remaining inbound edges
+
+Reviewed the five `next` edges and two explicit Markdown links targeting `indirect-speech`:
+
+- `deixis.md` → `next: [indirect-speech]`: conceptually relevant because reported speech re-anchors person, place and time deixis, but it is an adjacent application rather than an obvious mandatory next step. Keep as a suggested continuation only if the UI presents `next` non-prescriptively; otherwise consider moving to `related` in a later navigation-specific change.
+- `futur-dans-passe.md` → `next: [indirect-speech]`: strongly coherent; future-in-the-past is explicitly illustrated through reported-speech perspective.
+- `multiple-questions.md` → `next: [indirect-speech]`: coherent as a transfer application for embedded/interpreted questions, though not a prerequisite for learning multiple questions.
+- `nested-complement-clauses.md` → `next: [indirect-speech]`: coherent; its nested *que*-clause example uses an asserting/reporting predicate and the page explicitly discusses indirect speech among its applications.
+- `questions.md` → `next: [indirect-speech]`: strongly coherent; the page contrasts direct and indirect questions and gives *Où habites-tu ?* → *Je sais où tu habites*.
+- `dire-lire-ecrire.md` → explicit link: locally justified by the page's `dire que` / `dire de + infinitif` constructions, although the article is primarily a verb-government reference rather than a reported-speech lesson.
+- `voir-croire.md` → explicit link: weak but defensible adjacency because the article treats *croire que* and reports the proposition believed; the body does not develop reporting transformations. Treat as optional related reading, not a pedagogical next step.
+
+**Disposition:** the five `next` edges are not equally strong: three are clearly useful continuations (future-in-the-past, nested complements, questions), while deixis and multiple questions are optional transfer links. Both explicit links are contextually defensible but should be styled as related resources, not prerequisites. Preserve all current metadata in this audit pass; no learner-facing links or routes changed. This is a recommendation for a later, separately scoped navigation edit, not a silent bulk rewrite.
