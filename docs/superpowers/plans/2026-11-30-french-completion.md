@@ -322,3 +322,16 @@ The five source articles and the rendered navigation path have now both been rev
 The technical inspection found no consumer of `entry.data.next` in the inspected routes, components, scripts or search catalogue. Thus these edges are not currently rendered as a learner-facing sequence. **Decision:** retain all five metadata edges and both explicit links unchanged; do not bulk-migrate optional edges to `related` merely to address a sequencing risk that the current UI does not create. If a future UI begins rendering `next`, present the three strong edges as suggested continuations and the two optional edges as transfer resources, not mandatory progression.
 
 This closes the bounded editorial review of these seven inbound references only. It does not close the larger reported-speech/quotation consolidation task or Task 4's reverse disposition of 54 legacy files. No learner-facing article, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 follow-up — compare infinitive-control legacy page with FR-724
+
+Compared the full frontmatter and learner-facing bodies of `control-infinitive.md` and canonical `infinitive-control.md`, and checked the adjacent `infinitive-subordination.md` owner to avoid conflating control with non-finite subordination.
+
+**Confirmed canonical overlap:** both control pages teach shared vs separately expressed infinitive participants, the contrast with a finite `que)-clause, perception constructions, causative `faire), and Ukrainian-L1 comparison. FR-724 is the correct canonical owner for the control relation; the legacy file's `canonical_ids: []` remains appropriate until a tested migration is made.
+
+**Unique material in the legacy page not yet demonstrated in FR-724:** (1) explicit PRO notation as an analytical model; (2) a broader, organized set of control predicates (promise, decide, refuse, desire/attempt); (3) a dedicated `laisser + infinitif` section and contrast with control; (4) prepositional infinitives (`avant de`, `pour`, `sans`) and the warning against an overgeneralized shared-subject rule; (5) the information-structural contrast `J'entends Paul chanter` / `J'entends chanter Paul`; (6) a practical multi-step diagnostic algorithm and an error taxonomy. The canonical page is a concise overview and does not yet preserve all of these diagnostics.
+
+**Boundary:** this is a content-level comparison, not yet a source-by-source validation of the legacy examples or a migration. The adjacent `infinitive-subordination.md` should remain a separate owner for non-finite clause formation and its relation to finite subordination; it is not a substitute destination for the control diagnostics. Recommended next step: add regression assertions for the unique diagnostics first, then migrate only validated material into FR-724, preserving the legacy file until route/redirect disposition is separately verified.
+
+**Disposition:** retain `control-infinitive.md` intact for now; classify it as a high-value migration candidate, not as safely duplicative or ready for deprecation. No learner-facing content, metadata, canonical ID, route, review status or `main` change was made.
