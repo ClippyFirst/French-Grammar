@@ -309,3 +309,16 @@ Extended the navigation inspection to the dynamic topic route (`src/pages/fr/[ca
 The topic route constructs `relatedEntries` exclusively from `entry.data.related` and passes that list to `MarkdownPage`. The article layout then renders the list under «Пов'язані теми». The inspected routes, components and client script contain no consumer that turns `entry.data.next` into a sequence, next-step card or mandatory progression. The search catalogue likewise indexes titles, descriptions, aliases and tags, not `next`.
 
 **Updated disposition:** within the current site implementation, `next` is schema metadata with no observed learner-facing renderer; it does not currently impose a sequence. Therefore the earlier concern about learners being shown a mandatory next step is not supported by the inspected code. Preserve all five `next` values and the two explicit Markdown links for now: any future decision to migrate optional edges to `related` should be based on editorial semantics, not an assumed current UI effect. No learner-facing article, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 editorial disposition — inbound `next` edges
+
+The five source articles and the rendered navigation path have now both been reviewed. The editorial classification is:
+
+- **Strong continuation:** `futur-dans-passe.md`, `nested-complement-clauses.md` and `questions.md`. Each contains a direct conceptual bridge to reported-speech perspective, nested reporting or indirect-question structure.
+- **Optional transfer:** `deixis.md` and `multiple-questions.md`. Both are relevant applications, but neither requires the full reported-speech system as a next learning step.
+- **Explicit Markdown links:** `dire-lire-ecrire.md` is locally justified by `dire que` / `dire de + infinitif`; `voir-croire.md` is a weaker contextual resource because it treats `croire que` without reported-speech transformations. Neither is a prerequisite.
+
+The technical inspection found no consumer of `entry.data.next` in the inspected routes, components, scripts or search catalogue. Thus these edges are not currently rendered as a learner-facing sequence. **Decision:** retain all five metadata edges and both explicit links unchanged; do not bulk-migrate optional edges to `related` merely to address a sequencing risk that the current UI does not create. If a future UI begins rendering `next`, present the three strong edges as suggested continuations and the two optional edges as transfer resources, not mandatory progression.
+
+This closes the bounded editorial review of these seven inbound references only. It does not close the larger reported-speech/quotation consolidation task or Task 4's reverse disposition of 54 legacy files. No learner-facing article, metadata, canonical ID, route or review status changed.
