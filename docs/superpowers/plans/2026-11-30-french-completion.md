@@ -300,3 +300,12 @@ Inspected the current article rendering path on this branch: `src/content.config
 **What this establishes:** the inspected article-body rendering path presents `related` as related resources; it does not make the reviewed `next` edges appear as a mandatory learning sequence. This removes the specific concern that these edges are necessarily rendered as required steps in this component.
 
 **Evidence boundary:** this is not proof that no other page, client script or navigation surface consumes `next`. The schema's existence alone does not show a user-facing rendering. Keep all metadata unchanged in this pass; before reclassifying the five `next` edges, inspect the remaining app/navigation consumers and confirm whether any other UI surfaces sequence them. No learner-facing article, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 follow-up — complete rendered-path check for `next`
+
+Extended the navigation inspection to the dynamic topic route (`src/pages/fr/[category]/[topic].astro`), search page, all listed `src/pages` routes, all `src/components`, and `src/scripts/main.js` on the current branch.
+
+The topic route constructs `relatedEntries` exclusively from `entry.data.related` and passes that list to `MarkdownPage`. The article layout then renders the list under «Пов'язані теми». The inspected routes, components and client script contain no consumer that turns `entry.data.next` into a sequence, next-step card or mandatory progression. The search catalogue likewise indexes titles, descriptions, aliases and tags, not `next`.
+
+**Updated disposition:** within the current site implementation, `next` is schema metadata with no observed learner-facing renderer; it does not currently impose a sequence. Therefore the earlier concern about learners being shown a mandatory next step is not supported by the inspected code. Preserve all five `next` values and the two explicit Markdown links for now: any future decision to migrate optional edges to `related` should be based on editorial semantics, not an assumed current UI effect. No learner-facing article, metadata, canonical ID, route or review status changed.
