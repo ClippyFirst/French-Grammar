@@ -216,3 +216,12 @@ Exact-head PR QA passed on commit `7b2849cfb354c20c6b66a47cf1bc30bbd231670e` (ru
 ## Progress record — 2026-12-02: inbound audit added for legacy indirect-speech page
 
 Added `test/indirect-speech-inbound.test.mjs`, which scans all 595 French Markdown articles for inbound generated-navigation metadata (`related`, `prerequisites`, `contrast`, `next`, `variant`) and explicit Markdown/HTML links to the legacy `indirect-speech` page. It emits a structured audit record containing inbound links and other slug mentions. Exact-head PR QA passed on `7715cdb498471cc52caf6c5ce316860ef9442423` (run [#150](https://github.com/ClippyFirst/French-Grammar/actions/runs/46905480801)); the repository QA suite and canonical-matrix check both succeeded. The count/result still needs to be read from the run output before deciding whether any references need migration. The legacy file, public route, status and canonical IDs remain unchanged; no redirect, exclusion or deletion was made. Browser-level route verification remains separate.
+
+
+## Progress record — 2026-12-02: indirect-speech inbound audit result and disposition
+
+Read the structured output from French PR QA run [#150](https://github.com/ClippyFirst/French-Grammar/actions/runs/46905480801): **595 Markdown articles scanned; 44 inbound references** to legacy `indirect-speech`; no other slug mentions were reported. The 44 hits include generated-navigation metadata (`related`, `prerequisites`, `contrast`, `next`) and explicit links; the test output is the authoritative source for the full hit list.
+
+The result does **not** support retiring the legacy page now. The page remains a live public route and a support/reference page; the inbound references should not be bulk-removed merely to reduce duplication. First classify each source link by whether it provides a useful learner path to the integrated reported-speech overview or should point to a specialist canonical owner (FR-611/612/618 and related owners). Keep all 44 references and the route unchanged until a per-link disposition and route/redirect plan are reviewed together. This is a migration-safety decision, not evidence that all 44 links are semantically optimal.
+
+Exact current branch HEAD `894b92994a84b112040fc41a7d4753c73c6b458a` passed PR QA #151 (run [46905727914](https://github.com/ClippyFirst/French-Grammar/actions/runs/46905727914)). The legacy file, status, route, canonical IDs and `main` remain unchanged; no redirect, exclusion, deletion or migration was made.
