@@ -23,14 +23,14 @@ sources: []
 ---
 ## Швидко
 
-Перед §§MDEMPH0§§ артикл використовується §§MDEMPH1§§ і §§MDEMPH2§§:
+Перед **географічними назвами** артикл використовується **не завжди** і **залежить**:
 
-1. §§MDEMPH0§§ (місто, країна, регіон, острів)
-2. §§MDEMPH0§§ назви
-3. §§MDEMPH0§§ (чи починається назва з голосного)
+1. **Тип назви** (місто, країна, регіон, острів)
+2. **Рід** назви
+3. **Вимова** (чи починається назва з голосного)
 
-> 💡 Україномовному учню важливо: українська майже §§MDEMPH0§§ не використовує артикл
-> перед назвами міст (§§MDEMPH1§§), тоді як у французькій це §§MDEMPH0§§.
+> 💡 Україномовному учню важливо: українська майже **ніколи** не використовує артикл
+> перед назвами міст (*в Парижі*), тоді як у французькій це **залежить від назви**.
 
 ## Формула
 
@@ -38,13 +38,13 @@ sources: []
 
 | Тип назви | Артикл потрібен? | Приклад |
 |-----------|-----------------|---------|
-| §§MDEMPH0§§ (переважно) | §§MDEMPH1§§ | à Paris, à Lyon |
-| §§MDEMPH0§§ (жіночий рід) | §§MDEMPH1§§ (en) | §§MDEMPH2§§ France |
-| §§MDEMPH0§§ (чоловічий рід) | §§MDEMPH1§§ (au) | §§MDEMPH2§§ Canada |
-| §§MDEMPH0§§ (множина) | §§MDEMPH1§§ (aux) | §§MDEMPH2§§ États-Unis |
-| §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ Île de France |
-| §§MDEMPH0§§ | §§MDEMPH1§§ (переважно) | le §§MDEMPH2§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ Mont-Blanc |
+| **Міста** (переважно) | **ні** | à Paris, à Lyon |
+| **Країни** (жіночий рід) | **так** (en) | **en** France |
+| **Країни** (чоловічий рід) | **так** (au) | **au** Canada |
+| **Країни** (множина) | **так** (aux) | **aux** États-Unis |
+| **Острови** | **так** | **l'** Île de France |
+| **Річки** | **ні** (переважно) | le **Seine** |
+| **Гори** | **так** | **le** Mont-Blanc |
 
 </div>
 
@@ -52,14 +52,14 @@ sources: []
 
 ### 1. Міста
 
-Більшість міст називаються §§MDEMPH0§§:
+Більшість міст називаються **без артикла**:
 
 <div class="example">
-  <p class="fr">à §§MDEMPH0§§, à §§MDEMPH1§§, à §§MDEMPH2§§ (без артикла)**</p>
-  <p class="uk"> §§MDEMPH0§§ Паріж, §§MDEMPH1§§ Ліон, §§MDEMPH2§§ Марсель (без артикла)**</p>
+  <p class="fr">à <strong>Paris</strong>, à <strong>Lyon</strong>, à <strong>Marseille</strong> (без артикла)</p>
+  <p class="uk"> <strong>у</strong> Паріж, <strong>у</strong> Ліон, <strong>у</strong> Марсель (без артикла)</p>
 </div>
 
-> ⚠️ Але деякі міста мають артикл: §§MDEMPH3§§, §§MDEMPH4§§, §§MDEMPH5§§.
+> ⚠️ Але деякі міста мають артикл: *le **Mans***, *la **Rochelle***, *la **Roche-sur-Yon***.
 
 ### 2. Країни
 
@@ -67,10 +67,10 @@ sources: []
 
 | Рід країни | Приєднання | Приклад |
 |-----------|------------|---------|
-| Жіночий | §§MDEMPH0§§ | en France, en Espagne |
-| Чоловічий | §§MDEMPH0§§ | au Canada, au Portugal |
-| Множина | §§MDEMPH0§§ | aux États-Unis, aux Pays-Bas |
-| Згадується з §§MDEMPH3§§ | §§MDEMPH0§§ → §§MDEMPH1§§ | à la §§MDEMPH2§§ |
+| Жіночий | **en** | en France, en Espagne |
+| Чоловічий | **au** | au Canada, au Portugal |
+| Множина | **aux** | aux États-Unis, aux Pays-Bas |
+| Згадується з *à* | **en** → **à la** | à la **Martinique** |
 
 </div>
 
@@ -79,19 +79,19 @@ sources: []
 Острови часто мають артикл:
 
 <div class="example">
-  <p class="fr">§§MDEMPH0§§ Île de §§MDEMPH1§§ Cité (Острови §§MDEMPH2§§ України... уявні назви)**</p>
-  <p class="uk"> §§MDEMPH0§§ §§MDEMPH1§§ §§MDEMPH2§§...**</p>
+  <p class="fr"><strong>l'</strong> Île de <strong>la</strong> Cité (Острови <strong>Святої</strong> України... уявні назви)</p>
+  <p class="uk"> <strong>Острови</strong> <strong>Святої</strong> <strong>України</strong>...</p>
 </div>
 
-> ⚠️ §§MDEMPH1§§ (з великої літери) — це §§MDEMPH0§§ + §§MDEMPH2§§ (жіночий рід).
+> ⚠️ *l'Île* (з великої літери) — це **l'** + *Île* (жіночий рід).
 
 ### 4. Річки та озера
 
-Річки називаються з §§MDEMPH0§§, озера — з §§MDEMPH1§§ або §§MDEMPH2§§:
+Річки називаються з **le**, озера — з **l'** або **le**:
 
 <div class="example">
-  <p class="fr">la §§MDEMPH0§§, le §§MDEMPH1§§, l'§§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§</p>
+  <p class="fr">la <strong>Seine</strong>, le <strong>Rhône</strong>, l'<strong>Essonne</strong></p>
+  <p class="uk"> <strong>Сена</strong>, <strong>Рона</strong>, <strong>Есон</strong></p>
 </div>
 
 ## Використання
@@ -99,31 +99,31 @@ sources: []
 ### 1. Вираження "у/в" з приєднанням
 
 <div class="example">
-  <p class="fr">Je vais §§MDEMPH0§§. → §§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH1§§</p>
+  <p class="fr">Je vais <strong>à Paris</strong>. → <em>Я іду <strong>в</strong> Паріж.</em></p>
+  <p class="uk"> <em>Я іду <strong>в</strong> Паріж</em></p>
 </div>
 
 <div class="example">
-  <p class="fr">Nous sommes §§MDEMPH0§§. → §§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH3§§ (§§MDEMPH1§§ + артикл §§MDEMPH2§§ = до + le)**</p>
+  <p class="fr">Nous sommes <strong>au Canada</strong>. → <em>Ми <strong>у</strong> Канаді.</em></p>
+  <p class="uk"> <em>Ми <strong>у</strong> Канаді</em> (<strong>у</strong> + артикл <strong>au</strong> = до + le)</p>
 </div>
 
 ### 2. Вирази "з" з приєднанням
 
 <div class="example">
-  <p class="fr">C'est §§MDEMPH0§§ France. → §§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH4§§ (§§MDEMPH1§§ + §§MDEMPH2§§ = §§MDEMPH3§§)**</p>
+  <p class="fr">C'est <strong>de la</strong> France. → <em>Це <strong>з</strong> Франції.</em></p>
+  <p class="uk"> <em>Це <strong>з</strong> Франції</em> (<strong>de</strong> + <strong>la</strong> = <strong>de la</strong>)</p>
 </div>
 
 ## Порівняння
 
 | Мова | Артикл перед Парижем | Артикл перед Францією |
 |------|---------------------|----------------------|
-| Українська | без артикла: §§MDEMPH0§§ | без артикла: §§MDEMPH1§§ |
-| Французька | без артикла: §§MDEMPH0§§ | з приєднанням: §§MDEMPH1§§ |
-| Англійська | без артикла: §§MDEMPH0§§ | з артиклом: §§MDEMPH1§§ (деякі) |
+| Українська | без артикла: *в Паріжі* | без артикла: *з Франції* |
+| Французька | без артикла: *à Paris* | з приєднанням: *en France* |
+| Англійська | без артикла: *in Paris* | з артиклом: *in France* (деякі) |
 
-> 💡 Французька §§MDEMPH0§§ не використовує артикл перед містами, але §§MDEMPH1§§
+> 💡 Французька **переважно** не використовує артикл перед містами, але **завжди**
 > використовує приєднання (en, au, aux) перед країнами.
 
 ## Винятки
@@ -138,22 +138,22 @@ sources: []
 | La Baule | La |
 
 > ⚠️ Перед назвами островів у Південній Франції часто артикл опускається:
-> §§MDEMPH1§§ → §§MDEMPH2§§
+> *à La Grande-Motte* → *à **La** Grande-Motte*
 
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ §§MDEMPH1§§ (додавання жіночого артикла перед містом)**</p>
-  <p class="right">✅ §§MDEMPH1§§</p>
-  <p class="why">Перед більшістю міст у французькій §§MDEMPH0§§ артикл.
-    Слово §§MDEMPH0§§ має чоловічий рід, але перед назвою міста артикл опускається.</p>
+  <p class="wrong">❌ <em>à <strong>la</strong> Paris</em> (додавання жіночого артикла перед містом)</p>
+  <p class="right">✅ <em>à <strong>Paris</strong></em></p>
+  <p class="why">Перед більшістю міст у французькій <strong>не використовується</strong> артикл.
+    Слово *Paris* має чоловічий рід, але перед назвою міста артикл опускається.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ §§MDEMPH1§§ (опускання приєднання §§MDEMPH2§§ перед Францією)**</p>
-  <p class="right">✅ §§MDEMPH1§§</p>
-  <p class="why">Перед назвами країн жіночого роду використовується §§MDEMPH0§§,
-    а не просто §§MDEMPH0§§ або жодне артикла. §§MDEMPH1§§ означає 'у Франції'.</p>
+  <p class="wrong">❌ <em><strong>de</strong> France</em> (опускання приєднання <em>en</em> перед Францією)</p>
+  <p class="right">✅ <em><strong>en</strong> France</em></p>
+  <p class="why">Перед назвами країн жіночого роду використовується <strong>en</strong>,
+    а не просто *de* або жодне артикла. *En France* означає 'у Франції'.</p>
 </div>
 
 ## Пов'язані теми

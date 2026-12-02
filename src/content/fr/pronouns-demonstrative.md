@@ -27,73 +27,73 @@ aliases: []
 
 ## Коротка відповідь
 
-У французькій треба розрізняти §§MDEMPH0§§ перед іменником і §§MDEMPH1§§, які самі займають місце іменникової групи.
+У французькій треба розрізняти **вказівні визначники** перед іменником і **вказівні займенники**, які самі займають місце іменникової групи.
 
 ### Перед іменником
 
-- §§MDEMPH0§§ livre
-- §§MDEMPH0§§ homme
-- §§MDEMPH0§§ femme
-- §§MDEMPH0§§ livres
+- **ce** livre
+- **cet** homme
+- **cette** femme
+- **ces** livres
 
 ### Замість іменника
 
-- §§MDEMPH0§§ — чол. однина
-- §§MDEMPH0§§ — жін. однина
-- §§MDEMPH0§§ — чол. / змішана множина
-- §§MDEMPH0§§ — жін. множина
+- **celui** — чол. однина
+- **celle** — жін. однина
+- **ceux** — чол. / змішана множина
+- **celles** — жін. множина
 
 ## 1. Вказівні визначники
 
 | Рід / число | Форма | Приклад |
 |---|---|---|
-| чол. одн. | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| чол. одн. перед голосним / німим h | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| жін. одн. | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| множина | §§MDEMPH0§§ | §§MDEMPH1§§ |
+| чол. одн. | **ce** | *ce livre* |
+| чол. одн. перед голосним / німим h | **cet** | *cet homme, cet exercice* |
+| жін. одн. | **cette** | *cette maison* |
+| множина | **ces** | *ces livres, ces maisons* |
 
-§§MDEMPH0§§ — форма чоловічого однини перед голосним або німим §§MDEMPH1§§, а не окрема категорія роду.
+**Cet** — форма чоловічого однини перед голосним або німим *h*, а не окрема категорія роду.
 
 Порівняйте:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *cet homme*
+- *cet hôtel*
+- *cette amie*
+- *cette histoire*
 
 ## 2. Визначник не є займенником
 
 Порівняйте:
 
-- §§MDEMPH1§§
-- §§MDEMPH1§§
+- *Je prends **ce livre**.*
+- *Je prends **celui-ci**.*
 
-У першому реченні §§MDEMPH0§§ супроводжує іменник. У другому §§MDEMPH1§§ сам є займенником.
+У першому реченні **ce** супроводжує іменник. У другому **celui** сам є займенником.
 
 Тому не будуйте:
 
-❌ §§MDEMPH0§§
+❌ *ce est intéressant*
 
-У конструкції перед §§MDEMPH1§§ вживається §§MDEMPH0§§:
+У конструкції перед *être* вживається **c'est**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **C'est intéressant.**
+- **Ce sont mes amis.**
 
 ## 3. Вказівні займенники
 
 | | Однина | Множина |
 |---|---|---|
-| чоловічий | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| жіночий | §§MDEMPH0§§ | §§MDEMPH1§§ |
+| чоловічий | **celui** | **ceux** |
+| жіночий | **celle** | **celles** |
 
 Приклади:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *Celui de Paul est intéressant.*
+- *Celle de Marie est nouvelle.*
+- *Ceux de mon frère sont anciens.*
+- *Celles de ma sœur sont rouges.*
 
-Займенник узгоджується з §§MDEMPH0§§, а не з власником чи особою, що його називає.
+Займенник узгоджується з **референтом, який він замінює**, а не з власником чи особою, що його називає.
 
 ## 4. Конструкції після celui/celle/ceux/celles
 
@@ -101,50 +101,50 @@ aliases: []
 
 ### + de
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *celui de Paul*
+- *celle de Marie*
+- *ceux de mes parents*
+- *celles de l'année dernière*
 
 ### + відносна підрядна частина
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *celui qui parle*
+- *celle que j'ai rencontrée*
+- *ceux qui travaillent ici*
+- *celles que tu connais*
 
 Центральна модель:
 
-§§MDEMPH0§§
+**celui/celle/ceux/celles + qui/que/dont/où...**
 
 ## 5. -ci та -là
 
-§§MDEMPH0§§ та §§MDEMPH1§§ допомагають розрізняти референти або організовувати просторову / дискурсивну близькість.
+**-ci** та **-là** допомагають розрізняти референти або організовувати просторову / дискурсивну близькість.
 
 З іменником:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *ce livre-ci*
+- *ce livre-là*
+- *cette maison-ci*
+- *cette maison-là*
 
 Із займенником:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *celui-ci*
+- *celui-là*
+- *celle-ci*
+- *celle-là*
+- *ceux-ci*
+- *ceux-là*
+- *celles-ci*
+- *celles-là*
 
 Наприклад:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *Je prends ce livre-ci, pas celui-là.*
+- *Cette voiture-ci est moins chère que celle-là.*
 
-Не зводьте §§MDEMPH0§§ до абсолютного правила: у дискурсі ці форми можуть виконувати функцію протиставлення або організації згадки.
+Не зводьте **-ci = близько, -là = далеко** до абсолютного правила: у дискурсі ці форми можуть виконувати функцію протиставлення або організації згадки.
 
 ## 6. ce, ça, ceci, cela
 
@@ -152,48 +152,48 @@ aliases: []
 
 ### ce
 
-Часто в конструкціях із §§MDEMPH0§§:
+Часто в конструкціях із **être**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *C'est intéressant.*
+- *Ce sont mes amis.*
 
 ### cela
 
 Поширене в нейтральному та формальнішому письмовому мовленні:
 
-- §§MDEMPH0§§
+- *Cela me paraît important.*
 
 ### ça
 
 Дуже поширене в розмовній мові:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- *Ça va.*
+- *Je n'aime pas ça.*
+- *Ça m'intéresse.*
 
-§§MDEMPH0§§ не є «неправильною» формою: це нормативний елемент сучасного вживання, особливо в розмовному стилі.
+**Ça** не є «неправильною» формою: це нормативний елемент сучасного вживання, особливо в розмовному стилі.
 
 ### ceci
 
 Може вживатися в письмовому, пояснювальному або презентаційному контексті:
 
-- §§MDEMPH0§§
+- *Ceci explique la différence.*
 
-Не вчіть §§MDEMPH0§§ як абсолютну пару «близько / далеко»: їхня дискурсивна функція часто важливіша за буквальну просторову відстань.
+Не вчіть **ceci/cela** як абсолютну пару «близько / далеко»: їхня дискурсивна функція часто важливіша за буквальну просторову відстань.
 
 ## 7. ce qui, ce que, ce dont
 
 Коли йдеться про нейтральне «те, що...», використовуються:
 
-- §§MDEMPH0§§ — конструкція, де §§MDEMPH1§§ є підметом наступного дієслова;
-- §§MDEMPH0§§ — конструкція, де §§MDEMPH1§§ є COD;
-- §§MDEMPH0§§ — конструкція, пов'язана з керуванням через §§MDEMPH1§§.
+- **ce qui** — конструкція, де *ce qui* є підметом наступного дієслова;
+- **ce que / ce qu'** — конструкція, де *ce que* є COD;
+- **ce dont** — конструкція, пов'язана з керуванням через **de**.
 
 Приклади:
 
-- §§MDEMPH1§§
-- §§MDEMPH1§§
-- §§MDEMPH1§§
+- *Je comprends **ce qui** se passe.*
+- *Je sais **ce que** tu veux.*
+- *Je sais **ce dont** tu as besoin.*
 
 Не перекладайте всі три форми одним українським «що»: визначайте синтаксичну функцію.
 
@@ -201,101 +201,101 @@ aliases: []
 
 Порівняйте:
 
-- §§MDEMPH1§§
-- §§MDEMPH1§§
+- *Je prends **celui qui** est sur la table.*
+- *Je comprends **ce qui** est important.*
 
-§§MDEMPH0§§ відсилає до конкретного референта чоловічого роду:
+**Celui** відсилає до конкретного референта чоловічого роду:
 
-- §§MDEMPH0§§
+- *le livre → celui qui...*
 
-§§MDEMPH0§§ у §§MDEMPH1§§ має нейтральне реферування:
+**Ce** у *ce qui* має нейтральне реферування:
 
-- §§MDEMPH0§§ = те, що є важливим.
+- *ce qui est important* = те, що є важливим.
 
 Так само:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§ = те, що я читаю.
+- *le livre que je lis → celui que je lis*
+- *ce que je lis* = те, що я читаю.
 
 ## 9. Український контраст
 
-Українські §§MDEMPH0§§ мають широкий спектр уживання.
+Українські **цей, ця, це, ці, той, та, те, ті** мають широкий спектр уживання.
 
 Французька розподіляє функції інакше:
 
-- §§MDEMPH0§§ + іменник;
-- §§MDEMPH0§§ як займенник;
-- §§MDEMPH0§§ у нейтральному або дискурсивному реферуванні.
+- **ce/cet/cette/ces** + іменник;
+- **celui/celle/ceux/celles** як займенник;
+- **ce/ceci/cela/ça** у нейтральному або дискурсивному реферуванні.
 
 Тому переклад «цей → ce» не є універсальним алгоритмом.
 
 Наприклад:
 
-- «той, що я бачу» → §§MDEMPH0§§;
-- «те, що я бачу» → §§MDEMPH0§§.
+- «той, що я бачу» → *celui que je vois*;
+- «те, що я бачу» → *ce que je vois*.
 
 ## 10. Типові помилки
 
-### ❌ §§MDEMPH0§§
+### ❌ *ce homme*
 
-✅ §§MDEMPH0§§
+✅ *cet homme*
 
-### ❌ §§MDEMPH0§§
+### ❌ *cette livre*
 
-Якщо §§MDEMPH0§§ чоловічого роду:
+Якщо *livre* чоловічого роду:
 
-✅ §§MDEMPH0§§
+✅ *ce livre*
 
-### ❌ §§MDEMPH0§§
+### ❌ *je prends ce*
 
 Якщо потрібно замінити конкретний іменник:
 
-✅ §§MDEMPH0§§
+✅ *je prends celui-ci*
 
-### ❌ §§MDEMPH0§§
+### ❌ *celui livre*
 
-Займенник §§MDEMPH0§§ не ставиться перед іменником:
+Займенник **celui** не ставиться перед іменником:
 
-✅ §§MDEMPH0§§  
+✅ *ce livre*  
 або  
-✅ §§MDEMPH0§§
+✅ *celui de Paul*
 
-### ❌ §§MDEMPH0§§
+### ❌ *ce que est important*
 
 Якщо «що» є підметом:
 
-✅ §§MDEMPH0§§
+✅ *ce qui est important*
 
 ## 11. Алгоритм
 
 1. Чи після форми стоїть іменник?
-   - так → §§MDEMPH0§§;
+   - так → **ce/cet/cette/ces**;
 2. Чи форма сама замінює конкретну іменникову групу?
-   - §§MDEMPH0§§;
+   - **celui/celle/ceux/celles**;
 3. Чи йдеться про нейтральне «те, що...»?
-   - §§MDEMPH0§§;
+   - **ce qui / ce que / ce dont**;
 4. Чи треба розрізнити референти?
-   - §§MDEMPH0§§;
+   - **-ci / -là**;
 5. Чи це розмовне нейтральне «це»?
-   - §§MDEMPH0§§ часто природне в розмовній мові.
+   - **ça** часто природне в розмовній мові.
 
 ## 12. Самоперевірка
 
-1. §§MDEMPH1§§ livre — §§MDEMPH0§§
-2. §§MDEMPH1§§ homme — §§MDEMPH0§§
-3. §§MDEMPH1§§ maison — §§MDEMPH0§§
-4. §§MDEMPH1§§ étudiants — §§MDEMPH0§§
-5. §§MDEMPH1§§ de Paul — §§MDEMPH0§§
-6. §§MDEMPH1§§ de Marie — §§MDEMPH0§§
-7. §§MDEMPH1§§ qui travaillent — §§MDEMPH0§§
-8. §§MDEMPH1§§ que tu connais — §§MDEMPH0§§
+1. ___ livre — **ce**
+2. ___ homme — **cet**
+3. ___ maison — **cette**
+4. ___ étudiants — **ces**
+5. ___ de Paul — **celui**
+6. ___ de Marie — **celle**
+7. ___ qui travaillent — **ceux**
+8. ___ que tu connais — **celles**
 
 ### ce qui чи ce que?
 
-1. §§MDEMPH1§§ → §§MDEMPH0§§
-2. §§MDEMPH1§§ → §§MDEMPH0§§
-3. §§MDEMPH1§§ → §§MDEMPH0§§
-4. §§MDEMPH1§§ → §§MDEMPH0§§
+1. *Je sais ___ tu veux.* → **ce que**
+2. *Je comprends ___ se passe.* → **ce qui**
+3. *Voilà ___ j'ai besoin.* → **ce dont**
+4. *Dis-moi ___ t'intéresse.* → **ce qui**
 
 ## Пов'язані теми
 

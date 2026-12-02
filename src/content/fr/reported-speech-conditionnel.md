@@ -13,7 +13,7 @@ register: neutral
 variety: ["FR"]
 status: review
 contrastive_uk: high
-sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
+sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)", "Académie française, Paul D. (France), 5 novembre 2015: https://www.academie-francaise.fr/paul-d-france"]
 reviewed_at: "2026-09-26"
 formula: true
 toc: true
@@ -27,37 +27,47 @@ tags: []
 ---
 # Conditionnel у непрямій мові
 
-Conditionnel у непрямій мові часто передає §§MDEMPH0§§ (§§MDEMPH1§§). Це одна з найважливіших функцій у reported speech.
+Conditionnel у непрямій мові часто передає **майбутнє з минулої точки відліку** (*futur dans le passé*). Це одна з найважливіших функцій у reported speech.
 
 ## Швидка відповідь
 
-> §§MDEMPH0§§
+> **Il a dit : « Je viendrai demain. »**
 >
-> §§MDEMPH0§§
+> **Il a dit qu’il viendrait le lendemain.**
 
-§§MDEMPH0§§ → §§MDEMPH1§§, бо майбутня дія тепер розглядається з минулого моменту.
+*Viendrai* → *viendrait*, бо майбутня дія тепер розглядається з минулого моменту.
 
 ## 1. Futur → conditionnel présent
 
-> §§MDEMPH0§§
+> **Elle a promis : « Je reviendrai. »**
 >
-> §§MDEMPH0§§
+> **Elle a promis qu’elle reviendrait.**
 
 Це не «умовність» у значенні сумніву. Тут conditionnel кодує часову перспективу.
 
 ## 2. Не плутай з умовним значенням
 
-> §§MDEMPH0§§
+> **Il viendrait s’il pouvait.**
 
-Тут §§MDEMPH0§§ є частиною умовної конструкції.
+Тут *viendrait* є частиною умовної конструкції.
 
-> §§MDEMPH0§§
+> **Il a dit qu’il viendrait.**
 
-Тут §§MDEMPH0§§ — майбутнє щодо минулого.
+Тут *viendrait* — майбутнє щодо минулого.
 
-## 3. Український контраст
+## 3. Futur antérieur → conditionnel passé
 
-Українське «він сказав, що прийде» не має окремої морфологічної форми на кшталт французького §§MDEMPH0§§. Тому не перекладай conditionnel у reported speech автоматично як «можливо прийшов би».
+Якщо пряма репліка містить **futur antérieur**, а дієслово введення стоїть у минулому, у непрямій мові futur antérieur може переходити в **conditionnel passé**:
+
+> **Il a dit : « J'aurai terminé avant midi. »**
+>
+> **Il a dit qu'il aurait terminé avant midi.**
+
+Форма *aurait terminé* — це conditionnel passé (перша форма), який тут передає майбутню завершену дію з минулої точки відліку. Це не гіпотетичний наслідок і не евіденційне дистанціювання. Академія французької мови прямо наводить відповідність між futur antérieur у теперішній рамці та conditionnel passé у минулій (*il dit qu'il aura fini demain / il disait qu'il aurait fini le lendemain*).
+
+## 4. Український контраст
+
+Українське «він сказав, що прийде» не має окремої морфологічної форми на кшталт французького *viendrait*. Тому не перекладай conditionnel у reported speech автоматично як «можливо прийшов би».
 
 ## Алгоритм
 

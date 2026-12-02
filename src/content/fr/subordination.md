@@ -27,17 +27,17 @@ variant: []
 
 ## Швидко
 
-§§MDEMPH0§§ (§§MDEMPH1§§) — це спосіб організувати речення так, що одна предикативна частина є синтаксично залежною від іншої або входить до складу її структури.
+**Підрядність** (*subordination*) — це спосіб організувати речення так, що одна предикативна частина є синтаксично залежною від іншої або входить до складу її структури.
 
 Порівняйте:
 
-> §§MDEMPH0§§  
+> **Il travaille et elle étudie.**  
 > Він працює, а вона навчається.
 
-> §§MDEMPH0§§  
+> **Je sais qu'elle étudie.**  
 > Я знаю, що вона навчається.
 
-У першому прикладі — §§MDEMPH0§§: дві частини координовані. У другому — §§MDEMPH1§§: §§MDEMPH2§§ є підрядною частиною, яка заповнює змістову позицію після §§MDEMPH3§§.
+У першому прикладі — **coordination**: дві частини координовані. У другому — **subordination**: **qu'elle étudie** є підрядною частиною, яка заповнює змістову позицію після **sais**.
 
 Підрядність охоплює не один тип речень. Підрядна частина може:
 
@@ -52,23 +52,23 @@ variant: []
 
 ---
 
-# 1. FR-475 — Що таке підрядність
+# 1. Що таке підрядність
 
 ## 1.1. Головна та підрядна частини
 
 У:
 
-> §§MDEMPH0§§  
+> **Je pense qu'il viendra.**  
 > Я думаю, що він прийде.
 
 маємо:
 
-- §§MDEMPH0§§ — головна частина;
-- §§MDEMPH0§§ — підрядна.
+- **Je pense** — головна частина;
+- **qu'il viendra** — підрядна.
 
 Підрядна частина не просто стоїть після головної: вона виконує певну синтаксичну функцію в ширшій конструкції.
 
-У цьому випадку §§MDEMPH0§§ передає зміст того, що я думаю.
+У цьому випадку **qu'il viendra** передає зміст того, що я думаю.
 
 ---
 
@@ -76,21 +76,21 @@ variant: []
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il travaille et elle étudie.**
 
-> §§MDEMPH0§§
+> **Je sais qu'elle étudie.**
 
 У першому випадку:
 
-> §§MDEMPH0§§ + §§MDEMPH1§§ + §§MDEMPH2§§
+> **Il travaille** + **et** + **elle étudie**
 
 Обидві пропозиції мають відносно самостійний статус.
 
 У другому:
 
-> §§MDEMPH0§§
+> **Je sais [qu'elle étudie].**
 
-Підрядна частина входить до структури §§MDEMPH0§§.
+Підрядна частина входить до структури **je sais**.
 
 ---
 
@@ -98,149 +98,149 @@ variant: []
 
 Третя можливість:
 
-> §§MDEMPH0§§
+> **Il pleut ; je reste chez moi.**
 
-Тут немає підрядного сполучника. Це §§MDEMPH0§§.
+Тут немає підрядного сполучника. Це **juxtaposition**.
 
 Отже, для складних конструкцій корисно розрізняти:
 
 | Тип | Приклад | Засіб |
 |---|---|---|
-| coordination | §§MDEMPH0§§ | et |
-| subordination | §§MDEMPH0§§ | que |
-| juxtaposition | §§MDEMPH0§§ | пунктуація |
+| coordination | **Il vient et je pars.** | et |
+| subordination | **Je sais qu'il vient.** | que |
+| juxtaposition | **Il vient ; je pars.** | пунктуація |
 
 ---
 
-# 2. FR-476 — Основні типи підрядних
+# 2. Основні типи підрядних
 
 Підрядні конструкції не утворюють одного однорідного класу.
 
 ### Complétive
 
-> §§MDEMPH0§§
+> **Je pense qu'il viendra.**
 
 Підрядна передає зміст думки.
 
 ### Relative
 
-> §§MDEMPH0§§
+> **Le livre que je lis est intéressant.**
 
-Підрядна характеризує §§MDEMPH0§§.
+Підрядна характеризує **le livre**.
 
 ### Circonstancielle
 
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
 
 Підрядна виражає причину.
 
 Або:
 
-> §§MDEMPH0§§
+> **Quand il arrivera, nous partirons.**
 
 Підрядна виражає час.
 
 Або:
 
-> §§MDEMPH0§§
+> **Si tu viens, nous partirons.**
 
 Підрядна виражає умову.
 
-Тому не можна визначати тип підрядної лише за наявністю §§MDEMPH0§§.
+Тому не можна визначати тип підрядної лише за наявністю **que**.
 
 ---
 
 ## 2.1. Que не має одного значення
 
-§§MDEMPH0§§ — надзвичайно продуктивний підрядний засіб.
+**Que** — надзвичайно продуктивний підрядний засіб.
 
-> §§MDEMPH0§§
+> **Je pense qu'il viendra.**
 
-> §§MDEMPH0§§
+> **Je suis content qu'il soit là.**
 
-> §§MDEMPH0§§
+> **Le livre que je lis est intéressant.**
 
-У першому випадку §§MDEMPH0§§ вводить complétive.
+У першому випадку **que** вводить complétive.
 
-У другому — також вводить змістову підрядну, але головна конструкція вимагає §§MDEMPH0§§.
+У другому — також вводить змістову підрядну, але головна конструкція вимагає **subjonctif**.
 
-У третьому §§MDEMPH0§§ є відносним займенником і виконує роль COD усередині relative.
+У третьому **que** є відносним займенником і виконує роль COD усередині relative.
 
-Тому форма §§MDEMPH0§§ сама по собі не визначає синтаксичну функцію.
+Тому форма **que** сама по собі не визначає синтаксичну функцію.
 
 ---
 
-# 3. FR-477 — Відносні підрядні
+# 3. Відносні підрядні
 
 ## 3.1. Relative має антецедент
 
-> §§MDEMPH0§§  
+> **La femme qui parle est ma collègue.**  
 > Жінка, яка говорить, — моя колега.
 
-§§MDEMPH0§§ характеризує §§MDEMPH1§§.
+**qui parle** характеризує **la femme**.
 
-Елемент §§MDEMPH0§§ одночасно:
+Елемент **qui** одночасно:
 
 1. зв'язує підрядну з головною частиною;
-2. виконує функцію підмета в §§MDEMPH0§§.
+2. виконує функцію підмета в **parle**.
 
 ---
 
 ## 3.2. Qui і que
 
-> §§MDEMPH0§§  
+> **La femme qui parle...**  
 > Жінка, яка говорить...
 
-§§MDEMPH0§§ = підмет §§MDEMPH1§§.
+**qui** = підмет **parle**.
 
-> §§MDEMPH0§§  
+> **La femme que je vois...**  
 > Жінка, яку я бачу...
 
-§§MDEMPH0§§ = COD дієслова §§MDEMPH1§§.
+**que** = COD дієслова **vois**.
 
 Це принципово важливе розрізнення:
 
-> §§MDEMPH0§§
+> **qui + verbe**
 
-> §§MDEMPH0§§
+> **que + sujet + verbe**
 
 ---
 
 ## 3.3. Dont і où
 
-> §§MDEMPH0§§  
+> **La personne dont je parle est absente.**  
 > Людина, про яку я говорю, відсутня.
 
-§§MDEMPH0§§ відповідає конструкції з §§MDEMPH1§§:
+**dont** відповідає конструкції з **de**:
 
-> §§MDEMPH0§§
+> **parler de quelqu'un**
 
-> §§MDEMPH0§§
+> **La personne dont je parle**
 
 Для місця:
 
-> §§MDEMPH0§§  
+> **La ville où je travaille est grande.**  
 > Місто, де я працюю, велике.
 
 Relative не слід плутати з complétive:
 
-> §§MDEMPH0§§  
+> **Je sais où il travaille.**  
 > Я знаю, де він працює.
 
-Тут §§MDEMPH0§§ не описує іменник; це зміст того, що я знаю.
+Тут **où il travaille** не описує іменник; це зміст того, що я знаю.
 
 ---
 
-# 4. FR-478 — Умовні підрядні з si
+# 4. Умовні підрядні з si
 
 ## 4.1. Умова
 
-> §§MDEMPH0§§  
+> **Si tu viens, nous partirons.**  
 > Якщо ти прийдеш, ми вирушимо.
 
 Структура:
 
-> §§MDEMPH0§§
+> **si + умова → наслідок**
 
 Умовна частина є підрядною.
 
@@ -248,7 +248,7 @@ Relative не слід плутати з complétive:
 
 ## 4.2. Відкрита умова
 
-> §§MDEMPH0§§  
+> **Si tu as le temps, appelle-moi.**  
 > Якщо матимеш час, подзвони мені.
 
 Умова подається як можливий сценарій.
@@ -257,19 +257,19 @@ Relative не слід плутати з complétive:
 
 ## 4.3. Гіпотетична умова
 
-> §§MDEMPH0§§  
+> **Si j'avais plus de temps, je voyagerais davantage.**  
 > Якби в мене було більше часу, я б більше подорожував.
 
 Типова модель:
 
-> §§MDEMPH0§§
+> **si + imparfait → conditionnel présent**
 
 Для нереалізованої умови в минулому:
 
-> §§MDEMPH0§§  
+> **Si j'avais eu le temps, je serais venu.**  
 > Якби я мав час, я б прийшов.
 
-> §§MDEMPH0§§
+> **si + plus-que-parfait → conditionnel passé**
 
 ---
 
@@ -277,65 +277,65 @@ Relative не слід плутати з complétive:
 
 Порівняйте:
 
-> §§MDEMPH0§§  
+> **Si tu viens, nous partirons.**  
 > Якщо ти прийдеш, ми вирушимо.
 
-> §§MDEMPH0§§  
+> **Je ne sais pas si tu viendras.**  
 > Я не знаю, чи ти прийдеш.
 
-У першому випадку §§MDEMPH0§§ = умова.
+У першому випадку **si** = умова.
 
-У другому §§MDEMPH0§§ вводить непряме питання.
+У другому **si** вводить непряме питання.
 
 ---
 
 ## 4.5. Не ставте conditionnel після si у звичайній умові
 
-❌ §§MDEMPH0§§
+❌ **Si tu viendrais, je serais content.**
 
 Нейтрально:
 
-> §§MDEMPH0§§
+> **Si tu venais, je serais content.**
 
 Conditionnel належить до наслідкової частини.
 
 ---
 
-# 5. FR-479 — Причинові підрядні
+# 5. Причинові підрядні
 
 ## 5.1. Parce que
 
-> §§MDEMPH0§§  
+> **Je reste chez moi parce qu'il pleut.**  
 > Я залишаюся вдома, бо йде дощ.
 
-§§MDEMPH0§§ — типовий нейтральний засіб вираження причини.
+**Parce que** — типовий нейтральний засіб вираження причини.
 
 Підрядна частина може стояти після головної:
 
-> §§MDEMPH0§§
+> **Il est resté parce qu'il était malade.**
 
 або перед нею:
 
-> §§MDEMPH0§§
+> **Parce qu'il était malade, il est resté.**
 
-Мобільність причинної підрядної — важлива відмінність від §§MDEMPH0§§.
+Мобільність причинної підрядної — важлива відмінність від **car**.
 
 ---
 
 ## 5.2. Puisque
 
-> §§MDEMPH0§§  
+> **Puisque tu es là, aide-moi.**  
 > Оскільки ти тут, допоможи мені.
 
-§§MDEMPH0§§ подає причину як уже відому, очевидну або прийняту в контексті.
+**Puisque** подає причину як уже відому, очевидну або прийняту в контексті.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
 
 Я повідомляю причину.
 
-> §§MDEMPH0§§
+> **Puisqu'il pleut, nous resterons ici.**
 
 Причина подається як встановлений факт, з якого випливає рішення.
 
@@ -343,9 +343,9 @@ Conditionnel належить до наслідкової частини.
 
 ## 5.3. Comme
 
-На початку речення §§MDEMPH0§§ може вводити причинну підрядну:
+На початку речення **comme** може вводити причинну підрядну:
 
-> §§MDEMPH0§§  
+> **Comme il pleuvait, nous sommes restés chez nous.**  
 > Оскільки йшов дощ, ми залишилися вдома.
 
 Така позиція природно робить причину фоном для головної події.
@@ -356,9 +356,9 @@ Conditionnel належить до наслідкової частини.
 
 | Засіб | Типова функція |
 |---|---|
-| §§MDEMPH0§§ | пояснення причини |
-| §§MDEMPH0§§ | очевидна / вже відома причина |
-| §§MDEMPH0§§ | причина як вихідний фон, часто перед головною частиною |
+| **parce que** | пояснення причини |
+| **puisque** | очевидна / вже відома причина |
+| **comme** | причина як вихідний фон, часто перед головною частиною |
 
 Не перекладайте їх механічно одним словом «тому що».
 
@@ -366,80 +366,80 @@ Conditionnel належить до наслідкової частини.
 
 ## 5.5. Не плутайте parce que і car
 
-> §§MDEMPH0§§
+> **Parce qu'il était malade, il est resté chez lui.**
 
-> §§MDEMPH0§§
+> **Il est resté chez lui, car il était malade.**
 
-§§MDEMPH0§§ вводить підрядну причинну частину.
+**Parce que** вводить підрядну причинну частину.
 
-§§MDEMPH0§§ — сурядний сполучник і не поводиться як §§MDEMPH1§§.
+**Car** — сурядний сполучник і не поводиться як **parce que**.
 
 Форма:
 
-> ❌ §§MDEMPH0§§
+> ❌ **Car il était malade, il est resté.**
 
 не є нейтральною стандартною моделлю.
 
 ---
 
-# 6. FR-480 — Наслідкові підрядні
+# 6. Наслідкові підрядні
 
 ## 6.1. Основна конструкція
 
 Наслідок можна виразити конструкціями:
 
-> §§MDEMPH0§§
+> **si... que**
 
-> §§MDEMPH0§§
+> **tellement... que**
 
-> §§MDEMPH0§§
+> **tant... que**
 
-> §§MDEMPH0§§
+> **tel... que**
 
-> §§MDEMPH0§§
+> **de sorte que**
 
 Наприклад:
 
-> §§MDEMPH0§§  
+> **Il pleuvait tellement que nous sommes restés chez nous.**  
 > Дощ ішов так сильно, що ми залишилися вдома.
 
-Тут перша частина задає ступінь, а §§MDEMPH0§§ вводить результат.
+Тут перша частина задає ступінь, а **que** вводить результат.
 
 ---
 
 ## 6.2. Tellement... que
 
-> §§MDEMPH0§§  
+> **Elle était tellement fatiguée qu'elle s'est endormie.**  
 > Вона була така втомлена, що заснула.
 
 Схема:
 
-> §§MDEMPH0§§
+> **tellement + adjectif/adverbe/verbe + que + conséquence**
 
 ---
 
 ## 6.3. Tant... que
 
-> §§MDEMPH0§§  
+> **Il a tant travaillé qu'il a réussi.**  
 > Він так багато працював, що досяг успіху.
 
-§§MDEMPH0§§ особливо природно поєднується з дієсловом.
+**Tant** особливо природно поєднується з дієсловом.
 
 ---
 
 ## 6.4. Si... que
 
-> §§MDEMPH0§§  
+> **Il faisait si froid que nous sommes rentrés.**  
 > Було так холодно, що ми повернулися додому.
 
-Тут §§MDEMPH0§§ не означає «якщо».
+Тут **si** не означає «якщо».
 
 Порівняйте:
 
-> §§MDEMPH0§§  
+> **Si tu viens, nous partirons.**  
 > Якщо ти прийдеш, ми вирушимо.
 
-> §§MDEMPH0§§  
+> **Il faisait si froid que nous sommes rentrés.**  
 > Було так холодно, що ми повернулися.
 
 ---
@@ -448,30 +448,30 @@ Conditionnel належить до наслідкової частини.
 
 Ця конструкція може виражати різні близькі відношення залежно від значення.
 
-§§MDEMPH0§§
+**Результат:**
 
-> §§MDEMPH0§§  
+> **Il a organisé le travail de sorte que tout le monde a pu participer.**  
 > Він організував роботу так, що всі змогли взяти участь.
 
-§§MDEMPH0§§
+**Мета:**
 
-> §§MDEMPH0§§  
+> **Organisez le travail de sorte que tout le monde puisse participer.**  
 > Організуйте роботу так, щоб усі могли взяти участь.
 
 Вибір способу тут пов'язаний із семантикою: фактичний результат і бажаний результат — не те саме.
 
 ---
 
-# 7. FR-481 — Підрядні мети
+# 7. Підрядні мети
 
 ## 7.1. Pour que
 
-> §§MDEMPH0§§  
+> **Je ferme la porte pour que les enfants puissent dormir.**  
 > Я зачиняю двері, щоб діти могли спати.
 
 Типова схема:
 
-> §§MDEMPH0§§
+> **action + pour que + subjonctif**
 
 Мета ще не є фактом; це те, заради чого виконується дія.
 
@@ -479,10 +479,10 @@ Conditionnel належить до наслідкової частини.
 
 ## 7.2. Afin que
 
-> §§MDEMPH0§§  
+> **Il parle lentement afin que tout le monde puisse comprendre.**  
 > Він говорить повільно, щоб усі могли зрозуміти.
 
-§§MDEMPH0§§ близьке до §§MDEMPH1§§, але зазвичай має більш формальний характер.
+**Afin que** близьке до **pour que**, але зазвичай має більш формальний характер.
 
 ---
 
@@ -490,18 +490,18 @@ Conditionnel належить до наслідкової частини.
 
 Якщо підмет один:
 
-> §§MDEMPH0§§  
+> **Je travaille pour réussir.**  
 > Я працюю, щоб досягти успіху.
 
 Не потрібно:
 
-> ❌ §§MDEMPH0§§
+> ❌ **Je travaille pour que je réussisse.**
 
-Форма з §§MDEMPH0§§ природна, коли суб'єкт спільний.
+Форма з **pour + infinitif** природна, коли суб'єкт спільний.
 
 Якщо суб'єкти різні:
 
-> §§MDEMPH0§§  
+> **Je travaille pour que tu puisses partir.**  
 > Я працюю, щоб ти міг піти.
 
 ---
@@ -510,39 +510,39 @@ Conditionnel належить до наслідкової частини.
 
 | Спільний підмет | Різні підмети |
 |---|---|
-| §§MDEMPH0§§ | §§MDEMPH1§§ |
+| **Je travaille pour réussir.** | **Je travaille pour que tu réussisses.** |
 
 Це одна з найкорисніших практичних відмінностей для україномовного учня.
 
 ---
 
-# 8. FR-482 — Протиставлення
+# 8. Протиставлення
 
 ## 8.1. Alors que
 
-> §§MDEMPH0§§  
+> **Paul travaille alors que Marie se repose.**  
 > Поль працює, тоді як Марі відпочиває.
 
-§§MDEMPH0§§ може виражати контраст між двома ситуаціями.
+**Alors que** може виражати контраст між двома ситуаціями.
 
 ---
 
 ## 8.2. Tandis que
 
-> §§MDEMPH0§§  
+> **Il parle tandis que je travaille.**  
 > Він говорить, тоді як я працюю.
 
-§§MDEMPH0§§ також може встановлювати часовий або контрастивний зв'язок. Значення визначається контекстом.
+**Tandis que** також може встановлювати часовий або контрастивний зв'язок. Значення визначається контекстом.
 
 ---
 
 ## 8.3. Не скорочуйте alors que / tandis que до простого que
 
-> ❌ §§MDEMPH0§§
+> ❌ **Elle aime les roses, que moi, je préfère les œillets.**
 
 У стандартній мові потрібно зберегти повну конструкцію:
 
-> §§MDEMPH0§§
+> **Elle aime les roses, alors que moi, je préfère les œillets.**
 
 Академія французької мови прямо застерігає від такого скорочення.
 
@@ -550,13 +550,13 @@ Conditionnel належить до наслідкової частини.
 
 ## 8.4. Alors que ≠ mais у всіх випадках
 
-> §§MDEMPH0§§
+> **Il travaille, mais il est fatigué.**
 
-> §§MDEMPH0§§
+> **Il travaille alors que son frère se repose.**
 
-§§MDEMPH0§§ координує.
+**Mais** координує.
 
-§§MDEMPH0§§ вводить підрядну частину.
+**Alors que** вводить підрядну частину.
 
 Український переклад може бути схожим:
 
@@ -566,16 +566,16 @@ Conditionnel належить до наслідкової частини.
 
 ---
 
-# 9. FR-483 — Допустові підрядні
+# 9. Допустові підрядні
 
 ## 9.1. Bien que
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit fatigué, il continue à travailler.**  
 > Хоча він втомлений, він продовжує працювати.
 
 Типова модель:
 
-> §§MDEMPH0§§
+> **bien que + subjonctif**
 
 Допустова конструкція визнає певний факт або припущення, але показує, що головний результат відбувається всупереч очікуванню.
 
@@ -583,39 +583,39 @@ Conditionnel належить до наслідкової частини.
 
 ## 9.2. Quoique
 
-> §§MDEMPH0§§  
+> **Quoiqu'il soit tard, nous continuons.**  
 > Хоча вже пізно, ми продовжуємо.
 
-§§MDEMPH0§§ пишеться разом і функціонує як сполучник підрядності.
+**Quoique** пишеться разом і функціонує як сполучник підрядності.
 
 Не плутайте:
 
-> §§MDEMPH0§§ = хоча
+> **quoique** = хоча
 
-> §§MDEMPH0§§ = що б не / незалежно від того, що
+> **quoi que** = що б не / незалежно від того, що
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Quoiqu'il soit tard, nous continuons.**
 
-> §§MDEMPH0§§
+> **Quoi que tu fasses, je serai là.**
 
 ---
 
 ## 9.3. Même si
 
-> §§MDEMPH0§§  
+> **Même s'il pleut, nous sortirons.**  
 > Навіть якщо буде дощ, ми вийдемо.
 
-На відміну від §§MDEMPH0§§, §§MDEMPH1§§ не вимагає subjonctif:
+На відміну від **bien que**, **même si** не вимагає subjonctif:
 
-> §§MDEMPH0§§
+> **même si + indicatif**
 
 Це важливий контраст:
 
-> §§MDEMPH0§§
+> **Bien qu'il soit malade...**
 
-> §§MDEMPH0§§
+> **Même s'il est malade...**
 
 ---
 
@@ -623,81 +623,81 @@ Conditionnel належить до наслідкової частини.
 
 Французька має складніші допустові конструкції:
 
-> §§MDEMPH0§§  
+> **Quel que soit le résultat, nous continuerons.**  
 > Яким би не був результат, ми продовжимо.
 
-> §§MDEMPH0§§  
+> **Quelle que soit la raison...**  
 > Якою б не була причина...
 
 А також:
 
-> §§MDEMPH0§§  
+> **Quelque difficile que soit le problème...**  
 > Якою б складною не була проблема...
 
 У таких конструкціях потрібно уважно розрізняти:
 
-> §§MDEMPH0§§ — два слова;
+> **quel que** — два слова;
 
-> §§MDEMPH0§§ — інша конструкція.
+> **quelque... que** — інша конструкція.
 
 ---
 
-# 10. FR-484 — Умова та час
+# 10. Умова та час
 
 ## 10.1. Умовні конструкції ширші за si
 
-Умова може виражатися не лише §§MDEMPH0§§:
+Умова може виражатися не лише **si**:
 
-> §§MDEMPH0§§
+> **à condition que**
 
-> §§MDEMPH0§§
+> **à moins que**
 
-> §§MDEMPH0§§
+> **pourvu que**
 
-> §§MDEMPH0§§
+> **dans le cas où**
 
-> §§MDEMPH0§§
+> **en cas de + nom**
 
 Наприклад:
 
-> §§MDEMPH0§§  
+> **Tu peux venir à condition que tu sois à l'heure.**  
 > Ти можеш прийти за умови, що будеш вчасно.
 
-> §§MDEMPH0§§  
+> **Nous sortirons à moins qu'il ne pleuve.**  
 > Ми вийдемо, якщо тільки не буде дощу.
 
-> §§MDEMPH0§§  
+> **Pourvu qu'il fasse beau !**  
 > Аби тільки була гарна погода!
 
-Після §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ типовим є §§MDEMPH3§§.
+Після **à condition que**, **à moins que**, **pourvu que** типовим є **subjonctif**.
 
 ---
 
 ## 10.2. Умова з dans le cas où
 
-> §§MDEMPH0§§  
+> **Dans le cas où vous auriez besoin d'aide, contactez-nous.**  
 > У разі, якщо вам знадобиться допомога, зв'яжіться з нами.
 
-Після §§MDEMPH0§§ можливий §§MDEMPH1§§.
+Після **dans le cas où** можливий **conditionnel**.
 
-Це не те саме, що класична модель §§MDEMPH0§§.
+Це не те саме, що класична модель **si + présent → futur**.
 
 ---
 
 ## 10.3. En cas de
 
-> §§MDEMPH0§§  
+> **En cas de problème, contactez-nous.**  
 > У разі проблеми зв'яжіться з нами.
 
-Тут після §§MDEMPH0§§ стоїть іменна група, а не підрядне речення.
+Тут після **en cas de** стоїть іменна група, а не підрядне речення.
 
 Тому:
 
-> §§MDEMPH0§§
+> **en cas de + nom**
 
 не слід механічно перетворювати на:
 
-> ❌ §§MDEMPH0§§
+> ❌ **en cas que...**
 
 ---
 
@@ -705,22 +705,22 @@ Conditionnel належить до наслідкової частини.
 
 ## 11.1. Quand / lorsque
 
-> §§MDEMPH0§§  
+> **Quand tu arriveras, nous commencerons.**  
 > Коли ти прийдеш, ми почнемо.
 
-> §§MDEMPH0§§  
+> **Lorsque tu arriveras, nous commencerons.**  
 > Коли ти прийдеш, ми почнемо.
 
-§§MDEMPH0§§ часто має трохи більш письмовий або формальний характер, але обидва засоби є нормативними.
+**Lorsque** часто має трохи більш письмовий або формальний характер, але обидва засоби є нормативними.
 
 ---
 
 ## 11.2. Dès que / aussitôt que
 
-> §§MDEMPH0§§  
+> **Dès que tu arrives, appelle-moi.**  
 > Щойно прийдеш, подзвони мені.
 
-> §§MDEMPH0§§  
+> **Dès qu'il arrivera, nous commencerons.**  
 > Щойно він прийде, ми почнемо.
 
 Вони позначають момент, після якого інша подія відбувається одразу або майже одразу.
@@ -729,53 +729,53 @@ Conditionnel належить до наслідкової частини.
 
 ## 11.3. Avant que
 
-> §§MDEMPH0§§  
+> **Pars avant qu'il n'arrive.**  
 > Іди до того, як він прийде.
 
 Типова конструкція:
 
-> §§MDEMPH0§§
+> **avant que + subjonctif**
 
-Можливе §§MDEMPH0§§:
+Можливе **ne explétif**:
 
-> §§MDEMPH0§§
+> **avant qu'il n'arrive**
 
-Це §§MDEMPH0§§ не заперечує подію.
+Це **ne** не заперечує подію.
 
 ---
 
 ## 11.4. Après que
 
-> §§MDEMPH0§§  
+> **Après qu'il est arrivé, nous avons commencé.**  
 > Після того як він прийшов, ми почали.
 
-У нормативній французькій §§MDEMPH0§§ традиційно керує §§MDEMPH1§§, оскільки подія подається як здійснена або встановлена:
+У нормативній французькій **après que** традиційно керує **indicatif**, оскільки подія подається як здійснена або встановлена:
 
-> §§MDEMPH0§§
+> **après qu'il est arrivé**
 
-Не переносіть сюди автоматично §§MDEMPH0§§ з §§MDEMPH1§§.
+Не переносіть сюди автоматично **subjonctif** з **avant que**.
 
 ---
 
 ## 11.5. Pendant que / tandis que
 
-> §§MDEMPH0§§  
+> **Pendant qu'il travaille, j'étudie.**  
 > Поки він працює, я навчаюся.
 
-Тут §§MDEMPH0§§ виражає одночасність.
+Тут **pendant que** виражає одночасність.
 
-§§MDEMPH0§§ може також виражати одночасність, але часто має контрастивний відтінок:
+**Tandis que** може також виражати одночасність, але часто має контрастивний відтінок:
 
-> §§MDEMPH0§§
+> **Il travaille tandis que son frère se repose.**
 
 ---
 
 ## 11.6. Depuis que
 
-> §§MDEMPH0§§  
+> **Depuis qu'il habite ici, il prend le métro.**  
 > Відтоді як він живе тут, він користується метро.
 
-§§MDEMPH0§§ встановлює початкову точку періоду, який триває до моменту відліку.
+**Depuis que** встановлює початкову точку періоду, який триває до моменту відліку.
 
 ---
 
@@ -787,45 +787,45 @@ Conditionnel належить до наслідкової частини.
 
 ### Comme
 
-> §§MDEMPH0§§
+> **Comme il pleuvait, nous sommes restés.**
 
 причина.
 
-> §§MDEMPH0§§
+> **Il est grand comme son père.**
 
 порівняння.
 
 ### Alors que
 
-> §§MDEMPH0§§
+> **Alors qu'il travaillait, je lisais.**
 
 одночасність.
 
-> §§MDEMPH0§§
+> **Il travaille alors que son frère se repose.**
 
 контраст.
 
 ### Si
 
-> §§MDEMPH0§§
+> **Si tu viens, nous partirons.**
 
 умова.
 
-> §§MDEMPH0§§
+> **Je ne sais pas si tu viens.**
 
 непряме питання.
 
 ### Que
 
-> §§MDEMPH0§§
+> **Je pense qu'il viendra.**
 
 complétive.
 
-> §§MDEMPH0§§
+> **Le livre que je lis...**
 
 relative.
 
-Тому спочатку визначайте §§MDEMPH0§§, а потім перекладайте сполучник.
+Тому спочатку визначайте **структуру і функцію**, а потім перекладайте сполучник.
 
 ---
 
@@ -835,25 +835,25 @@ relative.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Parce qu'il est malade...**
 
-§§MDEMPH0§§ — повідомлення про причину як факт.
+**indicatif** — повідомлення про причину як факт.
 
-> §§MDEMPH0§§
+> **Bien qu'il soit malade...**
 
-§§MDEMPH0§§ — допустова конструкція.
+**subjonctif** — допустова конструкція.
 
-> §§MDEMPH0§§
+> **Pour qu'il puisse venir...**
 
-§§MDEMPH0§§ — мета.
+**subjonctif** — мета.
 
-> §§MDEMPH0§§
+> **Après qu'il est arrivé...**
 
-§§MDEMPH0§§ — подія подається як здійснена.
+**indicatif** — подія подається як здійснена.
 
-> §§MDEMPH0§§
+> **Avant qu'il n'arrive...**
 
-§§MDEMPH0§§ — подія ще не здійснена в точці відліку.
+**subjonctif** — подія ще не здійснена в точці відліку.
 
 Вибір способу є частиною граматичної конструкції, а не довільною стилістичною прикрасою.
 
@@ -863,16 +863,16 @@ relative.
 
 | Відношення | Типові засоби | Приклад |
 |---|---|---|
-| зміст | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| відносне | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| умова | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| причина | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| наслідок | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| мета | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| протиставлення | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| поступка | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| умова / обмеження | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| час | §§MDEMPH0§§ | §§MDEMPH1§§ |
+| зміст | **que** | **Je pense qu'il viendra.** |
+| відносне | **qui, que, dont, où...** | **Le livre que je lis...** |
+| умова | **si** | **Si tu viens, nous partirons.** |
+| причина | **parce que, puisque, comme** | **Je reste parce qu'il pleut.** |
+| наслідок | **si/tellement/tant... que** | **Il est tellement fatigué qu'il dort.** |
+| мета | **pour que, afin que** | **Je parle lentement pour qu'il comprenne.** |
+| протиставлення | **alors que, tandis que** | **Il travaille alors que je me repose.** |
+| поступка | **bien que, quoique, même si** | **Bien qu'il soit tard, nous continuons.** |
+| умова / обмеження | **à condition que, à moins que** | **À condition qu'il vienne...** |
+| час | **quand, lorsque, dès que, avant que, après que...** | **Quand il arrivera, nous partirons.** |
 
 ---
 
@@ -880,9 +880,9 @@ relative.
 
 ## Parce que / car
 
-> §§MDEMPH0§§
+> **Parce qu'il est malade, il reste chez lui.**
 
-> §§MDEMPH0§§
+> **Il reste chez lui, car il est malade.**
 
 Перше — підрядність.
 
@@ -892,11 +892,11 @@ relative.
 
 ## Pour / pour que
 
-> §§MDEMPH0§§
+> **Je travaille pour réussir.**
 
 Один суб'єкт.
 
-> §§MDEMPH0§§
+> **Je travaille pour que tu réussisses.**
 
 Різні суб'єкти.
 
@@ -904,35 +904,35 @@ relative.
 
 ## Bien que / même si
 
-> §§MDEMPH0§§
+> **Bien qu'il soit malade, il travaille.**
 
-> §§MDEMPH0§§
+> **Même s'il est malade, il travaille.**
 
-§§MDEMPH0§§
+**Bien que + subjonctif.**
 
-§§MDEMPH0§§
+**Même si + indicatif.**
 
 ---
 
 ## Avant que / après que
 
-> §§MDEMPH0§§
+> **Avant qu'il n'arrive...**
 
-> §§MDEMPH0§§
+> **Après qu'il est arrivé...**
 
 Традиційний нормативний контраст:
 
-> §§MDEMPH0§§
+> **avant que + subjonctif**
 
-> §§MDEMPH0§§
+> **après que + indicatif**
 
 ---
 
 ## Si conditionnel / si interrogatif
 
-> §§MDEMPH0§§
+> **Si tu viens, nous partirons.**
 
-> §§MDEMPH0§§
+> **Je ne sais pas si tu viendras.**
 
 Умова ≠ непряме питання.
 
@@ -942,55 +942,55 @@ relative.
 
 ### 1. Conditionnel після si
 
-❌ §§MDEMPH0§§
+❌ **Si tu viendrais, je serais content.**
 
-✅ §§MDEMPH0§§
+✅ **Si tu venais, je serais content.**
 
 ---
 
 ### 2. Subjonctif після après que
 
-❌ §§MDEMPH0§§
+❌ **Après qu'il soit arrivé, nous avons commencé.**
 
 Для нормативного нейтрального французького:
 
-✅ §§MDEMPH0§§
+✅ **Après qu'il est arrivé, nous avons commencé.**
 
 ---
 
 ### 3. Indicatif після bien que
 
-❌ §§MDEMPH0§§
+❌ **Bien qu'il est malade, il travaille.**
 
-✅ §§MDEMPH0§§
+✅ **Bien qu'il soit malade, il travaille.**
 
 ---
 
 ### 4. Однаковий підмет із pour que без потреби
 
-❌ §§MDEMPH0§§
+❌ **Je travaille pour que je réussisse.**
 
 Якщо суб'єкт той самий:
 
-✅ §§MDEMPH0§§
+✅ **Je travaille pour réussir.**
 
 ---
 
 ### 5. Car замість parce que на початку
 
-❌ §§MDEMPH0§§
+❌ **Car il pleut, nous restons.**
 
-✅ §§MDEMPH0§§
+✅ **Parce qu'il pleut, nous restons.**
 
 ---
 
 ### 6. Quoique / quoi que
 
-> §§MDEMPH0§§
+> **Quoiqu'il soit tard...**
 
 = хоча вже пізно.
 
-> §§MDEMPH0§§
+> **Quoi que tu fasses...**
 
 = що б ти не робив.
 
@@ -998,9 +998,9 @@ relative.
 
 ### 7. Стискання alors que / tandis que
 
-❌ §§MDEMPH0§§
+❌ **Il travaille que son frère se repose.**
 
-✅ §§MDEMPH0§§
+✅ **Il travaille alors que son frère se repose.**
 
 ---
 
@@ -1010,7 +1010,7 @@ relative.
 
 ### Крок 1. Знайдіть предикації
 
-> §§MDEMPH0§§
+> **Je reste / parce qu'il pleut.**
 
 ### Крок 2. Визначте відношення
 
@@ -1022,31 +1022,31 @@ relative.
 
 ### Крок 4. Виберіть маркер
 
-> §§MDEMPH0§§
+> **parce que**
 
 ### Крок 5. Перевірте спосіб
 
-> §§MDEMPH0§§
+> **indicatif**
 
 ### Крок 6. Перевірте часову перспективу
 
-> §§MDEMPH0§§
+> **parce qu'il pleut**
 
 а не довільний час.
 
 ### Крок 7. Перевірте порядок частин
 
-> §§MDEMPH0§§
+> **Parce qu'il pleut, je reste.**
 
 або:
 
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
 
 ### Крок 8. Перевірте пунктуацію
 
 При винесенні підрядної вперед кома часто оформлює її межу:
 
-> §§MDEMPH0§§
+> **Quand il arrivera, nous partirons.**
 
 ---
 
@@ -1054,37 +1054,37 @@ relative.
 
 ### Coordination / subordination
 
-> §§MDEMPH0§§
+> **Il pleut, donc je reste.**
 
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
 
 ### Cause / concession
 
-> §§MDEMPH0§§
+> **Je reste parce qu'il pleut.**
 
-> §§MDEMPH0§§
+> **Même s'il pleut, je sors.**
 
 ### Purpose / result
 
-> §§MDEMPH0§§
+> **Je parle lentement pour qu'il comprenne.**
 
-> §§MDEMPH0§§
+> **Je parle tellement lentement qu'il s'ennuie.**
 
 ### Condition / time
 
-> §§MDEMPH0§§
+> **Si tu viens, nous partirons.**
 
-> §§MDEMPH0§§
+> **Quand tu viendras, nous partirons.**
 
 ### Relative / complétive
 
-> §§MDEMPH0§§
+> **Le livre que je lis est intéressant.**
 
-> §§MDEMPH0§§
+> **Je sais que tu lis.**
 
-У першому §§MDEMPH0§§ пов'язаний з іменником §§MDEMPH1§§.
+У першому **que** пов'язаний з іменником **le livre**.
 
-У другому §§MDEMPH0§§ передає зміст знання.
+У другому **que tu lis** передає зміст знання.
 
 ---
 
@@ -1092,13 +1092,13 @@ relative.
 
 ## Вправа 1. Визначте тип підрядної
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
-6. §§MDEMPH0§§
-7. §§MDEMPH0§§
+1. **Je pense qu'il viendra.**
+2. **Le livre que je lis est intéressant.**
+3. **Parce qu'il pleut, nous restons ici.**
+4. **Si tu viens, nous partirons.**
+5. **Je travaille pour que tu puisses réussir.**
+6. **Bien qu'il soit tard, nous continuons.**
+7. **Quand il arrivera, nous commencerons.**
 
 ### Відповіді
 
@@ -1114,57 +1114,57 @@ relative.
 
 ## Вправа 2. Виберіть засіб
 
-1. §§MDEMPH0§§ — причина.
-2. §§MDEMPH0§§ — мета.
-3. §§MDEMPH0§§ — поступка.
-4. §§MDEMPH0§§ — умова.
-5. §§MDEMPH0§§ — час.
+1. **___ il pleut, nous resterons ici.** — причина.
+2. **Je travaille ___ tu puisses partir.** — мета.
+3. **___ il soit tard, nous continuons.** — поступка.
+4. **___ tu viens, nous partirons.** — умова.
+5. **___ il arrivera, nous commencerons.** — час.
 
 ### Один із нормативних варіантів
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
+1. **Parce qu'**
+2. **pour que**
+3. **Bien qu'**
+4. **Si**
+5. **Quand**
 
 ---
 
 ## Вправа 3. Виправте
 
-> §§MDEMPH0§§
+> **Si tu viendrais, je serais content.**
 
-> §§MDEMPH0§§
+> **Bien qu'il est malade, il travaille.**
 
-> §§MDEMPH0§§
+> **Je travaille pour que je réussisse.**
 
-> §§MDEMPH0§§
+> **Car il pleut, nous restons.**
 
 ### Відповіді
 
-> §§MDEMPH0§§
+> **Si tu venais, je serais content.**
 
-> §§MDEMPH0§§
+> **Bien qu'il soit malade, il travaille.**
 
-> §§MDEMPH0§§
+> **Je travaille pour réussir.**
 
-> §§MDEMPH0§§
+> **Parce qu'il pleut, nous restons.**
 
 ---
 
 # 20. Головне
 
-1. §§MDEMPH0§§ означає синтаксичну залежність однієї частини від іншої.
+1. **Subordination** означає синтаксичну залежність однієї частини від іншої.
 2. Підрядні бувають змістовими, відносними та обставинними.
-3. §§MDEMPH0§§ може вводити різні конструкції; форма сама по собі не визначає функцію.
+3. **Que** може вводити різні конструкції; форма сама по собі не визначає функцію.
 4. Relative має антецедент.
-5. §§MDEMPH0§§ може виражати умову або вводити непряме питання.
-6. §§MDEMPH0§§ і §§MDEMPH1§§ не є синтаксичними дублетами.
-7. §§MDEMPH0§§ природний при спільному підметі; §§MDEMPH1§§ потрібний, коли підмети різні.
-8. §§MDEMPH0§§ виражають поступку.
-9. §§MDEMPH0§§ виражає гіпотетичну або допустову умову.
-10. §§MDEMPH0§§ і §§MDEMPH1§§ мають різну часову перспективу.
-11. §§MDEMPH0§§ організують часові відношення, але не «вимагають одного часу» незалежно від контексту.
-12. §§MDEMPH0§§ може виражати результат або мету залежно від значення та способу дієслова.
+5. **Si** може виражати умову або вводити непряме питання.
+6. **Parce que** і **car** не є синтаксичними дублетами.
+7. **Pour + infinitif** природний при спільному підметі; **pour que + subjonctif** потрібний, коли підмети різні.
+8. **Bien que / quoique + subjonctif** виражають поступку.
+9. **Même si + indicatif** виражає гіпотетичну або допустову умову.
+10. **Avant que + subjonctif** і **après que + indicatif** мають різну часову перспективу.
+11. **Quand, lorsque, dès que, pendant que, depuis que** організують часові відношення, але не «вимагають одного часу» незалежно від контексту.
+12. **De sorte que** може виражати результат або мету залежно від значення та способу дієслова.
 13. Підрядність треба аналізувати за функцією, а не за одним сполучником.
-14. Найкращий алгоритм: §§MDEMPH0§§.
+14. Найкращий алгоритм: **предикація → відношення → тип підрядної → сполучник → спосіб → час → порядок → пунктуація**.

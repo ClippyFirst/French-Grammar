@@ -24,42 +24,42 @@ variant: []
 aliases: []
 tags: []
 ---
-§§MDEMPH0§§ виражає супровід, наявність або засіб; §§MDEMPH1§§ — відсутність чи виконання дії без певного компонента.
+**Avec** виражає супровід, наявність або засіб; **sans** — відсутність чи виконання дії без певного компонента.
 
 ## 1. Супровід
 
-§§MDEMPH0§§
+*Je viens avec Paul.*
 
-§§MDEMPH0§§
+*Nous sortons avec nos amis.*
 
 ## 2. Інструмент/засіб
 
-§§MDEMPH0§§.
+*écrire avec un stylo*.
 
 ## 3. Sans
 
-§§MDEMPH0§§
+*Il travaille sans ordinateur.*
 
-§§MDEMPH0§§
+*Elle est partie sans dire au revoir.*
 
-Перед інфінітивом §§MDEMPH0§§ може вводити дію, яка не відбулася.
+Перед інфінітивом **sans** може вводити дію, яка не відбулася.
 
 ## 4. Контраст
 
-§§MDEMPH0§§ ↔ §§MDEMPH1§§.
+*avec lui* ↔ *sans lui*.
 
-Форма займенника після прийменника є тонічною: §§MDEMPH0§§.
+Форма займенника після прийменника є тонічною: *avec moi, sans toi, avec eux*.
 
 ## Алгоритм
 
-1. Чи є супровід/наявність? → §§MDEMPH0§§.
-2. Чи відсутній компонент? → §§MDEMPH0§§.
+1. Чи є супровід/наявність? → **avec**.
+2. Чи відсутній компонент? → **sans**.
 3. Перед займенником використовуй відповідну тонічну форму.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je viens ___ toi.* → **avec**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Il est parti ___ moi.* → **sans**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*écrire ___ un stylo* → **avec**.

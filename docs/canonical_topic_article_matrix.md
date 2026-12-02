@@ -626,8 +626,8 @@
 | `FR-606` | [Модальність обов'язку](../content/fr/modality-obligation.md) |
 | `FR-607` | [Модальність дозволу](../content/fr/modality-permission.md) |
 | `FR-608` | [Евіденційна / дистанційна функція conditionnel](../content/fr/conditionnel-evidential.md) |
-| `FR-609` | [Узгодження після кількісних виразів](../content/fr/number-quantifier-agreement.md) |
-| `FR-610` | [Узгодження в конструкціях приблизної кількості](../content/fr/approximate-quantity-agreement.md) |
+| `FR-609` | [Пряма мова](../content/fr/direct-speech.md) |
+| `FR-610` | [Цитування](../content/fr/quotation.md) |
 | `FR-611` | [Непряма розповідь](../content/fr/reported-narrative.md) |
 | `FR-612` | [Непряме питання](../content/fr/indirect-question.md) |
 | `FR-613` | [Непрямий наказ і прохання](../content/fr/indirect-command-request.md) |
@@ -743,7 +743,7 @@
 | `FR-723` | [Laisser + infinitif: дозволова конструкція](../content/fr/laisser-infinitive.md) |
 | `FR-724` | [Суб'єкт інфінітива та контроль](../content/fr/infinitive-control.md) |
 | `FR-725` | [Неповні дієслівні парадигми](../content/fr/defective-verbs.md) |
-| `FR-726` | [Присвійність, означений артикль і частини тіла](../content/fr/body-parts-definite-contrast.md) |
+| `FR-726` | [Присвійні детермінативи й означений артикль: тіло та одяг](../content/fr/body-parts-definite-contrast.md) |
 | `FR-727` | [Присвійність, означений артикль, частини тіла та одяг](../content/fr/possession-body-clothes.md) |
 | `FR-728` | [Французькі interrogatives ↔ українські способи формування питань](../content/fr/interrogative-adverbs.md) |
 | `FR-729` | [Окличні конструкції у французькій](../content/fr/exclamatives.md) |

@@ -23,7 +23,7 @@ toc: true
 featured: false
 variant: []
 ---
-# Умовні конструкції з §§MDEMPH0§§
+# Умовні конструкції з **si**
 
 Французькі умовні конструкції не зводяться до однієї таблиці «перший / другий / третій тип». Важливо розрізняти:
 
@@ -31,7 +31,7 @@ variant: []
 - чи мовець уявляє альтернативну ситуацію;
 - чи умова належить до минулого й уже не може бути виконана;
 - коли саме проявляється наслідок;
-- чи §§MDEMPH0§§ означає «якщо», а не «чи»;
+- чи **si** означає «якщо», а не «чи»;
 - чи використовується інша конструкція для вираження умови.
 
 Основна система має три центральні моделі, але між ними існують змішані та альтернативні конструкції.
@@ -42,21 +42,21 @@ variant: []
 
 | Функція | Умова | Типовий наслідок |
 |---|---|---|
-| відкрита / реальна | §§MDEMPH0§§ | présent, futur, impératif тощо |
-| гіпотетична | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| нереалізована в минулому | §§MDEMPH0§§ | §§MDEMPH1§§ |
+| відкрита / реальна | **si + présent** | présent, futur, impératif тощо |
+| гіпотетична | **si + imparfait** | **conditionnel présent** |
+| нереалізована в минулому | **si + plus-que-parfait** | **conditionnel passé** |
 
-Це §§MDEMPH0§§, а не механічний алгоритм. У реальному тексті наслідок може мати інший час, якщо його власна часова перспектива цього вимагає.
+Це **моделі**, а не механічний алгоритм. У реальному тексті наслідок може мати інший час, якщо його власна часова перспектива цього вимагає.
 
 ### Три базові приклади
 
-§§MDEMPH0§§  
+**Si tu viens, nous partirons.**  
 → Якщо ти прийдеш, ми вирушимо.
 
-§§MDEMPH0§§  
+**Si tu venais, nous partirions.**  
 → Якби ти прийшов, ми вирушили б.
 
-§§MDEMPH0§§  
+**Si tu étais venu, nous serions partis.**  
 → Якби ти прийшов, ми вирушили б.
 
 У третьому реченні йдеться про минулу ситуацію, яка вже не може бути змінена.
@@ -65,38 +65,38 @@ variant: []
 
 ## 2. Реальні та відкриті умови — FR-376
 
-§§MDEMPH0§§ використовується, коли мовець не подає умову як суто уявну або закриту для реалізації.
+**Si + présent** використовується, коли мовець не подає умову як суто уявну або закриту для реалізації.
 
 ### Présent → futur
 
-§§MDEMPH0§§
+**Si tu viens demain, nous dînerons ensemble.**
 
-§§MDEMPH0§§
+**Si j'ai le temps, je t'appellerai ce soir.**
 
-Французька не ставить futur у підрядній після умовного §§MDEMPH0§§ лише тому, що ситуація відноситься до майбутнього.
+Французька не ставить futur у підрядній після умовного **si** лише тому, що ситуація відноситься до майбутнього.
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Si tu viendras demain, je serai content.*  
+✅ **Si tu viens demain, je serai content.**
 
 ### Présent → présent
 
-§§MDEMPH0§§
+**Si je suis fatigué, je dors mal.**
 
-§§MDEMPH0§§
+**Si on chauffe l'eau à 100 °C, elle bout.**
 
 Тут умова може виражати звичну закономірність або загальне співвідношення.
 
 ### Présent → impératif
 
-§§MDEMPH0§§
+**Si tu as des questions, appelle-moi.**
 
-§§MDEMPH0§§
+**Si vous avez besoin d'aide, contactez-nous.**
 
 Наслідок може бути наказом, проханням або інструкцією.
 
 ### Présent → futur antérieur
 
-§§MDEMPH0§§
+**Si tu commences maintenant, tu auras terminé avant midi.**
 
 Умова залишається відкритою, а наслідок описує завершення дії до майбутньої межі.
 
@@ -106,28 +106,28 @@ variant: []
 
 Типова модель:
 
-§§MDEMPH0§§
+**si + imparfait → conditionnel présent**
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Si j'avais plus de temps, je voyagerais davantage.**
+- **Si nous habitions à Paris, nous prendrions le métro tous les jours.**
+- **Si tu travaillais moins, tu serais moins fatigué.**
 
-Тут §§MDEMPH0§§ не обов'язково позначає минуле. Він може маркувати §§MDEMPH1§§: мовець розглядає ситуацію як уявну або неактуальну для теперішньої реальності.
+Тут **imparfait** не обов'язково позначає минуле. Він може маркувати **модальну дистанцію**: мовець розглядає ситуацію як уявну або неактуальну для теперішньої реальності.
 
 Порівняйте:
 
-§§MDEMPH0§§
+**Si j'ai le temps, je viendrai.**
 
 → реальна можливість.
 
-§§MDEMPH0§§
+**Si j'avais le temps, je viendrais.**
 
 → гіпотетична ситуація.
 
 Українська аналогія:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **якщо матиму час, прийду**;
+- **якби мав час, прийшов би**.
 
 Це функціональна відповідність, а не механічний переклад форм.
 
@@ -135,15 +135,15 @@ variant: []
 
 ## 4. Гіпотеза не означає «неможливо»
 
-§§MDEMPH0§§
+**Si j'avais plus de temps, je voyagerais davantage.**
 
-не обов'язково означає, що людина §§MDEMPH0§§ мати більше часу.
+не обов'язково означає, що людина **фізично не може** мати більше часу.
 
 Конструкція може просто створювати дистанцію від фактичної ситуації:
 
 > «За теперішніх умов у мене недостатньо часу; уявімо іншу ситуацію».
 
-Тому §§MDEMPH0§§ не варто називати виключно «формою нереальності». Точніше говорити про §§MDEMPH1§§.
+Тому **si + imparfait** не варто називати виключно «формою нереальності». Точніше говорити про **гіпотетичність / дистанцію від актуального стану**.
 
 ---
 
@@ -151,26 +151,26 @@ variant: []
 
 Типова модель:
 
-§§MDEMPH0§§
+**si + plus-que-parfait → conditionnel passé**
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Si j'avais étudié davantage, j'aurais réussi l'examen.**
+- **Si nous étions partis plus tôt, nous serions arrivés à l'heure.**
+- **Si elle avait accepté, elle aurait travaillé avec nous.**
 
 Умова належить до минулого й не була реалізована.
 
 ### Заборона conditionnel після si
 
-❌ §§MDEMPH0§§
+❌ *Si j'aurais étudié davantage, j'aurais réussi.*
 
-✅ §§MDEMPH0§§
+✅ **Si j'avais étudié davantage, j'aurais réussi.**
 
 ### Чому plus-que-parfait?
 
-Тому що умовна подія вже розташована §§MDEMPH0§§:
+Тому що умовна подія вже розташована **перед точкою відліку в минулому**:
 
-§§MDEMPH0§§ → передбачувана умова  
-§§MDEMPH0§§ → гіпотетичний наслідок
+**j'avais étudié** → передбачувана умова  
+**j'aurais réussi** → гіпотетичний наслідок
 
 ---
 
@@ -180,116 +180,116 @@ variant: []
 
 ### Минуле → теперішнє
 
-§§MDEMPH0§§
+**Si j'avais accepté ce poste, je travaillerais à Paris aujourd'hui.**
 
 Минуле рішення пояснює теперішній стан.
 
-§§MDEMPH0§§
+**Si elle avait étudié la médecine, elle serait médecin aujourd'hui.**
 
 ### Теперішня характеристика → минулий результат
 
-§§MDEMPH0§§
+**Si j'étais plus organisé, j'aurais terminé le projet hier.**
 
 Тут гіпотетична характеристика стосується теперішнього, а результат — минулого.
 
 Тому не вчіть умовні конструкції як три ізольовані «типи». Відстежуйте дві осі:
 
-1. §§MDEMPH0§§ умови;
-2. §§MDEMPH0§§ наслідку.
+1. **модальну дистанцію** умови;
+2. **часову локалізацію** наслідку.
 
 ---
 
 ## 7. Повна система реальної умови
 
-Для §§MDEMPH0§§ наслідок не обмежений futur.
+Для **si + présent** наслідок не обмежений futur.
 
 Можливі:
 
-- §§MDEMPH0§§ — звичайна закономірність;
-- §§MDEMPH0§§ — майбутній наслідок;
-- §§MDEMPH0§§ — завершення до майбутньої межі;
-- §§MDEMPH0§§ — наказ / прохання / інструкція;
+- **présent** — звичайна закономірність;
+- **futur simple** — майбутній наслідок;
+- **futur antérieur** — завершення до майбутньої межі;
+- **impératif** — наказ / прохання / інструкція;
 - інші форми, якщо їх підтримує контекст.
 
 Наприклад:
 
-§§MDEMPH0§§
+**Si tu viens, nous mangeons ensemble.**
 
 може описувати домовленість або типовий план у відповідному контексті.
 
-§§MDEMPH0§§
+**Si tu viens, nous aurons déjà commencé.**
 
 → до моменту твого приходу дія вже буде розпочата.
 
-Отже, формула §§MDEMPH0§§ корисна для початку, але не вичерпує системи.
+Отже, формула **si + présent → futur** корисна для початку, але не вичерпує системи.
 
 ---
 
-## 8. Умовне §§MDEMPH0§§ та непряме питання
+## 8. Умовне **si** та непряме питання
 
-Слово §§MDEMPH0§§ має щонайменше дві принципово різні функції.
+Слово **si** має щонайменше дві принципово різні функції.
 
-### §§MDEMPH0§§
+### **si = якщо**
 
-§§MDEMPH0§§
+**Si tu viens, nous partirons.**
 
-### §§MDEMPH0§§
+### **si = чи**
 
-§§MDEMPH0§§
+**Je ne sais pas si tu viendras.**
 
-У другому випадку §§MDEMPH0§§ вводить непряме питання. Тому після нього futur можливий:
+У другому випадку **si** вводить непряме питання. Тому після нього futur можливий:
 
-§§MDEMPH0§§
+**Je me demande s'il viendra demain.**
 
-Не можна переносити правило умовних речень на всі випадки слова §§MDEMPH0§§.
+Не можна переносити правило умовних речень на всі випадки слова **si**.
 
 ---
 
 ## 9. Альтернативні умовні конструкції — FR-379
 
-Французька може виражати умову не тільки за допомогою §§MDEMPH0§§.
+Французька може виражати умову не тільки за допомогою **si**.
 
-### §§MDEMPH0§§
+### **à condition que + subjonctif**
 
-§§MDEMPH0§§
+**Je viendrai à condition que tu sois là.**
 
 → Я прийду за умови, що ти будеш там.
 
 Умова подається як вимога, виконання якої відкриває можливість наслідку.
 
-### §§MDEMPH0§§
+### **à moins que + subjonctif**
 
-§§MDEMPH0§§
+**Nous partirons à moins qu'il ne pleuve.**
 
 → Ми вирушимо, якщо тільки не буде дощу.
 
 Тут умова має значення винятку.
 
-У письмовій французькій після §§MDEMPH0§§ може з'являтися §§MDEMPH1§§:
+У письмовій французькій після **à moins que** може з'являтися **ne explétif**:
 
-§§MDEMPH0§§
+**à moins qu'il ne pleuve**
 
-Це §§MDEMPH0§§ звичайне заперечення «не буде дощу» в структурному сенсі.
+Це **не** звичайне заперечення «не буде дощу» в структурному сенсі.
 
-### §§MDEMPH0§§
+### **pourvu que + subjonctif**
 
-§§MDEMPH0§§
+**Je viendrai, pourvu que tu sois disponible.**
 
 → Я прийду, аби тільки ти був вільний / за умови, що ти будеш вільний.
 
 Конструкція виражає умову, часто з відтінком побажання або застереження.
 
-### §§MDEMPH0§§
+### **dans le cas où + conditionnel**
 
-§§MDEMPH0§§
+**Dans le cas où vous auriez besoin d'aide, contactez-nous.**
 
 → У разі, якщо вам знадобиться допомога, зв'яжіться з нами.
 
-Тут conditionnel є частиною іншої умовної конструкції; це не підрядна §§MDEMPH0§§.
+Тут conditionnel є частиною іншої умовної конструкції; це не підрядна **si**.
 
-### §§MDEMPH0§§
+### **à supposer que + subjonctif**
 
-§§MDEMPH0§§
+**À supposer qu'il soit disponible, nous pourrions commencer.**
 
 → Припустімо, що він доступний; тоді ми могли б почати.
 
@@ -301,23 +301,23 @@ variant: []
 
 У письмовій французькій умова може бути стиснена.
 
-### §§MDEMPH0§§
+### **en cas de + nom**
 
-§§MDEMPH0§§
+**En cas de problème, contactez-nous.**
 
 → У разі проблеми зв'яжіться з нами.
 
-### §§MDEMPH0§§
+### **en cas de + infinitif**
 
-Можливі сталі контекстні конструкції з інфінітивом, але їх не слід механічно підміняти §§MDEMPH0§§. Вибір залежить від структури речення.
+Можливі сталі контекстні конструкції з інфінітивом, але їх не слід механічно підміняти **si**. Вибір залежить від структури речення.
 
-### §§MDEMPH0§§
+### **à défaut de + nom / infinitif**
 
-§§MDEMPH0§§
+**À défaut de réponse, nous annulerons la demande.**
 
 → За відсутності відповіді ми скасуємо запит.
 
-Це вже не проста розмовна модель §§MDEMPH0§§, а компактний письмовий спосіб подати умову або передумову.
+Це вже не проста розмовна модель **si**, а компактний письмовий спосіб подати умову або передумову.
 
 ---
 
@@ -325,15 +325,15 @@ variant: []
 
 У реальній умові наслідком може бути наказ:
 
-§§MDEMPH0§§
+**Si tu vois Marie, appelle-moi.**
 
-§§MDEMPH0§§
+**Si vous avez un problème, contactez le service technique.**
 
 Українською обидві частини часто перекладаються майбутнім або наказовим способом залежно від контексту:
 
 > Якщо побачиш Марію, подзвони мені.
 
-Французька при цьому не потребує futur після §§MDEMPH0§§.
+Французька при цьому не потребує futur після **si**.
 
 ---
 
@@ -341,19 +341,19 @@ variant: []
 
 Умова може визначати момент, до якого має відбутися дія:
 
-§§MDEMPH0§§
+**Si tu arrives avant midi, nous déjeunerons ensemble.**
 
-§§MDEMPH0§§
+**Si tu as terminé avant six heures, tu pourras partir.**
 
-У другому реченні §§MDEMPH0§§ — §§MDEMPH1§§, а не futur antérieur. Його форма тут пояснюється структурою умови та часовою перспективою.
+У другому реченні **as terminé** — **passé composé**, а не futur antérieur. Його форма тут пояснюється структурою умови та часовою перспективою.
 
 Порівняйте:
 
-§§MDEMPH0§§
+**Si tu termines avant six heures, tu pourras partir.**
 
 → якщо завершиш до шостої.
 
-§§MDEMPH0§§
+**Si tu as terminé avant six heures, tu pourras partir.**
 
 → якщо до шостої вже завершиш / якщо виявиться, що до шостої ти завершив.
 
@@ -363,33 +363,33 @@ variant: []
 
 ## 13. Український контраст
 
-Українська умовність часто дуже прозоро позначається часткою §§MDEMPH0§§:
+Українська умовність часто дуже прозоро позначається часткою **би / б**:
 
-§§MDEMPH0§§
+**Якби я знав, я б прийшов.**
 
 У французькій відповідність розподіляється між двома частинами:
 
-§§MDEMPH0§§
+**Si je savais, je viendrais.**
 
 Тому для україномовного учня корисно мислити структурою:
 
-§§MDEMPH0§§
+**якби + форма гіпотетичної умови → би + наслідок**
 
 ≈
 
-§§MDEMPH0§§
+**si + imparfait → conditionnel présent**
 
 Але в реальній французькій система ширша:
 
-§§MDEMPH0§§
+**si + présent → futur / présent / impératif**
 
-§§MDEMPH0§§
+**si + plus-que-parfait → conditionnel passé**
 
-§§MDEMPH0§§ у змішаній перспективі
+**si + plus-que-parfait → conditionnel présent** у змішаній перспективі
 
-§§MDEMPH0§§ у змішаній перспективі
+**si + imparfait → conditionnel passé** у змішаній перспективі
 
-Інші умовні значення можуть виражатися §§MDEMPH0§§ тощо.
+Інші умовні значення можуть виражатися **à condition que, à moins que, pourvu que, dans le cas où, à supposer que, en cas de** тощо.
 
 ---
 
@@ -397,21 +397,21 @@ variant: []
 
 ### Помилка 1. Futur після si
 
-❌ §§MDEMPH0§§
+❌ *Si tu viendras, je serai content.*
 
-✅ §§MDEMPH0§§
+✅ **Si tu viens, je serai content.**
 
 ### Помилка 2. Conditionnel після si
 
-❌ §§MDEMPH0§§
+❌ *Si j'aurais su, je serais venu.*
 
-✅ §§MDEMPH0§§
+✅ **Si j'avais su, je serais venu.**
 
 ### Помилка 3. «Imparfait = минуле»
 
 У:
 
-§§MDEMPH0§§
+**Si j'avais plus de temps, je voyagerais.**
 
 imparfait створює гіпотетичну дистанцію, а не обов'язково локалізує умову в минулому.
 
@@ -421,23 +421,23 @@ imparfait створює гіпотетичну дистанцію, а не об
 
 ### Помилка 5. Плутати si «якщо» та si «чи»
 
-§§MDEMPH0§§  
+**Si tu viens, nous partirons.**  
 → якщо.
 
-§§MDEMPH0§§  
+**Je ne sais pas si tu viendras.**  
 → чи.
 
 ### Помилка 6. Вважати альтернативні умови різновидами si
 
-§§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§, §§MDEMPH3§§ мають власні синтаксичні моделі й не є просто «іншими словами для si».
+**à condition que**, **à moins que**, **pourvu que**, **dans le cas où** мають власні синтаксичні моделі й не є просто «іншими словами для si».
 
 ---
 
 ## 15. Практичний алгоритм
 
-### Якщо бачите §§MDEMPH0§§
+### Якщо бачите **si**
 
-1. Перевірте: §§MDEMPH0§§
+1. Перевірте: **«якщо» чи «чи»?**
 2. Якщо «якщо», визначте модальну дистанцію.
 3. Перевірте час умови.
 4. Окремо визначте час наслідку.
@@ -445,75 +445,75 @@ imparfait створює гіпотетичну дистанцію, а не об
 
 ### Швидка схема
 
-§§MDEMPH0§§
+**Відкрита умова**
 
-→ §§MDEMPH0§§
+→ **si + présent**
 
-§§MDEMPH0§§
+**Гіпотеза**
 
-→ §§MDEMPH0§§
+→ **si + imparfait → conditionnel présent**
 
-§§MDEMPH0§§
+**Нереалізоване минуле**
 
-→ §§MDEMPH0§§
+→ **si + plus-que-parfait → conditionnel passé**
 
-§§MDEMPH0§§
+**Різні часові точки**
 
 → змішана конструкція.
 
-§§MDEMPH0§§
+**Інша синтаксична модель**
 
-→ §§MDEMPH0§§ тощо.
+→ **à condition que / à moins que / pourvu que / dans le cas où / à supposer que / en cas de** тощо.
 
 ---
 
 ## 16. Самоперевірка
 
-1. Si tu §§MDEMPH0§§ (venir) demain, nous dînerons ensemble.
-2. Si j'§§MDEMPH0§§ (avoir) plus de temps, je voyagerais davantage.
-3. Si elle §§MDEMPH0§§ (étudier) davantage, elle aurait réussi.
-4. Si j'avais accepté, je §§MDEMPH0§§ (travailler) à Paris aujourd'hui.
-5. Si j'étais plus organisé, j'§§MDEMPH0§§ (terminer) le projet hier.
-6. Si tu §§MDEMPH0§§ (avoir) des questions, appelle-moi.
-7. Je ne sais pas s'il §§MDEMPH0§§ (venir) demain.
-8. Je viendrai à condition que tu §§MDEMPH0§§ (être) disponible.
-9. Nous partirons à moins qu'il ne §§MDEMPH0§§ (pleuvoir).
-10. Dans le cas où vous §§MDEMPH0§§ (avoir) besoin d'aide, contactez-nous.
+1. Si tu ___ (venir) demain, nous dînerons ensemble.
+2. Si j'___ (avoir) plus de temps, je voyagerais davantage.
+3. Si elle ___ (étudier) davantage, elle aurait réussi.
+4. Si j'avais accepté, je ___ (travailler) à Paris aujourd'hui.
+5. Si j'étais plus organisé, j'___ (terminer) le projet hier.
+6. Si tu ___ (avoir) des questions, appelle-moi.
+7. Je ne sais pas s'il ___ (venir) demain.
+8. Je viendrai à condition que tu ___ (être) disponible.
+9. Nous partirons à moins qu'il ne ___ (pleuvoir).
+10. Dans le cas où vous ___ (avoir) besoin d'aide, contactez-nous.
 
 ### Відповіді
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
-6. §§MDEMPH0§§
-7. §§MDEMPH0§§
-8. §§MDEMPH0§§
-9. §§MDEMPH0§§
-10. §§MDEMPH0§§
+1. **viens**
+2. **avais**
+3. **avait étudié**
+4. **travaillerais**
+5. **aurais terminé**
+6. **as**
+7. **viendra**
+8. **sois**
+9. **pleuve**
+10. **auriez**
 
 ---
 
 ## Короткий підсумок
 
-Французька система умов базується не на механічному перекладі українського §§MDEMPH0§§, а на взаємодії §§MDEMPH1§§.
+Французька система умов базується не на механічному перекладі українського **б / би**, а на взаємодії **модальності, часу та синтаксису**.
 
 Запам'ятайте ядро:
 
-§§MDEMPH0§§  
+**si + présent**  
 → відкрита умова.
 
-§§MDEMPH0§§  
+**si + imparfait → conditionnel présent**  
 → гіпотеза.
 
-§§MDEMPH0§§  
+**si + plus-que-parfait → conditionnel passé**  
 → нереалізована минула умова.
 
 Далі перевіряйте:
 
 - змішану часову перспективу;
-- §§MDEMPH0§§ «якщо» vs §§MDEMPH1§§ «чи»;
+- **si** «якщо» vs **si** «чи»;
 - альтернативні конструкції умови;
 - власну часову структуру наслідку.
 

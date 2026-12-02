@@ -28,47 +28,47 @@ tags: []
 ---
 # Відносне речення: структура
 
-Відносне речення (§§MDEMPH1§§) є підрядною конструкцією, яка пов'язана з іменником або іншою номінальною групою — §§MDEMPH0§§. Воно додає інформацію про цей референт або допомагає його ідентифікувати.
+Відносне речення (*proposition relative*) є підрядною конструкцією, яка пов'язана з іменником або іншою номінальною групою — **antecedent**. Воно додає інформацію про цей референт або допомагає його ідентифікувати.
 
 ## Базова схема
 
-> §§MDEMPH0§§
+> **[Nom + relative]**
 
-> §§MDEMPH0§§  
+> **J'ai lu le livre [que tu m'as recommandé].**  
 > Я прочитав книжку, яку ти мені рекомендував.
 
-§§MDEMPH0§§ — antecedent, а §§MDEMPH1§§ — relative.
+**Le livre** — antecedent, а **que tu m'as recommandé** — relative.
 
 ## Relative pronoun
 
 Відносний займенник виконує синтаксичну функцію всередині підрядної частини:
 
-> §§MDEMPH0§§
+> **La femme qui parle est ma collègue.**
 
-§§MDEMPH0§§ є підметом дієслова §§MDEMPH1§§.
+**qui** є підметом дієслова **parle**.
 
-> §§MDEMPH0§§
+> **La femme que je vois est ma collègue.**
 
-§§MDEMPH0§§ є прямим додатком до §§MDEMPH1§§.
+**que** є прямим додатком до **vois**.
 
 Отже, вибір займенника визначається не лише іменником перед ним, а насамперед його функцією в relative.
 
 ## Antecedent
 
-> §§MDEMPH0§§
+> **Le projet dont nous parlons avance bien.**
 
-Antecedent — §§MDEMPH0§§. Relative §§MDEMPH1§§ пов'язана з ним.
+Antecedent — **le projet**. Relative **dont nous parlons** пов'язана з ним.
 
 Antecedent може бути людиною або предметом:
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> **la personne qui arrive**  
+> **le document qui arrive**
 
 ## Relative без явно вираженого antecedent
 
-Французька також має конструкції з §§MDEMPH0§§:
+Французька також має конструкції з **ce qui, ce que, ce dont**:
 
-> §§MDEMPH0§§
+> **Je comprends ce que tu veux.**
 
 Тут немає звичайного іменника-antecedent перед relative.
 
@@ -82,15 +82,15 @@ Relative може:
 
 ## Типові помилки
 
-❌ Вибирати §§MDEMPH0§§ лише за тим, чи antecedent — людина.
+❌ Вибирати **qui / que** лише за тим, чи antecedent — людина.
 
 → Потрібно визначити синтаксичну функцію займенника.
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **La personne que parle...**  
+✅ **La personne qui parle...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le livre qui je lis...**  
+✅ **Le livre que je lis...**
 
 ## Пов'язані теми
 

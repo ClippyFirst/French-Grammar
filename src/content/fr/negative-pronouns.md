@@ -30,31 +30,31 @@ tags: []
 
 ## Основні форми
 
-- §§MDEMPH0§§ — ніхто / нікого;
-- §§MDEMPH0§§ — ніщо / нічого;
-- §§MDEMPH0§§ — жоден / жодна;
-- §§MDEMPH0§§ — жоден, ніхто у формальнішому стилі.
+- **personne** — ніхто / нікого;
+- **rien** — ніщо / нічого;
+- **aucun / aucune** — жоден / жодна;
+- **nul / nulle** — жоден, ніхто у формальнішому стилі.
 
 ## Додаток
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je ne vois personne.**
+> **Je ne comprends rien.**
 
 ## Підмет
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Personne ne vient.**
+> **Rien ne change.**
 
 Це важлива позиційна відмінність.
 
 ## Займенник чи визначник
 
-§§MDEMPH0§§ може бути déterminant:
+**Aucun** може бути déterminant:
 
-> §§MDEMPH0§§
+> **Je n'ai aucune idée.**
 
 або займенником:
 
-> §§MDEMPH0§§
+> **Je n'en ai aucune.**
 
 Тому треба аналізувати не лише форму, а й наявність іменника після неї.

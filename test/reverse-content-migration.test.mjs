@@ -1,0 +1,66 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const contentDir = fileURLToPath(new URL('../src/content/fr/', import.meta.url));
+
+test('canonical capitalization article preserves the Ukrainian-L1 contrast from its legacy overview', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'capitalization.md'), 'utf8');
+  assert.match(source, /^contrastive_uk: high$/m);
+  assert.match(source, /^## Український контраст$/m);
+  assert.match(source, /un Français/);
+  assert.match(source, /француз/);
+  assert.match(source, /lundi/);
+  assert.match(source, /Académie française/);
+});
+
+test('reported-narrative preserves the direct-speech referent ambiguity diagnostic', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'reported-narrative.md'), 'utf8');
+  assert.match(source, /Paul a dit\s*:\s*[«"]\s*Il viendra demain/);
+  assert.match(source, /il[^\n]*(?:не можна|не слід|не треба)[^\n]*(?:Поля|мовця|референт)/i);
+});
+
+test('indirect-question canonical owner distinguishes embedded si from direct est-ce que', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'indirect-question.md'), 'utf8');
+  assert.match(source, /Je demande s'il vient/);
+  assert.match(source, /не переносіть до підрядної частини всю форму \*\*est-ce que\*\*/i);
+  assert.match(source, /нейтральному стандартному письмі уникайте/i);
+});
+
+
+test('FR-726 preserves the clothing determiner contrast from the deprecated legacy page', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'body-parts-definite-contrast.md'), 'utf8');
+  assert.match(source, /son manteau/);
+  assert.match(source, /le manteau sur le dos/);
+  assert.match(source, /назвами одягу/);
+  assert.match(source, /не означає, що французька обов'язково потребує/);
+});
+
+
+test('concession canonical owner preserves avoir beau tense contrasts from the legacy page', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'concession.md'), 'utf8');
+  assert.match(source, /J[’']avais beau chercher/);
+  assert.match(source, /J[’']aurai beau chercher/);
+  assert.match(source, /J[’']ai beau travailler/);
+  assert.match(source, /інфінітив/);
+});
+
+
+test('FR-618 preserves the futur antérieur to conditionnel passé contrast from the legacy article', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'reported-speech-conditionnel.md'), 'utf8');
+  assert.match(source, /J[’']aurai terminé avant midi/);
+  assert.match(source, /Il a dit qu[’']il aurait terminé avant midi/);
+  assert.match(source, /futur antérieur/);
+  assert.match(source, /conditionnel passé/);
+});
+
+
+test('FR-611 preserves the distinct free-indirect-discourse explanation from the legacy overview', () => {
+  const source = fs.readFileSync(path.join(contentDir, 'reported-narrative.md'), 'utf8');
+  assert.match(source, /discours indirect libre/i);
+  assert.match(source, /не потребує обов'язкового дієслова введення та підрядного сполучника/i);
+  assert.match(source, /подвійна перспектива/i);
+  assert.match(source, /Pourquoi avait-elle encore laissé la lumière allumée/);
+});

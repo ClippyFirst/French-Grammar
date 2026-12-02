@@ -30,14 +30,14 @@ tags: []
 
 Типові приклади:
 
-§§MDEMPH0§§.
+**parce que, bien que, afin que, à condition que, à moins que, pourvu que**.
 
 Їх корисно вчити як цілісні моделі:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **bien que + subjonctif**;
+- **afin que + subjonctif**;
+- **à moins que + subjonctif**;
+- **à condition que + subjonctif**.
 
 Внутрішня форма може містити прийменник або інший компонент, але функціонально працює вся конструкція.
 

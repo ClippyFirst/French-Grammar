@@ -28,54 +28,54 @@ tags: []
 ---
 # Ce qui, ce que, ce dont
 
-Конструкції §§MDEMPH0§§ вводять відносні структури без звичайного іменника-antecedent. Українською вони часто передаються як «те, що», але французький вибір залежить від синтаксичної функції.
+Конструкції **ce qui, ce que, ce dont** вводять відносні структури без звичайного іменника-antecedent. Українською вони часто передаються як «те, що», але французький вибір залежить від синтаксичної функції.
 
 ## Ce qui
 
-§§MDEMPH0§§ — підмет relative:
+**Ce qui** — підмет relative:
 
-> §§MDEMPH0§§  
+> **Je comprends ce qui se passe.**  
 > Я розумію, що відбувається.
 
-Тут §§MDEMPH0§§ є підметом §§MDEMPH1§§.
+Тут **ce qui** є підметом **se passe**.
 
 ## Ce que
 
-§§MDEMPH0§§ — прямий додаток:
+**Ce que** — прямий додаток:
 
-> §§MDEMPH0§§  
+> **Je comprends ce que tu veux.**  
 > Я розумію, чого ти хочеш.
 
 У вихідній структурі:
 
-> §§MDEMPH0§§
+> **Tu veux quelque chose.**
 
-§§MDEMPH0§§ представляє об'єкт §§MDEMPH1§§.
+**Ce que** представляє об'єкт **veux**.
 
 ## Ce dont
 
-§§MDEMPH0§§ використовується, коли залежність вимагає §§MDEMPH1§§:
+**Ce dont** використовується, коли залежність вимагає **de**:
 
-> §§MDEMPH0§§  
+> **Je sais ce dont tu as besoin.**  
 > Я знаю, що тобі потрібно.
 
 Вихідна модель:
 
-> §§MDEMPH0§§
+> **Tu as besoin de quelque chose.**
 
 ## Швидка діагностика
 
-- §§MDEMPH0§§ → що є підметом;
-- §§MDEMPH0§§ → що є COD;
-- §§MDEMPH0§§ → залежність із §§MDEMPH1§§.
+- **ce qui + verbe** → що є підметом;
+- **ce que + sujet + verbe** → що є COD;
+- **ce dont** → залежність із **de**.
 
 ## Не плутайте
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Je comprends ce qui tu veux.**  
+✅ **Je comprends ce que tu veux.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Je sais ce que tu as besoin.**  
+✅ **Je sais ce dont tu as besoin.**
 
 ## Пов'язані теми
 
@@ -89,85 +89,85 @@ tags: []
 ## Розширений алгоритм
 
 1. Перевірте, чи є звичайний іменний антецедент.
-2. Якщо потрібен узагальнений нейтральний зміст, перевірте конструкцію §§MDEMPH0§§.
+2. Якщо потрібен узагальнений нейтральний зміст, перевірте конструкцію *ce + relative*.
 3. Відновіть просте речення.
-4. Якщо пропущений компонент є підметом → §§MDEMPH0§§.
-5. Якщо COD → §§MDEMPH0§§.
-6. Якщо залежність вимагає §§MDEMPH0§§ → §§MDEMPH1§§.
-7. Якщо значення — «хто» і референтом є особа → перевірте самостійне §§MDEMPH0§§.
+4. Якщо пропущений компонент є підметом → **ce qui**.
+5. Якщо COD → **ce que**.
+6. Якщо залежність вимагає **de** → **ce dont**.
+7. Якщо значення — «хто» і референтом є особа → перевірте самостійне **qui**.
 
 | Французька | Вихідна структура | Український зміст |
 |---|---|---|
-| §§MDEMPH0§§ | quelque chose arrive | те, що відбувається |
-| §§MDEMPH0§§ | je vois quelque chose | те, що я бачу |
-| §§MDEMPH0§§ | je parle de quelque chose | те, про що я говорю |
-| §§MDEMPH0§§ | une personne arrive | той/хто приходить |
+| *ce qui arrive* | quelque chose arrive | те, що відбувається |
+| *ce que je vois* | je vois quelque chose | те, що я бачу |
+| *ce dont je parle* | je parle de quelque chose | те, про що я говорю |
+| *qui arrive* | une personne arrive | той/хто приходить |
 
 ### Ce qui і ce que після дієслова
 
-> §§MDEMPH0§§
+> **Je sais ce qui s'est passé.**
 
-→ §§MDEMPH0§§ — підмет §§MDEMPH1§§.
+→ *ce qui* — підмет *s'est passé*.
 
-> §§MDEMPH0§§
+> **Je sais ce que Paul a fait.**
 
-→ §§MDEMPH0§§ — підмет §§MDEMPH1§§, §§MDEMPH2§§ — COD.
+→ *Paul* — підмет *a fait*, *ce que* — COD.
 
 ### Ce dont і керування
 
-> §§MDEMPH1§§ → §§MDEMPH0§§
+> *avoir besoin de quelque chose* → **ce dont j'ai besoin**
 
-> §§MDEMPH1§§ → §§MDEMPH0§§
+> *se souvenir de quelque chose* → **ce dont je me souviens**
 
-> §§MDEMPH1§§ → §§MDEMPH0§§
+> *être fier de quelque chose* → **ce dont je suis fier**
 
-Тому §§MDEMPH0§§ тут визначається французьким керуванням.
+Тому *dont* тут визначається французьким керуванням.
 
 ## Інформаційна структура
 
-> §§MDEMPH0§§
+> **Ce que je veux, c'est partir.**
 
-> §§MDEMPH0§§
+> **Ce qui est important, c'est la méthode.**
 
-Такі конструкції можуть оформлювати тему і фокус, але синтаксична функція §§MDEMPH0§§ та інформаційна функція — різні рівні аналізу.
+Такі конструкції можуть оформлювати тему і фокус, але синтаксична функція *ce qui/ce que* та інформаційна функція — різні рівні аналізу.
 
 ## Український контраст
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> **те, що я бачу**  
+> **те, про що я говорю**  
+> **те, що відбувається**
 
 Українська часто стискає структуру:
 
-> §§MDEMPH1§§ → §§MDEMPH0§§
+> *Je comprends ce qui se passe.* → **Я розумію, що відбувається.**
 
-> §§MDEMPH1§§ → §§MDEMPH0§§
+> *Je sais ce dont tu as besoin.* → **Я знаю, що тобі потрібно.**
 
-Тому не перекладайте українське «що» назад у французьке §§MDEMPH0§§ без синтаксичної перевірки.
+Тому не перекладайте українське «що» назад у французьке *ce que* без синтаксичної перевірки.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je comprends ce qui tu veux.*  
+✅ *Je comprends ce que tu veux.*
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je comprends ce que se passe.*  
+✅ *Je comprends ce qui se passe.*
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je sais ce que tu as besoin.*  
+✅ *Je sais ce dont tu as besoin.*
 
-❌ §§MDEMPH0§§  
+❌ *Je sais qui se passe.*  
 Якщо значення «що відбувається»:  
-✅ §§MDEMPH0§§
+✅ *Je sais ce qui se passe.*
 
 ## Мінітест
 
-1. §§MDEMPH1§§ → §§MDEMPH0§§
-2. §§MDEMPH1§§ → §§MDEMPH0§§
-3. §§MDEMPH1§§ → §§MDEMPH0§§
-4. §§MDEMPH1§§ → §§MDEMPH0§§
-5. §§MDEMPH1§§ → §§MDEMPH0§§
+1. *Je comprends ___ se passe.* → **ce qui**
+2. *Je comprends ___ tu veux.* → **ce que**
+3. *Je sais ___ tu as besoin.* → **ce dont**
+4. *Je ne sais pas ___ vient.* → **qui**
+5. *Montre-moi ___ tu as écrit.* → **ce que**
 
 ## Короткий висновок
 
-§§MDEMPH0§§ треба вибирати через синтаксичну функцію та керування. Українське «що» може відповідати всім трьом формам, тому буквальний переклад ненадійний.
+**Ce qui / ce que / ce dont** треба вибирати через синтаксичну функцію та керування. Українське «що» може відповідати всім трьом формам, тому буквальний переклад ненадійний.

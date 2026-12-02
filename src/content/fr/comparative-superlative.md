@@ -28,189 +28,189 @@ variant: []
 
 ## Швидка відповідь
 
-Французьке порівняння треба будувати відповідно до того, §§MDEMPH0§§:
+Французьке порівняння треба будувати відповідно до того, **що саме порівнюється**:
 
-- якість предмета → §§MDEMPH0§§;
-- спосіб дії → §§MDEMPH0§§;
-- кількість → §§MDEMPH0§§;
-- найвищий ступінь → §§MDEMPH0§§.
+- якість предмета → **plus / moins / aussi + adjectif + que**;
+- спосіб дії → **plus / moins / aussi + adverbe + que**;
+- кількість → **plus / moins / autant + de + nom + que**;
+- найвищий ступінь → **le / la / les + plus / moins + ...**.
 
 Найважливіший лексичний контраст:
 
-- §§MDEMPH0§§ — прикметник;
-- §§MDEMPH0§§ — прислівник.
+- **meilleur** — прикметник;
+- **mieux** — прислівник.
 
 ## Comparatif de supériorité
 
 ### Прикметник
 
-§§MDEMPH0§§
+**plus + adjectif + que**
 
-> §§MDEMPH0§§  
+> **Paul est plus grand que Marc.**  
 > Поль вищий за Марка.
 
-> §§MDEMPH0§§  
+> **Cette solution est plus simple que l'autre.**  
 > Це рішення простіше за інше.
 
 ### Прислівник
 
-§§MDEMPH0§§
+**plus + adverbe + que**
 
-> §§MDEMPH0§§  
+> **Elle travaille plus vite que moi.**  
 > Вона працює швидше за мене.
 
 ### Іменник / кількість
 
-§§MDEMPH0§§
+**plus de + nom + que**
 
-> §§MDEMPH0§§  
+> **J'ai plus de temps que toi.**  
 > У мене більше часу, ніж у тебе.
 
 ## Comparatif d'égalité
 
 ### Прикметник / прислівник
 
-§§MDEMPH0§§
+**aussi + adjectif/adverbe + que**
 
-> §§MDEMPH0§§
+> **Elle est aussi attentive que son frère.**
 
-> §§MDEMPH0§§
+> **Il travaille aussi vite que moi.**
 
 ### Кількість
 
-§§MDEMPH0§§
+**autant de + nom + que**
 
-> §§MDEMPH0§§
+> **Nous avons autant de temps que vous.**
 
-Не замінюйте §§MDEMPH0§§ на §§MDEMPH1§§.
+Не замінюйте **autant de** на **aussi de**.
 
 ## Comparatif d'infériorité
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **moins + adjectif + que**
+- **moins + adverbe + que**
+- **moins de + nom + que**
 
-> §§MDEMPH0§§
+> **Ce livre est moins intéressant que l'autre.**
 
-> §§MDEMPH0§§
+> **Il travaille moins vite que moi.**
 
-> §§MDEMPH0§§
+> **J'ai moins de temps que toi.**
 
 ## Superlatif
 
 Для найвищого/найнижчого ступеня:
 
-§§MDEMPH0§§
+**le / la / les + plus / moins + adjectif**
 
-> §§MDEMPH0§§
+> **C'est la plus grande ville de la région.**
 
-> §§MDEMPH0§§
+> **Ce sont les moins chers.**
 
 Артикль зазвичай узгоджується з іменником, до якого належить прикметник.
 
-Але є важлива конструкційна тонкість: у висловах, де одна й та сама сутність порівнюється із самою собою в різних станах або моментах, артикль може залишатися §§MDEMPH0§§ незалежно від роду:
+Але є важлива конструкційна тонкість: у висловах, де одна й та сама сутність порівнюється із самою собою в різних станах або моментах, артикль може залишатися **le** незалежно від роду:
 
-> §§MDEMPH0§§
+> **C'est le matin que la ville est le plus calme.**
 
 Тут йдеться про «найспокійніший стан» міста, а не про вибір одного міста серед інших.
 
 ## Meilleur vs mieux
 
-§§MDEMPH0§§ — прикметник:
+**meilleur / meilleure / meilleurs / meilleures** — прикметник:
 
-> §§MDEMPH0§§
+> **C'est une meilleure solution.**
 
-> §§MDEMPH0§§
+> **Nous avons de meilleurs résultats.**
 
-§§MDEMPH0§§ — прислівник:
+**mieux** — прислівник:
 
-> §§MDEMPH0§§
+> **Il travaille mieux.**
 
-> §§MDEMPH0§§
+> **Elle chante mieux que moi.**
 
 Швидкий тест:
 
-- якщо слово характеризує §§MDEMPH0§§ → §§MDEMPH1§§;
-- якщо характеризує §§MDEMPH0§§ → §§MDEMPH1§§.
+- якщо слово характеризує **іменник** → *meilleur*;
+- якщо характеризує **дію / спосіб** → *mieux*.
 
 Порівняйте:
 
-> §§MDEMPH0§§ — кращий результат;
+> **un meilleur résultat** — кращий результат;
 
-> §§MDEMPH0§§ — результат, отриманий швидше;
+> **un résultat obtenu plus vite** — результат, отриманий швидше;
 
-> §§MDEMPH0§§ — він працює краще.
+> **il travaille mieux** — він працює краще.
 
 ## Pire vs plus mauvais
 
 Обидві моделі існують:
 
-> §§MDEMPH0§§
+> **un pire résultat**
 
-> §§MDEMPH0§§
+> **un résultat plus mauvais**
 
-§§MDEMPH0§§ має власну лексичну модель і не слід вважати, що воно автоматично замінює кожен випадок §§MDEMPH1§§.
+**pire** має власну лексичну модель і не слід вважати, що воно автоматично замінює кожен випадок **plus mauvais**.
 
 Так само:
 
-> §§MDEMPH0§§
+> **C'est pire.**
 
-> §§MDEMPH0§§
+> **C'est plus mauvais que prévu.**
 
-Вибір залежить від конструкції та значення; не вчіть §§MDEMPH0§§.
+Вибір залежить від конструкції та значення; не вчіть *pire = будь-який plus mauvais*.
 
 ## Заперечне порівняння
 
 Порівняльні конструкції можуть входити до заперечення:
 
-> §§MDEMPH0§§
+> **Il n'est pas plus grand que son frère.**
 
-Це не тотожне твердженню §§MDEMPH0§§: перше лише заперечує перевагу за зростом, друге стверджує нижчий ступінь.
+Це не тотожне твердженню **Il est moins grand que son frère**: перше лише заперечує перевагу за зростом, друге стверджує нижчий ступінь.
 
 Це важливий логічний контраст для перекладу.
 
 ## Український контраст
 
-Українські форми §§MDEMPH0§§ не визначають французьку конструкцію автоматично.
+Українські форми **більший / менший / кращий / краще** не визначають французьку конструкцію автоматично.
 
 Порівняйте:
 
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§.
+- **краща книжка** → **un meilleur livre**;
+- **він пише краще** → **il écrit mieux**;
+- **більше часу** → **plus de temps**;
+- **так само швидко** → **aussi vite**;
+- **стільки ж часу** → **autant de temps**.
 
 Тому перед вибором форми визначте граматичну категорію слова, яке порівнюється.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§
+❌ **plus meilleur**
 
-✅ §§MDEMPH0§§ або інша потрібна порівняльна конструкція.
+✅ **meilleur** або інша потрібна порівняльна конструкція.
 
-❌ §§MDEMPH0§§
+❌ **aussi de temps**
 
-✅ §§MDEMPH0§§.
+✅ **autant de temps**.
 
-❌ §§MDEMPH0§§
+❌ **il travaille meilleur**
 
-✅ §§MDEMPH0§§.
+✅ **il travaille mieux**.
 
-❌ Вважати, що §§MDEMPH0§§ завжди означає «най-» із незмінним артиклем.
+❌ Вважати, що **le plus** завжди означає «най-» із незмінним артиклем.
 
 ✅ Перевірте, чи йдеться про порівняння різних референтів, чи про найвищий ступінь властивості однієї сутності.
 
 ## Практична перевірка
 
-1. Paul est §§MDEMPH1§§ grand que Marc. (§§MDEMPH0§§)
-2. Elle travaille §§MDEMPH1§§ vite que moi. (§§MDEMPH0§§)
-3. Nous avons §§MDEMPH1§§ de temps que vous. (§§MDEMPH0§§)
-4. C'est une §§MDEMPH1§§ solution. (§§MDEMPH0§§)
-5. Il chante §§MDEMPH1§§. (§§MDEMPH0§§)
-6. C'est la §§MDEMPH1§§ grande ville. (§§MDEMPH0§§)
+1. Paul est ___ grand que Marc. (**plus / mieux**)
+2. Elle travaille ___ vite que moi. (**plus / meilleure**)
+3. Nous avons ___ de temps que vous. (**autant / aussi**)
+4. C'est une ___ solution. (**meilleure / mieux**)
+5. Il chante ___. (**mieux / meilleur**)
+6. C'est la ___ grande ville. (**plus / mieux**)
 
-§§MDEMPH0§§ 1. §§MDEMPH1§§; 2. §§MDEMPH2§§; 3. §§MDEMPH3§§; 4. §§MDEMPH4§§; 5. §§MDEMPH5§§; 6. §§MDEMPH6§§.
+**Відповіді:** 1. **plus**; 2. **plus**; 3. **autant**; 4. **meilleure**; 5. **mieux**; 6. **plus**.
 
 ## Куди далі
 
@@ -224,132 +224,132 @@ variant: []
 
 ## Система трьох відношень
 
-У французькому §§MDEMPH0§§ вибір форми залежить від того, що саме порівнюється:
+У французькому **comparatif** вибір форми залежить від того, що саме порівнюється:
 
 | Що порівнюється | Перевага | Рівність | Нижчий ступінь |
 |---|---|---|---|
-| прикметник | §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| прислівник | §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| кількість | §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
+| прикметник | **plus + adjectif + que** | **aussi + adjectif + que** | **moins + adjectif + que** |
+| прислівник | **plus + adverbe + que** | **aussi + adverbe + que** | **moins + adverbe + que** |
+| кількість | **plus de + nom + que** | **autant de + nom + que** | **moins de + nom + que** |
 
-Тому §§MDEMPH0§§ і §§MDEMPH1§§ не є взаємозамінними.
+Тому **aussi** і **autant** не є взаємозамінними.
 
-> §§MDEMPH0§§  
+> **Paul est aussi grand que Marc.**  
 > Поль такий самий високий, як Марк.
 
-> §§MDEMPH0§§  
+> **Paul travaille aussi vite que Marc.**  
 > Поль працює так само швидко, як Марк.
 
-> §§MDEMPH0§§  
+> **Paul a autant de travail que Marc.**  
 > У Поля стільки ж роботи, скільки в Марка.
 
 ## 1. Plus, moins, aussi + adjectif
 
 Прикметник зберігає звичайне узгодження:
 
-> §§MDEMPH0§§
+> **une solution plus simple**
 
-> §§MDEMPH0§§
+> **des solutions plus simples**
 
-> §§MDEMPH0§§
+> **une méthode moins efficace**
 
-> §§MDEMPH0§§
+> **des méthodes moins efficaces**
 
-§§MDEMPH0§§ не узгоджуються. Узгоджується прикметник.
+**plus, moins, aussi** не узгоджуються. Узгоджується прикметник.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Cette solution est plus simple que l'autre.**
 
-> §§MDEMPH0§§
+> **Ces solutions sont plus simples que les autres.**
 
 ## 2. Plus, moins, aussi + adverbe
 
 Прислівник не узгоджується:
 
-> §§MDEMPH0§§
+> **Elle court plus vite que moi.**
 
-> §§MDEMPH0§§
+> **Elles courent plus vite que moi.**
 
-Форма §§MDEMPH0§§ залишається незмінною.
+Форма **vite** залишається незмінною.
 
-> §§MDEMPH0§§
+> **Il travaille aussi efficacement que sa collègue.**
 
-Тут §§MDEMPH0§§ модифікує прислівник §§MDEMPH1§§, а не підмет.
+Тут **aussi** модифікує прислівник **efficacement**, а не підмет.
 
 ## 3. Plus de, moins de, autant de + nom
 
-Якщо порівнюється кількість, потрібен §§MDEMPH0§§:
+Якщо порівнюється кількість, потрібен **de**:
 
-> §§MDEMPH0§§
+> **J'ai plus de temps que toi.**
 
-> §§MDEMPH0§§
+> **J'ai moins de temps que toi.**
 
-> §§MDEMPH0§§
+> **J'ai autant de temps que toi.**
 
-Перед голосним або німим §§MDEMPH0§§:
+Перед голосним або німим **h**:
 
-> §§MDEMPH0§§
+> **plus d'argent**
 
-> §§MDEMPH0§§
+> **moins d'énergie**
 
-> §§MDEMPH0§§
+> **autant d'expérience**
 
-Форма §§MDEMPH0§§ для цієї конструкції не є стандартною заміною §§MDEMPH1§§.
+Форма **aussi de** для цієї конструкції не є стандартною заміною **autant de**.
 
 ## 4. Роль que
 
-У звичайній конструкції другий полюс порівняння вводиться §§MDEMPH0§§:
+У звичайній конструкції другий полюс порівняння вводиться **que**:
 
-> §§MDEMPH0§§
+> **plus grand que**
 
-> §§MDEMPH0§§
+> **moins rapidement que**
 
-> §§MDEMPH0§§
+> **aussi important que**
 
-> §§MDEMPH0§§
+> **plus de temps que**
 
-Не перекладайте механічно український прийменник; французьке §§MDEMPH0§§ є частиною самої порівняльної моделі.
+Не перекладайте механічно український прийменник; французьке **que** є частиною самої порівняльної моделі.
 
-Після §§MDEMPH0§§ часто стоїть наголошений займенник:
+Після **que** часто стоїть наголошений займенник:
 
-> §§MDEMPH0§§
+> **Il est plus grand que moi.**
 
-> §§MDEMPH0§§
+> **Elle travaille aussi vite que lui.**
 
-Порівняльна група може бути еліптичною: §§MDEMPH0§§ за змістом відповідає повнішій структурі з дієсловом.
+Порівняльна група може бути еліптичною: **que moi** за змістом відповідає повнішій структурі з дієсловом.
 
 ## 5. Aussi чи autant?
 
 Це один із найкорисніших діагностичних тестів.
 
-§§MDEMPH0§§
+**Прикметник:**
 
-> §§MDEMPH0§§
+> **Elle est aussi patiente que son frère.**
 
-§§MDEMPH0§§
+**Прислівник:**
 
-> §§MDEMPH0§§
+> **Elle travaille aussi patiemment que son frère.**
 
-§§MDEMPH0§§
+**Іменник / кількість:**
 
-> §§MDEMPH0§§
+> **Elle a autant de patience que son frère.**
 
 Отже:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **aussi + adjectif**
+- **aussi + adverbe**
+- **autant de + nom**
 
 ## 6. Заперечення: n'est pas plus ≠ moins
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il n'est pas plus grand que Paul.**
 
 і:
 
-> §§MDEMPH0§§
+> **Il est moins grand que Paul.**
 
 Перше речення заперечує твердження про перевагу. Воно саме по собі не стверджує, що людина нижча: теоретично можливе й рівне значення.
 
@@ -361,90 +361,90 @@ variant: []
 
 Не плутайте одиничне порівняння:
 
-> §§MDEMPH0§§
+> **Paul est plus grand que Marc.**
 
 з поступовою зміною:
 
-> §§MDEMPH0§§
+> **Paul devient de plus en plus grand.**
 
-§§MDEMPH0§§ порівнює два полюси, тоді як §§MDEMPH1§§ виражає збільшення ступеня.
+**plus... que** порівнює два полюси, тоді як **de plus en plus** виражає збільшення ступеня.
 
 Аналогічно:
 
-> §§MDEMPH0§§
+> **de moins en moins**
 
-> §§MDEMPH0§§
+> **Elle travaille de moins en moins efficacement.**
 
 ## 8. Корелятивні plus... plus і moins... moins
 
 У конструкціях:
 
-> §§MDEMPH0§§
+> **Plus je travaille, plus j'apprends.**
 
-> §§MDEMPH0§§
+> **Plus il avance, moins il hésite.**
 
-> §§MDEMPH0§§
+> **Moins on attend, mieux c'est.**
 
-дві частини пов'язані між собою. Це вже не просте §§MDEMPH0§§, а корелятивна конструкція зі зміною двох параметрів.
+дві частини пов'язані між собою. Це вже не просте **plus X que Y**, а корелятивна конструкція зі зміною двох параметрів.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
 і:
 
-> §§MDEMPH0§§
+> **Plus il travaille, plus il apprend.**
 
 У першому реченні є два полюси одного порівняння. У другому встановлюється залежність між двома змінами.
 
 ## 9. Aussi... que possible
 
-> §§MDEMPH0§§
+> **Elle travaille aussi rapidement que possible.**
 
 Це не те саме, що:
 
-> §§MDEMPH0§§
+> **Elle travaille aussi rapidement que son collègue.**
 
-У першому випадку §§MDEMPH0§§ означає «наскільки можливо» і не називає другого конкретного учасника порівняння.
+У першому випадку **que possible** означає «наскільки можливо» і не називає другого конкретного учасника порівняння.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Faites aussi attention que possible.**
 
-> §§MDEMPH0§§
+> **Travaillez aussi efficacement que possible.**
 
 ## 10. Plus і meilleur
 
-Звичайний прикметник утворює comparatif за допомогою §§MDEMPH0§§:
+Звичайний прикметник утворює comparatif за допомогою **plus**:
 
-> §§MDEMPH0§§
+> **plus intéressant**
 
-Але §§MDEMPH0§§ має спеціальну форму:
+Але **bon** має спеціальну форму:
 
-> §§MDEMPH0§§
+> **meilleur**
 
-> §§MDEMPH0§§
+> **Ce livre est meilleur que l'autre.**
 
 Не:
 
-> ❌ §§MDEMPH0§§
+> ❌ *Ce livre est plus bon que l'autre.*
 
-Якщо порівнюється спосіб дії, використовується §§MDEMPH0§§:
+Якщо порівнюється спосіб дії, використовується **mieux**:
 
-> §§MDEMPH0§§
+> **Il travaille mieux que moi.**
 
 Тому:
 
-- §§MDEMPH0§§ → прикметник;
-- §§MDEMPH0§§ → прислівник.
+- **meilleur** → прикметник;
+- **mieux** → прислівник.
 
 ## 11. Pire та plus mauvais
 
-Для §§MDEMPH0§§ існують форми §§MDEMPH1§§ і §§MDEMPH2§§, але вони не повинні механічно вважатися взаємозамінними в кожному контексті.
+Для **mauvais** існують форми **pire** і **plus mauvais**, але вони не повинні механічно вважатися взаємозамінними в кожному контексті.
 
-> §§MDEMPH0§§
+> **La situation est pire qu'avant.**
 
-> §§MDEMPH0§§
+> **un résultat plus mauvais que prévu**
 
 У навчальному аналізі потрібно враховувати не лише словниковий переклад «гірший», а й конструкцію.
 
@@ -452,368 +452,368 @@ variant: []
 
 Порівняльна група може бути еліптичною:
 
-> §§MDEMPH0§§
+> **Cette solution est plus efficace que l'autre.**
 
 У коротшій відповіді:
 
-> §§MDEMPH0§§
+> **Cette solution est plus efficace.**
 
 Зміст порівняння може бути відновлений із контексту.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
-Тут §§MDEMPH0§§ не обов'язково означає «більше [чогось]» як кількість іменника. Воно може порівнювати обсяг або інтенсивність дії залежно від контексту.
+Тут **plus** не обов'язково означає «більше [чогось]» як кількість іменника. Воно може порівнювати обсяг або інтенсивність дії залежно від контексту.
 
 ## 13. Українсько-французький контраст
 
-Українське §§MDEMPH0§§ може відповідати різним французьким моделям:
+Українське **так само** може відповідати різним французьким моделям:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **так само швидко** → **aussi vite**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **стільки ж часу** → **autant de temps**
 
-Українське §§MDEMPH0§§ також розгалужується:
+Українське **краще** також розгалужується:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **кращий результат** → **un meilleur résultat**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює краще** → **travaille mieux**
 
 Тому спочатку визначайте граматичну категорію, а потім вибирайте французьку форму.
 
 ## 14. Алгоритм
 
 1. Визначте, що порівнюється.
-2. Якщо це властивість → §§MDEMPH0§§.
-3. Якщо це спосіб дії → §§MDEMPH0§§.
-4. Якщо це кількість → §§MDEMPH0§§.
-5. Перевірте спеціальні форми §§MDEMPH0§§.
-6. Якщо бачите §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ або §§MDEMPH3§§, аналізуйте всю конструкцію.
-7. Якщо порівняння заперечене, не ототожнюйте §§MDEMPH0§§ з §§MDEMPH1§§.
+2. Якщо це властивість → **plus / moins / aussi + adjectif + que**.
+3. Якщо це спосіб дії → **plus / moins / aussi + adverbe + que**.
+4. Якщо це кількість → **plus / moins / autant + de + nom + que**.
+5. Перевірте спеціальні форми **meilleur, mieux, pire**.
+6. Якщо бачите **de plus en plus**, **de moins en moins**, **plus... plus** або **plus... moins**, аналізуйте всю конструкцію.
+7. Якщо порівняння заперечене, не ототожнюйте **ne... pas plus** з **moins**.
 
 ## Мінімальні пари
 
-- §§MDEMPH0§§ — такий самий високий / великий;
-- §§MDEMPH0§§ — так само швидко;
-- §§MDEMPH0§§ — стільки ж часу;
-- §§MDEMPH0§§ — вищий / більший;
-- §§MDEMPH0§§ — швидше;
-- §§MDEMPH0§§ — більше часу;
-- §§MDEMPH0§§ — нижчий / менший;
-- §§MDEMPH0§§ — повільніше;
-- §§MDEMPH0§§ — менше часу.
+- **aussi grand que** — такий самий високий / великий;
+- **aussi vite que** — так само швидко;
+- **autant de temps que** — стільки ж часу;
+- **plus grand que** — вищий / більший;
+- **plus vite que** — швидше;
+- **plus de temps que** — більше часу;
+- **moins grand que** — нижчий / менший;
+- **moins vite que** — повільніше;
+- **moins de temps que** — менше часу.
 
 ## Вправи
 
 Виберіть правильну форму:
 
-1. §§MDEMPH0§§  
+1. **Paul est ___ grand que Marc.**  
    a) aussi b) autant
 
-2. §§MDEMPH0§§  
+2. **Paul travaille ___ vite que Marc.**  
    a) aussi b) autant
 
-3. §§MDEMPH0§§  
+3. **Paul a ___ de temps que Marc.**  
    a) aussi b) autant
 
-4. §§MDEMPH0§§  
+4. **Cette solution est ___ efficace que l'autre.**  
    a) plus b) plus de
 
-5. §§MDEMPH0§§  
+5. **Nous avons ___ d'expérience qu'eux.**  
    a) moins b) moins de
 
-6. §§MDEMPH0§§  
+6. **C'est une ___ solution.**  
    a) meilleure b) mieux
 
-7. §§MDEMPH0§§  
+7. **Il travaille ___.**  
    a) meilleur b) mieux
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 §§MDEMPH5§§; 6 §§MDEMPH6§§; 7 §§MDEMPH7§§.
+**Відповіді:** 1 **aussi**; 2 **aussi**; 3 **autant**; 4 **plus**; 5 **moins**; 6 **meilleure**; 7 **mieux**.
 
 
 # FR-561 — plus que, moins que, aussi que
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ — порівняльні конструкції, у яких після §§MDEMPH1§§ стоїть §§MDEMPH2§§. Вони можуть порівнювати не лише окремий прикметник чи прислівник, а й §§MDEMPH3§§.
+**plus que, moins que, aussi que** — порівняльні конструкції, у яких після **plus, moins, aussi** стоїть **que**. Вони можуть порівнювати не лише окремий прикметник чи прислівник, а й **цілу предикативну групу, кількість, міру, спосіб дії або загальний обсяг властивості**.
 
 Базова схема:
 
-> §§MDEMPH0§§
+> **A + verbe + plus / moins / aussi + que + B**
 
 Наприклад:
 
-> §§MDEMPH0§§  
+> **Paul travaille plus que Marc.**  
 > Поль працює більше, ніж Марк.
 
-> §§MDEMPH0§§  
+> **Paul travaille moins que Marc.**  
 > Поль працює менше, ніж Марк.
 
-> §§MDEMPH0§§  
+> **Paul travaille autant que Marc.**  
 > Поль працює стільки ж, скільки Марк.
 
-Для §§MDEMPH0§§ важливо розрізняти конструкцію з прикметником/прислівником:
+Для **aussi** важливо розрізняти конструкцію з прикметником/прислівником:
 
-> §§MDEMPH0§§
+> **Paul est aussi grand que Marc.**
 
-> §§MDEMPH0§§
+> **Paul travaille aussi vite que Marc.**
 
-і конструкції, де порівнюється сама дія. Для кількісного значення нормативним відповідником є §§MDEMPH0§§, а не §§MDEMPH1§§:
+і конструкції, де порівнюється сама дія. Для кількісного значення нормативним відповідником є **autant que**, а не *aussi que*:
 
-> §§MDEMPH0§§
+> **Paul travaille autant que Marc.**
 
 ## 1. Plus que: «більше, ніж»
 
-§§MDEMPH0§§ може порівнювати дію або ступінь без повторення прикметника чи прислівника:
+**Plus que** може порівнювати дію або ступінь без повторення прикметника чи прислівника:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
-> §§MDEMPH0§§
+> **Elle voyage plus que son frère.**
 
-> §§MDEMPH0§§
+> **Nous sortons plus qu'avant.**
 
-Значення конкретизується контекстом. §§MDEMPH0§§ може стосуватися кількості, частоти, інтенсивності або обсягу дії.
+Значення конкретизується контекстом. **Plus** може стосуватися кількості, частоти, інтенсивності або обсягу дії.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
 і:
 
-> §§MDEMPH0§§
+> **Il travaille plus rapidement que moi.**
 
 У першому випадку порівнюється загальний обсяг/міра роботи; у другому — саме швидкість виконання.
 
 ## 2. Moins que: «менше, ніж»
 
-> §§MDEMPH0§§
+> **Il travaille moins que moi.**
 
-> §§MDEMPH0§§
+> **Elle voyage moins qu'avant.**
 
-> §§MDEMPH0§§
+> **Nous dépensons moins que prévu.**
 
-Як і §§MDEMPH0§§, конструкція може бути контекстуально неповною: конкретний параметр не обов'язково названий.
+Як і **plus que**, конструкція може бути контекстуально неповною: конкретний параметр не обов'язково названий.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il travaille moins.**
 
-> §§MDEMPH0§§
+> **Il travaille moins que son collègue.**
 
 Друга конструкція явно називає другий полюс порівняння.
 
 ## 3. Aussi que: важливе обмеження
 
-Не слід механічно будувати §§MDEMPH0§§ всюди, де українською можна сказати «так само, як».
+Не слід механічно будувати **aussi que** всюди, де українською можна сказати «так само, як».
 
 Якщо порівнюється прикметник:
 
-> §§MDEMPH0§§
+> **Il est aussi grand que son frère.**
 
 Якщо прислівник:
 
-> §§MDEMPH0§§
+> **Il court aussi vite que son frère.**
 
 Якщо загальна міра дії:
 
-> §§MDEMPH0§§
+> **Il travaille autant que son frère.**
 
-Отже, стандартна кількісна/міральна модель — §§MDEMPH0§§.
+Отже, стандартна кількісна/міральна модель — **autant que**.
 
-Форма §§MDEMPH0§§ самостійно не є універсальним еквівалентом §§MDEMPH1§§.
+Форма **aussi que** самостійно не є універсальним еквівалентом **autant que**.
 
 ## 4. Plus que та plus de
 
 Ці моделі не треба плутати.
 
-§§MDEMPH0§§
+**Plus + adjectif/adverbe + que:**
 
-> §§MDEMPH0§§
+> **Cette solution est plus efficace que l'autre.**
 
-§§MDEMPH0§§
+**Plus de + nom + que:**
 
-> §§MDEMPH0§§
+> **Cette solution demande plus de temps que l'autre.**
 
-§§MDEMPH0§§ без іменника:
+**Plus que** без іменника:
 
-> §§MDEMPH0§§
+> **Cette solution coûte plus que l'autre.**
 
-У третьому реченні §§MDEMPH0§§ стосується міри або обсягу, який відновлюється з контексту.
+У третьому реченні **plus** стосується міри або обсягу, який відновлюється з контексту.
 
 ## 5. Moins que та moins de
 
 Аналогічна різниця:
 
-> §§MDEMPH0§§
+> **Cette méthode est moins efficace que l'autre.**
 
-> §§MDEMPH0§§
+> **Cette méthode demande moins de temps que l'autre.**
 
-> §§MDEMPH0§§
+> **Cette méthode coûte moins que l'autre.**
 
 Тобто:
 
-- §§MDEMPH0§§ → нижчий ступінь властивості;
-- §§MDEMPH0§§ → менша кількість;
-- §§MDEMPH0§§ → менша міра/обсяг дії або параметра, визначеного контекстом.
+- **moins + adjectif + que** → нижчий ступінь властивості;
+- **moins de + nom + que** → менша кількість;
+- **moins que** → менша міра/обсяг дії або параметра, визначеного контекстом.
 
 ## 6. Autant que як конструкція рівності
 
 Коли порівнюється міра дії:
 
-> §§MDEMPH0§§
+> **Il travaille autant que moi.**
 
-> §§MDEMPH0§§
+> **Elle voyage autant que son frère.**
 
-> §§MDEMPH0§§
+> **Nous dépensons autant que l'année dernière.**
 
 Коли зберігається іменник:
 
-> §§MDEMPH0§§
+> **Il a autant de travail que moi.**
 
 Отже:
 
-> §§MDEMPH0§§ → міра дії;
+> **autant que** → міра дії;
 
-> §§MDEMPH0§§ → кількість іменника.
+> **autant de + nom + que** → кількість іменника.
 
 ## 7. Порівняння з передбачуваним або попереднім значенням
 
 Другий полюс може бути не конкретною людиною:
 
-> §§MDEMPH0§§
+> **Il travaille plus que prévu.**
 
-> §§MDEMPH0§§
+> **Elle arrive plus tard que prévu.**
 
-> §§MDEMPH0§§
+> **Nous avons moins de temps que prévu.**
 
-§§MDEMPH0§§ тут не є звичайним іменним учасником порівняння. Конструкція означає, що фактична міра відрізняється від тієї, яку передбачали.
+**prévu** тут не є звичайним іменним учасником порівняння. Конструкція означає, що фактична міра відрізняється від тієї, яку передбачали.
 
 Так само:
 
-> §§MDEMPH0§§
+> **C'est plus difficile que prévu.**
 
-> §§MDEMPH0§§
+> **C'est moins cher que prévu.**
 
 ## 8. Plus que jamais / moins que jamais
 
 Фіксовані або напівфразеологізовані моделі можуть порівнювати стан із попереднім досвідом:
 
-> §§MDEMPH0§§
+> **Il est plus motivé que jamais.**
 
-> §§MDEMPH0§§
+> **Elle travaille plus que jamais.**
 
-> §§MDEMPH0§§
+> **Nous avons moins de temps que jamais.**
 
-§§MDEMPH0§§ означає приблизно «ніж будь-коли раніше» / «як ніколи» залежно від конструкції.
+**que jamais** означає приблизно «ніж будь-коли раніше» / «як ніколи» залежно від конструкції.
 
 Не слід аналізувати такі вислови лише як буквальне зіставлення двох людей чи предметів.
 
 ## 9. Plus que tout / plus que tout autre
 
-> §§MDEMPH0§§
+> **Il aime ce travail plus que tout.**
 
-> §§MDEMPH0§§
+> **Cette question compte plus que tout.**
 
-> §§MDEMPH0§§
+> **Elle est plus expérimentée que tout autre membre de l'équipe.**
 
-У першій моделі §§MDEMPH0§§ узагальнює множину можливих об'єктів або факторів. У другій §§MDEMPH1§§ формує явно виражений клас для порівняння.
+У першій моделі **tout** узагальнює множину можливих об'єктів або факторів. У другій **tout autre + nom** формує явно виражений клас для порівняння.
 
 ## 10. Plus que + infinitif або дієслівна група
 
 Порівняння може стосуватися цілої дії:
 
-> §§MDEMPH0§§
+> **Il préfère écouter plus que parler.**
 
-У таких випадках потрібно дивитися на структуру всього речення: §§MDEMPH0§§ не обов'язково вводить звичайну іменну групу.
+У таких випадках потрібно дивитися на структуру всього речення: **plus que** не обов'язково вводить звичайну іменну групу.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il parle plus que moi.**
 
 і:
 
-> §§MDEMPH0§§
+> **Il préfère écouter plutôt que parler.**
 
-У другому реченні §§MDEMPH0§§ виражає перевагу одного варіанта над іншим і не є тотожним простому §§MDEMPH1§§.
+У другому реченні **plutôt que** виражає перевагу одного варіанта над іншим і не є тотожним простому **plus que**.
 
 ## 11. Plus que vs plutôt que
 
 Це особливо важлива пара для перекладу.
 
-§§MDEMPH0§§:
+**plus que**:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
 = він працює більше, ніж я.
 
-§§MDEMPH0§§:
+**plutôt que**:
 
-> §§MDEMPH0§§
+> **Il préfère travailler plutôt que sortir.**
 
 = він воліє працювати, а не виходити.
 
-Не скорочуйте §§MDEMPH0§§ до §§MDEMPH1§§: зміна прислівника змінює синтаксичну конструкцію та значення.
+Не скорочуйте **plutôt que** до **plus que**: зміна прислівника змінює синтаксичну конструкцію та значення.
 
 ## 12. Ellipsis: коли друга частина неповна
 
 Французьке порівняння часто використовує еліпсис:
 
-> §§MDEMPH0§§
+> **Elle est plus calme que lui.**
 
-Повторення §§MDEMPH0§§ після §§MDEMPH1§§ не потрібне.
+Повторення **est calme** після **que lui** не потрібне.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
 Повна семантична структура відновлюється з контексту, але французьке речення залишається граматично завершеним.
 
-Для аналізу корисно спочатку відновити пропущений параметр подумки, а вже потім визначати функцію §§MDEMPH0§§.
+Для аналізу корисно спочатку відновити пропущений параметр подумки, а вже потім визначати функцію **plus / moins / autant**.
 
 ## 13. Plus que cela / moins que cela
 
 Вказівний елемент може виступати другим полюсом:
 
-> §§MDEMPH0§§
+> **C'est plus que cela.**
 
-> §§MDEMPH0§§
+> **C'est moins que cela.**
 
-Тут §§MDEMPH0§§ не називає обов'язково кількість. Значення може стосуватися ступеня, масштабу або змісту — це визначає контекст.
+Тут **cela** не називає обов'язково кількість. Значення може стосуватися ступеня, масштабу або змісту — це визначає контекст.
 
 ## 14. Ne... plus та plus que — не одна конструкція
 
 Не плутайте:
 
-> §§MDEMPH0§§
+> **Il ne travaille plus.**
 
 і:
 
-> §§MDEMPH0§§
+> **Il travaille plus que moi.**
 
-§§MDEMPH0§§ — заперечення з припиненням дії / зміною її актуальності.
+**ne... plus** — заперечення з припиненням дії / зміною її актуальності.
 
-§§MDEMPH0§§ — порівняльна конструкція.
+**plus que** — порівняльна конструкція.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Je n'en veux plus.**
 
 не означає:
 
-> ❌ §§MDEMPH0§§
+> ❌ *Je n'en veux plus que...*
 
 Якщо додається другий полюс, треба аналізувати вже структуру порівняння.
 
 ## 15. Ne... pas plus que
 
-Порівняльне §§MDEMPH0§§ може входити до запереченої конструкції:
+Порівняльне **plus** може входити до запереченої конструкції:
 
-> §§MDEMPH0§§
+> **Il ne travaille pas plus que moi.**
 
 Це не те саме, що:
 
-> §§MDEMPH0§§
+> **Il travaille moins que moi.**
 
 Перше заперечує твердження про більшу міру. Друге прямо встановлює меншу міру.
 
@@ -823,273 +823,273 @@ variant: []
 
 Поширені моделі:
 
-> §§MDEMPH0§§
+> **plus que prévu**
 
-> §§MDEMPH0§§
+> **moins que prévu**
 
-> §§MDEMPH0§§
+> **plus que nécessaire**
 
-> §§MDEMPH0§§
+> **moins que nécessaire**
 
-> §§MDEMPH0§§
+> **plus que suffisant**
 
 У кожному випадку друга частина задає нормативний, очікуваний або необхідний рівень:
 
-> §§MDEMPH0§§
+> **Nous avons reçu plus que nécessaire.**
 
 = отримали більше, ніж було потрібно.
 
-Не слід автоматично додавати §§MDEMPH0§§ перед абстрактним параметром, якщо французька конструкція вже порівнює міру без іменника.
+Не слід автоматично додавати **de** перед абстрактним параметром, якщо французька конструкція вже порівнює міру без іменника.
 
 ## 17. Українсько-французький контраст
 
-Українські §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§, §§MDEMPH3§§ можуть відповідати різним французьким моделям:
+Українські **більше ніж**, **менше ніж**, **так само як**, **стільки ж, як** можуть відповідати різним французьким моделям:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює більше, ніж я** → **travaille plus que moi**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює менше, ніж я** → **travaille moins que moi**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює стільки ж, скільки я** → **travaille autant que moi**
 
 але:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює так само швидко, як я** → **travaille aussi vite que moi**
 
-Тому українське §§MDEMPH0§§ не дає автоматичної форми §§MDEMPH1§§: потрібно визначити, чи порівнюється властивість, прислівниковий спосіб дії чи загальна міра.
+Тому українське **так само** не дає автоматичної форми **aussi**: потрібно визначити, чи порівнюється властивість, прислівниковий спосіб дії чи загальна міра.
 
 ## 18. Діагностичний алгоритм
 
-1. Знайдіть §§MDEMPH0§§.
-2. Подивіться, чи є після нього прикметник, прислівник, §§MDEMPH0§§ або нічого.
-3. Якщо порівнюється прикметник → §§MDEMPH0§§.
-4. Якщо прислівник → §§MDEMPH0§§.
-5. Якщо кількість іменника → §§MDEMPH0§§.
-6. Якщо порівнюється загальна міра дії → зазвичай §§MDEMPH0§§.
-7. Перевірте, чи §§MDEMPH0§§ не належить до заперечення §§MDEMPH1§§.
-8. Перевірте, чи конструкція не є §§MDEMPH0§§, §§MDEMPH1§§ або іншою окремою моделлю.
-9. Не замінюйте §§MDEMPH0§§ на §§MDEMPH1§§ лише через українське «так само».
+1. Знайдіть **plus / moins / aussi / autant**.
+2. Подивіться, чи є після нього прикметник, прислівник, **de + nom** або нічого.
+3. Якщо порівнюється прикметник → **plus/moins/aussi + adjectif + que**.
+4. Якщо прислівник → **plus/moins/aussi + adverbe + que**.
+5. Якщо кількість іменника → **plus/moins/autant de + nom + que**.
+6. Якщо порівнюється загальна міра дії → зазвичай **plus/moins/autant que**.
+7. Перевірте, чи **plus** не належить до заперечення **ne... plus**.
+8. Перевірте, чи конструкція не є **plutôt que**, **de plus en plus** або іншою окремою моделлю.
+9. Не замінюйте **autant que** на *aussi que* лише через українське «так само».
 
 ## Порівняльна таблиця
 
 | Французька модель | Що порівнюється | Приклад |
 |---|---|---|
-| §§MDEMPH0§§ | властивість | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | властивість | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | рівність властивості | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | спосіб дії | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | спосіб дії | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | рівність способу дії | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | кількість | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | кількість | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | рівна кількість | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | більша міра дії/параметра | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | менша міра дії/параметра | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | рівна міра дії/параметра | §§MDEMPH1§§ |
+| **plus + adjectif + que** | властивість | **plus grand que** |
+| **moins + adjectif + que** | властивість | **moins grand que** |
+| **aussi + adjectif + que** | рівність властивості | **aussi grand que** |
+| **plus + adverbe + que** | спосіб дії | **plus vite que** |
+| **moins + adverbe + que** | спосіб дії | **moins vite que** |
+| **aussi + adverbe + que** | рівність способу дії | **aussi vite que** |
+| **plus de + nom + que** | кількість | **plus de temps que** |
+| **moins de + nom + que** | кількість | **moins de temps que** |
+| **autant de + nom + que** | рівна кількість | **autant de temps que** |
+| **plus que** | більша міра дії/параметра | **travaille plus que moi** |
+| **moins que** | менша міра дії/параметра | **travaille moins que moi** |
+| **autant que** | рівна міра дії/параметра | **travaille autant que moi** |
 
 ## Вправи
 
 Виберіть нормативний варіант:
 
-1. §§MDEMPH0§§  
+1. **Il travaille ___ moi.**  
    a) plus que b) plus de
 
-2. §§MDEMPH0§§  
+2. **Il travaille ___ vite que moi.**  
    a) aussi b) autant
 
-3. §§MDEMPH0§§  
+3. **Il travaille ___ que moi.**  
    a) autant b) aussi
 
-4. §§MDEMPH0§§  
+4. **Il a ___ de travail que moi.**  
    a) autant b) aussi
 
-5. §§MDEMPH0§§  
+5. **Cette solution est ___ efficace que l'autre.**  
    a) moins b) moins de
 
-6. §§MDEMPH0§§  
+6. **Nous avons ___ de temps que prévu.**  
    a) plus b) plus de
 
-7. §§MDEMPH0§§  
+7. **Il ne travaille pas ___ moi.**  
    a) plus que b) plus de
 
-8. §§MDEMPH0§§  
+8. **Il ne travaille ___.**  
    a) plus b) plus que
 
-9. §§MDEMPH0§§  
+9. **Il préfère travailler ___ sortir.**  
    a) plutôt que b) plus que
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 §§MDEMPH5§§; 6 §§MDEMPH6§§; 7 §§MDEMPH7§§; 8 §§MDEMPH8§§; 9 §§MDEMPH9§§.
+**Відповіді:** 1 **plus que**; 2 **aussi**; 3 **autant**; 4 **autant**; 5 **moins**; 6 **plus de**; 7 **plus que**; 8 **plus**; 9 **plutôt que**.
 
 
 # FR-562 — autant et davantage
 
 ## 1. Дві моделі збільшення або рівності
 
-§§MDEMPH0§§ і §§MDEMPH1§§ пов'язані з кількістю або мірою, але виконують різні функції.
+**autant** і **davantage** пов'язані з кількістю або мірою, але виконують різні функції.
 
-§§MDEMPH0§§ виражає рівність міри:
+**autant** виражає рівність міри:
 
-> §§MDEMPH0§§
+> **Il travaille autant que moi.**
 
-> §§MDEMPH0§§
+> **Elle a autant de temps que nous.**
 
-§§MDEMPH0§§ виражає більшу міру:
+**davantage** виражає більшу міру:
 
-> §§MDEMPH0§§
+> **Il travaille davantage.**
 
-> §§MDEMPH0§§
+> **Elle travaille davantage que moi.**
 
 Отже:
 
-- §§MDEMPH0§§ → «стільки ж / так само за мірою»;
-- §§MDEMPH0§§ → «більше / більшою мірою».
+- **autant** → «стільки ж / так само за мірою»;
+- **davantage** → «більше / більшою мірою».
 
 ## 2. Autant que та autant de
 
 Дві основні конструкції:
 
-> §§MDEMPH0§§
+> **autant que + groupe comparé**
 
-> §§MDEMPH0§§
+> **autant de + nom + que + groupe comparé**
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je travaille autant que toi.**
 
-> §§MDEMPH0§§
+> **J'ai autant de travail que toi.**
 
-У першому реченні порівнюється міра дії §§MDEMPH0§§; у другому — кількість §§MDEMPH1§§.
+У першому реченні порівнюється міра дії **travaille**; у другому — кількість **travail**.
 
 Можлива й конструкція з дієсловом та іменником:
 
-> §§MDEMPH0§§
+> **Elle lit autant de livres que son frère.**
 
-Тут §§MDEMPH0§§ є об'єктом кількісного порівняння.
+Тут **autant de livres** є об'єктом кількісного порівняння.
 
 ## 3. Davantage без de
 
-На відміну від §§MDEMPH0§§, §§MDEMPH1§§ у стандартній сучасній мові не використовується як універсальний визначник перед іменником.
+На відміну від **plus**, **davantage** у стандартній сучасній мові не використовується як універсальний визначник перед іменником.
 
 Природна модель:
 
-> §§MDEMPH0§§
+> **Il travaille davantage.**
 
-> §§MDEMPH0§§
+> **Il travaille davantage que moi.**
 
 А для іменника:
 
-> §§MDEMPH0§§
+> **Il a davantage de temps.**
 
-> §§MDEMPH0§§
+> **Il a davantage de temps que moi.**
 
-Отже, §§MDEMPH0§§ можливе, але §§MDEMPH1§§ залишається прислівниковим елементом; воно не має форм узгодження.
+Отже, **davantage de + nom** можливе, але **davantage** залишається прислівниковим елементом; воно не має форм узгодження.
 
 ## 4. Davantage vs plus
 
-У багатьох контекстах §§MDEMPH0§§ і §§MDEMPH1§§ можуть бути близькими:
+У багатьох контекстах **davantage** і **plus** можуть бути близькими:
 
-> §§MDEMPH0§§
+> **Il travaille plus.**
 
-> §§MDEMPH0§§
+> **Il travaille davantage.**
 
-Обидві форми можуть означати більшу міру роботи. §§MDEMPH0§§ часто звучить більш письмово або виразно, тоді як §§MDEMPH1§§ є нейтральною універсальною формою.
+Обидві форми можуть означати більшу міру роботи. **davantage** часто звучить більш письмово або виразно, тоді як **plus** є нейтральною універсальною формою.
 
-Але заміна не завжди механічна. §§MDEMPH0§§ має значно ширший набір конструкцій:
+Але заміна не завжди механічна. **plus** має значно ширший набір конструкцій:
 
-> §§MDEMPH0§§
+> **plus grand**
 
-> §§MDEMPH0§§
+> **plus vite**
 
-> §§MDEMPH0§§
+> **plus de temps**
 
-> §§MDEMPH0§§
+> **plus que moi**
 
-Тому не кожне §§MDEMPH0§§ можна замінити на §§MDEMPH1§§.
+Тому не кожне **plus** можна замінити на **davantage**.
 
 ## 5. Davantage de + nom
 
-> §§MDEMPH0§§
+> **Nous avons davantage de possibilités.**
 
-> §§MDEMPH0§§
+> **Il faut davantage de temps.**
 
-> §§MDEMPH0§§
+> **Elle montre davantage d'intérêt.**
 
 Після голосного:
 
-> §§MDEMPH0§§
+> **davantage d'expérience**
 
-> §§MDEMPH0§§
+> **davantage d'énergie**
 
 Ця модель означає більшу кількість або міру певної субстанції, ресурсу чи абстрактної величини.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **davantage de temps**
 
 і:
 
-> §§MDEMPH0§§
+> **plus de temps**
 
 За значенням вони можуть бути дуже близькими.
 
 ## 6. Davantage que
 
-§§MDEMPH0§§ може вводити другий полюс порівняння:
+**davantage que** може вводити другий полюс порівняння:
 
-> §§MDEMPH0§§
+> **Il travaille davantage que moi.**
 
-> §§MDEMPH0§§
+> **Elle voyage davantage que son frère.**
 
-> §§MDEMPH0§§
+> **Cette mesure profite davantage aux petites entreprises qu'aux grandes.**
 
-У складнішій конструкції другий §§MDEMPH0§§ може залежати від структури, а не просто повторювати перший. Тому потрібно визначати синтаксичні межі всієї групи.
+У складнішій конструкції другий **que** може залежати від структури, а не просто повторювати перший. Тому потрібно визначати синтаксичні межі всієї групи.
 
 ## 7. Autant que vs aussi... que
 
 Це ключове розрізнення.
 
-> §§MDEMPH0§§
+> **Il travaille autant que moi.**
 
 але:
 
-> §§MDEMPH0§§
+> **Il travaille aussi vite que moi.**
 
 Перше порівнює загальну міру роботи; друге — швидкість.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Elle est aussi attentive que son collègue.**
 
 але:
 
-> §§MDEMPH0§§
+> **Elle a autant d'attention que son collègue.**
 
-Форма §§MDEMPH0§§ не узгоджується з іменником: §§MDEMPH1§§ залишається сталою моделлю.
+Форма **autant** не узгоджується з іменником: **autant de** залишається сталою моделлю.
 
 ## 8. Autant que може мати інші значення
 
-Не кожне §§MDEMPH0§§ є простим порівнянням двох осіб.
+Не кожне **autant que** є простим порівнянням двох осіб.
 
 У конструкції:
 
-> §§MDEMPH0§§
+> **Autant que je sache, il n'est pas ici.**
 
-§§MDEMPH0§§ означає приблизно «наскільки мені відомо».
+**autant que je sache** означає приблизно «наскільки мені відомо».
 
 У:
 
-> §§MDEMPH0§§
+> **Autant que possible**
 
 значення — «наскільки можливо».
 
-Такі конструкції треба розпізнавати цілісно, а не трактувати §§MDEMPH0§§ як звичайне кількісне порівняння.
+Такі конструкції треба розпізнавати цілісно, а не трактувати **autant** як звичайне кількісне порівняння.
 
 ## 9. Autant... autant...
 
-Французьке §§MDEMPH0§§ може встановлювати паралель між двома аспектами:
+Французьке **autant... autant...** може встановлювати паралель між двома аспектами:
 
-> §§MDEMPH0§§
+> **Autant il est calme, autant son frère est impatient.**
 
-Це не просто конструкція §§MDEMPH0§§. Вона корелює два твердження.
+Це не просто конструкція **autant de + nom**. Вона корелює два твердження.
 
 У літературному або риторично організованому тексті така конструкція може бути способом симетричного зіставлення.
 
@@ -1097,43 +1097,43 @@ variant: []
 
 Вислів:
 
-> §§MDEMPH0§§
+> **Autant pour moi.**
 
 уживається як формула визнання власної помилки, приблизно «моя помилка / беру свої слова назад».
 
-Його не слід аналізувати як звичайне §§MDEMPH0§§ з іменником.
+Його не слід аналізувати як звичайне **autant de** з іменником.
 
 ## 11. Davantage та заперечення
 
 Не плутайте:
 
-> §§MDEMPH0§§
+> **Il ne travaille plus.**
 
 з:
 
-> §§MDEMPH0§§
+> **Il ne travaille pas davantage.**
 
 Перше означає, що він більше не працює / припинив працювати.
 
 Друге заперечує додаткову або більшу міру: залежно від контексту — «не працює більше», «не працює більшою мірою».
 
-Тому позиція §§MDEMPH0§§ і §§MDEMPH1§§ у реченні має аналізуватися разом із системою заперечення.
+Тому позиція **plus** і **davantage** у реченні має аналізуватися разом із системою заперечення.
 
 ## 12. Davantage et de plus
 
-§§MDEMPH0§§ та §§MDEMPH1§§ не є повними взаємозамінними синонімами.
+**davantage** та **de plus** не є повними взаємозамінними синонімами.
 
-> §§MDEMPH0§§
+> **Il travaille davantage.**
 
 означає більшу міру роботи.
 
-> §§MDEMPH0§§
+> **Il travaille deux heures de plus.**
 
 означає додаткові дві години порівняно з базовим значенням.
 
-§§MDEMPH0§§ може також бути дискурсивним зв'язком зі значенням «крім того»:
+**de plus** може також бути дискурсивним зв'язком зі значенням «крім того»:
 
-> §§MDEMPH0§§
+> **De plus, cette solution est coûteuse.**
 
 Тут немає кількісного comparatif.
 
@@ -1141,389 +1141,389 @@ variant: []
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Il faut davantage de temps.**
 
-> §§MDEMPH0§§
+> **Il faut plus de temps.**
 
 У багатьох нейтральних контекстах значення практично збігається.
 
 Але:
 
-> §§MDEMPH0§§
+> **Il est davantage intéressé par cette question.**
 
 і:
 
-> §§MDEMPH0§§
+> **Il est plus intéressé par cette question.**
 
 обидві форми можливі, але стилістична й семантична організація речення може відрізнятися. Вибір залежить від контексту та бажаного регістру.
 
 ## 14. Українсько-французький контраст
 
-Українське §§MDEMPH0§§ найчастіше потребує §§MDEMPH1§§:
+Українське **стільки ж** найчастіше потребує **autant**:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **стільки ж часу** → **autant de temps**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює стільки ж** → **travaille autant**
 
-Українське §§MDEMPH0§§ може відповідати §§MDEMPH1§§ або §§MDEMPH2§§:
+Українське **більше** може відповідати **plus** або **davantage**:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **працює більше** → **travaille plus / travaille davantage**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **більше часу** → **plus de temps / davantage de temps**
 
-Але якщо українське §§MDEMPH0§§ є частиною іншої конструкції, наприклад «більший», потрібен уже §§MDEMPH1§§, а не §§MDEMPH2§§:
+Але якщо українське **більше** є частиною іншої конструкції, наприклад «більший», потрібен уже **plus + adjectif**, а не **davantage**:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **більший будинок** → **une maison plus grande**
 
 ## 15. Діагностичний алгоритм
 
-1. Якщо значення — §§MDEMPH0§§ → перевірте §§MDEMPH1§§.
-2. Якщо значення — §§MDEMPH0§§ → перевірте §§MDEMPH1§§.
-3. Якщо після форми стоїть іменник → для рівності §§MDEMPH0§§, для більшої кількості §§MDEMPH1§§.
-4. Якщо порівнюється прикметник → §§MDEMPH0§§; §§MDEMPH1§§ тут не замінює §§MDEMPH2§§.
-5. Якщо порівнюється прислівник → §§MDEMPH0§§.
-6. Якщо порівнюється загальна міра дії → §§MDEMPH0§§, а для більшої міри часто §§MDEMPH1§§.
-7. Перевірте, чи §§MDEMPH0§§ не є іншою цілісною конструкцією, як §§MDEMPH1§§ або §§MDEMPH2§§.
-8. Перевірте, чи §§MDEMPH0§§ не є дискурсивним «крім того».
+1. Якщо значення — **рівна міра** → перевірте **autant**.
+2. Якщо значення — **більша міра** → перевірте **plus / davantage**.
+3. Якщо після форми стоїть іменник → для рівності **autant de + nom**, для більшої кількості **plus de / davantage de + nom**.
+4. Якщо порівнюється прикметник → **plus / aussi / moins + adjectif**; **davantage** тут не замінює **plus**.
+5. Якщо порівнюється прислівник → **plus / aussi / moins + adverbe**.
+6. Якщо порівнюється загальна міра дії → **plus / moins / autant**, а для більшої міри часто **davantage**.
+7. Перевірте, чи **autant que** не є іншою цілісною конструкцією, як **autant que possible** або **autant que je sache**.
+8. Перевірте, чи **de plus** не є дискурсивним «крім того».
 
 ## Практична таблиця
 
 | Значення | Нормативна модель | Приклад |
 |---|---|---|
-| рівна міра дії | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| рівна кількість | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| більша міра дії | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| більша кількість | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| більший прикметник | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| рівний прикметник | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| більша міра прислівника | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| рівна міра прислівника | §§MDEMPH0§§ | §§MDEMPH1§§ |
+| рівна міра дії | **autant que** | **travaille autant que moi** |
+| рівна кількість | **autant de + nom** | **autant de temps que moi** |
+| більша міра дії | **plus que / davantage que** | **travaille davantage que moi** |
+| більша кількість | **plus de / davantage de + nom** | **davantage de temps** |
+| більший прикметник | **plus + adjectif** | **plus grand** |
+| рівний прикметник | **aussi + adjectif** | **aussi grand** |
+| більша міра прислівника | **plus + adverbe** | **plus rapidement** |
+| рівна міра прислівника | **aussi + adverbe** | **aussi rapidement** |
 
 ## Вправи
 
-1. §§MDEMPH0§§  
+1. **Il travaille ___ que moi.**  
    a) autant b) aussi
 
-2. §§MDEMPH0§§  
+2. **Il a ___ de temps que moi.**  
    a) autant b) aussi
 
-3. §§MDEMPH0§§  
+3. **Elle travaille ___.**  
    a) davantage b) davantage de
 
-4. §§MDEMPH0§§  
+4. **Elle a ___ de temps.**  
    a) davantage b) davantage de
 
-5. §§MDEMPH0§§  
+5. **Il est ___ grand que son frère.**  
    a) davantage b) plus
 
-6. §§MDEMPH0§§  
+6. **Autant que je ___, il viendra demain.**  
    a) sache b) sais
 
-7. §§MDEMPH0§§  
+7. **Il travaille ___ que moi.**  
    a) davantage b) autant
 
-8. §§MDEMPH0§§  
+8. **Il faut ___ de temps.**  
    a) davantage b) davantage de
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 §§MDEMPH5§§; 6 §§MDEMPH6§§; 7 залежно від значення: §§MDEMPH7§§ = більше, §§MDEMPH8§§ = стільки ж; 8 §§MDEMPH9§§.
+**Відповіді:** 1 **autant**; 2 **autant**; 3 **davantage**; 4 **davantage de**; 5 **plus**; 6 **sache**; 7 залежно від значення: **davantage** = більше, **autant** = стільки ж; 8 **davantage de**.
 
 
 # FR-563 — meilleur et mieux
 
 ## 1. Дві різні частини мови
 
-§§MDEMPH0§§ і §§MDEMPH1§§ обидва пов'язані з ідеєю «краще», але вони не є взаємозамінними.
+**meilleur** і **mieux** обидва пов'язані з ідеєю «краще», але вони не є взаємозамінними.
 
-- §§MDEMPH0§§ — форма порівняння прикметника §§MDEMPH1§§;
-- §§MDEMPH0§§ — форма порівняння прислівника §§MDEMPH1§§.
+- **meilleur** — форма порівняння прикметника **bon**;
+- **mieux** — форма порівняння прислівника **bien**.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Ce livre est meilleur que l'autre.**
 
-> §§MDEMPH0§§
+> **Il travaille mieux que moi.**
 
 У першому випадку оцінюється іменник через прикметник; у другому — спосіб виконання дії.
 
 ## 2. Meilleur як прикметник
 
-§§MDEMPH0§§ узгоджується з означуваним іменником за родом і числом:
+**Meilleur** узгоджується з означуваним іменником за родом і числом:
 
-> §§MDEMPH0§§
+> **un meilleur résultat**
 
-> §§MDEMPH0§§
+> **une meilleure solution**
 
-> §§MDEMPH0§§
+> **de meilleurs résultats**
 
-> §§MDEMPH0§§
+> **de meilleures solutions**
 
 Форми:
 
 | Рід і число | Форма |
 |---|---|
-| чоловічий однина | §§MDEMPH0§§ |
-| жіночий однина | §§MDEMPH0§§ |
-| чоловічий множина | §§MDEMPH0§§ |
-| жіночий множина | §§MDEMPH0§§ |
+| чоловічий однина | **meilleur** |
+| жіночий однина | **meilleure** |
+| чоловічий множина | **meilleurs** |
+| жіночий множина | **meilleures** |
 
-Це принципово відрізняє §§MDEMPH0§§ від незмінного прислівника §§MDEMPH1§§.
+Це принципово відрізняє **meilleur** від незмінного прислівника **mieux**.
 
 ## 3. Meilleur + que
 
 Порівняння якості часто оформлюється моделлю:
 
-> §§MDEMPH0§§
+> **meilleur + que**
 
-> §§MDEMPH0§§
+> **Cette méthode est meilleure que l'ancienne.**
 
-> §§MDEMPH0§§
+> **Ses résultats sont meilleurs que les miens.**
 
-§§MDEMPH0§§ вводить другий полюс порівняння. Якщо контекст його вже зрозумілий, порівняння може бути неповним:
+**Que** вводить другий полюс порівняння. Якщо контекст його вже зрозумілий, порівняння може бути неповним:
 
-> §§MDEMPH0§§
+> **Cette solution est meilleure.**
 
-Тут §§MDEMPH0§§ означає «краща [за певним уже зрозумілим критерієм]».
+Тут **meilleure** означає «краща [за певним уже зрозумілим критерієм]».
 
 ## 4. Mieux як прислівник
 
-§§MDEMPH0§§ є прислівниковою формою і не узгоджується:
+**Mieux** є прислівниковою формою і не узгоджується:
 
-> §§MDEMPH0§§
+> **Elle chante mieux.**
 
-> §§MDEMPH0§§
+> **Ils chantent mieux.**
 
-> §§MDEMPH0§§
+> **Nous travaillons mieux ensemble.**
 
-Не §§MDEMPH0§§ і не §§MDEMPH1§§ у цій функції.
+Не *meilleure* і не *meilleurs* у цій функції.
 
-Якщо §§MDEMPH0§§ характеризує дію, воно зазвичай відповідає на питання «як? наскільки добре?».
+Якщо **mieux** характеризує дію, воно зазвичай відповідає на питання «як? наскільки добре?».
 
 ## 5. Mieux que
 
 Для порівняння способу виконання дії використовується:
 
-> §§MDEMPH0§§
+> **mieux que + groupe comparé**
 
-> §§MDEMPH0§§
+> **Il explique mieux que moi.**
 
-> §§MDEMPH0§§
+> **Elle comprend mieux que son collègue.**
 
-> §§MDEMPH0§§
+> **Nous travaillons mieux qu'avant.**
 
-Це не означає, що §§MDEMPH0§§ завжди буквально перекладається одним українським словом. Головне — його функція в реченні: воно порівнює якість або спосіб дії.
+Це не означає, що **mieux** завжди буквально перекладається одним українським словом. Головне — його функція в реченні: воно порівнює якість або спосіб дії.
 
 ## 6. Être meilleur vs être mieux
 
-Після §§MDEMPH0§§ можливі обидві форми, але вони належать до різних структур.
+Після **être** можливі обидві форми, але вони належать до різних структур.
 
-> §§MDEMPH0§§
+> **Ce restaurant est meilleur.**
 
-Тут §§MDEMPH0§§ — прикметник, який характеризує підмет.
+Тут **meilleur** — прикметник, який характеризує підмет.
 
-> §§MDEMPH0§§
+> **C'est mieux ainsi.**
 
-Тут §§MDEMPH0§§ оцінює ситуацію, спосіб організації або стан речей загалом.
+Тут **mieux** оцінює ситуацію, спосіб організації або стан речей загалом.
 
 Особливо природна конструкція:
 
-> §§MDEMPH0§§
+> **C'est mieux de partir maintenant.**
 
-Тут §§MDEMPH0§§ не узгоджується з §§MDEMPH1§§.
+Тут **mieux** не узгоджується з **c'**.
 
 ## 7. C'est meilleur vs c'est mieux
 
 Різницю можна побачити на мінімальних парах:
 
-> §§MDEMPH0§§
+> **Cette soupe est meilleure.**
 
 → оцінюється суп як продукт.
 
-> §§MDEMPH0§§
+> **Manger cette soupe froide, c'est mieux.**
 
 → оцінюється варіант дії або ситуація.
 
-Але межа залежить від структури висловлення. Не можна визначати вибір лише за наявністю §§MDEMPH0§§: потрібно встановити, чи слово є прикметником до іменного компонента, чи прислівниковим оцінюванням ситуації.
+Але межа залежить від структури висловлення. Не можна визначати вибір лише за наявністю **être**: потрібно встановити, чи слово є прикметником до іменного компонента, чи прислівниковим оцінюванням ситуації.
 
 ## 8. Meilleur + nom
 
-Перед іменником §§MDEMPH0§§ поводиться як звичайний прикметник:
+Перед іменником **meilleur** поводиться як звичайний прикметник:
 
-> §§MDEMPH0§§
+> **le meilleur choix**
 
-> §§MDEMPH0§§
+> **la meilleure option**
 
-> §§MDEMPH0§§
+> **les meilleurs résultats**
 
-> §§MDEMPH0§§
+> **les meilleures conditions**
 
 У конструкціях без артикля також можливе:
 
-> §§MDEMPH0§§
+> **de meilleurs résultats**
 
-Вибір детермінатива визначається не самим §§MDEMPH0§§, а всією іменною групою.
+Вибір детермінатива визначається не самим **meilleur**, а всією іменною групою.
 
 ## 9. Le meilleur — суперлатив
 
-§§MDEMPH0§§ — це суперлатив від §§MDEMPH1§§.
+**Le meilleur / la meilleure / les meilleurs / les meilleures** — це суперлатив від **bon**.
 
-> §§MDEMPH0§§
+> **C'est le meilleur résultat de l'année.**
 
-> §§MDEMPH0§§
+> **Elle est la meilleure candidate du groupe.**
 
-> §§MDEMPH0§§
+> **Ce sont les meilleures conditions possibles.**
 
-На відміну від §§MDEMPH0§§, форма §§MDEMPH1§§ тут узгоджується.
+На відміну від **mieux**, форма **meilleur** тут узгоджується.
 
 ## 10. Le mieux — суперлатив від bien
 
-Відповідний суперлатив до §§MDEMPH0§§ — §§MDEMPH1§§:
+Відповідний суперлатив до **bien** — **le mieux**:
 
-> §§MDEMPH0§§
+> **C'est lui qui travaille le mieux.**
 
-> §§MDEMPH0§§
+> **Cette méthode fonctionne le mieux.**
 
-> §§MDEMPH0§§
+> **Faites ce qui vous convient le mieux.**
 
-§§MDEMPH0§§ не узгоджується з родом чи числом, коли воно має прислівникову функцію.
+**Le mieux** не узгоджується з родом чи числом, коли воно має прислівникову функцію.
 
 Порівняйте:
 
-> §§MDEMPH0§§ — найкращий метод;
+> **la meilleure méthode** — найкращий метод;
 
-> §§MDEMPH0§§ — метод, який працює найкраще.
+> **la méthode qui fonctionne le mieux** — метод, який працює найкраще.
 
 ## 11. Meilleur que vs mieux que
 
-Найкорисніший практичний тест — знайти слово, яке §§MDEMPH0§§ характеризує.
+Найкорисніший практичний тест — знайти слово, яке **meilleur / mieux** характеризує.
 
-Якщо це §§MDEMPH0§§ або іменна група → §§MDEMPH1§§:
+Якщо це **іменник** або іменна група → **meilleur**:
 
-> §§MDEMPH0§§
+> **un meilleur résultat que le précédent**
 
-Якщо це §§MDEMPH0§§ → §§MDEMPH1§§:
+Якщо це **дія / процес / спосіб** → **mieux**:
 
-> §§MDEMPH0§§
+> **un résultat obtenu mieux que prévu**
 
 У складних реченнях межа може бути неочевидною, тому варто реконструювати синтаксичну структуру, а не перекладати «краще» механічно.
 
 ## 12. Plus bon і meilleur
 
-Для звичайного порівняння §§MDEMPH0§§ має нерегулярну порівняльну форму §§MDEMPH1§§:
+Для звичайного порівняння **bon** має нерегулярну порівняльну форму **meilleur**:
 
-> §§MDEMPH0§§
+> **Cette solution est meilleure.**
 
-Форма §§MDEMPH0§§ не є стандартною заміною §§MDEMPH1§§ у цьому значенні.
+Форма **plus bon** не є стандартною заміною **meilleur** у цьому значенні.
 
-Водночас §§MDEMPH0§§ може траплятися в спеціальних або стилістично маркованих контекстах, де §§MDEMPH1§§ має не функцію звичайного компаратива якості або де автор навмисно зберігає позитивну форму. Для нейтрального навчального вжитку потрібно засвоїти §§MDEMPH2§§.
+Водночас **plus bon** може траплятися в спеціальних або стилістично маркованих контекстах, де **plus** має не функцію звичайного компаратива якості або де автор навмисно зберігає позитивну форму. Для нейтрального навчального вжитку потрібно засвоїти **bon → meilleur → le meilleur**.
 
 ## 13. Bien → mieux → le mieux
 
 Корисна парадигма:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§ → §§MDEMPH2§§
+> **bien** → **mieux** → **le mieux**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§ → §§MDEMPH2§§
+> **bon** → **meilleur** → **le meilleur**
 
 Ці ряди не можна змішувати.
 
 | Базова форма | Порівняльна | Суперлатив |
 |---|---|---|
-| §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
+| **bon** | **meilleur** | **le meilleur** |
+| **bien** | **mieux** | **le mieux** |
 
 ## 14. Можливе посилення: beaucoup mieux
 
-§§MDEMPH0§§ може модифікуватися словами міри:
+**Mieux** може модифікуватися словами міри:
 
-> §§MDEMPH0§§
+> **beaucoup mieux**
 
-> §§MDEMPH0§§
+> **nettement mieux**
 
-> §§MDEMPH0§§
+> **bien mieux**
 
-> §§MDEMPH0§§ не є симетричною заміною в усіх контекстах.
+> **beaucoup meilleur** не є симетричною заміною в усіх контекстах.
 
-Для прикметникового §§MDEMPH0§§ можливі інші конструкції інтенсивності, але вибір залежить від синтаксичної структури та стилю. Тому не варто переносити будь-який модифікатор із §§MDEMPH1§§ на §§MDEMPH2§§ автоматично.
+Для прикметникового **meilleur** можливі інші конструкції інтенсивності, але вибір залежить від синтаксичної структури та стилю. Тому не варто переносити будь-який модифікатор із **mieux** на **meilleur** автоматично.
 
 ## 15. Meilleur / mieux у запереченні
 
 Заперечення не змінює базового розрізнення:
 
-> §§MDEMPH0§§
+> **Cette solution n'est pas meilleure.**
 
-> §§MDEMPH0§§
+> **Il ne travaille pas mieux.**
 
 Але значення всього висловлення залежить від того, що саме заперечується: якість предмета чи порівняльна міра дії.
 
 ## 16. Українсько-французький контраст
 
-Українське §§MDEMPH0§§ найчастіше відповідає §§MDEMPH1§§:
+Українське **кращий** найчастіше відповідає **meilleur**:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **кращий результат** → **un meilleur résultat**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **краща відповідь** → **une meilleure réponse**
 
-Українське §§MDEMPH0§§ може відповідати §§MDEMPH1§§, якщо йдеться про дію:
+Українське **краще** може відповідати **mieux**, якщо йдеться про дію:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **він працює краще** → **il travaille mieux**
 
-але §§MDEMPH0§§ → §§MDEMPH1§§.
+але **краще рішення** → **une meilleure solution**.
 
-Це одна з найважливіших асиметрій для україномовного учня: українська форма §§MDEMPH0§§ може бути прислівником, тоді як французька потребує прикметникового §§MDEMPH1§§, якщо оцінюється іменник.
+Це одна з найважливіших асиметрій для україномовного учня: українська форма **краще** може бути прислівником, тоді як французька потребує прикметникового **meilleur**, якщо оцінюється іменник.
 
 ## 17. Діагностичний алгоритм
 
 1. Знайдіть значення «добрий» або «добре».
-2. Якщо воно характеризує іменник → базовою формою є §§MDEMPH0§§, у порівнянні §§MDEMPH1§§.
-3. Якщо воно характеризує дію або спосіб → базовою формою є §§MDEMPH0§§, у порівнянні §§MDEMPH1§§.
-4. Перевірте узгодження: §§MDEMPH0§§ змінюється за родом і числом, §§MDEMPH1§§ — ні.
-5. Для суперлатива іменної якості → §§MDEMPH0§§.
-6. Для найвищої міри способу дії → §§MDEMPH0§§.
-7. Не замінюйте автоматично українське «краще» на §§MDEMPH0§§: спочатку визначте синтаксичну функцію.
-8. Перевірте, чи §§MDEMPH0§§ не використано замість нормативного нейтрального §§MDEMPH1§§.
+2. Якщо воно характеризує іменник → базовою формою є **bon**, у порівнянні **meilleur**.
+3. Якщо воно характеризує дію або спосіб → базовою формою є **bien**, у порівнянні **mieux**.
+4. Перевірте узгодження: **meilleur** змінюється за родом і числом, **mieux** — ні.
+5. Для суперлатива іменної якості → **le meilleur / la meilleure / les meilleurs / les meilleures**.
+6. Для найвищої міри способу дії → **le mieux**.
+7. Не замінюйте автоматично українське «краще» на **mieux**: спочатку визначте синтаксичну функцію.
+8. Перевірте, чи **plus bon** не використано замість нормативного нейтрального **meilleur**.
 
 ## 18. Типові помилки
 
-❌ §§MDEMPH0§§ — якщо порівнюється саме якість рішення як іменного об'єкта.
+❌ **Cette solution est mieux que l'autre.** — якщо порівнюється саме якість рішення як іменного об'єкта.
 
-✅ §§MDEMPH0§§
+✅ **Cette solution est meilleure que l'autre.**
 
-❌ §§MDEMPH0§§
+❌ **Il travaille meilleur que moi.**
 
-✅ §§MDEMPH0§§
+✅ **Il travaille mieux que moi.**
 
-❌ §§MDEMPH0§§
+❌ **une mieux solution**
 
-✅ §§MDEMPH0§§
+✅ **une meilleure solution**
 
-❌ §§MDEMPH0§§
+❌ **la mieux solution**
 
-✅ §§MDEMPH0§§
+✅ **la meilleure solution**
 
 ## 19. Вправи
 
-1. §§MDEMPH0§§  
+1. **Cette méthode est ___ que l'ancienne.**  
    a) meilleure b) mieux
 
-2. §§MDEMPH0§§  
+2. **Il travaille ___ que moi.**  
    a) meilleur b) mieux
 
-3. §§MDEMPH0§§  
+3. **C'est la ___ solution.**  
    a) meilleure b) mieux
 
-4. §§MDEMPH0§§  
+4. **C'est lui qui travaille le ___.**  
    a) meilleur b) mieux
 
-5. §§MDEMPH0§§  
+5. **Elle a obtenu un ___ résultat.**  
    a) meilleur b) mieux
 
-6. §§MDEMPH0§§  
+6. **La situation est ___.**  
    a) meilleure b) mieux
 
-7. §§MDEMPH0§§  
+7. **Faites ce qui fonctionne le ___.**  
    a) meilleur b) mieux
 
-8. §§MDEMPH0§§  
+8. **Il explique ___ qu'avant.**  
    a) meilleur b) mieux
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 §§MDEMPH5§§; 6 залежно від структури: §§MDEMPH6§§ при іменній характеристиці, §§MDEMPH7§§ при оцінці ситуації; 7 §§MDEMPH8§§; 8 §§MDEMPH9§§.
+**Відповіді:** 1 **meilleure**; 2 **mieux**; 3 **meilleure**; 4 **mieux**; 5 **meilleur**; 6 залежно від структури: **meilleure** при іменній характеристиці, **mieux** при оцінці ситуації; 7 **mieux**; 8 **mieux**.

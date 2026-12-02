@@ -26,24 +26,24 @@ tags: []
 ---
 # ne ... personne
 
-§§MDEMPH0§§ означає відсутність особи:
+**Ne ... personne** означає відсутність особи:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je ne vois personne.**
+> **Elle n'a rencontré personne.**
 
 У складеному часі:
 
-> §§MDEMPH0§§
+> **Je n'ai vu personne.**
 
-На відміну від §§MDEMPH0§§, §§MDEMPH1§§ може бути підметом:
+На відміну від **rien**, **personne** може бути підметом:
 
-> §§MDEMPH0§§
+> **Personne ne vient.**
 
-У такій конструкції §§MDEMPH0§§ стоїть перед дієсловом, а §§MDEMPH1§§ — перед присудком.
+У такій конструкції **personne** стоїть перед дієсловом, а **ne** — перед присудком.
 
 Порівняйте:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je ne vois personne.**
+> **Personne ne me voit.**
 
-У першому реченні §§MDEMPH0§§ є додатком; у другому — підметом.
+У першому реченні **personne** є додатком; у другому — підметом.

@@ -25,11 +25,11 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ може залежати від дієслова, прикметника або іншого предикативного центру. Вона може містити ще одну complétive:
+**Complétive** може залежати від дієслова, прикметника або іншого предикативного центру. Вона може містити ще одну complétive:
 
-> §§MDEMPH0§§
+> *Il pense [que Marie sait [que Paul viendra]].*
 
-Перша підрядна залежить від §§MDEMPH0§§, друга — від §§MDEMPH1§§.
+Перша підрядна залежить від *pense*, друга — від *sait*.
 
 Вкладеність не означає, що всі внутрішні частини мають однаковий час або спосіб.
 
@@ -37,45 +37,45 @@ tags: []
 
 У:
 
-> §§MDEMPH0§§
+> *Je crois que tu sais que nous partons.*
 
 структура:
 
-> §§MDEMPH0§§
+> *Je crois [que tu sais [que nous partons]].*
 
-§§MDEMPH0§§ є об'єктом §§MDEMPH1§§. §§MDEMPH2§§ є об'єктом §§MDEMPH3§§.
+*que tu sais...* є об'єктом *crois*. *que nous partons* є об'єктом *sais*.
 
-Це різні синтаксичні зв'язки, хоча обидві частини починаються з §§MDEMPH0§§.
+Це різні синтаксичні зв'язки, хоча обидві частини починаються з *que*.
 
 ## 2. Час у вкладених конструкціях
 
-> §§MDEMPH0§§
+> *Il pensait qu'elle savait qu'il viendrait.*
 
-§§MDEMPH0§§ може бути futur dans le passé щодо відповідної минулої точки відліку.
+*viendrait* може бути futur dans le passé щодо відповідної минулої точки відліку.
 
 Важливо не застосовувати механічне правило «кожен наступний рівень зсуває час назад». Час залежить від точки відліку, типу висловлення та актуальності інформації.
 
 ## 3. Спосіб
 
-Вкладеність сама по собі не вимагає §§MDEMPH0§§.
+Вкладеність сама по собі не вимагає *subjonctif*.
 
 Наприклад:
 
-> §§MDEMPH0§§
+> *Je pense qu'il vient.*
 
-> §§MDEMPH0§§
+> *Je doute qu'il vienne.*
 
 Вибір способу залежить від предиката й модального значення, а не від того, скільки complétives стоїть одна всередині іншої.
 
 ## 4. Reported speech
 
-> §§MDEMPH0§§
+> *Elle a dit qu'il croyait que nous partirions.*
 
 Тут потрібно розрізняти:
 
-- зовнішній центр повідомлення — §§MDEMPH0§§;
-- внутрішній центр — §§MDEMPH0§§;
-- повідомлену подію — §§MDEMPH0§§.
+- зовнішній центр повідомлення — *elle a dit*;
+- внутрішній центр — *il croyait*;
+- повідомлену подію — *nous partirions*.
 
 Займенники, часові маркери та часи можуть залежати від відповідного центру дейксису.
 
@@ -83,7 +83,7 @@ tags: []
 
 Використовуйте дужки:
 
-> §§MDEMPH0§§
+> *Le directeur affirme [que le rapport montre [que les résultats sont fiables]].*
 
 Після цього кожне дієслово аналізуйте у своїй частині.
 
@@ -95,21 +95,21 @@ tags: []
 
 ## Типові помилки
 
-- вважати всі §§MDEMPH0§§ одним типом;
+- вважати всі *que* одним типом;
 - автоматично змінювати всі часи;
 - вважати вкладеність тригером subjonctif;
 - прив'язувати займенник до найближчого іменника.
 
 ## Практична перевірка
 
-> §§MDEMPH0§§
+> *Le directeur affirme que le rapport montre que les résultats sont fiables.*
 
 Розбір:
 
-> §§MDEMPH0§§
+> *Le directeur affirme [que le rapport montre [que les résultats sont fiables]].*
 
-Найглибша частина §§MDEMPH0§§ залежить від §§MDEMPH1§§, а не безпосередньо від §§MDEMPH2§§.
+Найглибша частина *les résultats sont fiables* залежить від *montre*, а не безпосередньо від *affirme*.
 
 ## Куди далі
 
-Дивіться §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ та §§MDEMPH3§§.
+Дивіться **multiple embedding**, **sequence of tenses**, **indirect speech** та **nested relative clauses**.

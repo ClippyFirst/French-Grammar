@@ -25,14 +25,14 @@ tags: []
 ---
 ## Швидко
 
-§§MDEMPH0§§ (§§MDEMPH2§§, §§MDEMPH3§§, §§MDEMPH4§§, §§MDEMPH5§§) — це §§MDEMPH1§§
-артикла §§MDEMPH0§§ + визначного артикла. Використовується з:
+**Партиційний артикл** (*du*, *de la*, *de l'*, *des*) — це **скорочений варіант**
+артикла *de* + визначного артикла. Використовується з:
 
-1. §§MDEMPH0§§ (немодічними) іменниками (вода, сіль, м'ясо)
-2. §§MDEMPH0§§ іменниками у §§MDEMPH1§§ кількості (деяка кількість, але не вся)
+1. **Немодічними** (немодічними) іменниками (вода, сіль, м'ясо)
+2. **Розделяними** іменниками у **нечіткій** кількості (деяка кількість, але не вся)
 
-> 💡 Україномовному учню важливо: українська часто §§MDEMPH0§§ артикл
-> у цьому випадку (§§MDEMPH1§§, §§MDEMPH2§§), але у французькій партиційний артикл §§MDEMPH0§§.
+> 💡 Україномовному учню важливо: українська часто **не використовує** артикл
+> у цьому випадку (*сіль*, *вода*), але у французькій партиційний артикл **обов'язковий**.
 
 ## Формула
 
@@ -40,14 +40,14 @@ tags: []
 
 | Перед чим | Форма | Приклад |
 |-----------|-------|---------|
-| §§MDEMPH1§§ | §§MDEMPH0§§ | du lait (молоко) |
-| §§MDEMPH1§§ | §§MDEMPH0§§ | de la viande (м'ясо) |
-| §§MDEMPH1§§ | §§MDEMPH0§§ | de l'eau (вода) |
-| §§MDEMPH1§§ | §§MDEMPH0§§ | des œufs (яйця) |
+| *de + le* | **du** | du lait (молоко) |
+| *de + la* | **de la** | de la viande (м'ясо) |
+| *de + l'* | **de l'** | de l'eau (вода) |
+| *de + les* | **des** | des œufs (яйця) |
 
 </div>
 
-> ⚠️ §§MDEMPH0§§ це однаковий вигляд з неозначним множиною §§MDEMPH1§§. Контекст визначає різницю.
+> ⚠️ **des** це однаковий вигляд з неозначним множиною *des*. Контекст визначає різницю.
 
 ## Утворення
 
@@ -58,7 +58,7 @@ tags: []
 | Слово | Партиційний артикл |
 |-------|---------------------|
 | de + le | du |
-| §§MDEMPH0§§ lait | молоко |
+| **du** lait | молоко |
 
 </div>
 
@@ -69,26 +69,26 @@ tags: []
 | Слово | Партиційний артикл |
 |-------|---------------------|
 | de + la | de la |
-| §§MDEMPH0§§ viande | м'ясо |
+| **de la** viande | м'ясо |
 
 </div>
 
 ### З елізіоном: de l'
 
-Перед голосним §§MDEMPH1§§ елімінуються → §§MDEMPH0§§:
+Перед голосним *de + le/la* елімінуються → **de l'**:
 
 <div class="example">
-  <p class="fr">de + §§MDEMPH0§§ → §§MDEMPH1§§ [do] → §§MDEMPH2§§ [də.lo] — §§MDEMPH3§§</p>
-  <p class="uk"> *de + §§MDEMPH0§§ → §§MDEMPH1§§ → §§MDEMPH2§§ — §§MDEMPH3§§</p>
+  <p class="fr">de + <strong>eau</strong> → <strong>d'eau</strong> [do] → <strong>de l'eau</strong> [də.lo] — <em>вода</em></p>
+  <p class="uk"> <em>de + <strong>вода</strong> → <strong>d'вода</strong> → <strong>de l'вода</strong> — вода</em></p>
 </div>
 
 ### Множина: des
 
-Перед множиною §§MDEMPH1§§ → §§MDEMPH0§§:
+Перед множиною *de + les* → **des**:
 
 <div class="example">
-  <p class="fr">de + §§MDEMPH0§§ amis → §§MDEMPH1§§ amis — §§MDEMPH2§§ (декілька)**</p>
-  <p class="uk"> §§MDEMPH0§§</p>
+  <p class="fr">de + <strong>les</strong> amis → <strong>des</strong> amis — <em>друзі</em> (декілька)</p>
+  <p class="uk"> <em>de + <strong>друзі</strong> → <strong>des</strong> друзі — </em>друзі* (декілька)</p>
 </div>
 
 ## Використання
@@ -96,20 +96,20 @@ tags: []
 ### 1. З немодічними іменниками
 
 <div class="example">
-  <p class="fr">Je veux §§MDEMPH0§§ fromage. → §§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH1§§ (без артикла у українській)**</p>
+  <p class="fr">Je veux <strong>du</strong> fromage. → <em>Я хочу <strong>трохи</strong> сиру.</em></p>
+  <p class="uk"> <em>Я хочу <strong>трохи</strong> сиру.</em> (без артикла у українській)</p>
 </div>
 
 <div class="example">
-  <p class="fr">Il n'y a pas §§MDEMPH0§§ lait. → §§MDEMPH2§§</p>
-  <p class="uk"> §§MDEMPH1§§</p>
+  <p class="fr">Il n'y a pas <strong>de</strong> lait. → <em>Немає <strong>молока</strong>.</em></p>
+  <p class="uk"> <em>Немає <strong>молока</strong>.</em></p>
 </div>
 
 ### 2. З розделяними іменниками у невизначеній кількості
 
 <div class="example">
-  <p class="fr">Je mange §§MDEMPH0§§ pommes. → §§MDEMPH2§§ (а не всі)**</p>
-  <p class="uk"> §§MDEMPH1§§</p>
+  <p class="fr">Je mange <strong>des</strong> pommes. → <em>Я їм <strong>декілька</strong> яблук.</em> (а не всі)</p>
+  <p class="uk"> <em>Я їм <strong>декілька</strong> яблук.</em></p>
 </div>
 
 ## Порівняння
@@ -120,30 +120,30 @@ tags: []
 | Декілька (не вся) | des pommes | декілька яблук |
 | Вся кількість | de la viande | м'ясо (вся кількість) |
 
-> 💡 Українська може сказати §§MDEMPH0§§ або §§MDEMPH1§§, тоді який §§MDEMPH2§§ — §§MDEMPH3§§.
+> 💡 Українська може сказати *сіль* або *трохи солі*, тоді який *du sel* — *деяка сіль*.
 
 ## Винятки
 
-> ⚠️ У розмовній мові §§MDEMPH1§§ часто §§MDEMPH0§§ перед партиційним артиклом:
-> §§MDEMPH2§§ → чути §§MDEMPH3§§ або §§MDEMPH4§§.
+> ⚠️ У розмовній мові *de* часто **випадає** перед партиційним артиклом:
+> *Je veux **du** fromage* → чути *Je veux **d'**fromage* або *Je veux fromage*.
 
-> ⚠️ Після §§MDEMPH0§§ (заперечення) партиційний артикл замінюється на §§MDEMPH1§§:
-> §§MDEMPH2§§ → §§MDEMPH3§§.
+> ⚠️ Після **ні** (заперечення) партиційний артикл замінюється на **de**:
+> *Je ne veux **pas du** fromage* → *Je ne veux **pas de** fromage*.
 > Це правило розглядається в темі: [Заперечення](/fr/negation/).
 
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ §§MDEMPH0§§ (спроба використати §§MDEMPH1§§ з немодічним іменником)**</p>
-  <p class="right">✅ §§MDEMPH1§§ (немодічний іменник → §§MDEMPH2§§)</p>
-  <p class="why">Сірка (§§MDEMPH1§§) є §§MDEMPH0§§ іменником (не лічильним).
-    Перед ним завжди використовується §§MDEMPH0§§, а не §§MDEMPH1§§.</p>
+  <p class="wrong">❌ <em>Je veux une fromage</em> (спроба використати <em>une</em> з немодічним іменником)</p>
+  <p class="right">✅ <em>Je veux <strong>du</strong> fromage.</em> (немодічний іменник → <em>du</em>)</p>
+  <p class="why">Сир (<em>fromage</em>) є <strong>немодічним</strong> іменником (не лічильним).
+    Перед ним завжди використовується **du/du/de la/de l'**, а не *un/une*.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ §§MDEMPH0§§ (партиційний артикл після не в запереченні)**</p>
-  <p class="right">✅ §§MDEMPH1§§ (після §§MDEMPH2§§ → §§MDEMPH3§§, а не §§MDEMPH4§§)</p>
-  <p class="why">У запереченні після §§MDEMPH0§§ партиційний артикл завжди стає §§MDEMPH1§§.
+  <p class="wrong">❌ <em>Je ne mange pas du fromage</em> (партиційний артикл після не в запереченні)</p>
+  <p class="right">✅ <em>Je ne mange <strong>pas de</strong> fromage.</em> (після <em>pas</em> → <em>de</em>, а не <em>du</em>)</p>
+  <p class="why">У запереченні після <em>ne...pas</em> партиційний артикл завжди стає <em>de</em>.
     Це обов'язкове правило французької мови.</p>
 </div>
 
