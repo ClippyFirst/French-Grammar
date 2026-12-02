@@ -249,3 +249,12 @@ Read the seven source pages named in the inbound-link audit: `quoting.md` and th
 - **Scope limitation:** this batch inspected all seven prerequisite sources, not the five next-step sources, two explicit links or thirty related/contrast edges. No conclusion is made about those other 37 edges.
 
 **Disposition:** keep the legacy overview and all seven prerequisite edges unchanged. The remaining source-level review should inspect each of the five next-step edges and two explicit links in context before any navigation migration. No article body, metadata, canonical ID, route, status or `main` change was made.
+
+
+## Progress record — 2026-12-02: verify reported-speech prerequisite targets
+
+Inspected the six specialist pages named by the inbound-link audit, including their frontmatter and worked examples: `reported-speech-conditionnel.md` (FR-618), `reported-speech-modality.md` (FR-619), `reported-speech-place-markers.md`, `reported-speech-pronoun-shift.md` (FR-615), `reported-speech-sequence-of-tenses.md`, and `reported-speech-time-markers.md`. Each explicitly declares `prerequisites: ["indirect-speech"]`, and each body genuinely builds on the integrated overview's core change of speaker/time/deictic reference: future-in-the-past, modality/source of stance, spatial centre, referent recovery, temporal perspective, and time adverbials respectively. These six prerequisite edges are therefore pedagogically coherent on the evidence inspected.
+
+Also inspected `quoting.md`: it explicitly contrasts verbatim quotation with indirect report and likewise declares `indirect-speech` as a prerequisite. This is a seventh inbound prerequisite edge, not one of the six specialist pages above. The quotation page is a genuine adjacent owner for direct quotation mechanics; it does not teach covert attribution or echoic mention.
+
+**Disposition:** preserve the legacy `indirect-speech` overview and all prerequisite edges. This strengthens the case against retiring the route. It does not settle the 5 next-step or 30 related/contrast edges; those still require sentence-level review before any navigation cleanup. No route, link, canonical ID or learner-facing content changed.
