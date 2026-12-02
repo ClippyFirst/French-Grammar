@@ -204,3 +204,10 @@ Corrected the disposition table after verifying the live canonical matrix: `dire
 ## Progress record — 2026-12-01: reported-pronoun support navigation
 
 Completed the metadata/navigation follow-up identified in the reverse-disposition audit. Added reciprocal generated related-topic links between support page `pronoun-shift-reported.md` and canonical FR-611 `reported-narrative.md`. The support page retains `canonical_ids: []`; no duplicate canonical identity was introduced. No article-body claims, routes, redirects or review statuses changed. Exact-head QA is pending.
+
+
+## Progress record — 2026-12-02: complete inbound-link audit for reported-pronoun support
+
+Added a repository regression audit that scans every Markdown article in `src/content/fr/` and checks generated-navigation metadata (`related`, `prerequisites`, `contrast`, `next`, `variant`) plus explicit Markdown/HTML links for `pronoun-shift-reported`. The test asserts the full corpus size (595), confirms the canonical owner remains the inbound source, and reports the complete hit list.
+
+Exact-head PR QA passed on commit `7b2849cfb354c20c6b66a47cf1bc30bbd231670e` (run 46890681581). The run log records: 595 files scanned; exactly one inbound navigation link, from `reported-narrative.md` via frontmatter `related`; zero other slug mentions. This confirms the reciprocal generated-navigation relationship and finds no additional inbound links in the article corpus. The support page retains `canonical_ids: []`; no article body, canonical ID, review status, route, redirect or `main` change was made. Browser-level link testing remains separate.
