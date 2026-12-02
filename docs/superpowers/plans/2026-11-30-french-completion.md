@@ -287,3 +287,16 @@ A second read of the two less-obvious `next` sources confirms that their edges a
 This supports the earlier classification of three strong continuations (future-in-the-past, nested complements, general questions) and two optional transfer routes (deixis and multiple questions). The explicit links from `dire-lire-ecrire` and `voir-croire` remain contextual resources, not prerequisites: the former includes `dire que` and `dire de + infinitif`; the latter includes `croire que` but no reported-speech transformation.
 
 **Disposition:** no bulk navigation edit. Keep current metadata and routes until a separate UI-aware navigation change can ensure `next` is presented as a suggestion rather than a required sequence. No learner-facing content, canonical ID or review status changed.
+
+
+## 2026-12-02 follow-up — inspect the article navigation presentation
+
+Inspected the current article rendering path on this branch: `src/content.config.ts`, `src/lib/pages.mjs`, `src/layouts/MarkdownPage.astro` and `src/components/RelatedTopics.astro`.
+
+- The content schema accepts distinct `prerequisites`, `related`, `contrast` and `next` arrays.
+- `relatedFor()` in `src/lib/pages.mjs` resolves an explicitly supplied reference list into article cards. The article layout passes `relatedEntries` to `RelatedTopics.astro`.
+- The rendered component labels this section **«Пов'язані теми»** and displays only the entries it receives. The inspected article layout does not pass a `next` collection to that component, and the component itself has no sequencing or prerequisite language.
+
+**What this establishes:** the inspected article-body rendering path presents `related` as related resources; it does not make the reviewed `next` edges appear as a mandatory learning sequence. This removes the specific concern that these edges are necessarily rendered as required steps in this component.
+
+**Evidence boundary:** this is not proof that no other page, client script or navigation surface consumes `next`. The schema's existence alone does not show a user-facing rendering. Keep all metadata unchanged in this pass; before reclassifying the five `next` edges, inspect the remaining app/navigation consumers and confirm whether any other UI surfaces sequence them. No learner-facing article, metadata, canonical ID, route or review status changed.
