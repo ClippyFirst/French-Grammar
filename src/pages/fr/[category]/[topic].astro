@@ -1,18 +1,20 @@
 ---
 import { getCollection, render } from 'astro:content';
-import { relatedFor, slugFromId } from '../../../lib/pages.mjs';
+import { deprecatedRedirectFor, relatedFor, slugFromId } from '../../../lib/pages.mjs';
 import { canonicalCategory } from '../../../data/categories.mjs';
 import MarkdownPage from '../../../layouts/MarkdownPage.astro';
 
 export async function getStaticPaths() {
   const all = await getCollection('fr');
-  return all.map((entry) => ({
-    params: {
+  return all.map((entry) => {
+    const params = {
       category: canonicalCategory(entry.data.category),
       topic: slugFromId(entry.id),
-    },
-    props: { entry, allEntries: all },
-  }));
+    };
+    const redirect = deprecatedRedirectFor(all, entry);
+    if (redirect) return { params, redirect };
+    return { params, props: { entry, allEntries: all } };
+  });
 }
 
 const { entry, allEntries } = Astro.props;
