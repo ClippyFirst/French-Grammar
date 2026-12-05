@@ -8,7 +8,7 @@ import { categories, canonicalCategory } from '../data/categories.mjs';
 import { slugFromId } from '../lib/pages.mjs';
 import { searchTopics } from '../utils/search.mjs';
 
-const entries = await getCollection('fr');
+const entries = (await getCollection('fr')).filter((entry) => entry.data.status !== 'deprecated');
 const topicNumber = new Map();
 for (const category of categories) {
   entries.filter((entry) => canonicalCategory(entry.data.category) === category.key).sort((a, b) => a.data.order - b.data.order).forEach((entry, index) => topicNumber.set(entry.id, index + 1));
