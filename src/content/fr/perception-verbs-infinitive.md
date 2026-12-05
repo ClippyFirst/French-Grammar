@@ -1,12 +1,12 @@
 ---
-title_uk: "Дієслова сприйняття + інфінітив і підрядне речення"
-title_fr: "Les verbes de perception et l'infinitif"
-description_uk: "Як voir, entendre, regarder та інші дієслова сприйняття поєднуються з інфінітивом і як змінюється структура залежно від підмета та синтаксичної функції."
+title_uk: "Дієслова сприйняття — застаріла сторінка"
+title_fr: "Les verbes de perception et l'infinitif — page héritée"
+description_uk: "Застаріла сторінка. Актуальний системний довідник див. у perception-infinitive-complement."
 category: verbs
-order: 721
+order: 999
 
 prerequisites: ["infinitive", "relative-clauses", "pronouns-cod"]
-related: ["movement-verbs-infinitive", "nested-complement-clauses", "verbal-periphrases", "participe-present"]
+related: [perception-infinitive-complement]
 contrast: ["infinitive", "indirect-speech"]
 next: ["reflexive-causatives"]
 aliases: ["perception verbs + infinitive", "voir + infinitif", "entendre + infinitif"]
@@ -15,7 +15,7 @@ level: B2
 depth: high
 register: neutral
 variety: ["FR"]
-status: review
+status: deprecated
 contrastive_uk: medium
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)", "Académie française — Questions de langue"]
 formula: true
