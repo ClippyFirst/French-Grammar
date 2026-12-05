@@ -1604,3 +1604,14 @@ The two review-state legacy pages `perception-infinitive.md` and `perception-ver
 - Inbound related references in `infinitive-control.md` and `causative-faire-infinitive.md` now point to FR-721 rather than the deprecated page.
 - Regression coverage checks the preserved contrasts, both legacy dispositions and both inbound-link updates. Exact-head CI is pending for this content batch; do not mark the consolidation QA-green until the full PR workflow passes.
 
+
+
+## Implementation update — infinitive control cluster (2026-12-06)
+
+The legacy support page `control-infinitive.md` has been consolidated into canonical FR-724 `infinitive-control.md`.
+
+- Added the missing subject-control predicate set (`promettre`, `décider`, `refuser`), object-control contrast (`demander à Paul de venir`), theoretical `PRO) notation with an explicit warning that it is silent analytical notation, and prepositional-infinitive examples with a non-absolute subject interpretation.
+- Kept the dedicated perception, causative and permissive treatments in FR-721, FR-722 and FR-723 rather than duplicating them in FR-724.
+- The old support page now has `status: deprecated`, `canonical_ids: []) and one target `related: [infinitive-control]`. Code search found no remaining inbound references to the old slug.
+- Added regression coverage for the migrated examples and legacy disposition. Exact-head CI is pending; do not mark this consolidation QA-green until the full PR workflow passes.
+
