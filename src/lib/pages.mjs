@@ -21,6 +21,13 @@ export function sectionsFor(all, categories) {
   })).filter((s) => s.topics.length > 0);
 }
 
+export function deprecatedRedirectFor(all, entry) {
+  if (entry.data.status !== 'deprecated') return null;
+  const targets = relatedFor(all, entry.data.category, entry.data.related || []);
+  // Redirect only when the deprecated entry names one unambiguous live target.
+  return targets.length === 1 ? targets[0].href : null;
+}
+
 export function catCountsFor(all) {
   const counts = {};
   for (const e of all) {
