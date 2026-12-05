@@ -1,24 +1,24 @@
 ---
-title_uk: "Суб'єкт інфінітивної конструкції та контроль"
-title_fr: "Le contrôle du sujet dans les constructions infinitives"
-description_uk: "Як визначати виконавця дії інфінітива у французьких конструкціях: спільний суб'єкт, контроль, різні суб'єкти, сприйняття та каузативні моделі."
+title_uk: "Суб’єкт інфінітивної конструкції — застаріла сторінка"
+title_fr: "Le contrôle du sujet dans les constructions infinitives — page héritée"
+description_uk: "Застаріла сторінка. Актуальний системний довідник див. у infinitive-control."
 
 level: B2
 category: "Контрастивна граматика"
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 formula: true
 toc: true
 featured: false
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
-order: 100
+order: 999
 depth: medium
 canonical_ids: []
 prerequisites: []
-related: []
+related: [infinitive-control]
 contrast: []
 next: []
 variant: []
