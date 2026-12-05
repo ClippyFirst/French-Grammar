@@ -738,7 +738,7 @@
 | `FR-718` | [Усна французька ↔ українські усні синтаксичні моделі](../content/fr/oral-syntax.md) |
 | `FR-719` | [Дієслівні перифрази та складені дієслівні конструкції](../content/fr/verbal-periphrases.md) |
 | `FR-720` | [Дієслова руху + інфінітив](../content/fr/movement-infinitive.md) |
-| `FR-721` | [Дієслова сприйняття: інфінітив чи підрядне речення](../content/fr/perception-infinitive-complement.md) |
+| `FR-721` | [Дієслова сприйняття + інфінітив: учасник дії та підрядна альтернатива](../content/fr/perception-infinitive-complement.md) |
 | `FR-722` | [Faire + infinitif: каузативна конструкція](../content/fr/causative-faire-infinitive.md) |
 | `FR-723` | [Laisser + infinitif: дозволова конструкція](../content/fr/laisser-infinitive.md) |
 | `FR-724` | [Суб'єкт інфінітива та контроль](../content/fr/infinitive-control.md) |
