@@ -42,6 +42,6 @@ test('deprecated clothing contrast redirects only after its canonical owner is i
   };
   assert.equal(
     deprecatedRedirectFor([clothingOwner, clothingLegacy], clothingLegacy),
-    '/fr/contrastive-grammar/body-parts-definite-contrast/',
+    '/fr/contrastive/body-parts-definite-contrast/',
   );
 });
