@@ -23,8 +23,10 @@ export function sectionsFor(all, categories) {
 
 export function deprecatedRedirectFor(all, entry) {
   if (entry.data.status !== 'deprecated') return null;
-  const targets = relatedFor(all, entry.data.category, entry.data.related || []);
-  // Redirect only when the deprecated entry names one unambiguous live target.
+  const refs = entry.data.related || [];
+  // Every declared reference must resolve; never ignore a dangling or extra target.
+  if (refs.length !== 1) return null;
+  const targets = relatedFor(all, entry.data.category, refs);
   return targets.length === 1 ? targets[0].href : null;
 }
 
