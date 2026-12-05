@@ -7,7 +7,7 @@ category: sentences
 order: 724
 
 prerequisites: ["infinitive", "complex-sentences", "word-order"]
-related: ["perception-verbs-infinitive", "causative-faire-infinitive", "laisser-infinitive", "infinitive"]
+related: ["perception-infinitive-complement", "causative-faire-infinitive", "laisser-infinitive", "infinitive"]
 contrast: ["relative-clauses", "indirect-speech"]
 next: ["defective-verbs"]
 aliases: ["infinitive subject", "control", "subject of infinitive"]
