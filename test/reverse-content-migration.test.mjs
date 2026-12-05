@@ -109,8 +109,8 @@ test('FR-724 consolidates validated control diagnostics and retires the legacy s
     'Avant de partir, Marie a fermé la porte',
     'Pour réussir, il faut travailler',
     'Sans regarder derrière elle, Marie est sortie',
-    'не є французьке слово',
-    'визначте його виконавця',
+    'Це не французьке слово',
+    'встановіть його виконавця',
   ]) assert.ok(canonical.includes(phrase), `FR-724 must preserve: ${phrase}`);
 
   const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
