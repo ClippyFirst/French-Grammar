@@ -87,4 +87,10 @@ test('FR-721 consolidates perception-infinitive diagnostics and retires both leg
     assert.match(legacy, /^related: \[perception-infinitive-complement\]$/m);
     assert.match(legacy, /^canonical_ids: \[\]$/m);
   }
+
+  for (const ownerSlug of ['infinitive-control', 'causative-faire-infinitive']) {
+    const owner = fs.readFileSync(path.join(contentDir, `${ownerSlug}.md`), 'utf8');
+    assert.match(owner, /^related:.*perception-infinitive-complement/m);
+    assert.doesNotMatch(owner, /perception-verbs-infinitive/);
+  }
 });
