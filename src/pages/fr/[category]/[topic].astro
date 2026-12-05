@@ -6,18 +6,18 @@ import MarkdownPage from '../../../layouts/MarkdownPage.astro';
 
 export async function getStaticPaths() {
   const all = await getCollection('fr');
-  return all.map((entry) => {
-    const params = {
+  return all.map((entry) => ({
+    params: {
       category: canonicalCategory(entry.data.category),
       topic: slugFromId(entry.id),
-    };
-    const redirect = deprecatedRedirectFor(all, entry);
-    if (redirect) return { params, redirect };
-    return { params, props: { entry, allEntries: all } };
-  });
+    },
+    props: { entry, allEntries: all },
+  }));
 }
 
 const { entry, allEntries } = Astro.props;
+const redirect = deprecatedRedirectFor(allEntries, entry);
+if (redirect) return Astro.redirect(redirect);
 const { Content, headings } = await render(entry);
 const relatedEntries = relatedFor(allEntries, entry.data.category, entry.data.related || []);
 ---
