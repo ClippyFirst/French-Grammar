@@ -6,7 +6,7 @@ category: verbs
 order: 722
 canonical_ids: ["FR-722", FR-514, FR-532, FR-533, FR-535]
 prerequisites: ["infinitive", "pronouns-infinitive", "pronoun-order"]
-related: ["reflexive-causatives", "perception-verbs-infinitive", "passive", "verbal-periphrases"]
+related: ["reflexive-causatives", "perception-infinitive-complement", "passive", "verbal-periphrases"]
 contrast: ["laisser-infinitive"]
 next: ["laisser-infinitive"]
 aliases: ["faire + infinitif", "causatif faire", "construction factitive"]
