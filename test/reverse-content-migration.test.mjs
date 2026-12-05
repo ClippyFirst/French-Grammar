@@ -79,6 +79,7 @@ test('FR-721 consolidates perception-infinitive diagnostics and retires both leg
     'Les chansons que j\'ai entendu chanter',
     'Українська природно використовує підрядну модель',
     'виконавцем інфінітивної дії',
+    'не як уже затверджене урядом Квебеку правило',
   ]) assert.ok(canonical.includes(phrase), `FR-721 must preserve: ${phrase}`);
 
   for (const legacySlug of ['perception-infinitive', 'perception-verbs-infinitive']) {
