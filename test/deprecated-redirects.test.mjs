@@ -26,3 +26,22 @@ test('deprecated article without one unambiguous target is not redirected', () =
 test('non-deprecated article is never redirected by the legacy-route helper', () => {
   assert.equal(deprecatedRedirectFor([canonical, legacy], canonical), null);
 });
+
+test('deprecated clothing contrast redirects only after its canonical owner is identified', () => {
+  const clothingOwner = {
+    id: 'body-parts-definite-contrast.md',
+    data: { category: 'Контрастивна граматика', status: 'review', related: [] },
+  };
+  const clothingLegacy = {
+    id: 'clothes-definite-contrast.md',
+    data: {
+      category: 'Контрастивна граматика',
+      status: 'deprecated',
+      related: ['body-parts-definite-contrast'],
+    },
+  };
+  assert.equal(
+    deprecatedRedirectFor([clothingOwner, clothingLegacy], clothingLegacy),
+    '/fr/contrastive-grammar/body-parts-definite-contrast/',
+  );
+});
