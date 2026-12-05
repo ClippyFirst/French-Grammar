@@ -17,7 +17,7 @@ reviewed_at: "2026-09-26"
 order: 100
 depth: medium
 prerequisites: []
-related: []
+related: [body-parts-definite-contrast]
 contrast: []
 next: []
 variant: []
