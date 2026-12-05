@@ -13,10 +13,10 @@ formula: true
 toc: true
 featured: false
 sources:
-  - "Grande Grammaire du français — constructions verbales et infinitives"
+  - "Grande Grammaire du français — constructions verbales"
   - "French Grammar and Usage, 5th ed. (2025)"
-  - "Grevisse & Goosse, Le Bon Usage — infinitif et accord du participe passé"
-  - "Académie française — voir, entendre et constructions de perception"
+  - "Académie française — Questions de langue"
+  - "Dictionnaire de l’Académie française — voir, entendre"
 order: 100
 depth: high
 prerequisites: [infinitive, pronouns-cod]
