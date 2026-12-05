@@ -95,3 +95,26 @@ test('FR-721 consolidates perception-infinitive diagnostics and retires both leg
     assert.doesNotMatch(owner, /perception-verbs-infinitive/);
   }
 });
+
+
+test('FR-724 consolidates validated control diagnostics and retires the legacy support page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'infinitive-control.md'), 'utf8');
+  for (const phrase of [
+    'Paul promet de revenir',
+    'Marie décide de partir',
+    'Nous refusons de répondre',
+    'Marie demande à Paul de venir',
+    'Je veux [PRO partir]',
+    'Marie demande à Paul [PRO de venir]',
+    'Avant de partir, Marie a fermé la porte',
+    'Pour réussir, il faut travailler',
+    'Sans regarder derrière elle, Marie est sortie',
+    'не є французьке слово',
+    'визначте його виконавця',
+  ]) assert.ok(canonical.includes(phrase), `FR-724 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[infinitive-control\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
