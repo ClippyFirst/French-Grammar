@@ -64,3 +64,27 @@ test('FR-611 preserves the distinct free-indirect-discourse explanation from the
   assert.match(source, /подвійна перспектива/i);
   assert.match(source, /Pourquoi avait-elle encore laissé la lumière allumée/);
 });
+
+
+test('FR-721 consolidates perception-infinitive diagnostics and retires both legacy pages', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'perception-infinitive-complement.md'), 'utf8');
+  for (const phrase of [
+    'Je vois Paul sortir',
+    'Je vois sortir Paul',
+    'Je vois que Paul sort',
+    'Je veux partir',
+    'J\'entends les enfants rire',
+    'Je le vois sortir',
+    'Les personnes que j\'ai vues sortir',
+    'Les chansons que j\'ai entendu chanter',
+    'Українська природно використовує підрядну модель',
+    'виконавцем інфінітивної дії',
+  ]) assert.ok(canonical.includes(phrase), `FR-721 must preserve: ${phrase}`);
+
+  for (const legacySlug of ['perception-infinitive', 'perception-verbs-infinitive']) {
+    const legacy = fs.readFileSync(path.join(contentDir, `${legacySlug}.md`), 'utf8');
+    assert.match(legacy, /^status: deprecated$/m);
+    assert.match(legacy, /^related: \[perception-infinitive-complement\]$/m);
+    assert.match(legacy, /^canonical_ids: \[\]$/m);
+  }
+});
