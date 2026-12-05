@@ -1592,3 +1592,15 @@ Rechecked the complete legacy `src/content/fr/control-infinitive.md` (8,285 char
 The legacy source also contains perception/causative material that belongs in the dedicated FR-721/FR-722 owners rather than being copied wholesale into FR-724. The adjacent FR-511 page explains infinitival subordination, non-finite predication, clitic position, negation and past infinitives; it does not replace the control-specific diagnostic sequence above.
 
 **Disposition:** retain `control-infinitive.md` intact as a high-value support/migration candidate. Before any migration or retirement, validate the legacy examples and theoretical claims against pinpoint sources, add regression assertions for the unique diagnostics, and decide whether the PRO notation belongs in this learner reference. Then migrate only the validated control material to FR-724 and any construction-specific material to FR-721/FR-722/FR-511. Keep the legacy route and frontmatter unchanged until Task 8 independently verifies inbound references and safe route/redirect behaviour. This comparison changes no learner-facing content, metadata, canonical ID, route, redirect or review status.
+
+
+## Implementation update — perception + infinitive cluster (2026-12-06)
+
+The two review-state legacy pages `perception-infinitive.md` and `perception-verbs-infinitive.md` have now been consolidated into the canonical FR-721 owner, `perception-infinitive-complement.md`.
+
+- The canonical guide now preserves the participant/infinitive-subject diagnostics, postposed nominal participant, contrast with infinitive control, infinitive vs `que` + finite clause, tense/aspect interpretation, clitic placement, Ukrainian contrast and the past-participle agreement distinction.
+- The agreement examples distinguish an antecedent COD that performs the infinitive action (`Les personnes que j'ai vues sortir`) from one that is the object of the infinitive (`Les chansons que j'ai entendu chanter`).
+- Both legacy pages now have `status: deprecated`, `canonical_ids: []` and one explicit `related: [perception-infinitive-complement]` target. The shared route helper generates the legacy redirect; deprecated pages are excluded from active navigation and search.
+- Inbound related references in `infinitive-control.md` and `causative-faire-infinitive.md` now point to FR-721 rather than the deprecated page.
+- Regression coverage checks the preserved contrasts, both legacy dispositions and both inbound-link updates. Exact-head CI is pending for this content batch; do not mark the consolidation QA-green until the full PR workflow passes.
+
