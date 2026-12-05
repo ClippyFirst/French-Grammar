@@ -90,7 +90,7 @@ tags: [сприйняття, інфінітив, voir, entendre, infinitif]
 
 У першому прикладі підмет *je* є тим, хто хоче виконати дію *partir*. У другому *je* сприймає подію, а її виконавець — *Paul*.
 
-Тому не можна переносити на дієслова сприйняття всі правила, які стосуються інфінітива після *vouloir, pouvoir* або інших дієслів із контролем. Порівняйте також [інфінітив і контроль](/French-Grammar/fr/contrastive/infinitive-control/).
+Тому не можна переносити на дієслова сприйняття всі правила, які стосуються інфінітива після *vouloir, pouvoir* або інших дієслів із контролем. Порівняйте також [інфінітив і контроль](/French-Grammar/fr/sentences/infinitive-control/).
 
 ## 4. Інфінітив чи que + особова форма
 
@@ -174,7 +174,7 @@ tags: [сприйняття, інфінітив, voir, entendre, infinitif]
 
 *Les chansons* не співають; їх співають. Вони є об'єктом інфінітива *chanter*, тому *entendu* залишається незмінним.
 
-Отже, недостатньо побачити COD перед *avoir*. Спочатку встановіть, чи є цей COD виконавцем інфінітивної дії, чи об'єктом цієї дії. Докладніше див. [узгодження participe passé](/French-Grammar/fr/agreement/past-participle-avoir-agreement/).
+Отже, недостатньо побачити COD перед *avoir*. Спочатку встановіть, чи є цей COD виконавцем інфінітивної дії, чи об'єктом цієї дії. Докладніше див. [узгодження participe passé](/French-Grammar/fr/contrastive/past-participle-avoir-agreement/).
 
 ## 9. Український контраст
 
@@ -234,6 +234,6 @@ tags: [сприйняття, інфінітив, voir, entendre, infinitif]
 
 - [Інфінітив після дієслова](/French-Grammar/fr/verbs/infinitive-after-verb/) — базові моделі інфінітивного доповнення.
 - [Інфінітив і контроль](/French-Grammar/fr/contrastive/infinitive-control/) — відношення між підметом та інфінітивом.
-- [Позиція об'єктних займенників](/French-Grammar/fr/pronouns/object-pronoun-position/) — порядок clitiques.
+- [Позиція об'єктних займенників](/French-Grammar/fr/sentences/object-pronoun-position/) — порядок clitiques.
 - [Узгодження participe passé з avoir](/French-Grammar/fr/agreement/past-participle-avoir-agreement/) — узгодження з попереднім COD.
 - [Faire + infinitif](/French-Grammar/fr/verbs/causative-faire-infinitive/) — споріднена, але відмінна інфінітивна конструкція.
