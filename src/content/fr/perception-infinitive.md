@@ -1,12 +1,12 @@
 ---
-title_uk: "Дієслова сприйняття + інфінітив і підрядне речення"
-title_fr: "Les verbes de perception suivis de l’infinitif"
-description_uk: "Voir, entendre, écouter, regarder та інші дієслова сприйняття: конструкції з infinitif, їхні учасники, порядок займенників і контраст із que + особова форма."
+title_uk: "Дієслова сприйняття — застаріла сторінка"
+title_fr: "Les verbes de perception — page héritée"
+description_uk: "Застаріла сторінка. Актуальний системний довідник див. у perception-infinitive-complement."
 category: complex
-order: 721
+order: 999
 
 prerequisites: [infinitive, pronouns-cod, relative-pronouns]
-related: [voir-croire, infinitive-after-verb, accord, pronouns-infinitive, subordination]
+related: [perception-infinitive-complement]
 contrast: [infinitive-control]
 next: [faire-infinitive]
 aliases: [perception + infinitif, verbes de perception]
@@ -16,7 +16,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Grande Grammaire du français — constructions verbales", "French Grammar and Usage, 5th ed. (2025)", "Dictionnaire de l’Académie française — voir, entendre"]
 formula: true
 toc: true
