@@ -17,6 +17,7 @@ sources:
   - "French Grammar and Usage, 5th ed. (2025)"
   - "Académie française — Questions de langue"
   - "Dictionnaire de l’Académie française — voir, entendre"
+  - "Université de Sherbrooke, Usito — L’accord du participe passé, section 4: suivi d’un infinitif"
 order: 100
 depth: high
 prerequisites: [infinitive, pronouns-cod]
@@ -162,6 +163,8 @@ tags: [сприйняття, інфінітив, voir, entendre, infinitif]
 
 Це одна з найважливіших практичних особливостей конструкцій сприйняття. Після *avoir* дієприкметник може узгоджуватися з попереднім COD, якщо цей COD є виконавцем дії інфінітива. Якщо ж він є об'єктом інфінітивної дії, узгодження не відбувається.
 
+За **традиційним правилом**:
+
 > *Les personnes que j'ai vues sortir.* — Люди, яких я бачив, як вони виходили.
 >
 > *Les enfants que j'ai entendus rire.* — Діти, яких я чув, як вони сміялися.
@@ -172,7 +175,9 @@ tags: [сприйняття, інфінітив, voir, entendre, infinitif]
 
 > *Les chansons que j'ai entendu chanter.* — Пісні, які я чув, як співали.
 
-*Les chansons* не співають; їх співають. Вони є об'єктом інфінітива *chanter*, тому *entendu* залишається незмінним.
+*Les chansons* не співають; їх співають. Вони є об'єктом інфінітива *chanter*, тому за традиційним правилом *entendu* залишається незмінним.
+
+**Примітка про варіантність.** Університет Шербрука в довідці [Usito про узгодження participe passé](https://usito.usherbrooke.ca/articles/aides_%C3%A0_la_r%C3%A9daction/LAccordDuParticipePass%C3%A9) описує також ширшу пропозицію спрощення: залишати незмінним будь-який participe passé з *avoir*, навіть коли попередній COD за традиційним правилом викликав би узгодження. Сам Usito характеризує це як пропозицію, а не як уже затверджене урядом Квебеку правило. Тому в цьому довіднику наведено традиційне розрізнення; у конкретному іспиті або редакційному стандарті дотримуйтеся вказаної конвенції. Це не слід плутати з орфографічними уточненнями 1990 року, які окремо рекомендують незмінність *laissé* перед інфінітивом.
 
 Отже, недостатньо побачити COD перед *avoir*. Спочатку встановіть, чи є цей COD виконавцем інфінітивної дії, чи об'єктом цієї дії. Докладніше див. [узгодження participe passé](/French-Grammar/fr/contrastive/past-participle-avoir-agreement/).
 
