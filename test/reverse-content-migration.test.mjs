@@ -808,3 +808,13 @@ test('FR-014, FR-059–060 and FR-696 preserve semantic-gender distinctions and 
   assert.match(legacy, /^related: \[grammatical-gender-number\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('reading-rules remains an umbrella navigation page for FR-018–032', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'reading-rules.md'), 'utf8');
+  for (const slug of ["grapheme-phoneme","vowels-consonants","open-closed-vowels","nasal-vowels","semivowels","french-r","syllable-structure","stress-prosody","intonation-contours","schwa","final-silent-vowels","final-silent-consonants","liaison","enchainement","elision"]) {
+    assert.ok(hub.includes(`./${slug}`), `reading-rules hub must link: ${slug}`);
+  }
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+});
