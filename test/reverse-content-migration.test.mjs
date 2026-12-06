@@ -256,3 +256,25 @@ test('FR-139 consolidates subject pronoun diagnostics and retires the dedicated 
   assert.match(legacy, /^related: \[pronouns-personal\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-422 consolidates ne-dropping boundaries and retires its legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'spoken-ne-dropping.md'), 'utf8');
+  for (const phrase of [
+    'Je sais pas.',
+    'Je ne sais pas.',
+    'Je sais rien.',
+    'Personne ne répond.',
+    'Je ne vois personne.',
+    'Je crains qu’il ne vienne.',
+    'ne omission',
+    'ne explétif',
+    'рецептивна навичка',
+    'J’ai pas vu le film.',
+  ]) assert.ok(canonical.includes(phrase), `FR-422 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'ne-dropping.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[spoken-ne-dropping\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
