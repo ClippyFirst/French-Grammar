@@ -668,3 +668,38 @@ test('indirect-speech remains a navigational hub for its specialized canonical o
   assert.match(hub, /^status: review$/m);
   assert.ok(hub.includes('canonical_ids: []'));
 });
+
+
+test('FR-492 to FR-505 preserve relative-clause diagnostics and retire the legacy overview', () => {
+  const structure = fs.readFileSync(path.join(contentDir, 'relative-clause-structure.md'), 'utf8');
+  for (const phrase of [
+    'Le livre dont je parle',
+    'C’est cette affaire dont je parle',
+    'C’est l’hôpital où il travaille',
+    'Il a refusé de venir, ce qui nous a surpris.',
+    './defining-relatives',
+    './nonrestrictive-relatives',
+    './relative-antecedent',
+  ]) assert.ok(structure.includes(phrase), `FR-492 must preserve: ${phrase}`);
+
+  const defining = fs.readFileSync(path.join(contentDir, 'defining-relatives.md'), 'utf8');
+  assert.ok(defining.includes('Les étudiants qui ont réussi continueront.'));
+  assert.ok(defining.includes('Le dossier qui contient les résultats'));
+
+  const explanatory = fs.readFileSync(path.join(contentDir, 'nonrestrictive-relatives.md'), 'utf8');
+  assert.ok(explanatory.includes('Paul, qui travaille à Lyon, vient demain.'));
+  assert.ok(explanatory.includes('Пунктуація відображає різницю'));
+
+  const antecedent = fs.readFileSync(path.join(contentDir, 'relative-antecedent.md'), 'utf8');
+  for (const phrase of [
+    'Le livre de mon professeur, que j’ai rencontré hier',
+    'lequel semblait très inquiet',
+    'ce qui nous a surpris',
+    'Коли краще перебудувати речення',
+  ]) assert.ok(antecedent.includes(phrase), `FR-505 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'relative-clauses.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[relative-clause-structure\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
