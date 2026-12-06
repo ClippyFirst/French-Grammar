@@ -382,7 +382,7 @@ test('FR-615 consolidates reported-pronoun reference diagnostics and retires the
     'Marie a dit à Paul qu’**elle l’aiderait**.',
     'Paul a dit que c’était **son** livre.',
     'Quant à lui, il partirait',
-    'об’єктний займенник',
+    '## 4. Об\'єктні займенники',
     'присвійні форми',
     'склад групи',
   ]) assert.ok(canonical.includes(phrase), `FR-615 must preserve: ${phrase}`);
