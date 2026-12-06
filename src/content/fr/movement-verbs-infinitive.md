@@ -6,9 +6,9 @@ category: verbs
 order: 720
 
 prerequisites: ["infinitive", "verbal-periphrases", "aller"]
-related: ["futur-proche", "verbal-periphrases", "pronouns-infinitive", "word-order"]
+related: [futur-proche, verbal-periphrases, infinitive-after-verb, object-pronoun-position, y-en-infinitive]
 contrast: ["futur-proche", "infinitive"]
-next: ["perception-verbs-infinitive"]
+next: [perception-infinitive-complement]
 aliases: ["verbes de mouvement + infinitif", "aller + infinitif", "venir + infinitif"]
 tags: ["infinitif", "aller", "venir", "mouvement", "constructions verbales"]
 level: B2
@@ -122,3 +122,14 @@ variant: []
 ## Куди далі
 
 Після цієї теми корисно перейти до **perception verbs + infinitive**, **verbal periphrases** та **займенників з інфінітивом**.
+
+
+## Відмежування від суміжних канонічних тем
+
+Цю сторінку варто читати разом із трьома, але не зливати з ними:
+
+- **Futur proche** (*aller + infinitif*) описує часову перспективу, коли *aller* граматикалізується; тут же важливе збережене значення фізичного руху та мети.
+- **Загальне керування інфінітивом** (FR-508) описує, які дієслова вимагають інфінітива без прийменника, з *à* або *de*; ця стаття зосереджена на семантиці руху + мети.
+- **Дієслівні перифрази** (FR-337–340, FR-719) охоплюють часові, аспектуальні та модальні конструкції; не кожне *aller/venir + infinitif* у контексті руху є перифразою.
+
+Для позиції клітика при інфінітиві див. FR-446 і FR-178.
