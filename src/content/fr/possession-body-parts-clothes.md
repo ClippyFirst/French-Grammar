@@ -16,7 +16,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Académie française — Dictionnaire, entrée son", "Grande Grammaire du français — détermination et groupes nominaux"]
 reviewed_at: "2026-09-25"
 formula: true
