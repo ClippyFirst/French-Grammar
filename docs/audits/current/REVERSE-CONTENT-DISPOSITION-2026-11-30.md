@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **45** files have `status: review` and `canonical_ids: []`;
-- **9** files have `status: deprecated` and `canonical_ids: []`;
+- **44** files have `status: review` and `canonical_ids: []`;
+- **10** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -21,7 +21,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | Orphan file | Current status | Candidate canonical owner(s) | Proposed disposition |
 |---|---|---|---|
 | `avoir-beau.md` | deprecated | `concession.md` (FR-484) | Consolidated construction, examples, tense/position contrasts, Ukrainian equivalents and common errors into FR-484; retained a single-target legacy route. |
-| `capital-letters.md` | review | `capitalization.md` (FR-048) | Consolidate spelling rules and Ukrainian contrast into the canonical capitalization article. |
+| `capital-letters.md` | deprecated | `capitalization.md` (FR-048) | Consolidated capitalization rules, noun/adjective distinction, Ukrainian contrast, official-name caution and examples into FR-048; retained one canonical legacy target. |
 | `clothes-definite-contrast.md` | deprecated | `body-parts-definite-contrast.md` (FR-726); `article-vs-zero-ukrainian.md` (FR-697) | Verify historical contrastive material and migrate any unique examples; then keep deprecated redirect only. |
 | `complex-sentences.md` | review | `coordination.md` (FR-463–474), subordinate-clause owners (FR-475–494), `complex-sentence-punctuation.md` (FR-056) | Split/merge content by grammatical function; do not force coordination, subordination and punctuation into one article. |
 | `complex-verbal-expressions.md` | review | `verbal-periphrases.md` (FR-337–340, FR-719) | Compare construction inventory and consolidate unique examples/register notes. |
@@ -1623,3 +1623,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - FR-484: migrated the `avoir beau + infinitif` support page into `concession.md`. Preserved sentence-position variation, temporal forms, the fixed/non-literal value of `beau`, Ukrainian equivalents, the transformation exercise and malformed-form diagnostics. The legacy page now has one canonical related target and is deprecated.
 - Outside-matrix disposition after FR-484: **45 review / 9 deprecated** (54 files total). FR-724 and FR-484 each have one canonical destination.
 - Latest content/test commit: `77a48e9ef4d8c3fdef69d21b4809670956763a1c`. Exact-head QA has not yet been observed for this commit; no pass is claimed.
+
+
+## Additional migration checkpoint — FR-048 (2026-12-06)
+
+- Compared the full `capital-letters.md` support article with canonical `capitalization.md`. The canonical article already covered the core rules in greater depth; the migration retained the legacy page's official-organization naming caution and its focused noun/adjective diagnostic.
+- The legacy page is now deprecated, has no canonical IDs, and points only to `capitalization`. A regression test covers the retained distinctions and legacy disposition.
+- Outside-matrix inventory after FR-048: **44 review / 10 deprecated** (54 total).
+- Latest code/test checkpoint: `9c61ef2b60f54dfd0077439d876872070e5e7780`; exact-head QA is not yet recorded.
