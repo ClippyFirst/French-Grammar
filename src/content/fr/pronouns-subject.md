@@ -5,7 +5,7 @@ description_uk: "je, tu, il/elle/on, nous, vous, ils/elles: значення, у
 category: pronouns
 order: 10
 prerequisites: [pronouns-personal]
-related: [present, questions, indirect-speech, accord]
+related: [pronouns-personal]
 contrast: [pronouns-personal]
 next: [present]
 aliases: [pronoms sujets, subject pronouns]
