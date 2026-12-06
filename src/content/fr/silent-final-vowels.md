@@ -4,12 +4,12 @@ title_fr: "Voyelles finales muettes"
 description_uk: "Німі кінцеві голосні у французькому написанні, їхня роль у формах слів та взаємодія з вимовою і liaison."
 category: "Фонологія, графіка і вимова"
 prerequisites: ["FR-024", "FR-027"]
-related: ["FR-029", "FR-030", "FR-032", "FR-036"]
+related: [final-silent-vowels]
 level: A2
 depth: high
 register: neutral
 variety: ["FR"]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
