@@ -6,7 +6,7 @@ category: complex
 order: 722
 
 prerequisites: [infinitive, pronouns-infinitive, transitivity]
-related: [laisser-infinitive, perception-infinitive, infinitive-control, accord, pronoun-order]
+related: [causative-faire-infinitive]
 contrast: [faire, laisser-infinitive]
 next: [laisser-infinitive]
 aliases: [faire + infinitif, causative faire, faire faire]
