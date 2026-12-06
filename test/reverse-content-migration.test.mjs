@@ -837,7 +837,7 @@ test('FR-028 and FR-029 preserve the silent-final-letter contrasts and retire bo
   ]) {
     const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
     assert.match(legacy, /^status: deprecated$/m);
-    assert.match(legacy, new RegExp(`^related: \\\[\\${target}\\\]$`, 'm'));
+    assert.ok(legacy.includes(`related: [${target}]`));
     assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
