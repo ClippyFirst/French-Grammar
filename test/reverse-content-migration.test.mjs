@@ -934,3 +934,30 @@ test('FR-292–294 preserve the three conjugation-group overview and retire the 
   assert.match(legacy, /^related: \[first-group-er\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-177–179 and FR-703 preserve y/en overview diagnostics and retire the legacy page', () => {
+  const cod = fs.readFileSync(path.join(contentDir, 'y-en-cod-coi.md'), 'utf8');
+  for (const phrase of ['J\'en ai trois.', 'Il y en a.', 'Je parle à Marie.', 'Je parle de ce problème.']) {
+    assert.ok(cod.includes(phrase), `FR-177 must preserve: ${phrase}`);
+  }
+
+  const spoken = fs.readFileSync(path.join(contentDir, 'y-en-spoken.md'), 'utf8');
+  for (const phrase of ['J\'y vais.', 'J\'en veux.', 'Il y en a trois.', 'ритмічну структуру дієслівної групи']) {
+    assert.ok(spoken.includes(phrase), `FR-179 must preserve: ${phrase}`);
+  }
+
+  const contrast = fs.readFileSync(path.join(contentDir, 'y-en-contrast.md'), 'utf8');
+  for (const phrase of ['J\'y vais.', 'J\'y pense.', 'J\'en parle.', 'J\'en ai trois.', 'Il y en a trois.', 'один сталий переклад']) {
+    assert.ok(contrast.includes(phrase), `FR-703 must preserve: ${phrase}`);
+  }
+
+  const infinitive = fs.readFileSync(path.join(contentDir, 'y-en-infinitive.md'), 'utf8');
+  assert.ok(infinitive.includes('Je vais m\'y intéresser.'));
+  assert.ok(infinitive.includes('Je pense partir demain'));
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'y-en.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[y-en-cod-coi\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
