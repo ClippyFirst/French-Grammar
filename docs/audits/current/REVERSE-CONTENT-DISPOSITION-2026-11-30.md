@@ -44,7 +44,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `modality-reported.md` | deprecated | `reported-speech-modality.md` (FR-619) | Consolidated deontic/epistemic contrasts, pouvoir and vouloir, embedded subjonctif, temporal backshift and evidential conditionnel into FR-619; retained one canonical target. |
 | `movement-verbs-infinitive.md` | review | `verbal-periphrases.md` (FR-337–340); `infinitive-after-verb.md` (FR-508) | Compare with movement/periphrasis patterns; retain only unique construction contrasts in canonical article(s). |
 | `ne-dropping.md` | deprecated | `spoken-ne-dropping.md` (FR-422) | Consolidated full/spoken forms, negative-operator position, ne explétif distinction, register boundaries and Ukrainian learner algorithm into FR-422; retained one canonical target. |
-| `nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733); `ellipsis.md` (FR-458) | Consolidate phrase/utterance distinctions and ellipsis without duplicating the canonical definitions. |
+| `nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Consolidated into FR-734; FR-733 retains only the terminology and structural distinction. |
 | `partitive-articles.md` | deprecated | `articles-partitive.md` (FR-082) | Preserve redirect; migrate any unique count/mass contrast. |
 | `passe-compose-vs-aspect.md` | review | `tense-vs-aspect.md` (FR-590); `tense-vs-aspect-ukrainian.md` (FR-705) | Merge aspectual contrasts and Ukrainian comparison into the two canonical layers. |
 | `perception-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Compare with the paired file below; consolidate into one canonical explanation. |
@@ -75,7 +75,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `temporal-conjunctions.md` | review | `time-clauses.md` (FR-482); `coordination.md` (FR-463–474); relevant temporal-connector owners | Separate subordinating temporal conjunctions from coordinating connectors and adverbials. |
 | `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
 | `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
-| `verbless-nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733) | Paired overlap cluster with `nominal-utterances.md`; merge the richer version and preserve useful contrastive examples. |
+| `verbless-nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Paired legacy overview consolidated into FR-734; one redirect target. |
 | `word-order.md` | review | `basic-word-order.md` (FR-441); `svo-word-order.md` (FR-442); `object-pronoun-position.md` (FR-446) | Split neutral SVO, clitic placement and marked order/information structure into their canonical owners. |
 | `y-en.md` | review | `y-en-cod-coi.md` (FR-177); `y-en-infinitive.md` (FR-178); `y-en-spoken.md` (FR-179); `y-en-contrast.md` (FR-703) | Merge the overview and Ukrainian contrast; distribute infinitive and spoken-use sections to their dedicated owners. |
 
