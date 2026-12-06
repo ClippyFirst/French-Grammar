@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **31 review / 23 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **29 review / 25 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -33,8 +33,8 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `control-infinitive.md` | deprecated | `infinitive-control.md` (FR-724) | FR-724 now contains the shared/independent-subject diagnostics, subject/object control, PRO notation, infinitive-vs-finite contrasts, prepositional infinitives, Ukrainian comparison, error patterns and diagnostic algorithm; perception, causative and permissive constructions remain linked to their focused owners. |
 | `definite-articles.md` | deprecated | `articles-definite.md` (FR-080, FR-084–086, FR-091) | Preserve redirect to canonical definite-article article; verify no unique examples are lost. |
 | `direct-speech.md` | review; canonical ID FR-609 | `direct-speech.md` is itself the live canonical-matrix owner for FR-609; adjacent owners are `quotation.md` (FR-610), `reported-narrative.md` (FR-611), `direct-indirect-speech-punctuation.md` (FR-057) and `quotation-punctuation.md` (FR-620) | **Not an orphan. Retain as the canonical direct-speech owner.** It overlaps at the conceptual boundary with quotation and reported-narrative articles, but its deixis/perspective and direct-vs-indirect contrasts justify the separate FR-609 identity. Keep typography/punctuation under FR-057/FR-620 and citation framing under FR-610; cross-links may be improved during metadata QA, but do not migrate or deprecate this page merely because the concepts are adjacent. |
-| `extraction-long-distance.md` | review | `extraction-constructions.md` (FR-735); `long-distance-dependencies.md` (FR-688) | Merge distinct construction examples into the extraction article; retain a single canonical owner. |
-| `extraction.md` | review | `extraction-constructions.md` (FR-735) | Treat with `extraction-long-distance.md` as a duplicate/overlap cluster; compare depth and keep the stronger synthesis. |
+| `extraction-long-distance.md` | deprecated | `extraction-constructions.md` (FR-735) | Its short overview duplicated the extraction, relative, question and cleft explanations already present in FR-735; retained a single-target legacy route. FR-688 remains the separate owner for intervening phrases and agreement dependencies. |
+| `extraction.md` | deprecated | `extraction-constructions.md` (FR-735) | Compared the full article with FR-735; the canonical page already covered its construction taxonomy, extraction/inversion distinction, prepositional relatives, comparative *que* caution, Ukrainian contrast and learner diagnostics. Added the distinct question-position and subject-relative examples to FR-735; retained one legacy destination. |
 | `faire-infinitive.md` | review | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidate causative structure, argument realization and agreement examples. |
 | `grammatical-functions-cod-coi-complement.md` | deprecated | `cod-coi-complements.md` (FR-010) | Consolidated COD/COI contrasts, verb government, complement of noun/adverb and Ukrainian case contrast into FR-010; left positional behavior under FR-445 and retained one canonical target. |
 | `hesitation-self-correction.md` | deprecated | `spoken-disfluency.md` (FR-740) | Consolidated syntactic restart, lexical correction, correction markers, interactional interruption and transcription conventions into FR-740; retained one canonical target. |
@@ -1750,3 +1750,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Kept ordinary and wh-question inversion under FR-426; FR-457 remains the owner of non-interrogative inversion. The old `inversion.md` page is now deprecated with one destination, `inversion-outside-questions`.
 - Added regression coverage for the migrated examples and single-target legacy disposition.
 - Outside-matrix inventory: **31 review / 23 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this checkpoint.
+
+
+## Additional consolidation — FR-735 extraction overview (2026-12-06)
+
+- Compared both legacy pages, `extraction.md` and `extraction-long-distance.md`, with canonical FR-735 `extraction-constructions.md` and the separate FR-688 `long-distance-dependencies.md`.
+- FR-735 already contained the substantive taxonomy: interrogative and relative extraction, clefts, long-distance dependencies, extraction vs dislocation/inversion, prepositional relatives, comparative `que`, Ukrainian contrast and diagnostics. The short legacy page added no distinct construction class. The longer overview supplied two concise examples clarifying final-position vs fronted interrogatives and subject-relative `qui`; these are now retained in FR-735.
+- Kept intervening-phrase agreement and nested-dependency diagnostics under FR-688; the two extraction overviews now have one legacy destination, FR-735.
+- Added regression coverage for the migrated examples and both single-target dispositions.
+- Outside-matrix inventory: **29 review / 25 deprecated** (54 files total). Exact-head QA is pending; no pass is claimed.
