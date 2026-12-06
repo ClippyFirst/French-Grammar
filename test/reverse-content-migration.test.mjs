@@ -615,7 +615,7 @@ test('FR-446 and FR-178 preserve infinitive clitic placement and retire the comb
     'Je vais me lever',
     'не узагальнюйте',
   ]) assert.ok(position.includes(phrase), `FR-446 must preserve: ${phrase}`);
-  assert.ok(!position.includes('\\\\n'), 'FR-446 must use real Markdown line breaks');
+  assert.ok(!position.includes('\\n'), 'FR-446 must use real Markdown line breaks');
 
   const yEn = fs.readFileSync(path.join(contentDir, 'y-en-infinitive.md'), 'utf8');
   for (const phrase of [
