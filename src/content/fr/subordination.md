@@ -5,7 +5,7 @@ description_uk: "Системний довідник про підрядніст
 category: complex
 order: 475
 prerequisites: [sentence-structure, coordination, subjonctif, si-clauses, relative-clauses]
-related: [complex-sentences, coordination, relative-clauses, relative-pronouns, si-clauses, subjonctif, temporal-conjunctions, conditionnel-present, conditionnel-passe]
+related: [subordinate-after-verb, subordinate-after-adjective, subordinate-after-noun, cause, consequence, purpose, condition, time-clauses, opposition, concession, comparison-clauses, manner-clauses, restriction-clauses, quantity-clauses, tense-selection-subordinate, mood-selection-subordinate, temporal-agreement-subordinate, relative-clause-structure, defining-relatives, nonrestrictive-relatives, infinitive-subordination]
 contrast: [coordination, indirect-speech, information-structure]
 aliases: ["subordination", "propositions subordonnées", "підрядні речення"]
 tags: [підрядність, підрядні речення, subordination, proposition subordonnée, conjonction]
@@ -1168,3 +1168,32 @@ relative.
 12. **De sorte que** може виражати результат або мету залежно від значення та способу дієслова.
 13. Підрядність треба аналізувати за функцією, а не за одним сполучником.
 14. Найкращий алгоритм: **предикація → відношення → тип підрядної → сполучник → спосіб → час → порядок → пунктуація**.
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка залишається загальним входом до підрядності. Для детального правила переходьте до спеціалізованого власника:
+
+- [Після дієслова (FR-475)](./subordinate-after-verb)
+- [Після прикметника (FR-476)](./subordinate-after-adjective)
+- [Після іменника (FR-477)](./subordinate-after-noun)
+- [Причина (FR-478)](./cause)
+- [Наслідок (FR-479)](./consequence)
+- [Мета (FR-480)](./purpose)
+- [Умова (FR-481)](./condition)
+- [Час (FR-482)](./time-clauses)
+- [Протиставлення (FR-483)](./opposition)
+- [Уступка (FR-484)](./concession)
+- [Порівняння (FR-485)](./comparison-clauses)
+- [Спосіб дії (FR-486)](./manner-clauses)
+- [Обмеження (FR-487)](./restriction-clauses)
+- [Кількість і міра (FR-488)](./quantity-clauses)
+- [Вибір часу (FR-489)](./tense-selection-subordinate)
+- [Вибір способу (FR-490)](./mood-selection-subordinate)
+- [Часові відношення (FR-491)](./temporal-agreement-subordinate)
+- [Структура relative (FR-492)](./relative-clause-structure)
+- [Визначальні relatives (FR-493)](./defining-relatives)
+- [Пояснювальні relatives (FR-494)](./nonrestrictive-relatives)
+- [Інфінітивна підрядність (FR-511)](./infinitive-subordination)
+
+Спершу визначте синтаксичну функцію підрядної частини (комплемент, relative чи обставинна підрядна), а потім її семантичне відношення. Окремо перевіряйте керування, час і спосіб: однаковий сполучник не гарантує однакової структури.
