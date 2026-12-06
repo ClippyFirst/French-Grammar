@@ -4,9 +4,9 @@ title_fr: "Les pronoms personnels"
 description_uk: "Система особових займенників: підметові, клитичні додаткові та наголошені форми; on, nous, tu, vous і контрасти функцій."
 category: pronouns
 order: 8
-prerequisites: [pronouns-subject, pronouns-cod, pronouns-coi]
+prerequisites: [pronouns-cod, pronouns-coi]
 related: [pronouns-toniques, pronoun-order, pronominal-verbs, questions, indirect-speech]
-contrast: [pronouns-cod, pronouns-coi, pronouns-subject]
+contrast: [pronouns-cod, pronouns-coi]
 next: [pronoun-order]
 aliases: [pronoms personnels, personal pronouns, особові займенники]
 tags: [займенники, особові-займенники, pronoms-personnels, on, nous]
@@ -60,7 +60,9 @@ variant: []
 
 > **Je pars.** — Іду / Я йду.
 
-Не слід переносити українське опускання займенника в нейтральну французьку конструкцію.
+> **Je travaille et après je vais à la maison.** — Я працюю, а потім іду додому.
+
+Не слід переносити українське опускання займенника в нейтральну французьку конструкцію: у другій частині складного висловлення підмет **je** зазвичай повторюється.
 
 ## On і nous
 
@@ -80,7 +82,24 @@ variant: []
 
 > **On est prêts.**
 
+Коли **on** має значення «ми», прикметник або дієприкметник може узгоджуватися з реальною групою референтів: **On est prêts** — про чоловічу або змішану групу; **On est prêtes** — про групу жінок. Це не змінює форми дієслова: вона залишається 3-ю особою однини.
+
+У неозначеному або узагальненому вживанні **on** узгодження зазвичай залишається в чоловічому роді однини. Отже, відрізняйте граматичну форму підмета від семантичної групи, до якої він відсилає.
+
 У письмовому чи формальному контексті **nous** не слід оголошувати «єдино правильною» формою: вибір залежить від регістру, жанру та комунікативної ситуації.
+
+## Типові помилки з підметовими займенниками
+
+❌ *Je travaille et après vais à la maison.*  
+✅ **Je travaille et après je vais à la maison.**
+
+❌ *On sommes prêts.*  
+✅ **On est prêts.**
+
+❌ *Vous est étudiant.*  
+✅ **Vous êtes étudiant.**
+
+У першому випадку пропущено обов'язковий підмет; у другому **on** помилково поєднано з формою 1-ї особи множини; у третьому **vous** помилково поєднано з формою 3-ї особи однини.
 
 ## Tu і vous
 
@@ -232,7 +251,7 @@ variant: []
 
 ## Куди далі
 
-- [Займенники-підмети](./pronouns-subject)
+- Займенники-підмети й їхнє узгодження розглянуто в цій статті.
 - [COD](./pronouns-cod)
 - [COI](./pronouns-coi)
 - [Порядок займенників](./pronoun-order)
