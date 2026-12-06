@@ -8,7 +8,7 @@ depth: "high"
 register: "neutral"
 variety: ["FR", "QC", "BE", "CH", "AFR", "other"]
 contrastive_uk: "medium"
-status: "review"
+status: deprecated
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
 formula: true
@@ -17,7 +17,7 @@ featured: false
 order: 100
 canonical_ids: []
 prerequisites: []
-related: []
+related: [register-variation-parameters]
 contrast: []
 next: []
 variant: []
