@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **43** files have `status: review` and `canonical_ids: []`;
-- **11** files have `status: deprecated` and `canonical_ids: []`;
+- **42** files have `status: review` and `canonical_ids: []`;
+- **12** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -50,7 +50,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `pronominal-participe-agreement.md` | review | `pronominal-participle-agreement.md` (FR-555); `pronominal-agreement.md` (FR-168) | Merge diagnostic sequence and counterexamples; retain cross-links between general and pronominal agreement. |
 | `pronoun-shift-reported.md` | review | `reported-speech-pronoun-shift.md` (FR-615); `pronouns-personal.md` (FR-139) | Consolidate deictic/person shift under reported speech and cross-link personal pronouns. |
 | `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
-| `pronouns-indefinite.md` | review | `indefinite-pronouns.md` (FR-188) | Consolidate examples, polarity and negative concord notes. |
+| `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
 | `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
 | `pronouns-subject.md` | review | `pronouns-personal.md` (FR-139) | Consolidate subject forms, on/nous and omission constraints into the personal-pronoun owner. |
 | `questions.md` | review | question owners FR-424–438; `inversion-questions.md` (FR-426); `indirect-questions.md` (FR-436) | Decompose by intonation, est-ce que, inversion, wh-forms, spoken questions and indirect questions; preserve distinct canonical owners. |
@@ -1639,3 +1639,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Migrated those distinct elements into FR-719 while retaining the distinction between a grammatical periphrasis, ordinary infinitive government, perception/causative constructions and lexical multiword expressions. Added contrasts for `commencer à` vs `cesser de`, `aller à Paris` vs `aller travailler`, and `venir de Lyon` vs `venir de partir`.
 - The legacy page is now deprecated, categorized under `verbs`, has no canonical IDs and points only to `verbal-periphrases`. Added regression coverage for the preserved examples and legacy disposition.
 - Outside-matrix inventory after FR-719: **43 review / 11 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+
+
+## Additional migration checkpoint — FR-188 (2026-12-06)
+
+- Compared the full `pronouns-indefinite.md` support article with canonical FR-188 `indefinite-pronouns.md`. The canonical page had only a short overview; the legacy page supplied the core paradigms and learner diagnostics for `quelqu’un`, `personne`, `quelque chose`, `rien`, `chacun/chacune`, `aucun/aucune`, `plusieurs`, `certains/certaines` and `tout/tous/toutes`.
+- Expanded FR-188 with examples, agreement notes, pronoun-vs-determiner contrasts, standard negation patterns, Ukrainian equivalents, common-error corrections and a five-item self-check with answers. Kept the distinction between a grammatical masculine form and the real-world sex of the referent.
+- The legacy page is now deprecated, categorized under `pronouns`, has no canonical IDs and points only to `indefinite-pronouns`. Added regression coverage for the migrated forms and legacy disposition.
+- Outside-matrix inventory after FR-188: **42 review / 12 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
