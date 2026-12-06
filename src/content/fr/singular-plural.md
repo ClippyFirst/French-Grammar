@@ -5,7 +5,7 @@ description_uk: "Як утворюється множина французьки
 category: nouns
 order: 30
 prerequisites: [noun-gender, determiners]
-related: [irregular-plurals, articles-with-quantities, accord]
+related: [regular-plural]
 contrast: [noun-gender]
 next: [irregular-plurals]
 aliases: [singulier pluriel, plural of nouns, French plural]
@@ -15,7 +15,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Académie française — Questions de langue: https://www.academie-francaise.fr/questions-de-langue"]
 reviewed_at: "2026-09-25"
 formula: true
