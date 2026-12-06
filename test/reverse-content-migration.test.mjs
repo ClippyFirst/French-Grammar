@@ -876,3 +876,19 @@ test('FR-068 to FR-070 preserve regular and irregular plural examples and retire
   assert.match(legacy, /^related: \[regular-plural\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-027 preserves schwa rhythm diagnostics and retires the legacy e-caduc overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'schwa.md'), 'utf8');
+  for (const phrase of [
+    '## Ритм і слухова перевірка варіантів',
+    'Прослухайте ту саму фразу в повільному й природному темпі.',
+    'petite',
+    'фонологічну варіативність',
+  ]) assert.ok(canonical.includes(phrase), `FR-027 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'schwa-e-caduc.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[schwa\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
