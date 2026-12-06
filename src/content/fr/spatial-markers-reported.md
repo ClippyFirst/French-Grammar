@@ -6,7 +6,7 @@ level: B2
 category: indirect
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 formula: true
 toc: true
@@ -17,7 +17,7 @@ order: 100
 depth: medium
 canonical_ids: []
 prerequisites: []
-related: []
+related: [reported-speech-place-markers]
 contrast: []
 next: []
 variant: []
