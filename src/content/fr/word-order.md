@@ -5,7 +5,7 @@ description_uk: "Системний довідник про базовий по�
 category: sentences
 order: 441
 prerequisites: [pronouns-personal, pronoun-order, present]
-related: [questions, negation, relative-clauses, adverbs, pronouns-toniques]
+related: [basic-word-order]
 contrast: [pronoun-order]
 next: [complex-sentences]
 aliases: ["ordre des mots", "word order", "порядок слів"]
@@ -14,7 +14,7 @@ level: B1
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Académie française — Dictionnaire de l’Académie française"]
 formula: false
