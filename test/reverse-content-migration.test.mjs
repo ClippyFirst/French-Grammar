@@ -245,7 +245,7 @@ test('FR-139 consolidates subject pronoun diagnostics and retires the dedicated 
     'On est prêts',
     'On est prêtes',
     'On sommes prêts',
-    'Vous êtes étudiant',
+    'Vous êtes prêt, Monsieur.',
     'форма 3-ї особи однини',
     'реальною групою референтів',
   ]) assert.ok(canonical.includes(phrase), `FR-139 must preserve: ${phrase}`);
