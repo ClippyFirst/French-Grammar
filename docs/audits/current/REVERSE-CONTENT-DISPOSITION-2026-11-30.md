@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **25 review / 29 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **24 review / 30 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -46,7 +46,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `ne-dropping.md` | deprecated | `spoken-ne-dropping.md` (FR-422) | Consolidated full/spoken forms, negative-operator position, ne explétif distinction, register boundaries and Ukrainian learner algorithm into FR-422; retained one canonical target. |
 | `nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Consolidated into FR-734; FR-733 retains only the terminology and structural distinction. |
 | `partitive-articles.md` | deprecated | `articles-partitive.md` (FR-082) | Preserve redirect; migrate any unique count/mass contrast. |
-| `passe-compose-vs-aspect.md` | review | `tense-vs-aspect.md` (FR-590); `tense-vs-aspect-ukrainian.md` (FR-705) | Merge aspectual contrasts and Ukrainian comparison into the two canonical layers. |
+| `passe-compose-vs-aspect.md` | deprecated | `tense-vs-aspect-ukrainian.md` (FR-705) | Unique passé composé / imparfait examples and the contextual decision sequence were retained in FR-705; duplicated general tense/aspect theory remains in FR-590. |
 | `perception-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Compare with the paired file below; consolidate into one canonical explanation. |
 | `perception-verbs-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Paired overlap cluster with `perception-infinitive.md`; retain strongest examples and precise complement diagnostics. |
 | `possession-body-parts-clothes.md` | deprecated | `body-parts-definite-contrast.md` (FR-726) | Consolidated state/clothing examples, contrastive possessive use, and the COD/agreement diagnostic; linked the possessive-determiner and pronominal-agreement owners. |
@@ -1779,3 +1779,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Added to FR-734 the unique counter examples (`Deux billets pour Paris`, short answer fragments), the distinction between nominal exclamatives and verbal exclamatives, negative/evaluative fragments, prosodic interpretation and a diagnostic warning against reconstructing an unexpressed verb where context does not require it.
 - Both legacy overviews are now deprecated, have no canonical IDs and point only to FR-734. Added regression coverage for preserved examples, the one-target redirects and the FR-733/FR-734 ownership boundary.
 - Outside-matrix inventory: **25 review / 29 deprecated** (54 files total). Exact-head QA is pending; no pass is claimed.
+
+
+## Additional consolidation — FR-590 / FR-705 passé composé and aspect (2026-12-06)
+
+- Compared `passe-compose-vs-aspect.md` with FR-590 `tense-vs-aspect.md` and FR-705 `tense-vs-aspect-ukrainian.md`.
+- Kept the general tense/aspect distinction under FR-590 and the French–Ukrainian mapping under FR-705. Preserved the orphan's unique paired examples (`Hier, j'ai lu le livre`; `Quand j'étais enfant, je lisais beaucoup`) and its contextual decision sequence in FR-705, without duplicating the general theory.
+- Retired `passe-compose-vs-aspect.md` with one destination, FR-705, and no canonical IDs. Added regression coverage for the examples, interpretation and redirect.
+- Outside-matrix inventory: **24 review / 30 deprecated** (54 files total). Exact-head QA pending.
