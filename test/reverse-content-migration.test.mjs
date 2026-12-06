@@ -139,3 +139,23 @@ test('FR-484 consolidates avoir beau diagnostics and retires the legacy support 
   assert.match(legacy, /^related: \[concession\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-048 consolidates capitalization diagnostics and retires the legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'capitalization.md'), 'utf8');
+  for (const phrase of [
+    'un Français',
+    'un auteur français',
+    'lundi',
+    'le français',
+    'le président Macron',
+    'La Condition humaine',
+    'не кожне слово всередині назви автоматично пишеться з великої літери',
+    'граматичний статус',
+  ]) assert.ok(canonical.includes(phrase), `FR-048 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'capital-letters.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[capitalization\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
