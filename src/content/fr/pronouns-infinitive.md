@@ -5,7 +5,7 @@ description_uk: "Позиція COD, COI, y та en у конструкціях 
 category: pronouns
 order: 62
 prerequisites: [pronoun-order, pronouns-cod, pronouns-coi, y-en, infinitive]
-related: [faire, pronominal-verbs, passe-compose, negation, imperatif, word-order]
+related: [object-pronoun-position]
 contrast: [pronoun-order, infinitive]
 next: [faire]
 aliases: [pronouns with infinitive, pronoms avec infinitif, займенники з інфінітивом, два дієслова і займенники]
@@ -14,7 +14,7 @@ level: B1
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Académie française — Questions de langue"]
 reviewed_at: "2026-09-25"
