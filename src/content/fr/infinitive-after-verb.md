@@ -5,7 +5,7 @@ description_uk: "Як французькі дієслова керують ін�
 category: verbs
 canonical_ids: ["FR-508"]
 prerequisites: ["infinitive", "infinitive-complement"]
-related: ["verbs-prepositions", "verb-valency", "vouloir", "devoir", "savoir", "infinitive-control"]
+related: [verbs-prepositions, verb-valency, movement-verbs-infinitive, vouloir, devoir, savoir, infinitive-control]
 contrast: ["subordination", "indirect-speech"]
 next: ["infinitive-after-adjective", "infinitive-after-preposition"]
 aliases: ["verbe + infinitif", "infinitif après verbe"]
