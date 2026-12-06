@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **28 review / 26 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **27 review / 27 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -49,7 +49,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `passe-compose-vs-aspect.md` | review | `tense-vs-aspect.md` (FR-590); `tense-vs-aspect-ukrainian.md` (FR-705) | Merge aspectual contrasts and Ukrainian comparison into the two canonical layers. |
 | `perception-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Compare with the paired file below; consolidate into one canonical explanation. |
 | `perception-verbs-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Paired overlap cluster with `perception-infinitive.md`; retain strongest examples and precise complement diagnostics. |
-| `possession-body-parts-clothes.md` | review | `body-parts-definite-contrast.md` (FR-726); `possessive-determiners.md` (FR-099) | Preserve body-part and clothing contrasts in the canonical contrast article; cross-link possessives. |
+| `possession-body-parts-clothes.md` | deprecated | `body-parts-definite-contrast.md` (FR-726) | Consolidated state/clothing examples, contrastive possessive use, and the COD/agreement diagnostic; linked the possessive-determiner and pronominal-agreement owners. |
 | `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
 | `pronominal-participe-agreement.md` | review | `pronominal-participle-agreement.md` (FR-555); `pronominal-agreement.md` (FR-168) | Merge diagnostic sequence and counterexamples; retain cross-links between general and pronominal agreement. |
 | `pronoun-shift-reported.md` | deprecated | `reported-speech-pronoun-shift.md` (FR-615) | Consolidated subject, addressee, group, object, possessive and tonic-pronoun shifts into FR-615; retained one canonical legacy target. |
@@ -1751,6 +1751,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Added regression coverage for the migrated examples and single-target legacy disposition.
 - Outside-matrix inventory: **31 review / 23 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this checkpoint.
 
+
+## Additional consolidation — FR-726 body parts and clothing (2026-12-06)
+- Compared `possession-body-parts-clothes.md` with canonical `body-parts-definite-contrast.md` and the broader `possessive-determiners.md` (FR-099).
+- Moved the unique state/clothing examples, contrastive `mes mains` example, and postverbal COD / past-participle diagnostic into FR-726. Kept general possessive morphology in FR-099 and detailed pronominal agreement in its dedicated owner.
+- Deprecated the legacy page with one destination. Outside-matrix inventory: **27 review / 27 deprecated** (54 total). Exact-head QA pending.
 
 ## Additional consolidation — FR-722 faire + infinitif (2026-12-06)
 - Compared the full `faire-infinitive.md` tutorial with canonical `causative-faire-infinitive.md`, including the embedded FR-535 periphrastic-causative section.
