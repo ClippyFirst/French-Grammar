@@ -557,3 +557,22 @@ test('FR-705 preserves the unique passé composé / imparfait contrast and retir
   assert.match(legacy, /^related: \[tense-vs-aspect-ukrainian\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-555 preserves pronominal participle agreement diagnostics and retires the legacy guide', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'pronominal-participle-agreement.md'), 'utf8');
+  for (const phrase of [
+    'Ils se sont succédé.',
+    'L’action qu’elles se sont reprochée.',
+    'Ils se sont souvenus de cette histoire.',
+    'Elles se sont évanouies.',
+    'La porte s’est ouverte.',
+    'Український постфікс **-ся**',
+    'se voir / se laisser',
+  ]) assert.ok(canonical.includes(phrase), `FR-555 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronominal-participe-agreement.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[pronominal-participle-agreement\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
