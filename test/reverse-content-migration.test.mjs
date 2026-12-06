@@ -436,3 +436,23 @@ test('FR-724 control-infinitive legacy page has a single canonical disposition',
   assert.match(legacy, /^related: \[infinitive-control\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-457 consolidates non-interrogative inversion patterns and retires the legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'inversion-outside-questions.md'), 'utf8');
+  for (const phrase of [
+    'Ainsi commence l’histoire.',
+    'Peut-être viendra-t-il demain.',
+    'Alors arriva le moment décisif.',
+    'Sur la colline se dressait un vieux château.',
+    '« Je reviendrai demain », dit Marie.',
+    '« Attendez ! », cria-t-il.',
+    'інформаційної структури',
+    't euphonique',
+  ]) assert.ok(canonical.includes(phrase), `FR-457 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'inversion.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \\[inversion-outside-questions\\]$/m);
+  assert.match(legacy, /^canonical_ids: \\[\\]$/m);
+});
