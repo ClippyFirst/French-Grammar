@@ -289,7 +289,7 @@ test('FR-740 consolidates hesitation, repair and interruption examples and retir
     'Il est arrivé mardi… non, mercredi.',
     'enfin, je veux dire',
     'Oui, je sais.',
-    'не є універсальними правилами французької пунктуації',
+    'не універсальні правила французької пунктуації',
     'черговості реплік',
   ]) assert.ok(canonical.includes(phrase), `FR-740 must preserve: ${phrase}`);
 
