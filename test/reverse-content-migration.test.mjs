@@ -648,3 +648,23 @@ test('FR-610 preserves citation integrity diagnostics and retires the duplicate 
   assert.match(legacy, /^related: \[quotation\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('indirect-speech remains a navigational hub for its specialized canonical owners', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'indirect-speech.md'), 'utf8');
+  for (const phrase of [
+    '## Карта спеціалізованих довідників',
+    './reported-narrative',
+    './reported-speech-pronoun-shift',
+    './reported-speech-sequence-of-tenses',
+    './reported-speech-conditionnel',
+    './reported-speech-modality',
+    './reported-speech-time-markers',
+    './reported-speech-place-markers',
+    './indirect-questions',
+    './direct-indirect-speech-punctuation',
+    './quotation-punctuation',
+  ]) assert.ok(hub.includes(phrase), `indirect-speech hub must link: ${phrase}`);
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+});
