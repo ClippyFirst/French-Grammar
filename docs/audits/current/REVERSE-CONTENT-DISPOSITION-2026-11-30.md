@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **20 review / 34 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **19 review / 35 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -62,7 +62,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `quoting.md` | deprecated | `quotation.md` (FR-610) | Its direct/integrated quotation examples and the warning against silently adapting a literal quote are now preserved in FR-610; punctuation remains under FR-620/FR-057. |
 | `reading-rules.md` | review | `grapheme-phoneme.md` (FR-018); `vowels-consonants.md` (FR-019); pronunciation inventory | Split reading rules by grapheme correspondences, vowel/consonant patterns and connected speech; do not collapse phonetics into orthography. |
 | `register-variation.md` | review | `register-variation-parameters.md` (FR-016); `grammatical-variation.md` (FR-653); `norm-vs-variation.md` (FR-665) | Merge register/medium labels into FR-016 and retain usage-specific variation material under the appropriate canonical unit. |
-| `relative-clauses.md` | review | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structural, restrictive/non-restrictive and antecedent material among canonical owners. |
+| `relative-clauses.md` | deprecated | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structure, defining/explanatory interpretation and antecedent/reference diagnostics into their dedicated owners. FR-492 now links the other owners; the legacy route has one destination to the structural overview. |
 | `reported-sequence.md` | deprecated | `reported-speech-sequence-of-tenses.md` (FR-614) | Consolidated simultaneity, anteriority, posteriority, future-in-the-past and current-truth examples into FR-614; general temporal concordance remains separately owned by FR-601. |
 | `schwa-e-caduc.md` | review | `schwa.md` (FR-027) | Merge spoken variation, rhythm and deletion environments into the canonical schwa article. |
 | `semantic-gender.md` | review | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–063); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Consolidate semantic vs grammatical gender, person labels and Ukrainian contrast without conflating gender with biological sex. |
@@ -927,7 +927,7 @@ This integrated pass compared five unmapped source pages with the relevant canon
 |---|---:|---:|---|
 | `complex-sentences.md` | 4,850 chars; 237 lines | **56** | Short system overview of coordination, subordination, complétive/relative/circumstantial clauses, `si` ambiguity, clause order, tense/mood and punctuation. |
 | `subordination.md` | 19,131 chars; 1,171 lines | **321** | Large synthesis of clause types, complement clauses, relative clauses, condition, cause, result, purpose, opposition, concession and temporal clauses; includes contrasts, exercises and learner diagnostics. |
-| `relative-clauses.md` | 19,280 chars; 791 lines | **309** | Extensive treatment of antecedents/referents, defining and non-restrictive relatives, `qui/que/dont/où`, prepositional relatives, `ce qui/ce que/ce dont`, ambiguity and Ukrainian contrasts. |
+| `relative-clauses.md` | deprecated | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structure, defining/explanatory interpretation and antecedent/reference diagnostics into their dedicated owners. FR-492 now links the other owners; the legacy route has one destination to the structural overview. |
 | `indirect-speech.md` | review (retained as hub) | FR-611, FR-614–619, FR-057, FR-610, FR-620, FR-436 | Retain as the top-level orientation page: the QA inbound-reference audit found 42 references from 595 corpus files. Added explicit routes to the focused owners rather than redirecting this widely used overview to a single narrow topic. |
 | `temporal-conjunctions.md` | 7,038 chars; 283 lines | **98** | Focused inventory of `quand/lorsque`, `dès que/aussitôt que`, `pendant que`, `avant que`, `après que`, `depuis que`, temporal relations and tense/mood choices. |
 
@@ -1820,3 +1820,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Kept the distinction between full and integrated quotations, and added the explicit warning not to present editorial adaptation as literal quotation to FR-610. Punctuation and typography remain with FR-620/FR-057.
 - Retired the duplicate `quoting.md` page with one FR-610 destination and added regression coverage. Confirmed `quotation.md` itself remains the live canonical owner of FR-610, not an orphan.
 - Outside-matrix inventory: **20 review / 34 deprecated** (54 files total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-492–506 relative clauses (2026-12-06)
+
+- Compared `relative-clauses.md` with FR-492 `relative-clause-structure.md`, FR-493 `defining-relatives.md`, FR-494 `nonrestrictive-relatives.md` and FR-505–506 `relative-antecedent.md`.
+- Split the diagnostics by topic: relative function and non-duplication of *de/où* in FR-492; restrictive identification and punctuation contrast in FR-493/494; remote antecedents, competing referents, *lequel* agreement signals and proposition-level *ce qui* in FR-505. FR-492 now links the specialized owners.
+- Deprecated the combined legacy overview with one FR-492 destination; added regression coverage across all owners.
+- Outside-matrix inventory: **19 review / 35 deprecated** (54 total). Exact-head QA pending.
