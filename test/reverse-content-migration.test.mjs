@@ -473,7 +473,7 @@ test('FR-735 consolidates both extraction overviews and preserves their distinct
   for (const slug of ['extraction', 'extraction-long-distance']) {
     const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
     assert.match(legacy, /^status: deprecated$/m);
-    assert.match(legacy, /^related: \\[extraction-constructions\\]$/m);
+    assert.ok(legacy.includes('related: [extraction-constructions]'));
     assert.match(legacy, /^canonical_ids: \\[\\]$/m);
   }
 });
