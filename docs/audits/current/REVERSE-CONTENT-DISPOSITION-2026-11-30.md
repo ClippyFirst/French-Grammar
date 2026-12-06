@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **49** files have `status: review` and `canonical_ids: []`;
-- **5** files have `status: deprecated` and `canonical_ids: []`;
+- **45** files have `status: review` and `canonical_ids: []`;
+- **9** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -20,7 +20,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 
 | Orphan file | Current status | Candidate canonical owner(s) | Proposed disposition |
 |---|---|---|---|
-| `avoir-beau.md` | review | `concession.md` (FR-484) | Merge the construction-specific explanation/examples into the concession article; retain a redirect or support link only if it adds a distinct lookup use. |
+| `avoir-beau.md` | deprecated | `concession.md` (FR-484) | Consolidated construction, examples, tense/position contrasts, Ukrainian equivalents and common errors into FR-484; retained a single-target legacy route. |
 | `capital-letters.md` | review | `capitalization.md` (FR-048) | Consolidate spelling rules and Ukrainian contrast into the canonical capitalization article. |
 | `clothes-definite-contrast.md` | deprecated | `body-parts-definite-contrast.md` (FR-726); `article-vs-zero-ukrainian.md` (FR-697) | Verify historical contrastive material and migrate any unique examples; then keep deprecated redirect only. |
 | `complex-sentences.md` | review | `coordination.md` (FR-463–474), subordinate-clause owners (FR-475–494), `complex-sentence-punctuation.md` (FR-056) | Split/merge content by grammatical function; do not force coordination, subordination and punctuation into one article. |
@@ -1615,3 +1615,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - The old support page now has `status: deprecated`, `canonical_ids: []) and one target `related: [infinitive-control]`. Code search found no remaining inbound references to the old slug.
 - Added regression coverage for the migrated examples and legacy disposition. Exact-head CI is pending; do not mark this consolidation QA-green until the full PR workflow passes.
 
+
+
+## Latest migration checkpoint — 2026-12-06
+
+- FR-724 control consolidation was followed by a QA failure caused only by a brittle regression assertion: the test expected unformatted prose `Це не французьке слово`, while the canonical page correctly bolds the diagnostic phrase. The assertion was corrected to match the authored Markdown; the article content was not weakened.
+- FR-484: migrated the `avoir beau + infinitif` support page into `concession.md`. Preserved sentence-position variation, temporal forms, the fixed/non-literal value of `beau`, Ukrainian equivalents, the transformation exercise and malformed-form diagnostics. The legacy page now has one canonical related target and is deprecated.
+- Outside-matrix disposition after FR-484: **45 review / 9 deprecated** (54 files total). FR-724 and FR-484 each have one canonical destination.
+- Latest content/test commit: `77a48e9ef4d8c3fdef69d21b4809670956763a1c`. Exact-head QA has not yet been observed for this commit; no pass is claimed.
