@@ -454,5 +454,5 @@ test('FR-457 consolidates non-interrogative inversion patterns and retires the l
   const legacy = fs.readFileSync(path.join(contentDir, 'inversion.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[inversion-outside-questions\]$/m);
-  assert.match(legacy, /^canonical_ids: \\[\\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
