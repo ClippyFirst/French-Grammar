@@ -799,7 +799,7 @@ test('FR-014, FR-059–060 and FR-696 preserve semantic-gender distinctions and 
   }
 
   const contrast = fs.readFileSync(path.join(contentDir, 'fr-gender-vs-ukrainian-gender.md'), 'utf8');
-  for (const phrase of ['le problème', 'une personne', 'біологічну стать']) {
+  for (const phrase of ['le problème', 'une personne', 'біологічної статі']) {
     assert.ok(contrast.includes(phrase), `FR-696 must preserve: ${phrase}`);
   }
 
