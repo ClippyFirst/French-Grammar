@@ -1679,7 +1679,7 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Migrated the full `ne-dropping.md` learner explanation into canonical FR-422 `spoken-ne-dropping.md`: full vs spoken forms, the role of negative operators, the position contrast between `Personne ne répond` and `Je ne vois personne`, the distinction from `ne explétif`, register boundaries and a Ukrainian-L1 listening/writing algorithm.
 - Rewrote the canonical article as a coherent progression rather than appending duplicate headings. It avoids the overgeneralization that `ne` can simply be removed in every negative construction.
 - The legacy page is deprecated, has no canonical IDs and points only to `spoken-ne-dropping`; added regression coverage.
-- Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). Exact-head QA is pending.
+- Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). The first regression run passed the FR-188, FR-619 and FR-139 cases but exposed one FR-422 fixture that expected the oral variant `Je sais rien` while the canonical page at that point documented only the full form `Je ne sais rien`. The assertion now matches the documented example; a fresh exact-head run is pending.
 - The preceding exact-head run on `bf2ad416d70d1ebbbf7addf1e4742703f7094341` passed 63/65 tests but found two regression-fixture mismatches: FR-619 expected a period after a list item, and FR-139's old page still had its historical multi-topic `related` list. The test punctuation and legacy redirect target have both been corrected in later commits. No content claims were weakened.
 
 
