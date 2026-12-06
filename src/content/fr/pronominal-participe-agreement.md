@@ -5,7 +5,7 @@ description_uk: "Як визначати узгодження participe passé �
 category: agreement
 order: 75
 prerequisites: [pronominal-verbs, accord, pronouns-cod, pronouns-coi, passe-compose]
-related: [pronominal-verbs, accord, relative-pronouns]
+related: [pronominal-participle-agreement]
 contrast: [accord]
 next: [pronominal-verbs]
 aliases: [accord participe passé pronominal, accord des verbes pronominaux, pronominal past participle agreement]
@@ -15,7 +15,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Académie française — Questions de langue: Pronominaux (verbes, accord du participe passé): https://www.academie-francaise.fr/questions-de-langue"]
 reviewed_at: "2026-09-25"
 formula: true
