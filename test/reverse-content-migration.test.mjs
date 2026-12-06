@@ -713,3 +713,13 @@ test('questions overview remains a navigational hub for FR-424–438', () => {
   assert.match(hub, /^status: review$/m);
   assert.ok(hub.includes('canonical_ids: []'));
 });
+
+
+test('complex-sentences remains a navigational hub for FR-463–494 and punctuation', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'complex-sentences.md'), 'utf8');
+  for (const slug of ["coordination","subordinate-after-verb","subordinate-after-adjective","subordinate-after-noun","cause","consequence","purpose","condition","time-clauses","opposition","concession","comparison-clauses","manner-clauses","restriction-clauses","quantity-clauses","tense-selection-subordinate","mood-selection-subordinate","temporal-agreement-subordinate","relative-clause-structure","defining-relatives","nonrestrictive-relatives","complex-sentence-punctuation"]) {
+    assert.ok(hub.includes(`./${slug}`), `complex-sentences hub must link: ${slug}`);
+  }
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+});
