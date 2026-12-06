@@ -6,7 +6,7 @@ category: questions
 order: 10
 canonical_ids: []
 prerequisites: [present, pronouns-subject, pronouns-cod, pronouns-coi]
-related: [negation, determiners-interrogative, interrogative-adverbs, relative-pronouns, indirect-speech, punctuation, prosody]
+related: [questions-intonation, est-ce-que, inversion-questions, t-euphonique, qui-que-quoi-questions, quel-lequel, combien, comment, pourquoi, quand, ou-interrogative, questions-prepositions, indirect-questions, spoken-questions, rhetorical-questions]
 contrast: [indirect-speech]
 next: [indirect-speech]
 aliases: [interrogation, phrase interrogative, questions en français, question directe, question indirecte, est-ce que]
@@ -955,3 +955,26 @@ variant: []
 > **непряме:** *Je sais où il habite.*
 
 Саме розрізнення **прямого питання, непрямого питання та розмовної моделі без інверсії** є ключем до того, щоб французькі питання перестали виглядати як набір винятків.
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка залишається загальним оглядом системи питань. Для детального опрацювання окремої моделі переходьте до відповідного довідника:
+
+- [Інтонація (FR-424)](./questions-intonation)
+- [Est-ce que (FR-425)](./est-ce-que)
+- [Інверсія (FR-426)](./inversion-questions)
+- [t euphonique (FR-427)](./t-euphonique)
+- [Qui / que / quoi (FR-428)](./qui-que-quoi-questions)
+- [Quel / lequel (FR-429)](./quel-lequel)
+- [Combien (FR-430)](./combien)
+- [Comment (FR-431)](./comment)
+- [Pourquoi (FR-432)](./pourquoi)
+- [Quand (FR-433)](./quand)
+- [Où (FR-434)](./ou-interrogative)
+- [Питання з прийменником (FR-435)](./questions-prepositions)
+- [Непрямі питання (FR-436)](./indirect-questions)
+- [Жива французька (FR-437)](./spoken-questions)
+- [Риторичні питання (FR-438)](./rhetorical-questions)
+
+Починайте з вибору типу питання (так/ні, wh-питання, непряме або риторичне), потім визначайте синтаксичну модель і регістр. Не змішуйте пряме питання з непрямим: у залежній конструкції зазвичай використовується порядок слів розповідного речення.
