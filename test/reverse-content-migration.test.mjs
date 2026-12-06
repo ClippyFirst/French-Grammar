@@ -203,7 +203,7 @@ test('FR-188 consolidates the indefinite-pronoun reference and retires its legac
     'Aucun candidat n’a répondu.',
     'Plusieurs étudiants sont venus.',
     'Certains étudiants sont partis.',
-    'Tous les étudiants sont venus.',
+    'Tous les étudiants sont venus',
     'Je ne vois personne.',
     'J’ai ___ à te dire.',
     'граматичний рід форми',
