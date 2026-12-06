@@ -818,3 +818,26 @@ test('reading-rules remains an umbrella navigation page for FR-018–032', () =>
   assert.match(hub, /^status: review$/m);
   assert.ok(hub.includes('canonical_ids: []'));
 });
+
+
+test('FR-028 and FR-029 preserve the silent-final-letter contrasts and retire both legacy overviews', () => {
+  const consonants = fs.readFileSync(path.join(contentDir, 'final-silent-consonants.md'), 'utf8');
+  for (const phrase of ['petit* [pəti]', 'grand* [ɡʁɑ̃]', 'il parle* / *ils parlent', 'C, R, F, L']) {
+    assert.ok(consonants.includes(phrase), `FR-029 must preserve: ${phrase}`);
+  }
+
+  const vowels = fs.readFileSync(path.join(contentDir, 'final-silent-vowels.md'), 'utf8');
+  for (const phrase of ['petite* [pətit]', 'grande* [ɡʁɑ̃d]', 'schwa /ə/', 'морфологічно значущою']) {
+    assert.ok(vowels.includes(phrase), `FR-028 must preserve: ${phrase}`);
+  }
+
+  for (const [slug, target] of [
+    ['silent-final-consonants', 'final-silent-consonants'],
+    ['silent-final-vowels', 'final-silent-vowels'],
+  ]) {
+    const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
+    assert.match(legacy, /^status: deprecated$/m);
+    assert.match(legacy, new RegExp(`^related: \\\[\\${target}\\\]$`, 'm'));
+    assert.ok(legacy.includes('canonical_ids: []'));
+  }
+});
