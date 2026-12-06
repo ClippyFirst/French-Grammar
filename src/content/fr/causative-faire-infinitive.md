@@ -114,6 +114,62 @@ Paul спричиняє ситуацію, у якій Marie виконує *trav
 Порівняйте з **laisser + infinitif**, **reflexive causatives** та **subject/control relations in infinitival clauses**.
 
 
+## Додаткові діагностики для faire + infinitif
+
+### Відмежування від лексичного faire
+
+Порівняйте:
+
+> **Je fais un gâteau.**
+
+Тут *faire* має власний прямий додаток: *un gâteau*.
+
+> **Je fais cuire un gâteau.**
+
+Тут *faire* утворює каузативну конструкцію, а *cuire* називає інфінітивну дію. Однакова лексема *faire* не означає однакової синтаксичної структури.
+
+### Виконавець може залишатися невираженим
+
+> **Je fais réparer la voiture chez un spécialiste.**
+
+Речення повідомляє, що ремонт організовано в майстерні; конкретний виконавець не обов'язково названий. Не слід домислювати окремий додаток, якщо контекст його не виражає.
+
+Якщо виконавця названо, його можна додати окремо:
+
+> **Le directeur fait réparer la voiture par Paul.**
+
+**Le directeur** — каузатор, **Paul** — виконавець ремонту, **la voiture** — об'єкт ремонту.
+
+### Часова форма належить faire
+
+> **Je fais réparer la voiture.**
+
+> **J’ai fait réparer la voiture.**
+
+> **Je ferai réparer la voiture.**
+
+> **Je faisais réparer la voiture.**
+
+Змінюється форма *faire*; залежний інфінітив *réparer* зберігає інфінітивну форму.
+
+### Узгодження: перевіряйте всю конструкцію
+
+> **Les voitures que j’ai fait réparer.**
+
+> **Les chansons que j’ai fait enregistrer.**
+
+У цій конструкції *fait* перед інфінітивом залишається незмінним, навіть коли перед ним стоїть COD, пов'язаний з інфінітивною дією. Повний алгоритм узгодження подано в довіднику **accord**.
+
+### Швидка перевірка
+
+1. У **Je fais cuire un gâteau** яке слово називає інфінітивну дію?
+2. У **Je fais réparer la voiture chez un spécialiste** чи названо конкретного ремонтника?
+3. У **J’ai fait réparer la voiture** яка частина конструкції змінюється за часом?
+4. Чому в **Les chansons que j’ai fait enregistrer** пишемо *fait*, а не *faites*?
+
+**Відповіді:** 1. *cuire*. 2. Ні. 3. *faire*. 4. *fait* перед інфінітивом у каузативній конструкції незмінюване.
+
+
 # FR-535 — Periphrastic causatives: ширша система каузації
 
 ## Що таке каузативність
