@@ -17,7 +17,7 @@ featured: false
 order: 100
 canonical_ids: []
 prerequisites: []
-related: []
+related: [schwa]
 contrast: []
 next: []
 variant: []
