@@ -32,7 +32,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `extraction-long-distance.md` | review | `extraction-constructions.md` (FR-735); `long-distance-dependencies.md` (FR-688) | Merge distinct construction examples into the extraction article; retain a single canonical owner. |
 | `extraction.md` | review | `extraction-constructions.md` (FR-735) | Treat with `extraction-long-distance.md` as a duplicate/overlap cluster; compare depth and keep the stronger synthesis. |
 | `faire-infinitive.md` | review | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidate causative structure, argument realization and agreement examples. |
-| `grammatical-functions-cod-coi-complement.md` | review | `cod-coi-complements.md` (FR-010); `cod-coi-cc-position.md` (FR-445) | Merge terminology and diagnostic contrasts; preserve the distinction between grammatical function and word order. |
+| `grammatical-functions-cod-coi-complement.md` | deprecated | `cod-coi-complements.md` (FR-010) | Consolidated COD/COI contrasts, verb government, complement of noun/adverb and Ukrainian case contrast into FR-010; left positional behavior under FR-445 and retained one canonical target. |
 | `hesitation-self-correction.md` | deprecated | `spoken-disfluency.md` (FR-740) | Consolidated syntactic restart, lexical correction, correction markers, interactional interruption and transcription conventions into FR-740; retained one canonical target. |
 | `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
 | `indirect-speech.md` | review | `reported-narrative.md` (FR-611); subordinate-clause owners (FR-485–494) | Decompose its material by reported narrative vs subordinate clause types; avoid assigning all referenced IDs to one article. |
@@ -1706,3 +1706,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Corrected FR-601's metadata and instructional mismatch: the article now has Ukrainian/French titles, the `tense-aspect` category, related links to FR-614/FR-616 and a temporal rather than modal diagnostic algorithm. Its broader scope was not merged into FR-614.
 - The legacy page is deprecated, has no canonical IDs and points only to `reported-speech-sequence-of-tenses`. Regression coverage checks both the migrated content and FR-601's metadata/algorithm.
 - Outside-matrix inventory after this batch: **36 review / 18 deprecated** (54 total). Exact current HEAD `006608fd45b649c2c171921b15479eac1731bcad` passed PR QA run 47631285667: 69/69 repository tests, 4/4 supplementary tests, canonical coverage 100%, site-category audit with 0 missing/unknown categories and 0 duplicate routes, production build (615 indexed pages) and alpha audit.
+
+
+## Additional migration checkpoint — FR-010 (2026-12-06)
+
+- Compared `grammatical-functions-cod-coi-complement.md` with canonical FR-010 `cod-coi-complements.md` and positional owner FR-445 `cod-coi-cc-position.md`. The legacy page duplicated the core COD/COI distinction but added examples of `de)-government, complements of nouns/adverbs and the Ukrainian `aider quelqu’un` vs «допомагати комусь» contrast.
+- Migrated those unique distinctions into FR-010. Kept word-order/position material under FR-445 rather than conflating grammatical function with constituent placement.
+- The legacy page is deprecated, has no canonical IDs and points only to `cod-coi-complements`. Added regression coverage for the examples and legacy disposition.
+- Outside-matrix inventory after FR-010: **35 review / 19 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this new batch.
