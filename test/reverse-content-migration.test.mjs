@@ -858,3 +858,21 @@ test('FR-617 preserves spatial deixis contrasts and retires the legacy overview'
   assert.match(legacy, /^related: \[reported-speech-place-markers\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-068 to FR-070 preserve regular and irregular plural examples and retire the combined overview', () => {
+  const regular = fs.readFileSync(path.join(contentDir, 'regular-plural.md'), 'utf8');
+  for (const phrase of ['un pays → des pays', 'un prix → des prix', 'un nez → des nez', 'un grand livre → de grands livres', './irregular-plurals']) {
+    assert.ok(regular.includes(phrase), `FR-068 must preserve: ${phrase}`);
+  }
+
+  const irregular = fs.readFileSync(path.join(contentDir, 'irregular-plurals.md'), 'utf8');
+  for (const phrase of ['un pneu → des pneus', 'un bal → des bals', 'un festival → des festivals', 'un œil → des yeux', 'monsieur → messieurs', 'madame → mesdames']) {
+    assert.ok(irregular.includes(phrase), `FR-069/070 must preserve: ${phrase}`);
+  }
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'singular-plural.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[regular-plural\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
