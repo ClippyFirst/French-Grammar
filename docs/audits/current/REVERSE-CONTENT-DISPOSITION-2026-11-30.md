@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **24 review / 30 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **23 review / 31 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -51,7 +51,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `perception-verbs-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Paired overlap cluster with `perception-infinitive.md`; retain strongest examples and precise complement diagnostics. |
 | `possession-body-parts-clothes.md` | deprecated | `body-parts-definite-contrast.md` (FR-726) | Consolidated state/clothing examples, contrastive possessive use, and the COD/agreement diagnostic; linked the possessive-determiner and pronominal-agreement owners. |
 | `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
-| `pronominal-participe-agreement.md` | review | `pronominal-participle-agreement.md` (FR-555); `pronominal-agreement.md` (FR-168) | Merge diagnostic sequence and counterexamples; retain cross-links between general and pronominal agreement. |
+| `pronominal-participe-agreement.md` | deprecated | `pronominal-participle-agreement.md` (FR-555) | Migrated the COD/COI contrasts, *se succéder*, preposed COD with *se reprocher*, essentially pronominal and passive-pronominal examples, Ukrainian diagnostic and scope caveat into FR-555; FR-168 remains the broader overview. |
 | `pronoun-shift-reported.md` | deprecated | `reported-speech-pronoun-shift.md` (FR-615) | Consolidated subject, addressee, group, object, possessive and tonic-pronoun shifts into FR-615; retained one canonical legacy target. |
 | `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
 | `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
@@ -1787,3 +1787,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Kept the general tense/aspect distinction under FR-590 and the French–Ukrainian mapping under FR-705. Preserved the orphan's unique paired examples (`Hier, j'ai lu le livre`; `Quand j'étais enfant, je lisais beaucoup`) and its contextual decision sequence in FR-705, without duplicating the general theory.
 - Retired `passe-compose-vs-aspect.md` with one destination, FR-705, and no canonical IDs. Added regression coverage for the examples, interpretation and redirect.
 - Outside-matrix inventory: **24 review / 30 deprecated** (54 files total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-555 pronominal participle agreement (2026-12-06)
+
+- Compared `pronominal-participe-agreement.md` with canonical FR-555 `pronominal-participle-agreement.md` and broader overview FR-168 `pronominal-agreement.md`.
+- Added the orphan's unique COD/COI diagnostics (`succéder à`, `reprocher quelque chose à quelqu'un`), examples with essentially pronominal verbs and passive-pronominal meaning, Ukrainian `-ся` contrast and a boundary note for infinitive constructions. Kept the broader pronominal-verb overview under FR-168.
+- Deprecated the legacy page with one FR-555 destination and no canonical IDs; added regression coverage.
+- Outside-matrix inventory: **23 review / 31 deprecated** (54 total). Exact-head QA pending.
