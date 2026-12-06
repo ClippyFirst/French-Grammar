@@ -742,3 +742,13 @@ test('FR-482 preserves temporal conjunction contrasts and retires the legacy ove
   assert.match(legacy, /^related: \[time-clauses\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('subordination remains a navigational hub for FR-475–494 and FR-511', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'subordination.md'), 'utf8');
+  for (const slug of ["subordinate-after-verb","subordinate-after-adjective","subordinate-after-noun","cause","consequence","purpose","condition","time-clauses","opposition","concession","comparison-clauses","manner-clauses","restriction-clauses","quantity-clauses","tense-selection-subordinate","mood-selection-subordinate","temporal-agreement-subordinate","relative-clause-structure","defining-relatives","nonrestrictive-relatives","infinitive-subordination"]) {
+    assert.ok(hub.includes(`./${slug}`), `subordination hub must link: ${slug}`);
+  }
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+});
