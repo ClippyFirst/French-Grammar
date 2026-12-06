@@ -46,7 +46,7 @@ test('FR-726 consolidates body-part and clothing possession diagnostics and reti
 
   const legacy = fs.readFileSync(path.join(contentDir, 'possession-body-parts-clothes.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
-  assert.match(legacy, /^related: \\[body-parts-definite-contrast\]$/m);
+  assert.match(legacy, /^related: \[body-parts-definite-contrast\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
 
@@ -535,7 +535,7 @@ test('FR-734 consolidates nominal and verbless utterance overviews without absor
   for (const slug of ['nominal-utterances', 'verbless-nominal-utterances']) {
     const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
     assert.match(legacy, /^status: deprecated$/m);
-    assert.match(legacy, /^related: \\[elliptical-utterances\]$/m);
+    assert.match(legacy, /^related: \[elliptical-utterances\]$/m);
     assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
