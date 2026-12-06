@@ -40,7 +40,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `hesitation-self-correction.md` | deprecated | `spoken-disfluency.md` (FR-740) | Consolidated syntactic restart, lexical correction, correction markers, interactional interruption and transcription conventions into FR-740; retained one canonical target. |
 | `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
 | `indirect-speech.md` | review | `reported-narrative.md` (FR-611); subordinate-clause owners (FR-485–494) | Decompose its material by reported narrative vs subordinate clause types; avoid assigning all referenced IDs to one article. |
-| `inversion.md` | review | `inversion-questions.md` (FR-426); `inversion-outside-questions.md` (FR-457) | Split question inversion from stylistic/information-structural inversion. |
+| `inversion.md` | deprecated | `inversion-outside-questions.md` (FR-457) | Migrated non-interrogative adverbial, narrative, information-structural and direct-speech-tag inversion examples into FR-457; question inversion remains separately owned by FR-426. Legacy page has one canonical destination. |
 | `modality-reported.md` | deprecated | `reported-speech-modality.md` (FR-619) | Consolidated deontic/epistemic contrasts, pouvoir and vouloir, embedded subjonctif, temporal backshift and evidential conditionnel into FR-619; retained one canonical target. |
 | `movement-verbs-infinitive.md` | review | `verbal-periphrases.md` (FR-337–340); `infinitive-after-verb.md` (FR-508) | Compare with movement/periphrasis patterns; retain only unique construction contrasts in canonical article(s). |
 | `ne-dropping.md` | deprecated | `spoken-ne-dropping.md` (FR-422) | Consolidated full/spoken forms, negative-operator position, ne explétif distinction, register boundaries and Ukrainian learner algorithm into FR-422; retained one canonical target. |
@@ -1740,4 +1740,13 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 
 - Rechecked canonical FR-724 `infinitive-control.md` against legacy `control-infinitive.md` and adjacent FR-511. The current canonical page contains shared-subject and object-control distinctions, `demander à quelqu'un de`, PRO notation, infinitive vs finite clause, prepositional infinitives, the distinction from perception/causative/permissive constructions, Ukrainian contrast, common errors and a practical diagnostic sequence. Construction-specific detail remains linked to FR-721/FR-722/FR-723; clause-level subordination remains under FR-511.
 - The legacy page already carries `status: deprecated`, `canonical_ids: []`, and exactly one related target (`infinitive-control`). The register's former `review` label was stale. Added regression coverage; no learner-facing prose or route changed.
-- Corrected live outside-matrix count to **32 review / 22 deprecated** (54 total). Exact-head QA for this test and register correction is pending.
+- Corrected live outside-matrix count to **31 review / 23 deprecated** (54 total). Exact-head QA for this test and register correction is pending.
+
+
+## Additional consolidation — FR-457 inversion outside questions (2026-12-06)
+
+- Compared the full support page `inversion.md` with canonical FR-457 `inversion-outside-questions.md` and question-inversion owner FR-426.
+- Migrated the distinct non-interrogative examples and diagnostics into FR-457: inversion after `ainsi` and `peut-être`, narrative and locative inversion, postposed new-information subjects, and direct-speech tags (`dit Marie`, `cria-t-il`). Clarified that `-t-` is *t euphonique* and that these patterns are register- and construction-sensitive.
+- Kept ordinary and wh-question inversion under FR-426; FR-457 remains the owner of non-interrogative inversion. The old `inversion.md` page is now deprecated with one destination, `inversion-outside-questions`.
+- Added regression coverage for the migrated examples and single-target legacy disposition.
+- Outside-matrix inventory: **31 review / 23 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this checkpoint.
