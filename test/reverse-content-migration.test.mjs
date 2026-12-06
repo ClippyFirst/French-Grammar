@@ -215,3 +215,24 @@ test('FR-188 consolidates the indefinite-pronoun reference and retires its legac
   assert.match(legacy, /^related: \[indefinite-pronouns\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-619 consolidates reported modality distinctions and retires the legacy support page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-modality.md'), 'utf8');
+  for (const phrase of [
+    'Il a dit qu’il devait partir.',
+    'Elle a dit qu’il devait être chez lui.',
+    'Elle a dit qu’elle pouvait venir.',
+    'Il a dit qu’il voulait partir.',
+    'Il demande s’il faut que Marie vienne.',
+    'Il a dit qu’il pourrait venir.',
+    'Le journal rapporte qu’il aurait démissionné.',
+    'не доводить, що подія неправдива',
+    'хто є джерелом модальної оцінки',
+  ]) assert.ok(canonical.includes(phrase), `FR-619 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'modality-reported.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-modality\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
