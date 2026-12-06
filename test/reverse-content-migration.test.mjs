@@ -298,3 +298,25 @@ test('FR-740 consolidates hesitation, repair and interruption examples and retir
   assert.match(legacy, /^related: \[spoken-disfluency\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-616 consolidates temporal deixis examples and retires the legacy support page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-time-markers.md'), 'utf8');
+  for (const phrase of [
+    'Il a dit qu’il était occupé à ce moment-là.',
+    'Il a dit qu’il partirait lundi.',
+    'Paul a dit lundi qu’il viendrait demain.',
+    'aujourd’hui',
+    'ce jour-là',
+    'le lendemain',
+    'la veille',
+    'à ce moment-là',
+    'точку відліку',
+    'не є обов’язковою таблицею',
+  ]) assert.ok(canonical.includes(phrase), `FR-616 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'temporal-markers-reported.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-time-markers\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
