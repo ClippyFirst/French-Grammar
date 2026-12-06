@@ -427,8 +427,8 @@ test('FR-724 control-infinitive legacy page has a single canonical disposition',
     'Je laisse Paul entrer.',
     'Je fais travailler Paul.',
     'avant de partir',
-    'semantic participant',
-    'Object control',
+    'семантичним учасником інфінітивної події',
+    'object control',
   ]) assert.ok(canonical.includes(phrase), `FR-724 must preserve: ${phrase}`);
 
   const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
