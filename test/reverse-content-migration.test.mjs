@@ -312,7 +312,7 @@ test('FR-616 consolidates temporal deixis examples and retires the legacy suppor
     'la veille',
     'à ce moment-là',
     'точку відліку',
-    'не є обов’язковою таблицею',
+    'а не обов\'язкова таблиця',
   ]) assert.ok(canonical.includes(phrase), `FR-616 must preserve: ${phrase}`);
 
   const legacy = fs.readFileSync(path.join(contentDir, 'temporal-markers-reported.md'), 'utf8');
