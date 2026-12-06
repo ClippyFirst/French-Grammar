@@ -8,7 +8,7 @@ depth: "high"
 register: "neutral"
 variety: ["FR"]
 contrastive_uk: "high"
-status: "review"
+status: deprecated
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
 formula: true
