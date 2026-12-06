@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **23 review / 31 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **22 review / 32 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -53,7 +53,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
 | `pronominal-participe-agreement.md` | deprecated | `pronominal-participle-agreement.md` (FR-555) | Migrated the COD/COI contrasts, *se succéder*, preposed COD with *se reprocher*, essentially pronominal and passive-pronominal examples, Ukrainian diagnostic and scope caveat into FR-555; FR-168 remains the broader overview. |
 | `pronoun-shift-reported.md` | deprecated | `reported-speech-pronoun-shift.md` (FR-615) | Consolidated subject, addressee, group, object, possessive and tonic-pronoun shifts into FR-615; retained one canonical legacy target. |
-| `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
+| `pronouns-demonstrative.md` | deprecated | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Split unique material by function: noun-attached forms, *h aspiré* and nominal *-ci/-là* contrasts went to FR-098; *celui/celle* and neutral *ce/ça/ceci/cela*, *ce qui/que/dont* and Ukrainian contrast went to FR-182. Legacy route points to the pronoun article, which cross-links the determiner owner. |
 | `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
 | `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
 | `pronouns-subject.md` | deprecated | `pronouns-personal.md` (FR-139) | Consolidated explicit-subject requirement, on/nous, tu/vous, referent-sensitive agreement and error diagnostics into FR-139; removed obsolete inbound metadata and retained one canonical target. |
@@ -1795,3 +1795,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Added the orphan's unique COD/COI diagnostics (`succéder à`, `reprocher quelque chose à quelqu'un`), examples with essentially pronominal verbs and passive-pronominal meaning, Ukrainian `-ся` contrast and a boundary note for infinitive constructions. Kept the broader pronominal-verb overview under FR-168.
 - Deprecated the legacy page with one FR-555 destination and no canonical IDs; added regression coverage.
 - Outside-matrix inventory: **23 review / 31 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-098 / FR-182 demonstrative forms (2026-12-06)
+
+- Compared `pronouns-demonstrative.md` with FR-098 `demonstrative-determiners.md` and FR-182 `demonstrative-pronouns.md`.
+- Split by syntactic function: expanded FR-098 with *h aspiré* and nominal *-ci/-là* details; expanded FR-182 with neutral *ce*, *ceci/cela/ça*, *ce qui/que/dont*, the contrast with *celui qui/que* and Ukrainian translation diagnostics.
+- Deprecated the combined legacy overview with one FR-182 destination; the canonical pronoun article retains the cross-reference to FR-098. Added regression coverage for both owners and the single redirect.
+- Outside-matrix inventory: **22 review / 32 deprecated** (54 total). Exact-head QA pending.
