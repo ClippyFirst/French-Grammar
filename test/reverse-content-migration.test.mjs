@@ -30,12 +30,24 @@ test('indirect-question canonical owner distinguishes embedded si from direct es
 });
 
 
-test('FR-726 preserves the clothing determiner contrast from the deprecated legacy page', () => {
+test('FR-726 consolidates body-part and clothing possession diagnostics and retires the legacy overview', () => {
   const source = fs.readFileSync(path.join(contentDir, 'body-parts-definite-contrast.md'), 'utf8');
-  assert.match(source, /son manteau/);
-  assert.match(source, /le manteau sur le dos/);
-  assert.match(source, /назвами одягу/);
-  assert.match(source, /не означає, що французька обов'язково потребує/);
+  for (const phrase of [
+    'son manteau',
+    'le manteau sur le dos',
+    'Elle a les yeux fermés.',
+    'Elle a les cheveux mouillés.',
+    'Il a les manches retroussées.',
+    'Je lave mes mains, pas les tiennes.',
+    'Ils se sont lavé les mains.',
+    'participe passé',
+    'pronominal-participle-agreement',
+  ]) assert.ok(source.includes(phrase), `FR-726 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'possession-body-parts-clothes.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \\[body-parts-definite-contrast\\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
