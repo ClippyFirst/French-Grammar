@@ -5,7 +5,7 @@ description_uk: "Функції y та en: місце, à/de + групи, кі�
 category: pronouns
 order: 50
 prerequisites: [pronouns-cod, pronouns-coi, prepositions-a, prepositions-de]
-related: [pronoun-order, articles-partitive, articles-with-quantities, negation]
+related: [y-en-cod-coi]
 contrast: [pronouns-coi]
 next: [pronoun-order]
 aliases: [y, en, pronoms y en, y et en]
@@ -15,7 +15,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Académie française — Questions de langue: https://www.academie-francaise.fr/questions-de-langue"]
 reviewed_at: "2026-09-25"
 formula: true
