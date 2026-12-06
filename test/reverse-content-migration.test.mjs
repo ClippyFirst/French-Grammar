@@ -921,7 +921,7 @@ test('FR-292–294 preserve the three conjugation-group overview and retire the 
   const first = fs.readFileSync(path.join(contentDir, 'first-group-er.md'), 'utf8');
   const second = fs.readFileSync(path.join(contentDir, 'second-group-ir.md'), 'utf8');
   const third = fs.readFileSync(path.join(contentDir, 'third-group.md'), 'utf8');
-  for (const phrase of ['II групою на -ir', 'III групу', 'групу дієвідміни']) {
+  for (const phrase of ['II групою на -ir', 'III групою', 'групу дієвідміни']) {
     assert.ok(first.includes(phrase), `FR-292 must preserve: ${phrase}`);
   }
   assert.ok(second.includes('finir → nous finissons → finissant'));
@@ -948,7 +948,7 @@ test('FR-177–179 and FR-703 preserve y/en overview diagnostics and retire the 
   }
 
   const contrast = fs.readFileSync(path.join(contentDir, 'y-en-contrast.md'), 'utf8');
-  for (const phrase of ['J\'y vais.', 'J\'y pense.', 'J\'en parle.', 'J\'en ai trois.', 'Il y en a trois.', 'один сталий переклад']) {
+  for (const phrase of ['J\'y vais.', 'J\'y pense.', 'J\'en parle.', 'J\'en ai trois.', 'Il y en a trois.', 'не мають одного сталого перекладу']) {
     assert.ok(contrast.includes(phrase), `FR-703 must preserve: ${phrase}`);
   }
 
