@@ -539,3 +539,21 @@ test('FR-734 consolidates nominal and verbless utterance overviews without absor
     assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
+
+
+test('FR-705 preserves the unique passé composé / imparfait contrast and retires the orphan overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'tense-vs-aspect-ukrainian.md'), 'utf8');
+  for (const phrase of [
+    'Hier, j\'ai lu le livre.',
+    'Quand j\'étais enfant, je lisais beaucoup.',
+    'конкретне читання як цілісну подію',
+    'звичку в минулому',
+    'Короткий алгоритм',
+    'часовий інтервал',
+  ]) assert.ok(canonical.includes(phrase), `FR-705 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'passe-compose-vs-aspect.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[tense-vs-aspect-ukrainian\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
