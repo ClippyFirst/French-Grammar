@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **17 review / 37 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **16 review / 38 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -65,7 +65,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `relative-clauses.md` | deprecated | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structure, defining/explanatory interpretation and antecedent/reference diagnostics into their dedicated owners. FR-492 now links the other owners; the legacy route has one destination to the structural overview. |
 | `reported-sequence.md` | deprecated | `reported-speech-sequence-of-tenses.md` (FR-614) | Consolidated simultaneity, anteriority, posteriority, future-in-the-past and current-truth examples into FR-614; general temporal concordance remains separately owned by FR-601. |
 | `schwa-e-caduc.md` | review | `schwa.md` (FR-027) | Merge spoken variation, rhythm and deletion environments into the canonical schwa article. |
-| `semantic-gender.md` | review | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–063); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Consolidate semantic vs grammatical gender, person labels and Ukrainian contrast without conflating gender with biological sex. |
+| `semantic-gender.md` | deprecated | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–060); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Split the conceptual distinction between grammatical gender and semantic sex into FR-014, person/noun morphology into FR-059–060, and Ukrainian mismatch examples into FR-696. The legacy route points to the general grammatical-gender owner. |
 | `sentence-structure.md` | review (retained as hub) | FR-009; FR-441–450; FR-717; FR-627 | Retain as the structural overview and add navigation to the dedicated owners for SVO, subject/predicate, complements, clitics, adverbs, circumstances and phrase-group expansion; information structure and dislocation remain adjacent owners. |
 | `silent-final-consonants.md` | review | `final-silent-consonants.md` (FR-029); `liaison.md` (FR-030); `enchainement.md` (FR-031) | Merge final consonant patterns and liaison interaction; verify examples by phonological environment. |
 | `silent-final-vowels.md` | review | `final-silent-vowels.md` (FR-028); `schwa.md` (FR-027); `elision.md` (FR-032) | Separate final silent vowels from schwa and elision; merge by phenomenon, not by spelling resemblance. |
@@ -1844,3 +1844,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Consolidated the duplicate `word-order.md` overview: baseline SVO remains with FR-441/442; predicative distinction with FR-444; clitic position with FR-446; adverbs with FR-447; circumstantial framing with FR-448; cleft/focus and dislocation remain with FR-717/FR-627.
 - Deprecated `word-order.md` with one FR-441 destination. Repaired literal escaped newline sequences in the canonical articles touched and added regression coverage for both navigation and real Markdown line breaks.
 - Outside-matrix inventory: **17 review / 37 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-014 / FR-059–060 / FR-696 semantic gender (2026-12-06)
+
+- Compared `semantic-gender.md` with FR-014 `grammatical-gender-number.md`, FR-059–060 `noun-gender.md` and FR-696 `fr-gender-vs-ukrainian-gender.md`.
+- Split the content by function: grammatical gender vs semantic sex and inanimate nouns under FR-014; person-noun morphology and profession forms under FR-059–060; Ukrainian gender mismatches and the absence of a French neuter noun gender under FR-696.
+- Deprecated the legacy overview with one FR-014 destination and added regression coverage across the three owners.
+- Outside-matrix inventory: **16 review / 38 deprecated** (54 total). Exact-head QA pending.
