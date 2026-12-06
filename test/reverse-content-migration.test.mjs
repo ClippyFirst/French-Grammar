@@ -188,3 +188,30 @@ test('FR-719 consolidates the complex verbal expressions guide and retires its l
   assert.match(legacy, /^canonical_ids: \[\]$/m);
   assert.match(legacy, /Канонічній статті|канонічній статті/);
 });
+
+
+test('FR-188 consolidates the indefinite-pronoun reference and retires its legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'indefinite-pronouns.md'), 'utf8');
+  for (const phrase of [
+    'Quelqu’un a laissé un message.',
+    'Quelqu’un est venu.',
+    'Personne n’est venu.',
+    'C’est une personne sympathique',
+    'quelque chose d’intéressant',
+    'Rien n’est impossible.',
+    'Chacun a son rôle.',
+    'Aucun candidat n’a répondu.',
+    'Plusieurs étudiants sont venus.',
+    'Certains étudiants sont partis.',
+    'Tous les étudiants sont venus.',
+    'Je ne vois personne.',
+    'J’ai ___ à te dire.',
+    'граматичний рід форми',
+  ]) assert.ok(canonical.includes(phrase), `FR-188 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronouns-indefinite.md'), 'utf8');
+  assert.match(legacy, /^category: pronouns$/m);
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[indefinite-pronouns\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
