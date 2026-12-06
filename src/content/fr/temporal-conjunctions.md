@@ -5,7 +5,7 @@ description_uk: "Системний довідник про quand, lorsque, dès
 category: conjunctions
 order: 40
 prerequisites: [present, questions]
-related: [ne-expletif, futur-simple, futur-anterieur, imparfait, passe-compose, plus-que-parfait, subjonctif, si-clauses, prepositions-time]
+related: [time-clauses]
 contrast: [si-clauses]
 next: [subjonctif]
 aliases: ["conjonctions temporelles", "часові сполучники"]
@@ -14,7 +14,7 @@ level: B1
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Académie française — Questions de langue"]
 formula: false
