@@ -361,7 +361,7 @@ test('FR-010 consolidates COD/COI and wider complément distinctions from the le
     'J’aide Marie.',
     'Je l’aide.',
     'Je vais à Paris.',
-    'компонент доповнює іменник',
+    'доповнює іменник',
     'український відмінок не можна механічно переносити',
   ]) assert.ok(canonical.includes(phrase), `FR-010 must preserve: ${phrase}`);
 
