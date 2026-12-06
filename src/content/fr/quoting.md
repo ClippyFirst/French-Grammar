@@ -5,12 +5,12 @@ description_uk: "Як французькою вводити, оформлюва�
 category: "Синтаксис"
 
 prerequisites: ["indirect-speech"]
-related: ["direct-speech", "quoting"]
+related: [quotation]
 level: B2
 depth: high
 register: neutral
 variety: ["FR"]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
