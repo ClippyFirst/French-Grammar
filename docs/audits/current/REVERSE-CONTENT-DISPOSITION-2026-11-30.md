@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **41** files have `status: review` and `canonical_ids: []`;
-- **13** files have `status: deprecated` and `canonical_ids: []`;
+- **40** files have `status: review` and `canonical_ids: []`;
+- **14** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -52,7 +52,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
 | `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
 | `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
-| `pronouns-subject.md` | review | `pronouns-personal.md` (FR-139) | Consolidate subject forms, on/nous and omission constraints into the personal-pronoun owner. |
+| `pronouns-subject.md` | deprecated | `pronouns-personal.md` (FR-139) | Consolidated explicit-subject requirement, on/nous, tu/vous, referent-sensitive agreement and error diagnostics into FR-139; removed obsolete inbound metadata and retained one canonical target. |
 | `questions.md` | review | question owners FR-424–438; `inversion-questions.md` (FR-426); `indirect-questions.md` (FR-436) | Decompose by intonation, est-ce que, inversion, wh-forms, spoken questions and indirect questions; preserve distinct canonical owners. |
 | `quotation.md` | review | `quotation-punctuation.md` (FR-620); `direct-indirect-speech-punctuation.md` (FR-057) | Compare with `quoting.md`; consolidate typography and speech-reporting rules. |
 | `quoting.md` | review | `quotation-punctuation.md` (FR-620) | Paired overlap cluster with `quotation.md`; retain only material not already covered by the canonical punctuation article. |
@@ -1655,3 +1655,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Expanded FR-619 to distinguish deontic necessity from epistemic inference with `devoir`, ability/permission/possibility with `pouvoir`, desire with `vouloir`, embedded yes/no questions with `si + il faut que + subjonctif`, and future-in-the-past from journalistic/evidential `conditionnel`. The evidential example is cross-linked to FR-608 rather than treated as an ordinary backshift.
 - The legacy page is now deprecated, has no canonical IDs and points only to `reported-speech-modality`. Added regression coverage for the migrated examples and disposition.
 - Outside-matrix inventory after FR-619: **41 review / 13 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+
+
+## Additional migration checkpoint — FR-139 (2026-12-06)
+
+- Compared `pronouns-subject.md` with canonical FR-139 `pronouns-personal.md`. The canonical owner already contained the full subject-pronoun inventory, explicit-subject requirement, `on/nous` and `tu/vous` distinctions; the support page added focused error corrections and the agreement contrast `On est prêts` / `On est prêtes`.
+- Migrated the examples and clarified that **on** takes a third-person singular verb while adjectives/participles may agree with the actual referent group when **on** means «we». Kept generic/indefinite **on** distinct from inclusive first-person plural **on**.
+- Removed the retired slug from the canonical page's prerequisite/contrast metadata and replaced its outbound legacy link with an in-page pointer. The old page is now deprecated, has no canonical IDs and points only to `pronouns-personal`.
+- Added regression coverage for the agreement distinction, explicit-subject examples, common errors and legacy disposition.
+- Outside-matrix inventory after FR-139: **40 review / 14 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
