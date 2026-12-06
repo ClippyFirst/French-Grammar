@@ -6,7 +6,7 @@ category: discourse
 order: 734
 
 prerequisites: [phrase-enonce, ellipsis, word-order]
-related: [address-interjections, exclamatives, questions, spoken-french, prosody]
+related: [elliptical-utterances]
 contrast: [subject-predicate-object]
 next: [extraction]
 aliases: [nominal utterances, verbless utterances, énoncés averbaux]
@@ -15,7 +15,7 @@ level: B2
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 sources: ["Grande Grammaire du français — énoncé, syntaxe et oral", "French Grammar and Usage, 5th ed. (2025)"]
 formula: false
 toc: true
