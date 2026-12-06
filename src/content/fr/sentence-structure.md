@@ -6,7 +6,7 @@ category: syntax
 order: 1
 canonical_ids: []
 prerequisites: [pronouns-subject, negation, questions, pronoun-order]
-related: [presentatives, information-structure, dislocation, relative-clauses, adverbs, prepositions-basics]
+related: [subject-predicate-object, basic-word-order, svo-word-order, subject-predicate, nominal-predicate, cod-coi-cc-position, object-pronoun-position, adverb-position, circumstantial-position, noun-group-expansion, verb-group-expansion, information-structure, dislocation]
 level: A2
 depth: high
 register: neutral
@@ -962,3 +962,22 @@ Cambridge описує сучасну французьку як синтакси
 10. **SVO — відправна точка аналізу, а не правило «кожне речення має вигляд SVO».**
 
 Саме тому вивчати французький порядок слів найкраще не як список позицій, а як систему **синтаксичних функцій + керування + клитичних позицій + інформаційної структури**.
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка залишається загальним входом до будови простого речення. Детальну роль кожного компонента та його позицію розглянуто в окремих статтях:
+
+- [Базова модель S + V + O (FR-009)](./subject-predicate-object)
+- [Базовий порядок слів (FR-441)](./basic-word-order)
+- [SVO (FR-442)](./svo-word-order)
+- [Підмет і присудок (FR-443)](./subject-predicate)
+- [Іменна частина присудка (FR-444)](./nominal-predicate)
+- [COD, COI та обставини (FR-445)](./cod-coi-cc-position)
+- [Позиція об'єктних займенників (FR-446)](./object-pronoun-position)
+- [Позиція прислівників (FR-447)](./adverb-position)
+- [Позиція обставин (FR-448)](./circumstantial-position)
+- [Розширення іменної групи (FR-449)](./noun-group-expansion)
+- [Розширення дієслівної групи (FR-450)](./verb-group-expansion)
+
+Для інформаційного виділення та винесення компонентів див. також [інформаційну структуру](./information-structure) і [дизлокацію](./dislocation). Базова структура описує синтаксичні ролі; порядок слів — їхню нейтральну послідовність і спеціальні позиційні моделі.
