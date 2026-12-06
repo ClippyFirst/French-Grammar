@@ -618,7 +618,7 @@
 | `FR-598` | [Попередність у французькій: часові відношення, маркери та форми](../content/fr/anteriority.md) |
 | `FR-599` | [Наступність](../content/fr/posteriority.md) |
 | `FR-600` | [Sequence of tenses](../content/fr/sequence-of-tenses.md) |
-| `FR-601` | [Temporal concordance](../content/fr/temporal-concordance.md) |
+| `FR-601` | [Часова відповідність](../content/fr/temporal-concordance.md) |
 | `FR-602` | [Модальність можливості](../content/fr/modality-possibility.md) |
 | `FR-603` | [Модальність необхідності](../content/fr/modality-necessity.md) |
 | `FR-604` | [Модальність бажання](../content/fr/modality-desire.md) |
