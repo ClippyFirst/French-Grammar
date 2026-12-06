@@ -236,3 +236,23 @@ test('FR-619 consolidates reported modality distinctions and retires the legacy 
   assert.match(legacy, /^related: \[reported-speech-modality\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-139 consolidates subject pronoun diagnostics and retires the dedicated legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'pronouns-personal.md'), 'utf8');
+  for (const phrase of [
+    'Je travaille et après je vais à la maison.',
+    'On est prêts',
+    'On est prêtes',
+    'On sommes prêts',
+    'Vous êtes étudiant',
+    'форма 3-ї особи однини',
+    'реальною групою референтів',
+  ]) assert.ok(canonical.includes(phrase), `FR-139 must preserve: ${phrase}`);
+
+  assert.doesNotMatch(canonical, /\bpronouns-subject\b/);
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronouns-subject.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[pronouns-personal\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
