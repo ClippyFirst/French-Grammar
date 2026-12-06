@@ -5,7 +5,7 @@ description_uk: "Системний довідник про зв’язок фр
 category: fundamentals
 order: 2
 prerequisites: [alphabet, accents]
-related: [accents, h-muet-aspire, liaison, enchainement, elision, verb-orthographic-alternations, present, punctuation, grapheme-phoneme, schwa, silent-final-vowels, silent-final-consonants]
+related: [grapheme-phoneme, vowels-consonants, open-closed-vowels, nasal-vowels, semivowels, french-r, syllable-structure, stress-prosody, intonation-contours, schwa, final-silent-vowels, final-silent-consonants, liaison, enchainement, elision]
 aliases: ["règles de lecture", "читання французькою", "французька вимова і написання"]
 tags: [reading, pronunciation, orthography, grapheme, phoneme, schwa, silent letters]
 level: A1
@@ -204,3 +204,26 @@ variant: []
 8. Schwa залежить від позиції та мовленнєвого контексту.
 9. Liaison, enchaînement та élision — окремі явища.
 10. Нерегулярні та запозичені слова потребують словникової перевірки.
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка є парасольковим вступом до читання французькою. Для конкретного звукового або графічного явища переходьте до відповідного довідника:
+
+- [Графема і фонема (FR-018)](./grapheme-phoneme)
+- [Голосні та приголосні (FR-019)](./vowels-consonants)
+- [Відкриті та закриті голосні (FR-020)](./open-closed-vowels)
+- [Носові голосні (FR-021)](./nasal-vowels)
+- [Напівголосні (FR-022)](./semivowels)
+- [Французький /ʁ/ (FR-023)](./french-r)
+- [Складова структура (FR-024)](./syllable-structure)
+- [Наголос і просодія (FR-025)](./stress-prosody)
+- [Інтонаційні контури (FR-026)](./intonation-contours)
+- [Schwa (FR-027)](./schwa)
+- [Німі кінцеві голосні (FR-028)](./final-silent-vowels)
+- [Німі кінцеві приголосні (FR-029)](./final-silent-consonants)
+- [Liaison (FR-030)](./liaison)
+- [Enchaînement (FR-031)](./enchainement)
+- [Élision (FR-032)](./elision)
+
+Практична послідовність: розпізнайте графему → визначте можливу фонему → перевірте морфологічну форму → врахуйте позицію в складі та фразі → перевірте liaison, enchaînement або élision. Ця сторінка не замінює спеціалізованих описів.
