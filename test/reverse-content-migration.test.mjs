@@ -513,3 +513,29 @@ test('FR-735 consolidates both extraction overviews and preserves their distinct
     assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
+
+
+test('FR-734 consolidates nominal and verbless utterance overviews without absorbing FR-733 terminology', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'elliptical-utterances.md'), 'utf8');
+  for (const phrase of [
+    'Deux billets pour Paris.',
+    'Qui a appelé ?',
+    'Après le déjeuner.',
+    'Pas maintenant.',
+    'Quelle surprise !',
+    'Comme c’est beau !',
+    'контекст та інтонація',
+    'Не перетворюйте кожен фрагмент на повне речення',
+  ]) assert.ok(canonical.includes(phrase), `FR-734 must preserve: ${phrase}`);
+
+  const terminology = fs.readFileSync(path.join(contentDir, 'phrase-enonce.md'), 'utf8');
+  assert.match(terminology, /syntagme/);
+  assert.match(terminology, /énonciation/);
+
+  for (const slug of ['nominal-utterances', 'verbless-nominal-utterances']) {
+    const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
+    assert.match(legacy, /^status: deprecated$/m);
+    assert.match(legacy, /^related: \\[elliptical-utterances\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
+  }
+});
