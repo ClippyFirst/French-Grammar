@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **39** files have `status: review` and `canonical_ids: []`;
-- **15** files have `status: deprecated` and `canonical_ids: []`;
+- **38** files have `status: review` and `canonical_ids: []`;
+- **16** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -33,7 +33,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `extraction.md` | review | `extraction-constructions.md` (FR-735) | Treat with `extraction-long-distance.md` as a duplicate/overlap cluster; compare depth and keep the stronger synthesis. |
 | `faire-infinitive.md` | review | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidate causative structure, argument realization and agreement examples. |
 | `grammatical-functions-cod-coi-complement.md` | review | `cod-coi-complements.md` (FR-010); `cod-coi-cc-position.md` (FR-445) | Merge terminology and diagnostic contrasts; preserve the distinction between grammatical function and word order. |
-| `hesitation-self-correction.md` | review | `spoken-disfluency.md` (FR-740) | Merge spoken examples and repair taxonomy into the canonical disfluency article. |
+| `hesitation-self-correction.md` | deprecated | `spoken-disfluency.md` (FR-740) | Consolidated syntactic restart, lexical correction, correction markers, interactional interruption and transcription conventions into FR-740; retained one canonical target. |
 | `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
 | `indirect-speech.md` | review | `reported-narrative.md` (FR-611); subordinate-clause owners (FR-485–494) | Decompose its material by reported narrative vs subordinate clause types; avoid assigning all referenced IDs to one article. |
 | `inversion.md` | review | `inversion-questions.md` (FR-426); `inversion-outside-questions.md` (FR-457) | Split question inversion from stylistic/information-structural inversion. |
@@ -1681,3 +1681,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - The legacy page is deprecated, has no canonical IDs and points only to `spoken-ne-dropping`; added regression coverage.
 - Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). Exact-head QA is pending.
 - The preceding exact-head run on `bf2ad416d70d1ebbbf7addf1e4742703f7094341` passed 63/65 tests but found two regression-fixture mismatches: FR-619 expected a period after a list item, and FR-139's old page still had its historical multi-topic `related` list. The test punctuation and legacy redirect target have both been corrected in later commits. No content claims were weakened.
+
+
+## Additional migration checkpoint — FR-740 (2026-12-06)
+
+- Compared the full `hesitation-self-correction.md` support page with canonical FR-740 `spoken-disfluency.md`. The canonical page already covered hesitation, repetition, self-repair, reformulation, fillers and the distinction between oral process and grammatical error. The legacy page added focused examples of syntactic restart, lexical/referential precision, explicit correction markers and interruption by another speaker.
+- Migrated those examples and distinctions into FR-740: `Je voulais… est-ce que tu peux m’aider ?`, `C’était à Lyon… enfin, près de Lyon`, `Il est arrivé mardi… non, mercredi`, and a two-speaker interruption. Clarified that transcription punctuation is not a universal orthographic rule.
+- The legacy page is now deprecated, has no canonical IDs and points only to `spoken-disfluency`. Added regression coverage for the migrated examples and legacy disposition.
+- Outside-matrix inventory after FR-740: **38 review / 16 deprecated** (54 total). Exact-head QA is pending.
