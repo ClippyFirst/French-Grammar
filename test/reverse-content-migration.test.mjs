@@ -631,3 +631,20 @@ test('FR-446 and FR-178 preserve infinitive clitic placement and retire the comb
   assert.match(legacy, /^related: \[object-pronoun-position\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-610 preserves citation integrity diagnostics and retires the duplicate quoting overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'quotation.md'), 'utf8');
+  for (const phrase of [
+    'Il écrit : « Nous partirons demain. »',
+    'Il écrit qu\'ils partiront le lendemain.',
+    'Elle précise : « Le projet commence lundi. »',
+    'Il qualifie cette décision de « nécessaire ».',
+    'Не подавайте редакційну адаптацію як буквальну цитату',
+  ]) assert.ok(canonical.includes(phrase), `FR-610 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'quoting.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[quotation\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
