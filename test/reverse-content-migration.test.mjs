@@ -961,3 +961,24 @@ test('FR-177–179 and FR-703 preserve y/en overview diagnostics and retire the 
   assert.match(legacy, /^related: \[y-en-cod-coi\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('movement verbs plus infinitive remains a distinct motion-and-purpose construction', () => {
+  const movement = fs.readFileSync(path.join(contentDir, 'movement-verbs-infinitive.md'), 'utf8');
+  for (const phrase of [
+    'Ils sont partis chercher de l\'aide.',
+    'Je vais à la gare prendre le train.',
+    'Il vient nous aider.',
+    'aller + infinitif не слід автоматично перекладати як «буду»',
+    'futur proche',
+    'Фізичного руху',
+  ]) assert.ok(movement.includes(phrase), `movement-infinitive guide must preserve: ${phrase}`);
+  assert.match(movement, /^status: review$/m);
+  assert.ok(movement.includes('infinitive-after-verb'));
+  assert.ok(movement.includes('object-pronoun-position'));
+
+  const periphrases = fs.readFileSync(path.join(contentDir, 'verbal-periphrases.md'), 'utf8');
+  assert.ok(periphrases.includes('movement-verbs-infinitive'));
+  const infinitive = fs.readFileSync(path.join(contentDir, 'infinitive-after-verb.md'), 'utf8');
+  assert.ok(infinitive.includes('movement-verbs-infinitive'));
+});
