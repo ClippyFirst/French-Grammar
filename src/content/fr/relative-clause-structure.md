@@ -100,3 +100,22 @@ Relative може:
 - où;
 - lequel;
 - визначальні та пояснювальні relatives.
+
+
+## Додаткові структурні діагностики
+
+Відносний елемент одночасно пов'язує підрядну частину з антецедентом і виконує функцію всередині неї. Вибір форми залежить від внутрішньої структури: **qui** — підмет (*La femme qui parle*), **que** — COD (*Le livre que je lis*), **dont** — залежність від *de* (*Le livre dont je parle*), **où** — місце або час (*Le jour où nous sommes partis*), **lequel** — прийменникова група (*la table sur laquelle je travaille*).
+
+Не дублюйте вже виражене керування:
+
+- *Le livre dont je parle*, не *Le livre dont je parle de lui*;
+- *C’est cette affaire dont je parle* або *C’est de cette affaire que je parle*, не *C’est de cette affaire dont je parle*;
+- *C’est l’hôpital où il travaille* або *C’est dans cet hôpital qu’il travaille*.
+
+Узагальнені форми **ce qui / ce que / ce dont** не мають звичайного іменникового антецедента; **ce qui** може посилатися на цілу попередню ситуацію: *Il a refusé de venir, ce qui nous a surpris.*
+
+## Карта суміжних тем
+
+- [Визначальні relatives](./defining-relatives)
+- [Пояснювальні relatives](./nonrestrictive-relatives)
+- [Антецедент і референт](./relative-antecedent)
