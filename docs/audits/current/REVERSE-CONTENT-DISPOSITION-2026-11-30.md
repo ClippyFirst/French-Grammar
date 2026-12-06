@@ -59,7 +59,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `reading-rules.md` | review | `grapheme-phoneme.md` (FR-018); `vowels-consonants.md` (FR-019); pronunciation inventory | Split reading rules by grapheme correspondences, vowel/consonant patterns and connected speech; do not collapse phonetics into orthography. |
 | `register-variation.md` | review | `register-variation-parameters.md` (FR-016); `grammatical-variation.md` (FR-653); `norm-vs-variation.md` (FR-665) | Merge register/medium labels into FR-016 and retain usage-specific variation material under the appropriate canonical unit. |
 | `relative-clauses.md` | review | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structural, restrictive/non-restrictive and antecedent material among canonical owners. |
-| `reported-sequence.md` | review | `reported-speech-sequence-of-tenses.md` (FR-614); `temporal-concordance.md` (FR-601) | Consolidate tense-shift rules; distinguish sequence of tenses from general temporal concordance. |
+| `reported-sequence.md` | deprecated | `reported-speech-sequence-of-tenses.md` (FR-614) | Consolidated simultaneity, anteriority, posteriority, future-in-the-past and current-truth examples into FR-614; general temporal concordance remains separately owned by FR-601. |
 | `schwa-e-caduc.md` | review | `schwa.md` (FR-027) | Merge spoken variation, rhythm and deletion environments into the canonical schwa article. |
 | `semantic-gender.md` | review | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–063); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Consolidate semantic vs grammatical gender, person labels and Ukrainian contrast without conflating gender with biological sex. |
 | `sentence-structure.md` | review | `basic-word-order.md` (FR-441); `subject-predicate-object.md` (FR-009); `subject-predicate.md` (FR-443) | Merge the basic clause model; retain clause-level word order and information structure as separate advanced topics. |
@@ -1697,3 +1697,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Migrated those examples and cautions into FR-616. The canonical article now explicitly warns against automatically replacing every time marker or adding calendar detail not required by context.
 - The legacy page is now deprecated, has no canonical IDs and points only to `reported-speech-time-markers`. Added regression coverage for the migrated examples and legacy disposition.
 - Outside-matrix inventory after FR-616: **37 review / 17 deprecated** (54 total). Exact current HEAD `1aa34699218cfe5ff7df0eb765d05e510903ab56` passed PR QA run 47630880497: 68/68 repository tests, 4/4 supplementary tests, canonical coverage 100%, site-category audit with 0 missing/unknown categories and 0 duplicate routes, production build (616 indexed pages) and alpha audit.
+
+
+## Additional migration checkpoint — FR-614 / FR-601 (2026-12-06)
+
+- Compared `reported-sequence.md` with canonical FR-614 `reported-speech-sequence-of-tenses.md` and general temporal-concordance owner FR-601. The legacy page's reported-speech scope belongs to FR-614; FR-601 remains the broader owner for temporal relations outside reported speech.
+- Expanded FR-614 with explicit `simultanéité`, `antériorité` and `postériorité` examples from present and past reporting frames, `futur dans le passé), and preservation of present tense for an ongoing general truth. Added links to FR-601 and FR-616.
+- Corrected FR-601's metadata and instructional mismatch: the article now has Ukrainian/French titles, the `tense-aspect` category, related links to FR-614/FR-616 and a temporal rather than modal diagnostic algorithm. Its broader scope was not merged into FR-614.
+- The legacy page is deprecated, has no canonical IDs and points only to `reported-speech-sequence-of-tenses`. Regression coverage checks both the migrated content and FR-601's metadata/algorithm.
+- Outside-matrix inventory after this batch: **36 review / 18 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this new batch.
