@@ -4,12 +4,12 @@ title_fr: "Consonnes finales muettes"
 description_uk: "Німі кінцеві приголосні французької, типові графічні моделі, винятки та взаємодія з liaison."
 category: "Фонологія, графіка і вимова"
 prerequisites: ["FR-024", "FR-028"]
-related: ["FR-030", "FR-031", "FR-036", "FR-038"]
+related: [final-silent-consonants]
 level: A2
 depth: high
 register: neutral
 variety: ["FR"]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Grande Grammaire du français", "French Grammar and Usage, 5th ed. (2025)"]
 reviewed_at: "2026-09-26"
