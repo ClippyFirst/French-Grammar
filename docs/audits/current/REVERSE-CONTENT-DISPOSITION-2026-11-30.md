@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **42** files have `status: review` and `canonical_ids: []`;
-- **12** files have `status: deprecated` and `canonical_ids: []`;
+- **41** files have `status: review` and `canonical_ids: []`;
+- **13** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -37,7 +37,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
 | `indirect-speech.md` | review | `reported-narrative.md` (FR-611); subordinate-clause owners (FR-485–494) | Decompose its material by reported narrative vs subordinate clause types; avoid assigning all referenced IDs to one article. |
 | `inversion.md` | review | `inversion-questions.md` (FR-426); `inversion-outside-questions.md` (FR-457) | Split question inversion from stylistic/information-structural inversion. |
-| `modality-reported.md` | review | `reported-speech-modality.md` (FR-619); `modality-possibility.md` (FR-602) | Merge reported modality into its dedicated owner; keep general modality separate. |
+| `modality-reported.md` | deprecated | `reported-speech-modality.md` (FR-619) | Consolidated deontic/epistemic contrasts, pouvoir and vouloir, embedded subjonctif, temporal backshift and evidential conditionnel into FR-619; retained one canonical target. |
 | `movement-verbs-infinitive.md` | review | `verbal-periphrases.md` (FR-337–340); `infinitive-after-verb.md` (FR-508) | Compare with movement/periphrasis patterns; retain only unique construction contrasts in canonical article(s). |
 | `ne-dropping.md` | review | `spoken-ne-dropping.md` (FR-422) | Merge register, negation and spoken-corpus examples into the canonical spoken-negation article. |
 | `nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733); `ellipsis.md` (FR-458) | Consolidate phrase/utterance distinctions and ellipsis without duplicating the canonical definitions. |
@@ -1647,3 +1647,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Expanded FR-188 with examples, agreement notes, pronoun-vs-determiner contrasts, standard negation patterns, Ukrainian equivalents, common-error corrections and a five-item self-check with answers. Kept the distinction between a grammatical masculine form and the real-world sex of the referent.
 - The legacy page is now deprecated, categorized under `pronouns`, has no canonical IDs and points only to `indefinite-pronouns`. Added regression coverage for the migrated forms and legacy disposition.
 - Outside-matrix inventory after FR-188: **42 review / 12 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+
+
+## Additional migration checkpoint — FR-619 (2026-12-06)
+
+- Compared the full `modality-reported.md` support page with canonical FR-619 `reported-speech-modality.md`. The canonical page already established preservation of modality and temporal perspective; the legacy page supplied explicit examples for `devoir`, `pouvoir`, `vouloir`, `falloir que + subjonctif` and the distinction between temporal backshift and evidential distance.
+- Expanded FR-619 to distinguish deontic necessity from epistemic inference with `devoir`, ability/permission/possibility with `pouvoir`, desire with `vouloir`, embedded yes/no questions with `si + il faut que + subjonctif`, and future-in-the-past from journalistic/evidential `conditionnel`. The evidential example is cross-linked to FR-608 rather than treated as an ordinary backshift.
+- The legacy page is now deprecated, has no canonical IDs and points only to `reported-speech-modality`. Added regression coverage for the migrated examples and disposition.
+- Outside-matrix inventory after FR-619: **41 review / 13 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
