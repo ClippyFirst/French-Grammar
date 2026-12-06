@@ -892,3 +892,26 @@ test('FR-027 preserves schwa rhythm diagnostics and retires the legacy e-caduc o
   assert.match(legacy, /^related: \[schwa\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-016, FR-653 and FR-665 preserve register and variation diagnostics and retire the legacy overview', () => {
+  const parameters = fs.readFileSync(path.join(contentDir, 'register-variation-parameters.md'), 'utf8');
+  for (const phrase of ['Je ne sais pas.', 'Je sais pas.', 'Канал, соціальна ситуація та жанр', './grammatical-variation', './norm-vs-variation']) {
+    assert.ok(parameters.includes(phrase), `FR-016 must preserve: ${phrase}`);
+  }
+
+  const variation = fs.readFileSync(path.join(contentDir, 'grammatical-variation.md'), 'utf8');
+  for (const phrase of ['Nous allons partir.', 'On va partir.', 'Варіант ≠ помилка']) {
+    assert.ok(variation.includes(phrase), `FR-653 must preserve: ${phrase}`);
+  }
+
+  const norm = fs.readFileSync(path.join(contentDir, 'norm-vs-variation.md'), 'utf8');
+  for (const phrase of ['soixante-dix', 'septante', 'частотність', 'окремий приклад мовця']) {
+    assert.ok(norm.includes(phrase), `FR-665 must preserve: ${phrase}`);
+  }
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'register-variation.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[register-variation-parameters\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
