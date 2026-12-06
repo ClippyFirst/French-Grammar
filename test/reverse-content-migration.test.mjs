@@ -345,6 +345,6 @@ test('FR-614 consolidates the reported sequence guide while FR-601 retains gener
   assert.match(temporal, /^title_uk: "Часова відповідність"$/m);
   assert.match(temporal, /^title_fr: "La concordance temporelle"$/m);
   assert.match(temporal, /^category: tense-aspect$/m);
-  assert.match(temporal, /Визнач точку відліку/);
+  assert.match(temporal, /Визнач головну точку відліку/);
   assert.doesNotMatch(temporal, /Визнач модальне значення/);
 });
