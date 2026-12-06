@@ -118,3 +118,24 @@ test('FR-724 consolidates validated control diagnostics and retires the legacy s
   assert.match(legacy, /^related: \[infinitive-control\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-484 consolidates avoir beau diagnostics and retires the legacy support page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'concession.md'), 'utf8');
+  for (const phrase of [
+    'J’ai beau expliquer, il ne comprend pas.',
+    'Elle a beau essayer, rien ne change.',
+    'Il a beau courir, il n’arrive pas à l’heure.',
+    'J’avais beau chercher, je ne trouvais rien.',
+    'J’aurai beau chercher, je ne trouverai pas la solution.',
+    'J’ai beau que je travaille.',
+    'J’ai belle travailler.',
+    'хоч як',
+    'Слово *beau* тут не має звичайного прикметникового значення',
+  ]) assert.ok(canonical.includes(phrase), `FR-484 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'avoir-beau.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[concession\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
