@@ -416,3 +416,23 @@ test('FR-618 separates future-in-the-past, conditional meaning and evidential co
   assert.match(legacy, /^related: \[reported-speech-conditionnel\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-724 control-infinitive legacy page has a single canonical disposition', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'infinitive-control.md'), 'utf8');
+  for (const phrase of [
+    'Marie demande à Paul de venir.',
+    'Paul promet de revenir.',
+    'J\'entends Paul chanter.',
+    'Je laisse Paul entrer.',
+    'Je fais travailler Paul.',
+    'avant de partir',
+    'semantic participant',
+    'Object control',
+  ]) assert.ok(canonical.includes(phrase), `FR-724 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[infinitive-control\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
