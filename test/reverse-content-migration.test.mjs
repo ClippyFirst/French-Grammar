@@ -278,3 +278,23 @@ test('FR-422 consolidates ne-dropping boundaries and retires its legacy overview
   assert.match(legacy, /^related: \[spoken-ne-dropping\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-740 consolidates hesitation, repair and interruption examples and retires the legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'spoken-disfluency.md'), 'utf8');
+  for (const phrase of [
+    'Je voulais… est-ce que tu peux m’aider ?',
+    'Je pense que… je crois plutôt que nous devrions partir.',
+    'C’était à Lyon… enfin, près de Lyon.',
+    'Il est arrivé mardi… non, mercredi.',
+    'enfin, je veux dire',
+    'Oui, je sais.',
+    'не є універсальними правилами французької пунктуації',
+    'черговості реплік',
+  ]) assert.ok(canonical.includes(phrase), `FR-740 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'hesitation-self-correction.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[spoken-disfluency\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
