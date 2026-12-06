@@ -16,7 +16,7 @@ depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
-status: review
+status: deprecated
 sources: ["Grande Grammaire du français — constructions verbales", "French Grammar and Usage, 5th ed. (2025)", "Académie française — Questions de langue"]
 formula: true
 toc: true
