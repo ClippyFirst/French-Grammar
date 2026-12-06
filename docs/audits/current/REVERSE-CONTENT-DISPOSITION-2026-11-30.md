@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **11 review / 43 deprecated** (54 files total). A frontmatter recheck confirmed that both perception-infinitive legacy pages were already deprecated by the earlier FR-721 migration; their disposition rows are now synchronized with the actual page metadata.
+After the subsequent consolidation batches, the outside-matrix inventory is **10 review / 44 deprecated** (54 files total). A frontmatter recheck confirmed that both perception-infinitive legacy pages were already deprecated by the earlier FR-721 migration; their disposition rows are now synchronized with the actual page metadata.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -74,7 +74,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `subordination.md` | review (retained as hub) | FR-475–494; FR-511 | Retain as the focused overview of subordination, distinct from the broader complex-sentence architecture page. Added navigation to complement, circumstantial, relative, tense/mood and infinitive-subordination owners. |
 | `temporal-conjunctions.md` | deprecated | `time-clauses.md` (FR-482) | Consolidated the future/future-anterior contrast, non-automatic *imparfait* after *pendant que*, *avant que / après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective into FR-482. The legacy route has one destination. |
 | `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
-| `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
+| `verb-groups.md` | deprecated | `first-group-er.md` (FR-292); `second-group-ir.md` (FR-293); `third-group.md` (FR-294) | Corrected the candidate ownership: this page concerns I/II/III conjugation groups, not the syntactic verb phrase (FR-007/FR-450). Split the group overview across FR-292–294, cross-linked all three and redirected the legacy route to FR-292. |
 | `verbless-nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Paired legacy overview consolidated into FR-734; one redirect target. |
 | `word-order.md` | deprecated | `basic-word-order.md` (FR-441) | Distributed its unique clitic, adverb, circumstantial, predicative and information-structural contrasts to FR-444, FR-446–448, FR-717 and FR-627; legacy route points to FR-441. |
 | `y-en.md` | review | `y-en-cod-coi.md` (FR-177); `y-en-infinitive.md` (FR-178); `y-en-spoken.md` (FR-179); `y-en-contrast.md` (FR-703) | Merge the overview and Ukrainian contrast; distribute infinitive and spoken-use sections to their dedicated owners. |
@@ -1892,3 +1892,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Split the channel/social-situation/genre framework into FR-016; distribution of attested variants, including *nous/on* and spoken *ne* omission, into FR-653; and norm vs frequency/geography/genre diagnostics, including *soixante-dix/septante*, into FR-665.
 - Deprecated the broad legacy page with one FR-016 destination and added regression coverage across the three owners.
 - Outside-matrix inventory: **11 review / 43 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-292–294 verb conjugation groups (2026-12-06)
+
+- Compared `verb-groups.md` with FR-292 `first-group-er.md`, FR-293 `second-group-ir.md` and FR-294 `third-group.md`.
+- Corrected the earlier candidate mapping: the legacy page describes morphological conjugation groups, not syntactic *groupe verbal* (FR-007/FR-450). Added the three-group overview and cross-links to the canonical morphology owners.
+- Deprecated the legacy page with one FR-292 destination and added regression coverage.
+- Outside-matrix inventory: **10 review / 44 deprecated** (54 total). Exact-head QA pending.
