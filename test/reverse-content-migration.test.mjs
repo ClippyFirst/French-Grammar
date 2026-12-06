@@ -915,3 +915,22 @@ test('FR-016, FR-653 and FR-665 preserve register and variation diagnostics and 
   assert.match(legacy, /^related: \[register-variation-parameters\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-292–294 preserve the three conjugation-group overview and retire the legacy verb-groups page', () => {
+  const first = fs.readFileSync(path.join(contentDir, 'first-group-er.md'), 'utf8');
+  const second = fs.readFileSync(path.join(contentDir, 'second-group-ir.md'), 'utf8');
+  const third = fs.readFileSync(path.join(contentDir, 'third-group.md'), 'utf8');
+  for (const phrase of ['II групою на -ir', 'III групу', 'групу дієвідміни']) {
+    assert.ok(first.includes(phrase), `FR-292 must preserve: ${phrase}`);
+  }
+  assert.ok(second.includes('finir → nous finissons → finissant'));
+  assert.ok(second.includes('partir → nous partons → partant'));
+  assert.ok(third.includes('III група не має єдиної парадигми'));
+  assert.ok(third.includes('être, avoir, aller, faire'));
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'verb-groups.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[first-group-er\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
