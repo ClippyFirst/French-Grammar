@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **44** files have `status: review` and `canonical_ids: []`;
-- **10** files have `status: deprecated` and `canonical_ids: []`;
+- **43** files have `status: review` and `canonical_ids: []`;
+- **11** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -24,7 +24,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `capital-letters.md` | deprecated | `capitalization.md` (FR-048) | Consolidated capitalization rules, noun/adjective distinction, Ukrainian contrast, official-name caution and examples into FR-048; retained one canonical legacy target. |
 | `clothes-definite-contrast.md` | deprecated | `body-parts-definite-contrast.md` (FR-726); `article-vs-zero-ukrainian.md` (FR-697) | Verify historical contrastive material and migrate any unique examples; then keep deprecated redirect only. |
 | `complex-sentences.md` | review | `coordination.md` (FR-463–474), subordinate-clause owners (FR-475–494), `complex-sentence-punctuation.md` (FR-056) | Split/merge content by grammatical function; do not force coordination, subordination and punctuation into one article. |
-| `complex-verbal-expressions.md` | review | `verbal-periphrases.md` (FR-337–340, FR-719) | Compare construction inventory and consolidate unique examples/register notes. |
+| `complex-verbal-expressions.md` | deprecated | `verbal-periphrases.md` (FR-337–340, FR-719) | Consolidated phase constructions, lexical-vs-periphrastic contrasts, temporal layering, negation/clitic diagnostics, Ukrainian mapping and error taxonomy into FR-719; retained one canonical legacy target. |
 | `conditionnel-reported.md` | review | `reported-speech-conditionnel.md` (FR-618); `conditionnel-evidential.md` (FR-608) | Partial migration completed: the missing futur antérieur → conditionnel passé backshift is now explicit in FR-618 with an Académie française locator. Keep the distinct journalistic/evidential use under FR-608; compare and migrate any remaining unique claims before deciding the legacy file's final support/deprecated disposition. Legacy file remains intact. |
 | `control-infinitive.md` | review | `infinitive-control.md` (FR-724); `infinitive-subordination.md` (FR-511) | Merge control diagnostics and Ukrainian contrast into the control article; cross-link infinitive subordination. |
 | `definite-articles.md` | deprecated | `articles-definite.md` (FR-080, FR-084–086, FR-091) | Preserve redirect to canonical definite-article article; verify no unique examples are lost. |
@@ -1631,3 +1631,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - The legacy page is now deprecated, has no canonical IDs, and points only to `capitalization`. A regression test covers the retained distinctions and legacy disposition.
 - Outside-matrix inventory after FR-048: **44 review / 10 deprecated** (54 total).
 - Latest code/test checkpoint: `9c61ef2b60f54dfd0077439d876872070e5e7780`; exact-head QA is not yet recorded.
+
+
+## Additional migration checkpoint — FR-719 (2026-12-06)
+
+- Compared the complete `complex-verbal-expressions.md` support page with canonical `verbal-periphrases.md`. The canonical owner already covered the core `aller`, `venir de`, `être en train de` and modal patterns; the legacy article added a broader phase-verb inventory, a clear lexical/periphrastic contrast, temporal layering, fuller negation/clitic examples and a stepwise learner diagnostic.
+- Migrated those distinct elements into FR-719 while retaining the distinction between a grammatical periphrasis, ordinary infinitive government, perception/causative constructions and lexical multiword expressions. Added contrasts for `commencer à` vs `cesser de`, `aller à Paris` vs `aller travailler`, and `venir de Lyon` vs `venir de partir`.
+- The legacy page is now deprecated, categorized under `verbs`, has no canonical IDs and points only to `verbal-periphrases`. Added regression coverage for the preserved examples and legacy disposition.
+- Outside-matrix inventory after FR-719: **43 review / 11 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
