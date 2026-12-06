@@ -785,3 +785,26 @@ test('sentence-structure remains a hub and word-order content is consolidated in
   assert.match(legacy, /^related: \[basic-word-order\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-014, FR-059–060 and FR-696 preserve semantic-gender distinctions and retire the legacy overview', () => {
+  const grammatical = fs.readFileSync(path.join(contentDir, 'grammatical-gender-number.md'), 'utf8');
+  for (const phrase of ['la table', 'le soleil', 'une personne', 'un étudiant / une étudiante', 'un collègue / une collègue']) {
+    assert.ok(grammatical.includes(phrase), `FR-014 must preserve: ${phrase}`);
+  }
+
+  const nouns = fs.readFileSync(path.join(contentDir, 'noun-gender.md'), 'utf8');
+  for (const phrase of ['un journaliste / une journaliste', 'un acteur / une actrice', 'Назви професій і функцій']) {
+    assert.ok(nouns.includes(phrase), `FR-059/060 must preserve: ${phrase}`);
+  }
+
+  const contrast = fs.readFileSync(path.join(contentDir, 'fr-gender-vs-ukrainian-gender.md'), 'utf8');
+  for (const phrase of ['le problème', 'une personne', 'біологічну стать']) {
+    assert.ok(contrast.includes(phrase), `FR-696 must preserve: ${phrase}`);
+  }
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'semantic-gender.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[grammatical-gender-number\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
