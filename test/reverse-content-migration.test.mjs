@@ -703,3 +703,13 @@ test('FR-492 to FR-505 preserve relative-clause diagnostics and retire the legac
   assert.match(legacy, /^related: \[relative-clause-structure\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('questions overview remains a navigational hub for FR-424–438', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'questions.md'), 'utf8');
+  for (const slug of ["questions-intonation","est-ce-que","inversion-questions","t-euphonique","qui-que-quoi-questions","quel-lequel","combien","comment","pourquoi","quand","ou-interrogative","questions-prepositions","indirect-questions","spoken-questions","rhetorical-questions"]) {
+    assert.ok(hub.includes(`./${slug}`), `questions hub must link: ${slug}`);
+  }
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+});
