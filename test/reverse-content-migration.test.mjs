@@ -458,6 +458,30 @@ test('FR-457 consolidates non-interrogative inversion patterns and retires the l
 });
 
 
+
+test('FR-722 consolidates the faire-infinitive tutorial and retires its legacy page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'causative-faire-infinitive.md'), 'utf8');
+  for (const phrase of [
+    'Je fais un gâteau.',
+    'Je fais cuire un gâteau.',
+    'Je fais réparer la voiture chez un spécialiste.',
+    'Le directeur fait réparer la voiture par Paul.',
+    'Je ferai réparer la voiture.',
+    'Je faisais réparer la voiture.',
+    'Les voitures que j’ai fait réparer.',
+    'Les chansons que j’ai fait enregistrer.',
+    '## Додаткові діагностики для faire + infinitif',
+    '## Швидка перевірка',
+    'causative-faire-infinitive',
+  ]) assert.ok(canonical.includes(phrase), `FR-722 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'faire-infinitive.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[causative-faire-infinitive\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
+
+
 test('FR-735 consolidates both extraction overviews and preserves their distinct core examples', () => {
   const canonical = fs.readFileSync(path.join(contentDir, 'extraction-constructions.md'), 'utf8');
   for (const phrase of [
