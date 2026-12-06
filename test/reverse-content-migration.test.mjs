@@ -348,3 +348,25 @@ test('FR-614 consolidates the reported sequence guide while FR-601 retains gener
   assert.match(temporal, /Визнач головну точку відліку/);
   assert.doesNotMatch(temporal, /Визнач модальне значення/);
 });
+
+
+test('FR-010 consolidates COD/COI and wider complément distinctions from the legacy guide', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'cod-coi-complements.md'), 'utf8');
+  for (const phrase of [
+    'Il se souvient de cette histoire.',
+    'Je parle à Marie.',
+    'Je lui parle.',
+    'la maison de Pierre',
+    'très rapidement',
+    'J’aide Marie.',
+    'Je l’aide.',
+    'Je vais à Paris.',
+    'компонент доповнює іменник',
+    'український відмінок не можна механічно переносити',
+  ]) assert.ok(canonical.includes(phrase), `FR-010 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'grammatical-functions-cod-coi-complement.md'), 'utf8');
+  assert.match(legacy, /^status: "deprecated"$/m);
+  assert.match(legacy, /^related: \[cod-coi-complements\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
