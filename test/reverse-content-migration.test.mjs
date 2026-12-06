@@ -370,3 +370,25 @@ test('FR-010 consolidates COD/COI and wider complément distinctions from the le
   assert.match(legacy, /^related: \[cod-coi-complements\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-615 consolidates reported-pronoun reference diagnostics and retires the legacy support page', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-pronoun-shift.md'), 'utf8');
+  for (const phrase of [
+    'Marie a dit à Paul qu’**il** avait raison.',
+    'Le professeur a dit aux étudiants',
+    'Les étudiants ont dit qu’**ils** avaient compris.',
+    'Marie m’a dit qu’**elle m’aiderait**.',
+    'Marie a dit à Paul qu’**elle l’aiderait**.',
+    'Paul a dit que c’était **son** livre.',
+    'Quant à lui, il partirait',
+    'об’єктний займенник',
+    'присвійні форми',
+    'склад групи',
+  ]) assert.ok(canonical.includes(phrase), `FR-615 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronoun-shift-reported.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-pronoun-shift\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
