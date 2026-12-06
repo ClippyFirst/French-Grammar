@@ -6,7 +6,7 @@ category: indirect
 order: 10
 canonical_ids: []
 prerequisites: [present, passe-compose, imparfait, questions]
-related: [questions, negation, present, passe-compose, imparfait, plus-que-parfait, conditionnel-present, conditionnel-passe, subjonctif]
+related: [reported-narrative, reported-speech-pronoun-shift, reported-speech-sequence-of-tenses, reported-speech-conditionnel, reported-speech-modality, reported-speech-time-markers, reported-speech-place-markers, indirect-questions, direct-indirect-speech-punctuation, quotation, quotation-punctuation]
 contrast: [questions, si-clauses]
 next: [conditionnel-present]
 aliases: ["discours indirect", "непряма мова", "concordance des temps"]
@@ -725,3 +725,21 @@ Cambridge окремо розрізняє direct reported speech, indirect repor
 - [Підрядність](./subordination)
 - [Subjonctif](./subjonctif)
 - [Futur dans le passé](./futur-dans-passe)
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка залишається загальним маршрутом для аналізу непрямої мови. Окремі механізми докладніше розглянуто в тематичних статтях:
+
+- **Наративне передавання та вільна непряма мова:** [reported-narrative](./reported-narrative).
+- **Зміна особи й займенникових референтів:** [reported-speech-pronoun-shift](./reported-speech-pronoun-shift).
+- **Послідовність часів:** [reported-speech-sequence-of-tenses](./reported-speech-sequence-of-tenses).
+- **Conditionnel у непрямому мовленні:** [reported-speech-conditionnel](./reported-speech-conditionnel).
+- **Модальність:** [reported-speech-modality](./reported-speech-modality).
+- **Часові вказівники:** [reported-speech-time-markers](./reported-speech-time-markers).
+- **Просторові вказівники:** [reported-speech-place-markers](./reported-speech-place-markers).
+- **Непрямі питання:** [indirect-questions](./indirect-questions).
+- **Пунктуація прямої та непрямої мови:** [direct-indirect-speech-punctuation](./direct-indirect-speech-punctuation).
+- **Цитування та його пунктуація:** [quotation](./quotation) і [quotation-punctuation](./quotation-punctuation).
+
+Використовуйте цю сторінку для загальної послідовності аналізу; для конкретної трансформації переходьте до відповідного спеціалізованого довідника. Це не означає, що всі ці механізми зводяться до одного правила: кожен має власну синтаксичну та семантичну діагностику.
