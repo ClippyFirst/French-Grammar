@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **19 review / 35 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **18 review / 36 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -72,7 +72,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `singular-plural.md` | review | `regular-plural.md` (FR-068); `irregular-plurals.md` (FR-069–070) | Merge noun plural formation, exceptions and pronunciation links into the canonical number articles. |
 | `spatial-markers-reported.md` | review | `reported-speech-place-markers.md` (FR-617) | Consolidate deictic shift and contextual anchoring into the canonical reported-speech owner. |
 | `subordination.md` | review | subordinate-clause owners FR-475–494; `infinitive-subordination.md` (FR-511) | Distribute clause-type material among canonical owners; keep a short overview only if it provides a distinct navigational role. |
-| `temporal-conjunctions.md` | review | `time-clauses.md` (FR-482); `coordination.md` (FR-463–474); relevant temporal-connector owners | Separate subordinating temporal conjunctions from coordinating connectors and adverbials. |
+| `temporal-conjunctions.md` | deprecated | `time-clauses.md` (FR-482) | Consolidated the future/future-anterior contrast, non-automatic *imparfait* after *pendant que*, *avant que / après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective into FR-482. The legacy route has one destination. |
 | `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
 | `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
 | `verbless-nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Paired legacy overview consolidated into FR-734; one redirect target. |
@@ -929,7 +929,7 @@ This integrated pass compared five unmapped source pages with the relevant canon
 | `subordination.md` | 19,131 chars; 1,171 lines | **321** | Large synthesis of clause types, complement clauses, relative clauses, condition, cause, result, purpose, opposition, concession and temporal clauses; includes contrasts, exercises and learner diagnostics. |
 | `relative-clauses.md` | deprecated | `relative-clause-structure.md` (FR-492); `defining-relatives.md` (FR-493); `nonrestrictive-relatives.md` (FR-494); `relative-antecedent.md` (FR-505–506) | Split structure, defining/explanatory interpretation and antecedent/reference diagnostics into their dedicated owners. FR-492 now links the other owners; the legacy route has one destination to the structural overview. |
 | `indirect-speech.md` | review (retained as hub) | FR-611, FR-614–619, FR-057, FR-610, FR-620, FR-436 | Retain as the top-level orientation page: the QA inbound-reference audit found 42 references from 595 corpus files. Added explicit routes to the focused owners rather than redirecting this widely used overview to a single narrow topic. |
-| `temporal-conjunctions.md` | 7,038 chars; 283 lines | **98** | Focused inventory of `quand/lorsque`, `dès que/aussitôt que`, `pendant que`, `avant que`, `après que`, `depuis que`, temporal relations and tense/mood choices. |
+| `temporal-conjunctions.md` | deprecated | `time-clauses.md` (FR-482) | Consolidated the future/future-anterior contrast, non-automatic *imparfait* after *pendant que*, *avant que / après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective into FR-482. The legacy route has one destination. |
 
 The five unmapped pages contain **977 literal `§§MDEMPH…§§` tokens** in total. This is a count of visible placeholder tokens, not a count of missing words. The density is especially high in the long subordination and relative-clause overviews. Their examples and learner-facing contrasts cannot be treated as verified or migration-ready until the obscured forms are recovered from reliable sources or recoverable history.
 
@@ -1828,3 +1828,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Split the diagnostics by topic: relative function and non-duplication of *de/où* in FR-492; restrictive identification and punctuation contrast in FR-493/494; remote antecedents, competing referents, *lequel* agreement signals and proposition-level *ce qui* in FR-505. FR-492 now links the specialized owners.
 - Deprecated the combined legacy overview with one FR-492 destination; added regression coverage across all owners.
 - Outside-matrix inventory: **19 review / 35 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-482 temporal conjunctions (2026-12-06)
+
+- Compared `temporal-conjunctions.md` with canonical FR-482 `time-clauses.md`.
+- Preserved the unique future/future-anterior sequence, the warning that *pendant que* does not mechanically require imparfait, *avant que* / *après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective in FR-482.
+- Deprecated the legacy overview with one FR-482 destination and added regression coverage.
+- Outside-matrix inventory: **18 review / 36 deprecated** (54 total). Exact-head QA pending.
