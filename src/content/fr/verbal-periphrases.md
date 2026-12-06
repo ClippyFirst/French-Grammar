@@ -6,7 +6,7 @@ category: verbs
 order: 292
 canonical_ids: [FR-719, FR-337, FR-338, FR-339, FR-340]
 prerequisites: [infinitive, present, futur-proche]
-related: [pronouns-infinitive, gerondif, participe-present, passe-compose, conditionnel-present, subjonctif, pronominal-verbs]
+related: [object-pronoun-position, y-en-infinitive, movement-verbs-infinitive, gerondif, participe-present, passe-compose, conditionnel-present, subjonctif, pronominal-verbs]
 contrast: [infinitive]
 next: [pronouns-infinitive]
 aliases: [périphrases verbales, constructions verbales, semi-auxiliaires]
