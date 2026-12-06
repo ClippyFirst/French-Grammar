@@ -456,3 +456,24 @@ test('FR-457 consolidates non-interrogative inversion patterns and retires the l
   assert.match(legacy, /^related: \[inversion-outside-questions\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-735 consolidates both extraction overviews and preserves their distinct core examples', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'extraction-constructions.md'), 'utf8');
+  for (const phrase of [
+    'Tu as acheté quel livre ?',
+    'Quel livre as-tu acheté ?',
+    'La personne qui arrive est ma collègue.',
+    'Le livre que j\'ai acheté',
+    '## Додаткові базові приклади',
+    '## 12. Відносні залежності з прийменником',
+    '## 13. Порівняльні конструкції',
+  ]) assert.ok(canonical.includes(phrase), `FR-735 must preserve: ${phrase}`);
+
+  for (const slug of ['extraction', 'extraction-long-distance']) {
+    const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
+    assert.match(legacy, /^status: deprecated$/m);
+    assert.match(legacy, /^related: \\[extraction-constructions\\]$/m);
+    assert.match(legacy, /^canonical_ids: \\[\\]$/m);
+  }
+});
