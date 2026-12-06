@@ -1,19 +1,19 @@
 ---
 title_uk: "Інверсія поза звичайними питаннями так/ні"
 title_fr: "L’inversion au-delà de l’interrogation ordinaire"
-description_uk: "Системний довідник інверсії підмета у французькій: питання, літературна інверсія, післятекстова інверсія та t euphonique."
+description_uk: "Історична оглядова сторінка; актуальний довідник про інверсію поза питаннями містить канонічна стаття."
 category: syntax
 order: 730
 
 prerequisites: [questions, pronouns-subject, word-order]
-related: [questions, indirect-speech, exclamatives, extraction, punctuation]
+related: [inversion-outside-questions]
 aliases: [inversion du sujet, inversion, subject inversion]
 tags: [інверсія, підмет, питання, t euphonique]
 level: B2
 depth: high
 register: formal
 variety: [FR]
-status: review
+status: deprecated
 sources: ["Grande Grammaire du français — ordre des mots et types de phrases", "French Grammar and Usage, 5th ed. (2025)", "Académie française — Questions de langue"]
 formula: true
 toc: true
