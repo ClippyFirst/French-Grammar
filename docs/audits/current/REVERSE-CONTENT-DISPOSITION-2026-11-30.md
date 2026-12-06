@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **12 review / 42 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **13 review / 41 deprecated** (54 files total). A frontmatter recheck confirmed that both perception-infinitive legacy pages were already deprecated by the earlier FR-721 migration; their disposition rows are now synchronized with the actual page metadata.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -47,8 +47,8 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Consolidated into FR-734; FR-733 retains only the terminology and structural distinction. |
 | `partitive-articles.md` | deprecated | `articles-partitive.md` (FR-082) | Preserve redirect; migrate any unique count/mass contrast. |
 | `passe-compose-vs-aspect.md` | deprecated | `tense-vs-aspect-ukrainian.md` (FR-705) | Unique passé composé / imparfait examples and the contextual decision sequence were retained in FR-705; duplicated general tense/aspect theory remains in FR-590. |
-| `perception-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Compare with the paired file below; consolidate into one canonical explanation. |
-| `perception-verbs-infinitive.md` | review | `perception-infinitive-complement.md` (FR-721) | Paired overlap cluster with `perception-infinitive.md`; retain strongest examples and precise complement diagnostics. |
+| `perception-infinitive.md` | deprecated | `perception-infinitive-complement.md` (FR-721) | Already consolidated into FR-721 in the earlier perception batch; status row synchronized with its deprecated frontmatter and single legacy destination. |
+| `perception-verbs-infinitive.md` | deprecated | `perception-infinitive-complement.md` (FR-721) | Paired legacy overview already consolidated into FR-721; status row synchronized with its deprecated frontmatter and single legacy destination. |
 | `possession-body-parts-clothes.md` | deprecated | `body-parts-definite-contrast.md` (FR-726) | Consolidated state/clothing examples, contrastive possessive use, and the COD/agreement diagnostic; linked the possessive-determiner and pronominal-agreement owners. |
 | `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
 | `pronominal-participe-agreement.md` | deprecated | `pronominal-participle-agreement.md` (FR-555) | Migrated the COD/COI contrasts, *se succéder*, preposed COD with *se reprocher*, essentially pronominal and passive-pronominal examples, Ukrainian diagnostic and scope caveat into FR-555; FR-168 remains the broader overview. |
@@ -58,7 +58,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `pronouns-infinitive.md` | deprecated | `object-pronoun-position.md` (FR-446); `y-en-infinitive.md` (FR-178) | Split the general two-verb clitic-position diagnostics into FR-446 and the *y/en*-specific government and replacement contrasts into FR-178. Kept *faire/laisser* and perception constructions as separate syntactic owners; legacy route points to FR-446. Also repaired literal escaped newline sequences in FR-446. |
 | `pronouns-subject.md` | deprecated | `pronouns-personal.md` (FR-139) | Consolidated explicit-subject requirement, on/nous, tu/vous, referent-sensitive agreement and error diagnostics into FR-139; removed obsolete inbound metadata and retained one canonical target. |
 | `questions.md` | review (retained as hub) | FR-424–438 | Retain the overview as a navigational entry point for the 15 focused question owners. Added direct links and synchronized its related metadata; do not redirect a broad index to one narrow question type. |
-| `quotation.md` | canonical owner | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan despite the review status. |
+| `quotation.md` | review; canonical owner FR-610 | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan. |
 | `quoting.md` | deprecated | `quotation.md` (FR-610) | Its direct/integrated quotation examples and the warning against silently adapting a literal quote are now preserved in FR-610; punctuation remains under FR-620/FR-057. |
 | `reading-rules.md` | review (retained as hub) | FR-018–032 | Retain as the umbrella reading/pronunciation entry point: it already distinguishes general grapheme-to-phoneme orientation from specialized sound, syllable, prosody, final-letter and connected-speech owners. Added direct links to all 15 canonical topics. |
 | `register-variation.md` | review | `register-variation-parameters.md` (FR-016); `grammatical-variation.md` (FR-653); `norm-vs-variation.md` (FR-665) | Merge register/medium labels into FR-016 and retain usage-specific variation material under the appropriate canonical unit. |
@@ -1033,7 +1033,7 @@ This integrated pass compares three unmapped overview pages, the composite repor
 | File | Role | Characters | Lines | Literal `§§MDEMPH…§§` tokens |
 |---|---|---:|---:|---:|
 | `direct-speech.md` | Unmapped direct-speech overview | 2,854 | 100 | 31 |
-| `quotation.md` | canonical owner | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan despite the review status. |
+| `quotation.md` | review; canonical owner FR-610 | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan. |
 | `quoting.md` | deprecated | `quotation.md` (FR-610) | Its direct/integrated quotation examples and the warning against silently adapting a literal quote are now preserved in FR-610; punctuation remains under FR-620/FR-057. |
 | `indirect-speech.md` | review (retained as hub) | FR-611, FR-614–619, FR-057, FR-610, FR-620, FR-436 | Retain as the top-level orientation page: the QA inbound-reference audit found 42 references from 595 corpus files. Added explicit routes to the focused owners rather than redirecting this widely used overview to a single narrow topic. |
 | `direct-indirect-speech-punctuation.md` | FR-057 | 2,054 | 71 | 0 |
@@ -1148,7 +1148,7 @@ Consequently, the generated matrix faithfully exposes incorrect frontmatter assi
 | `number-quantifier-agreement.md` | FR-609 | Agreement with `la plupart`, `beaucoup de`, `une partie de`, `une majorité de`, `la moitié de`, `un groupe de` | FR-609 is invalid for this article. Its material overlaps the existing FR-549 `quantity-agreement.md`; keep it outside the canonical matrix pending content-level deduplication/ownership review. |
 | `approximate-quantity-agreement.md` | FR-610 | Agreement in `environ`, `près de`, `plus d’un`, `moins de`, `une trentaine de`, `le nombre de` | FR-610 is invalid for this article. Its scope is a specialized agreement treatment adjacent to FR-572 `approximate-quantity.md`; retain it as an unmapped review article pending content-level consolidation. |
 | `direct-speech.md` | none | Speaker-centred perspective, pronoun/deixis interpretation, authorial frame vs quoted utterance | Content responsibility matches FR-609. |
-| `quotation.md` | canonical owner | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan despite the review status. |
+| `quotation.md` | review; canonical owner FR-610 | `quotation.md` (FR-610); related punctuation owners FR-057 and FR-620 | Retain as the live FR-610 citation article; punctuation and typography remain under their separate canonical owners. It is not an orphan. |
 | `quantity-agreement.md` | FR-549 | General agreement with quantitative groups | Existing canonical owner; do not create a duplicate mapping from the overlapping FR-609 article. |
 | `approximate-quantity.md` | FR-572 | Approximate-quantity expressions and their forms/meaning | Existing canonical owner; do not create a duplicate mapping from the overlapping FR-610 article. |
 
@@ -1875,4 +1875,4 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Compared `singular-plural.md` with FR-068 `regular-plural.md` and FR-069–070 `irregular-plurals.md`.
 - Kept the regular -s model and unchanged -s/-x/-z forms under FR-068; preserved *pneu*, *bal/festival*, *œil/yeux*, *monsieur/messieurs* and *madame/mesdames* with the irregular patterns under FR-069–070. FR-068 now links the irregular owner.
 - Deprecated the combined legacy overview with one FR-068 destination and added regression coverage.
-- Outside-matrix inventory: **12 review / 42 deprecated** (54 total). Exact-head QA pending.
+- Outside-matrix inventory: **13 review / 41 deprecated** (54 total). Exact-head QA pending.
