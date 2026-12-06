@@ -178,7 +178,7 @@ test('FR-719 consolidates the complex verbal expressions guide and retires its l
     'Je ne vais pas le faire.',
     'Il venait de partir.',
     'функцію всієї конструкції',
-    'не кожне поєднання двох дієслів слід автоматично називати перифразою',
+    'Не кожне поєднання двох дієслів слід автоматично називати перифразою',
   ]) assert.ok(canonical.includes(phrase), `FR-719 must preserve: ${phrase}`);
 
   const legacy = fs.readFileSync(path.join(contentDir, 'complex-verbal-expressions.md'), 'utf8');
