@@ -131,3 +131,52 @@ tags: []
 - imparfait;
 - plus-que-parfait;
 - прийменники часу.
+
+
+## Додаткові контрасти часової перспективи
+
+Часовий сполучник не визначає час дієслова сам по собі. Важливо, як співвідносяться дві події:
+
+### Майбутня подія та її завершення
+
+> **Quand tu arriveras, nous commencerons.**
+
+Обидві події належать до майбутнього.
+
+> **Quand tu auras fini, nous partirons.**
+
+Завершення першої події передує відправленню. Саме тому **futur antérieur** уточнює часову послідовність.
+
+### Одночасність не означає автоматично imparfait
+
+> **Je lisais pendant qu'il travaillait.**
+
+Це типовий минулий контекст, але *pendant que* не вимагає imparfait механічно:
+
+> **Pendant que tu seras à Paris, je resterai ici.**
+
+Обидві ситуації тут майбутні.
+
+### Avant que / après que
+
+> **Avant que tu partes, préviens-moi.**
+
+Після **avant que** вживається **subjonctif**; можливе *ne explétif*, яке не створює заперечення.
+
+> **Après que tu auras fini, nous partirons.**
+
+У нормативній моделі **après que** керує **indicatif**, зокрема futur antérieur у майбутньому контексті.
+
+### Часове quand і умовне si
+
+> **Quand tu viendras, nous parlerons.** — коли ти прийдеш.
+
+> **Si tu viens, nous parlerons.** — якщо ти прийдеш.
+
+У першому випадку встановлюється часова рамка, у другому — умова. Не переносіть умовну модель **si + présent** на **quand**, яке в майбутньому контексті може поєднуватися з futur.
+
+### Depuis que як початкова точка
+
+> **Depuis qu'il est parti, je travaille seul.**
+
+**Depuis que** задає початок періоду; час залежить від часової перспективи всього висловлення, а не від одного сполучника.
