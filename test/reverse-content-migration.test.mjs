@@ -46,7 +46,7 @@ test('FR-726 consolidates body-part and clothing possession diagnostics and reti
 
   const legacy = fs.readFileSync(path.join(contentDir, 'possession-body-parts-clothes.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
-  assert.match(legacy, /^related: \\[body-parts-definite-contrast\\]$/m);
+  assert.match(legacy, /^related: \\[body-parts-definite-contrast\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
 
