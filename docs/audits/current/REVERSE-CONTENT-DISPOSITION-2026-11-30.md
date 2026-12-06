@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **22 review / 32 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **21 review / 33 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -55,7 +55,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `pronoun-shift-reported.md` | deprecated | `reported-speech-pronoun-shift.md` (FR-615) | Consolidated subject, addressee, group, object, possessive and tonic-pronoun shifts into FR-615; retained one canonical legacy target. |
 | `pronouns-demonstrative.md` | deprecated | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Split unique material by function: noun-attached forms, *h aspiré* and nominal *-ci/-là* contrasts went to FR-098; *celui/celle* and neutral *ce/ça/ceci/cela*, *ce qui/que/dont* and Ukrainian contrast went to FR-182. Legacy route points to the pronoun article, which cross-links the determiner owner. |
 | `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
-| `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
+| `pronouns-infinitive.md` | deprecated | `object-pronoun-position.md` (FR-446); `y-en-infinitive.md` (FR-178) | Split the general two-verb clitic-position diagnostics into FR-446 and the *y/en*-specific government and replacement contrasts into FR-178. Kept *faire/laisser* and perception constructions as separate syntactic owners; legacy route points to FR-446. Also repaired literal escaped newline sequences in FR-446. |
 | `pronouns-subject.md` | deprecated | `pronouns-personal.md` (FR-139) | Consolidated explicit-subject requirement, on/nous, tu/vous, referent-sensitive agreement and error diagnostics into FR-139; removed obsolete inbound metadata and retained one canonical target. |
 | `questions.md` | review | question owners FR-424–438; `inversion-questions.md` (FR-426); `indirect-questions.md` (FR-436) | Decompose by intonation, est-ce que, inversion, wh-forms, spoken questions and indirect questions; preserve distinct canonical owners. |
 | `quotation.md` | review | `quotation-punctuation.md` (FR-620); `direct-indirect-speech-punctuation.md` (FR-057) | Compare with `quoting.md`; consolidate typography and speech-reporting rules. |
@@ -1803,3 +1803,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Split by syntactic function: expanded FR-098 with *h aspiré* and nominal *-ci/-là* details; expanded FR-182 with neutral *ce*, *ceci/cela/ça*, *ce qui/que/dont*, the contrast with *celui qui/que* and Ukrainian translation diagnostics.
 - Deprecated the combined legacy overview with one FR-182 destination; the canonical pronoun article retains the cross-reference to FR-098. Added regression coverage for both owners and the single redirect.
 - Outside-matrix inventory: **22 review / 32 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-446 / FR-178 clitics with infinitives (2026-12-06)
+
+- Compared `pronouns-infinitive.md` with FR-446 `object-pronoun-position.md` and FR-178 `y-en-infinitive.md`.
+- Migrated general two-verb clitic placement, verb-government diagnostics, split valency, double clitics, negated infinitives and pronominal infinitives into FR-446. Migrated *y/en* government, replacement and placement contrasts into FR-178; kept causative, permissive and perception constructions under their dedicated owners.
+- Deprecated the combined overview with one FR-446 destination and added regression coverage for both canonical owners.
+- Repaired literal escaped `\\n` sequences in FR-446 into actual Markdown line breaks and added a regression assertion.
+- Outside-matrix inventory: **21 review / 33 deprecated** (54 total). Exact-head QA pending.
