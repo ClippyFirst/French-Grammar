@@ -602,3 +602,32 @@ test('FR-098 and FR-182 absorb the demonstrative overview with one legacy destin
   assert.match(legacy, /^related: \[demonstrative-pronouns\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-446 and FR-178 preserve infinitive clitic placement and retire the combined overview', () => {
+  const position = fs.readFileSync(path.join(contentDir, 'object-pronoun-position.md'), 'utf8');
+  for (const phrase of [
+    'Je vais la voir.',
+    'Je veux lui parler.',
+    'Je lui conseille de le lire',
+    'Je vais le lui donner',
+    'Je préfère ne pas le dire',
+    'Je vais me lever',
+    'не узагальнюйте',
+  ]) assert.ok(position.includes(phrase), `FR-446 must preserve: ${phrase}`);
+  assert.ok(!position.includes('\\\\n'), 'FR-446 must use real Markdown line breaks');
+
+  const yEn = fs.readFileSync(path.join(contentDir, 'y-en-infinitive.md'), 'utf8');
+  for (const phrase of [
+    'Je vais m\'y intéresser.',
+    'Je vais en parler.',
+    'Nous voulons y réfléchir.',
+    'J\'y pense.',
+    'Je pense partir demain',
+  ]) assert.ok(yEn.includes(phrase), `FR-178 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronouns-infinitive.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[object-pronoun-position\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
