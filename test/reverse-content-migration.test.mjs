@@ -263,7 +263,7 @@ test('FR-422 consolidates ne-dropping boundaries and retires its legacy overview
   for (const phrase of [
     'Je sais pas.',
     'Je ne sais pas.',
-    'Je sais rien.',
+    'Je ne sais rien.',
     'Personne ne répond.',
     'Je ne vois personne.',
     'Je crains qu’il ne vienne.',
