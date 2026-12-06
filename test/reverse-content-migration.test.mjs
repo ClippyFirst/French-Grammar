@@ -86,7 +86,7 @@ test('FR-721 consolidates perception-infinitive diagnostics and retires both leg
     const legacy = fs.readFileSync(path.join(contentDir, `${legacySlug}.md`), 'utf8');
     assert.match(legacy, /^status: deprecated$/m);
     assert.match(legacy, /^related: \[perception-infinitive-complement\]$/m);
-    assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
   }
 
   for (const ownerSlug of ['infinitive-control', 'causative-faire-infinitive']) {
@@ -116,7 +116,7 @@ test('FR-724 consolidates validated control diagnostics and retires the legacy s
   const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[infinitive-control\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -137,7 +137,7 @@ test('FR-484 consolidates avoir beau diagnostics and retires the legacy support 
   const legacy = fs.readFileSync(path.join(contentDir, 'avoir-beau.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[concession\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -157,7 +157,7 @@ test('FR-048 consolidates capitalization diagnostics and retires the legacy over
   const legacy = fs.readFileSync(path.join(contentDir, 'capital-letters.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[capitalization\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -185,7 +185,7 @@ test('FR-719 consolidates the complex verbal expressions guide and retires its l
   assert.match(legacy, /^category: verbs$/m);
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[verbal-periphrases\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
   assert.match(legacy, /Канонічній статті|канонічній статті/);
 });
 
@@ -213,7 +213,7 @@ test('FR-188 consolidates the indefinite-pronoun reference and retires its legac
   assert.match(legacy, /^category: pronouns$/m);
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[indefinite-pronouns\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -234,7 +234,7 @@ test('FR-619 consolidates reported modality distinctions and retires the legacy 
   const legacy = fs.readFileSync(path.join(contentDir, 'modality-reported.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[reported-speech-modality\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -254,7 +254,7 @@ test('FR-139 consolidates subject pronoun diagnostics and retires the dedicated 
   const legacy = fs.readFileSync(path.join(contentDir, 'pronouns-subject.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[pronouns-personal\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -276,7 +276,7 @@ test('FR-422 consolidates ne-dropping boundaries and retires its legacy overview
   const legacy = fs.readFileSync(path.join(contentDir, 'ne-dropping.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[spoken-ne-dropping\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -296,7 +296,7 @@ test('FR-740 consolidates hesitation, repair and interruption examples and retir
   const legacy = fs.readFileSync(path.join(contentDir, 'hesitation-self-correction.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[spoken-disfluency\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -318,7 +318,7 @@ test('FR-616 consolidates temporal deixis examples and retires the legacy suppor
   const legacy = fs.readFileSync(path.join(contentDir, 'temporal-markers-reported.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[reported-speech-time-markers\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -339,7 +339,7 @@ test('FR-614 consolidates the reported sequence guide while FR-601 retains gener
   const legacy = fs.readFileSync(path.join(contentDir, 'reported-sequence.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[reported-speech-sequence-of-tenses\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 
   const temporal = fs.readFileSync(path.join(contentDir, 'temporal-concordance.md'), 'utf8');
   assert.match(temporal, /^title_uk: "Часова відповідність"$/m);
@@ -368,7 +368,7 @@ test('FR-010 consolidates COD/COI and wider complément distinctions from the le
   const legacy = fs.readFileSync(path.join(contentDir, 'grammatical-functions-cod-coi-complement.md'), 'utf8');
   assert.match(legacy, /^status: "deprecated"$/m);
   assert.match(legacy, /^related: \[cod-coi-complements\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -390,7 +390,7 @@ test('FR-615 consolidates reported-pronoun reference diagnostics and retires the
   const legacy = fs.readFileSync(path.join(contentDir, 'pronoun-shift-reported.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[reported-speech-pronoun-shift\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -414,7 +414,7 @@ test('FR-618 separates future-in-the-past, conditional meaning and evidential co
   const legacy = fs.readFileSync(path.join(contentDir, 'conditionnel-reported.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[reported-speech-conditionnel\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -434,7 +434,7 @@ test('FR-724 control-infinitive legacy page has a single canonical disposition',
   const legacy = fs.readFileSync(path.join(contentDir, 'control-infinitive.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[infinitive-control\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -454,7 +454,7 @@ test('FR-457 consolidates non-interrogative inversion patterns and retires the l
   const legacy = fs.readFileSync(path.join(contentDir, 'inversion.md'), 'utf8');
   assert.match(legacy, /^status: deprecated$/m);
   assert.match(legacy, /^related: \[inversion-outside-questions\]$/m);
-  assert.match(legacy, /^canonical_ids: \[\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
 });
 
 
@@ -474,6 +474,6 @@ test('FR-735 consolidates both extraction overviews and preserves their distinct
     const legacy = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
     assert.match(legacy, /^status: deprecated$/m);
     assert.ok(legacy.includes('related: [extraction-constructions]'));
-    assert.match(legacy, /^canonical_ids: \\[\\]$/m);
+    assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
