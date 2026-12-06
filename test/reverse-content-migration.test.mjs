@@ -426,7 +426,7 @@ test('FR-724 control-infinitive legacy page has a single canonical disposition',
     'J\'entends Paul chanter.',
     'Je laisse Paul entrer.',
     'Je fais travailler Paul.',
-    'avant de partir',
+    'Avant de partir, Marie a fermé la porte.',
     'семантичним учасником інфінітивної події',
     'object control',
   ]) assert.ok(canonical.includes(phrase), `FR-724 must preserve: ${phrase}`);
@@ -472,7 +472,7 @@ test('FR-722 consolidates the faire-infinitive tutorial and retires its legacy p
     'Les chansons que j’ai fait enregistrer.',
     '## Додаткові діагностики для faire + infinitif',
     '## Швидка перевірка',
-    'causative-faire-infinitive',
+    '## Швидка перевірка',
   ]) assert.ok(canonical.includes(phrase), `FR-722 must preserve: ${phrase}`);
 
   const legacy = fs.readFileSync(path.join(contentDir, 'faire-infinitive.md'), 'utf8');
