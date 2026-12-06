@@ -12,6 +12,10 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 - **17** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
+### Current snapshot — 2026-12-06
+
+After the subsequent consolidation batches, the outside-matrix inventory is **34 review / 20 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
 ## File-by-file disposition register
@@ -48,7 +52,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `possession-body-parts-clothes.md` | review | `body-parts-definite-contrast.md` (FR-726); `possessive-determiners.md` (FR-099) | Preserve body-part and clothing contrasts in the canonical contrast article; cross-link possessives. |
 | `present-tense.md` | deprecated | `present.md` (FR-330–336) | Preserve redirect to the canonical present-tense article. |
 | `pronominal-participe-agreement.md` | review | `pronominal-participle-agreement.md` (FR-555); `pronominal-agreement.md` (FR-168) | Merge diagnostic sequence and counterexamples; retain cross-links between general and pronominal agreement. |
-| `pronoun-shift-reported.md` | review | `reported-speech-pronoun-shift.md` (FR-615); `pronouns-personal.md` (FR-139) | Consolidate deictic/person shift under reported speech and cross-link personal pronouns. |
+| `pronoun-shift-reported.md` | deprecated | `reported-speech-pronoun-shift.md` (FR-615) | Consolidated subject, addressee, group, object, possessive and tonic-pronoun shifts into FR-615; retained one canonical legacy target. |
 | `pronouns-demonstrative.md` | review | `demonstrative-pronouns.md` (FR-182); `demonstrative-determiners.md` (FR-098) | Separate determiner vs pronoun forms; merge the corresponding sections. |
 | `pronouns-indefinite.md` | deprecated | `indefinite-pronouns.md` (FR-188) | Consolidated person/non-person forms, quantity/distribution, pronoun-vs-determiner diagnostics, negation, agreement, Ukrainian contrast and exercises into FR-188; retained one canonical target. |
 | `pronouns-infinitive.md` | review | `y-en-infinitive.md` (FR-178); `object-pronoun-position.md` (FR-446) | Merge clitic placement with infinitives; preserve distinctions among object clitics, y and en. |
@@ -1714,3 +1718,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Migrated those unique distinctions into FR-010. Kept word-order/position material under FR-445 rather than conflating grammatical function with constituent placement.
 - The legacy page is deprecated, has no canonical IDs and points only to `cod-coi-complements`. Added regression coverage for the examples and legacy disposition.
 - Outside-matrix inventory after FR-010: **35 review / 19 deprecated** (54 total). Exact current HEAD `7ae2cd0892a88ffb61230d984f308011b8648021` passed PR QA run 47631594555: 70/70 repository tests, 4/4 supplementary tests, canonical coverage 100%, site-category audit with 0 missing/unknown categories and 0 duplicate routes, production build (614 indexed pages) and alpha audit.
+
+
+## Additional consolidation — FR-615 (2026-12-06)
+
+- Compared the full `pronoun-shift-reported.md` support page with canonical FR-615 `reported-speech-pronoun-shift.md`. The canonical page already covered subject, addressee, group and possessive shifts; the support page added object-pronoun roles, tonic/emphatic forms, clearer referent diagnostics and examples distinguishing polite singular `vous` from plural `vous`.
+- Expanded FR-615 with consistent examples for `je`, `tu/vous`, `nous`, object clitics, possessive determiners and tonic forms. Corrected the legacy object-clitic example so its reporting frame and quoted addressee agree; the new examples preserve the distinction between narrator, speaker and addressee.
+- The support page is now `status: deprecated`, has no canonical IDs and points only to `reported-speech-pronoun-shift`. Added regression coverage for migrated examples and the single-target disposition. The canonical FR-615 page remains `status: review`; migration does not certify all its claims.
+- Outside-matrix inventory after FR-615: **34 review / 20 deprecated** (54 total). Exact-head QA is pending; no pass is claimed until the full PR workflow succeeds.
