@@ -5,14 +5,14 @@ description_uk: "Як розрізняти I, II та III групи дієсл�
 category: verbs
 order: 291
 prerequisites: [infinitive, present]
-related: [verb-orthographic-alternations, etre, avoir, aller, faire, passe-compose]
+related: [first-group-er]
 contrast: [present]
 next: [verb-orthographic-alternations]
 level: A2
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: medium
 sources: ["Académie française — Conjugaison"]
 tags: [verbs, conjugation, groups, morphology]
