@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **38** files have `status: review` and `canonical_ids: []`;
-- **16** files have `status: deprecated` and `canonical_ids: []`;
+- **37** files have `status: review` and `canonical_ids: []`;
+- **17** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -69,7 +69,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `spatial-markers-reported.md` | review | `reported-speech-place-markers.md` (FR-617) | Consolidate deictic shift and contextual anchoring into the canonical reported-speech owner. |
 | `subordination.md` | review | subordinate-clause owners FR-475–494; `infinitive-subordination.md` (FR-511) | Distribute clause-type material among canonical owners; keep a short overview only if it provides a distinct navigational role. |
 | `temporal-conjunctions.md` | review | `time-clauses.md` (FR-482); `coordination.md` (FR-463–474); relevant temporal-connector owners | Separate subordinating temporal conjunctions from coordinating connectors and adverbials. |
-| `temporal-markers-reported.md` | review | `reported-speech-time-markers.md` (FR-616); `reported-speech-sequence-of-tenses.md` (FR-614) | Merge deictic time-marker changes and cross-link sequence of tenses. |
+| `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
 | `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
 | `verbless-nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733) | Paired overlap cluster with `nominal-utterances.md`; merge the richer version and preserve useful contrastive examples. |
 | `word-order.md` | review | `basic-word-order.md` (FR-441); `svo-word-order.md` (FR-442); `object-pronoun-position.md` (FR-446) | Split neutral SVO, clitic placement and marked order/information structure into their canonical owners. |
@@ -1689,3 +1689,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Migrated those examples and distinctions into FR-740: `Je voulais… est-ce que tu peux m’aider ?`, `C’était à Lyon… enfin, près de Lyon`, `Il est arrivé mardi… non, mercredi`, and a two-speaker interruption. Clarified that transcription punctuation is not a universal orthographic rule.
 - The legacy page is now deprecated, has no canonical IDs and points only to `spoken-disfluency`. Added regression coverage for the migrated examples and legacy disposition.
 - Outside-matrix inventory after FR-740: **38 review / 16 deprecated** (54 total). The first run passed FR-422 and found one FR-740 assertion wording mismatch in the transcription/punctuation note; the assertion now matches the article's exact wording. A fresh exact-head run is pending.
+
+
+## Additional migration checkpoint — FR-616 (2026-12-06)
+
+- Compared `temporal-markers-reported.md` with canonical FR-616 `reported-speech-time-markers.md`. The canonical page already listed the core context-dependent pairs; the legacy page added the `maintenant → à ce moment-là` example, preservation of weekday names, a concrete ambiguity where `demain` may refer to the original or reporting moment, and a fuller Ukrainian learner algorithm.
+- Migrated those examples and cautions into FR-616. The canonical article now explicitly warns against automatically replacing every time marker or adding calendar detail not required by context.
+- The legacy page is now deprecated, has no canonical IDs and points only to `reported-speech-time-markers`. Added regression coverage for the migrated examples and legacy disposition.
+- Outside-matrix inventory after FR-616: **37 review / 17 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this new batch.
