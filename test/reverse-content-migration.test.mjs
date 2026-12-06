@@ -971,7 +971,7 @@ test('movement verbs plus infinitive remains a distinct motion-and-purpose const
     'Il vient nous aider.',
     'aller + infinitif не слід автоматично перекладати як «буду»',
     'futur proche',
-    'Фізичного руху',
+    'фізичного руху',
   ]) assert.ok(movement.includes(phrase), `movement-infinitive guide must preserve: ${phrase}`);
   assert.match(movement, /^status: review$/m);
   assert.ok(movement.includes('infinitive-after-verb'));
