@@ -906,7 +906,7 @@ test('FR-016, FR-653 and FR-665 preserve register and variation diagnostics and 
   }
 
   const norm = fs.readFileSync(path.join(contentDir, 'norm-vs-variation.md'), 'utf8');
-  for (const phrase of ['soixante-dix', 'septante', 'частотність', 'окремий приклад мовця']) {
+  for (const phrase of ['soixante-dix', 'septante', 'частотність', 'Окремий приклад мовця']) {
     assert.ok(norm.includes(phrase), `FR-665 must preserve: ${phrase}`);
   }
 
