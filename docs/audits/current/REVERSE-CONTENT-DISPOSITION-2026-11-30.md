@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **18 review / 36 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **17 review / 37 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -66,7 +66,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `reported-sequence.md` | deprecated | `reported-speech-sequence-of-tenses.md` (FR-614) | Consolidated simultaneity, anteriority, posteriority, future-in-the-past and current-truth examples into FR-614; general temporal concordance remains separately owned by FR-601. |
 | `schwa-e-caduc.md` | review | `schwa.md` (FR-027) | Merge spoken variation, rhythm and deletion environments into the canonical schwa article. |
 | `semantic-gender.md` | review | `grammatical-gender-number.md` (FR-014); `noun-gender.md` (FR-059–063); `fr-gender-vs-ukrainian-gender.md` (FR-696) | Consolidate semantic vs grammatical gender, person labels and Ukrainian contrast without conflating gender with biological sex. |
-| `sentence-structure.md` | review | `basic-word-order.md` (FR-441); `subject-predicate-object.md` (FR-009); `subject-predicate.md` (FR-443) | Merge the basic clause model; retain clause-level word order and information structure as separate advanced topics. |
+| `sentence-structure.md` | review (retained as hub) | FR-009; FR-441–450; FR-717; FR-627 | Retain as the structural overview and add navigation to the dedicated owners for SVO, subject/predicate, complements, clitics, adverbs, circumstances and phrase-group expansion; information structure and dislocation remain adjacent owners. |
 | `silent-final-consonants.md` | review | `final-silent-consonants.md` (FR-029); `liaison.md` (FR-030); `enchainement.md` (FR-031) | Merge final consonant patterns and liaison interaction; verify examples by phonological environment. |
 | `silent-final-vowels.md` | review | `final-silent-vowels.md` (FR-028); `schwa.md` (FR-027); `elision.md` (FR-032) | Separate final silent vowels from schwa and elision; merge by phenomenon, not by spelling resemblance. |
 | `singular-plural.md` | review | `regular-plural.md` (FR-068); `irregular-plurals.md` (FR-069–070) | Merge noun plural formation, exceptions and pronunciation links into the canonical number articles. |
@@ -76,7 +76,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
 | `verb-groups.md` | review | `verb-phrase.md` (FR-007); `verb-group-expansion.md` (FR-450) | Consolidate verb-class/group overview and phrase-level expansion without confusing conjugation groups with syntax. |
 | `verbless-nominal-utterances.md` | deprecated | `elliptical-utterances.md` (FR-734) | Paired legacy overview consolidated into FR-734; one redirect target. |
-| `word-order.md` | review | `basic-word-order.md` (FR-441); `svo-word-order.md` (FR-442); `object-pronoun-position.md` (FR-446) | Split neutral SVO, clitic placement and marked order/information structure into their canonical owners. |
+| `word-order.md` | deprecated | `basic-word-order.md` (FR-441) | Distributed its unique clitic, adverb, circumstantial, predicative and information-structural contrasts to FR-444, FR-446–448, FR-717 and FR-627; legacy route points to FR-441. |
 | `y-en.md` | review | `y-en-cod-coi.md` (FR-177); `y-en-infinitive.md` (FR-178); `y-en-spoken.md` (FR-179); `y-en-contrast.md` (FR-703) | Merge the overview and Ukrainian contrast; distribute infinitive and spoken-use sections to their dedicated owners. |
 
 ## Confirmed overlap clusters
@@ -233,7 +233,7 @@ The following legacy/review articles were read at body level and compared with t
 |---|---|---|---|
 | `questions.md` | review (retained as hub) | FR-424–438 | Retain the overview as a navigational entry point for the 15 focused question owners. Added direct links and synchronized its related metadata; do not redirect a broad index to one narrow question type. |
 | `y-en.md` | Substantial overview: spatial `y`, `à + thing`, limits with persons, `en` for `de + NP`, quantity retention, partitive substitution, simple/negative/compound/infinitive/pronominal/imperative placement, COD/COI contrasts and Ukrainian non-equivalence. | FR-176–179: `y-en-combination.md`, `y-en-cod-coi.md`, `y-en-infinitive.md`, `y-en-spoken.md`; contrastive owner FR-703 `y-en-contrast.md`. The legacy overview is not itself the owner of these units. | Keep a compact overview only if it adds navigational value; move function-specific material to the relevant canonical owners. Preserve the important warning that `à = y` and `de = en` are not mechanical substitution rules, and retain person/thing restrictions, quantity retention and imperative polarity. Check the separate canonical owners for any content not represented in this overview. |
-| `word-order.md` | Broad synthesis: neutral SVO, COI, clitic placement in simple and compound tenses, adverbs, negation, questions, infinitive chains, focus/fronting, dislocation and Ukrainian free-word-order contrast. | FR-441–450: `basic-word-order.md`, `svo-word-order.md`, `subject-predicate.md`, `cod-coi-cc-position.md`, `object-pronoun-position.md`, `adverb-position.md`, `circumstantial-position.md`, `noun-group-expansion.md`, `verb-group-expansion.md`; information-structure owner FR-717; contrastive word-order owner FR-700. | Split neutral SVO, grammatical functions, clitic position, adverbial position, phrase expansion and marked information structure. Preserve the diagnostic sequence and the distinction between syntactic reordering, dislocation and focus constructions. Do not collapse all marked orders into one general rule. |
+| `word-order.md` | deprecated | `basic-word-order.md` (FR-441) | Distributed its unique clitic, adverb, circumstantial, predicative and information-structural contrasts to FR-444, FR-446–448, FR-717 and FR-627; legacy route points to FR-441. |
 
 ### Cross-cluster findings
 
@@ -1836,3 +1836,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Preserved the unique future/future-anterior sequence, the warning that *pendant que* does not mechanically require imparfait, *avant que* / *après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective in FR-482.
 - Deprecated the legacy overview with one FR-482 destination and added regression coverage.
 - Outside-matrix inventory: **18 review / 36 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-009 / FR-441–450 sentence structure and word order (2026-12-06)
+
+- Kept `sentence-structure.md` as the broad clause-structure hub and linked FR-009, FR-441–450, FR-717 and FR-627.
+- Consolidated the duplicate `word-order.md` overview: baseline SVO remains with FR-441/442; predicative distinction with FR-444; clitic position with FR-446; adverbs with FR-447; circumstantial framing with FR-448; cleft/focus and dislocation remain with FR-717/FR-627.
+- Deprecated `word-order.md` with one FR-441 destination. Repaired literal escaped newline sequences in the canonical articles touched and added regression coverage for both navigation and real Markdown line breaks.
+- Outside-matrix inventory: **17 review / 37 deprecated** (54 total). Exact-head QA pending.
