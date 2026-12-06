@@ -841,3 +841,20 @@ test('FR-028 and FR-029 preserve the silent-final-letter contrasts and retire bo
     assert.ok(legacy.includes('canonical_ids: []'));
   }
 });
+
+
+test('FR-617 preserves spatial deixis contrasts and retires the legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-place-markers.md'), 'utf8');
+  for (const phrase of [
+    'Il a dit qu\'il habitait là-bas.',
+    'Je travaille dans ce bâtiment.',
+    'deixis',
+    'anaphore',
+    'là-bas',
+  ]) assert.ok(canonical.includes(phrase), `FR-617 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'spatial-markers-reported.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-place-markers\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
