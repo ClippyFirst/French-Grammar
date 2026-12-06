@@ -471,7 +471,7 @@ test('FR-722 consolidates the faire-infinitive tutorial and retires its legacy p
     'Les voitures que j’ai fait réparer.',
     'Les chansons que j’ai fait enregistrer.',
     '## Додаткові діагностики для faire + infinitif',
-    '## Швидка перевірка',
+    '## Не всі каузативні значення = faire',
     '## Швидка перевірка',
   ]) assert.ok(canonical.includes(phrase), `FR-722 must preserve: ${phrase}`);
 
