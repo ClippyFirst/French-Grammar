@@ -225,7 +225,7 @@ test('FR-619 consolidates reported modality distinctions and retires the legacy 
     'Elle a dit qu’elle pouvait venir.',
     'Il a dit qu’il voulait partir.',
     'Il demande s’il faut que Marie vienne.',
-    'Il a dit qu’il pourrait venir.',
+    'Il a dit qu’il pourrait venir',
     'Le journal rapporte qu’il aurait démissionné.',
     'не доводить, що подія неправдива',
     'хто є джерелом модальної оцінки',
