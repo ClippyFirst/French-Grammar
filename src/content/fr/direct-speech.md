@@ -17,7 +17,7 @@ order: 100
 depth: medium
 canonical_ids: ["FR-609"]
 prerequisites: []
-related: []
+related: [quotation, reported-narrative, direct-indirect-speech-punctuation, quotation-punctuation]
 contrast: []
 next: []
 variant: []
@@ -94,7 +94,8 @@ tags: []
 
 ## Пов'язані теми
 
-- **FR-610** — цитування;
-- **FR-611** — непряма розповідь;
-- **FR-612** — непряме питання;
-- **FR-620** — пунктуація цитування.
+- **FR-610** — [цитування](./quotation), зокрема межі дослівної та вбудованої цитати;
+- **FR-611** — [непряма розповідь](./reported-narrative), де змінюється дейктична перспектива;
+- **FR-612** — [непряме питання](./indirect-question);
+- **FR-057** — [пунктуація прямої та непрямої мови](./direct-indirect-speech-punctuation);
+- **FR-620** — [пунктуація цитування](./quotation-punctuation).
