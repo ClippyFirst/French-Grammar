@@ -1646,7 +1646,7 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Compared the full `pronouns-indefinite.md` support article with canonical FR-188 `indefinite-pronouns.md`. The canonical page had only a short overview; the legacy page supplied the core paradigms and learner diagnostics for `quelqu’un`, `personne`, `quelque chose`, `rien`, `chacun/chacune`, `aucun/aucune`, `plusieurs`, `certains/certaines` and `tout/tous/toutes`.
 - Expanded FR-188 with examples, agreement notes, pronoun-vs-determiner contrasts, standard negation patterns, Ukrainian equivalents, common-error corrections and a five-item self-check with answers. Kept the distinction between a grammatical masculine form and the real-world sex of the referent.
 - The legacy page is now deprecated, categorized under `pronouns`, has no canonical IDs and points only to `indefinite-pronouns`. Added regression coverage for the migrated forms and legacy disposition.
-- Outside-matrix inventory after FR-188: **42 review / 12 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+- Outside-matrix inventory after FR-188: **42 review / 12 deprecated** (54 total). The first regression run found one assertion that expected a final period outside a Markdown bold span; the assertion was aligned with the authored sentence. A fresh exact-head run is pending.
 
 
 ## Additional migration checkpoint — FR-619 (2026-12-06)
