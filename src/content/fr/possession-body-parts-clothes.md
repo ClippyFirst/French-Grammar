@@ -6,7 +6,7 @@ category: nouns
 order: 81
 
 prerequisites: [articles-definite, pronouns-possessive, pronominal-verbs]
-related: [article-omission, accord, pronominal-participe-agreement, pronouns-personal]
+related: [body-parts-definite-contrast]
 contrast: [articles-definite]
 next: [accord]
 aliases: [body parts possessives, parties du corps, vêtements et possession]
