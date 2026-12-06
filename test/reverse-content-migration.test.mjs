@@ -723,3 +723,22 @@ test('complex-sentences remains a navigational hub for FR-463–494 and punctuat
   assert.match(hub, /^status: review$/m);
   assert.ok(hub.includes('canonical_ids: []'));
 });
+
+
+test('FR-482 preserves temporal conjunction contrasts and retires the legacy overview', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'time-clauses.md'), 'utf8');
+  for (const phrase of [
+    'Quand tu arriveras, nous commencerons.',
+    'Quand tu auras fini, nous partirons.',
+    'Pendant que tu seras à Paris, je resterai ici.',
+    'Avant que tu partes, préviens-moi.',
+    'Après que tu auras fini, nous partirons.',
+    'Si tu viens, nous parlerons.',
+    'Depuis qu\'il est parti, je travaille seul.',
+  ]) assert.ok(canonical.includes(phrase), `FR-482 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'temporal-conjunctions.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[time-clauses\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
