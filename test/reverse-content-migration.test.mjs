@@ -320,3 +320,31 @@ test('FR-616 consolidates temporal deixis examples and retires the legacy suppor
   assert.match(legacy, /^related: \[reported-speech-time-markers\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-614 consolidates the reported sequence guide while FR-601 retains general temporal concordance', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-sequence-of-tenses.md'), 'utf8');
+  for (const phrase of [
+    'Il dit qu’il travaille.',
+    'Il a dit qu’il travaillait.',
+    'Il dit qu’il a terminé.',
+    'Il a dit qu’il avait terminé.',
+    'Il dit qu’il viendra.',
+    'Il a dit qu’il viendrait.',
+    'futur dans le passé',
+    'Il a dit que Paris est la capitale de la France.',
+    'reported-speech-time-markers',
+  ]) assert.ok(canonical.includes(phrase), `FR-614 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'reported-sequence.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-sequence-of-tenses\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+
+  const temporal = fs.readFileSync(path.join(contentDir, 'temporal-concordance.md'), 'utf8');
+  assert.match(temporal, /^title_uk: "Часова відповідність"$/m);
+  assert.match(temporal, /^title_fr: "La concordance temporelle"$/m);
+  assert.match(temporal, /^category: tense-aspect$/m);
+  assert.match(temporal, /Визнач точку відліку/);
+  assert.doesNotMatch(temporal, /Визнач модальне значення/);
+});
