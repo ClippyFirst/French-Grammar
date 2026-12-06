@@ -576,3 +576,29 @@ test('FR-555 preserves pronominal participle agreement diagnostics and retires t
   assert.match(legacy, /^related: \[pronominal-participle-agreement\]$/m);
   assert.ok(legacy.includes('canonical_ids: []'));
 });
+
+
+test('FR-098 and FR-182 absorb the demonstrative overview with one legacy destination', () => {
+  const determiners = fs.readFileSync(path.join(contentDir, 'demonstrative-determiners.md'), 'utf8');
+  for (const phrase of [
+    'ce héros',
+    'ce livre-ci / ce livre-là',
+    'не завжди є буквальним показником фізичної відстані',
+  ]) assert.ok(determiners.includes(phrase), `FR-098 must preserve: ${phrase}`);
+
+  const pronouns = fs.readFileSync(path.join(contentDir, 'demonstrative-pronouns.md'), 'utf8');
+  for (const phrase of [
+    'Je sais ce que tu veux.',
+    'Je sais ce dont tu as besoin.',
+    'Je comprends ce qui est important.',
+    'Je prends celui qui est sur la table.',
+    'Cela me paraît important',
+    'Ça va; je n\'aime pas ça',
+    'Ceci explique la différence',
+  ]) assert.ok(pronouns.includes(phrase), `FR-182 must preserve: ${phrase}`);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'pronouns-demonstrative.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[demonstrative-pronouns\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
