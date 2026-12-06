@@ -14,7 +14,7 @@ The generated matrix maps all 740 canonical IDs to 541 unique content paths, and
 
 ### Current snapshot — 2026-12-06
 
-After the subsequent consolidation batches, the outside-matrix inventory is **14 review / 40 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
+After the subsequent consolidation batches, the outside-matrix inventory is **13 review / 41 deprecated** (54 files total). The FR-615 pronoun-shift support page has been migrated into its canonical owner and now has one unambiguous legacy destination. The baseline census below remains historical; use this current snapshot and the dated migration checkpoints for the live count.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
 
@@ -70,7 +70,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `silent-final-consonants.md` | deprecated | `final-silent-consonants.md` (FR-029) | Added the C/R/F/L mnemonic caveat, common final consonant patterns, *sud* exception and silent written verb morphology (*il parle / ils parlent*) to FR-029; liaison remains a separate FR-030 owner. |
 | `silent-final-vowels.md` | deprecated | `final-silent-vowels.md` (FR-028) | Added the *petit/petite* and *grand/grande* contrasts, morphological role of final *e* and distinction from internal schwa to FR-028. |
 | `singular-plural.md` | review | `regular-plural.md` (FR-068); `irregular-plurals.md` (FR-069–070) | Merge noun plural formation, exceptions and pronunciation links into the canonical number articles. |
-| `spatial-markers-reported.md` | review | `reported-speech-place-markers.md` (FR-617) | Consolidate deictic shift and contextual anchoring into the canonical reported-speech owner. |
+| `spatial-markers-reported.md` | deprecated | `reported-speech-place-markers.md` (FR-617) | Added the *là-bas* distance contrast, stable prepositional place groups and the deixis/anaphora diagnostic to FR-617. The legacy route now has one canonical destination. |
 | `subordination.md` | review (retained as hub) | FR-475–494; FR-511 | Retain as the focused overview of subordination, distinct from the broader complex-sentence architecture page. Added navigation to complement, circumstantial, relative, tense/mood and infinitive-subordination owners. |
 | `temporal-conjunctions.md` | deprecated | `time-clauses.md` (FR-482) | Consolidated the future/future-anterior contrast, non-automatic *imparfait* after *pendant que*, *avant que / après que* mood distinction, temporal vs conditional *quand / si* and *depuis que* perspective into FR-482. The legacy route has one destination. |
 | `temporal-markers-reported.md` | deprecated | `reported-speech-time-markers.md` (FR-616) | Consolidated context-dependent shifts, unchanged weekday names, ambiguity of demain, and the new-reference-point diagnostic into FR-616; retained one canonical target. |
@@ -1860,3 +1860,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Preserved the *petit/petite* and *grand/grande* contrasts, final-*e* morphology and distinction from schwa in FR-028; added the C/R/F/L mnemonic caveat, common consonant patterns, *sud* exception and silent written verb morphology in FR-029.
 - Both legacy pages are deprecated with one matching canonical destination each. Added regression coverage for examples and redirects.
 - Outside-matrix inventory: **14 review / 40 deprecated** (54 total). Exact-head QA pending.
+
+
+## Additional consolidation — FR-617 spatial markers in reported speech (2026-12-06)
+
+- Compared `spatial-markers-reported.md` with canonical FR-617 `reported-speech-place-markers.md`.
+- Preserved the *là / là-bas* distance distinction, stable prepositional place groups and the deixis-vs-anaphora diagnostic in FR-617; the canonical article already covered the context-sensitive *ici/là* and *venir/aller* shift.
+- Deprecated the legacy page with one FR-617 destination and added regression coverage.
+- Outside-matrix inventory: **13 review / 41 deprecated** (54 total). Exact-head QA pending.
