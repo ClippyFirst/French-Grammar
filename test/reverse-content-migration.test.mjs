@@ -982,3 +982,16 @@ test('movement verbs plus infinitive remains a distinct motion-and-purpose const
   const infinitive = fs.readFileSync(path.join(contentDir, 'infinitive-after-verb.md'), 'utf8');
   assert.ok(infinitive.includes('movement-verbs-infinitive'));
 });
+
+
+test('FR-609 and FR-610 retain distinct direct-speech and citation ownership with explicit cross-links', () => {
+  const direct = fs.readFileSync(path.join(contentDir, 'direct-speech.md'), 'utf8');
+  const quotation = fs.readFileSync(path.join(contentDir, 'quotation.md'), 'utf8');
+  assert.match(direct, /^canonical_ids: \["FR-609"\]$/m);
+  assert.match(quotation, /^canonical_ids: \["FR-610"\]$/m);
+  for (const slug of ['quotation', 'reported-narrative', 'direct-indirect-speech-punctuation', 'quotation-punctuation']) {
+    assert.ok(direct.includes(`./${slug}`), `FR-609 must link: ${slug}`);
+    assert.ok(quotation.includes(`./${slug}`), `FR-610 must link: ${slug}`);
+  }
+  assert.ok(quotation.includes('збереженні перспективи цитованого мовця'));
+});
