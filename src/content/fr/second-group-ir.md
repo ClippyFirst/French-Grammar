@@ -60,3 +60,17 @@ II група — це не просто «всі дієслова на -ir». �
 
 **nous chois___** → **choisissons**, якщо дієслово **choisir**.
 **nous ven___** → **venons**, а не *venissons*.
+
+
+## Контраст із I та III групами
+
+Типовий маркер II групи — **-iss-** у множині теперішнього часу та форма participe présent на **-issant**:
+
+> *finir → nous finissons → finissant*
+
+Порівняйте з дієсловами III групи:
+
+> *partir → nous partons → partant*  
+> *venir → nous venons → venant*
+
+Тому не кожне дієслово на **-ir** належить до II групи. Для загальної класифікації див. [I групу](./first-group-er) та [III групу](./third-group).
