@@ -5,7 +5,7 @@ description_uk: "Системний довідник про структуру �
 category: complex
 order: 472
 prerequisites: [word-order, questions, temporal-conjunctions, subordination]
-related: [relative-clauses, indirect-speech, si-clauses, subjonctif, temporal-conjunctions, punctuation]
+related: [coordination, subordinate-after-verb, subordinate-after-adjective, subordinate-after-noun, cause, consequence, purpose, condition, time-clauses, opposition, concession, comparison-clauses, manner-clauses, restriction-clauses, quantity-clauses, tense-selection-subordinate, mood-selection-subordinate, temporal-agreement-subordinate, relative-clause-structure, defining-relatives, nonrestrictive-relatives, complex-sentence-punctuation]
 contrast: [word-order]
 next: [relative-clauses]
 aliases: ["phrase complexe", "complex sentence", "складне речення"]
@@ -234,3 +234,33 @@ Relative має антецедент:
 - **si-clauses** — умовні конструкції.
 - **subjonctif** — вибір способу.
 - **temporal-conjunctions** — часові підрядні.
+
+
+## Карта спеціалізованих довідників
+
+Ця сторінка залишається загальним входом до системи складного речення. Детальні правила розподілено між окремими канонічними статтями:
+
+- [Сурядність (FR-463–474)](./coordination)
+- [Підрядне після дієслова (FR-475)](./subordinate-after-verb)
+- [Підрядне після прикметника (FR-476)](./subordinate-after-adjective)
+- [Підрядне після іменника (FR-477)](./subordinate-after-noun)
+- [Причина (FR-478)](./cause)
+- [Наслідок (FR-479)](./consequence)
+- [Мета (FR-480)](./purpose)
+- [Умова (FR-481)](./condition)
+- [Часові підрядні (FR-482)](./time-clauses)
+- [Протиставлення (FR-483)](./opposition)
+- [Уступка (FR-484)](./concession)
+- [Порівняння (FR-485)](./comparison-clauses)
+- [Спосіб дії (FR-486)](./manner-clauses)
+- [Обмеження (FR-487)](./restriction-clauses)
+- [Кількість і міра (FR-488)](./quantity-clauses)
+- [Вибір часу (FR-489)](./tense-selection-subordinate)
+- [Вибір способу (FR-490)](./mood-selection-subordinate)
+- [Часові відношення (FR-491)](./temporal-agreement-subordinate)
+- [Структура relative (FR-492)](./relative-clause-structure)
+- [Визначальні relatives (FR-493)](./defining-relatives)
+- [Пояснювальні relatives (FR-494)](./nonrestrictive-relatives)
+- [Пунктуація складних речень (FR-056)](./complex-sentence-punctuation)
+
+Починайте аналіз із визначення типу зв'язку: координація, комплементарна підрядність, обставинна підрядність або relative. Потім переходьте до конкретної функції, вибору часу/способу та пунктуації. Не зводьте всі підрядні до однієї моделі **que**.
