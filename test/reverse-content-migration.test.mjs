@@ -392,3 +392,27 @@ test('FR-615 consolidates reported-pronoun reference diagnostics and retires the
   assert.match(legacy, /^related: \[reported-speech-pronoun-shift\]$/m);
   assert.match(legacy, /^canonical_ids: \[\]$/m);
 });
+
+
+test('FR-618 separates future-in-the-past, conditional meaning and evidential conditionnel', () => {
+  const canonical = fs.readFileSync(path.join(contentDir, 'reported-speech-conditionnel.md'), 'utf8');
+  for (const phrase of [
+    'Il dit qu’il partira demain.',
+    'Il a dit qu’il partirait le lendemain.',
+    'Il a dit qu’il aurait terminé avant midi.',
+    'Il a dit qu’il aurait terminé s’il avait eu le temps.',
+    'Le ministre aurait annoncé sa démission.',
+    'не доказ неправдивості повідомлення',
+    'conditionnel-evidential',
+    'час дієслова введення',
+  ]) assert.ok(canonical.includes(phrase), `FR-618 must preserve: ${phrase}`);
+
+  const evidential = fs.readFileSync(path.join(contentDir, 'conditionnel-evidential.md'), 'utf8');
+  assert.match(evidential, /^canonical_ids: \[FR-608\]$/m);
+  assert.match(evidential, /Le ministre aurait démissionné/);
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'conditionnel-reported.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[reported-speech-conditionnel\]$/m);
+  assert.match(legacy, /^canonical_ids: \[\]$/m);
+});
