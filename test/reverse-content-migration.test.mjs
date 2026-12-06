@@ -752,3 +752,36 @@ test('subordination remains a navigational hub for FR-475–494 and FR-511', () 
   assert.match(hub, /^status: review$/m);
   assert.ok(hub.includes('canonical_ids: []'));
 });
+
+
+test('sentence-structure remains a hub and word-order content is consolidated into canonical owners', () => {
+  const hub = fs.readFileSync(path.join(contentDir, 'sentence-structure.md'), 'utf8');
+  for (const slug of ['subject-predicate-object', 'basic-word-order', 'svo-word-order', 'subject-predicate', 'nominal-predicate', 'cod-coi-cc-position', 'object-pronoun-position', 'adverb-position', 'circumstantial-position', 'noun-group-expansion', 'verb-group-expansion']) {
+    assert.ok(hub.includes(`./${slug}`), `sentence-structure hub must link: ${slug}`);
+  }
+  assert.ok(hub.includes('./information-structure'));
+  assert.ok(hub.includes('./dislocation'));
+  assert.match(hub, /^status: review$/m);
+  assert.ok(hub.includes('canonical_ids: []'));
+
+  const nominal = fs.readFileSync(path.join(contentDir, 'nominal-predicate.md'), 'utf8');
+  assert.ok(nominal.includes('C\'est mon frère.'));
+  assert.ok(nominal.includes('Il est médecin.'));
+  const clitics = fs.readFileSync(path.join(contentDir, 'object-pronoun-position.md'), 'utf8');
+  for (const phrase of ['Je ne le vois pas.', 'Je l\'ai vue.', 'Je veux le voir.', 'Je veux lui parler.']) {
+    assert.ok(clitics.includes(phrase), `FR-446 must preserve: ${phrase}`);
+  }
+  const circumstances = fs.readFileSync(path.join(contentDir, 'circumstantial-position.md'), 'utf8');
+  assert.ok(circumstances.includes('Hier, nous avons travaillé jusqu\'à minuit.'));
+  assert.ok(circumstances.includes('À Paris, je prends souvent le métro.'));
+
+  for (const slug of ['basic-word-order', 'subject-predicate', 'svo-word-order', 'nominal-predicate', 'object-pronoun-position', 'adverb-position', 'circumstantial-position']) {
+    const content = fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8');
+    assert.ok(!content.includes('\\n'), `${slug} must use real Markdown line breaks`);
+  }
+
+  const legacy = fs.readFileSync(path.join(contentDir, 'word-order.md'), 'utf8');
+  assert.match(legacy, /^status: deprecated$/m);
+  assert.match(legacy, /^related: \[basic-word-order\]$/m);
+  assert.ok(legacy.includes('canonical_ids: []'));
+});
