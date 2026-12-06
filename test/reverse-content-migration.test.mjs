@@ -613,7 +613,7 @@ test('FR-446 and FR-178 preserve infinitive clitic placement and retire the comb
     'Je vais le lui donner',
     'Je préfère ne pas le dire',
     'Je vais me lever',
-    'не узагальнюйте',
+    'Не узагальнюйте',
   ]) assert.ok(position.includes(phrase), `FR-446 must preserve: ${phrase}`);
   assert.ok(!position.includes('\\n'), 'FR-446 must use real Markdown line breaks');
 
