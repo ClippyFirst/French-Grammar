@@ -35,7 +35,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `direct-speech.md` | review; canonical ID FR-609 | `direct-speech.md` is itself the live canonical-matrix owner for FR-609; adjacent owners are `quotation.md` (FR-610), `reported-narrative.md` (FR-611), `direct-indirect-speech-punctuation.md` (FR-057) and `quotation-punctuation.md` (FR-620) | **Not an orphan. Retain as the canonical direct-speech owner.** It overlaps at the conceptual boundary with quotation and reported-narrative articles, but its deixis/perspective and direct-vs-indirect contrasts justify the separate FR-609 identity. Keep typography/punctuation under FR-057/FR-620 and citation framing under FR-610; cross-links may be improved during metadata QA, but do not migrate or deprecate this page merely because the concepts are adjacent. |
 | `extraction-long-distance.md` | deprecated | `extraction-constructions.md` (FR-735) | Its short overview duplicated the extraction, relative, question and cleft explanations already present in FR-735; retained a single-target legacy route. FR-688 remains the separate owner for intervening phrases and agreement dependencies. |
 | `extraction.md` | deprecated | `extraction-constructions.md` (FR-735) | Compared the full article with FR-735; the canonical page already covered its construction taxonomy, extraction/inversion distinction, prepositional relatives, comparative *que* caution, Ukrainian contrast and learner diagnostics. Added the distinct question-position and subject-relative examples to FR-735; retained one legacy destination. |
-| `faire-infinitive.md` | review | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidate causative structure, argument realization and agreement examples. |
+| `faire-infinitive.md` | deprecated | `causative-faire-infinitive.md` (FR-514, FR-532–535, FR-722) | Consolidated the unique lexical-`faire` contrast, omitted-agent example, tense series, past-participle examples and learner check into FR-722; retained one legacy destination. |
 | `grammatical-functions-cod-coi-complement.md` | deprecated | `cod-coi-complements.md` (FR-010) | Consolidated COD/COI contrasts, verb government, complement of noun/adverb and Ukrainian case contrast into FR-010; left positional behavior under FR-445 and retained one canonical target. |
 | `hesitation-self-correction.md` | deprecated | `spoken-disfluency.md` (FR-740) | Consolidated syntactic restart, lexical correction, correction markers, interactional interruption and transcription conventions into FR-740; retained one canonical target. |
 | `indefinite-articles.md` | deprecated | `articles-indefinite.md` (FR-081, FR-097) | Preserve redirect; migrate only unique content if present. |
@@ -1751,6 +1751,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Added regression coverage for the migrated examples and single-target legacy disposition.
 - Outside-matrix inventory: **31 review / 23 deprecated** (54 total). Exact-head QA is pending; no pass is claimed for this checkpoint.
 
+
+## Additional consolidation — FR-722 faire + infinitif (2026-12-06)
+- Compared the full `faire-infinitive.md` tutorial with canonical `causative-faire-infinitive.md`, including the embedded FR-535 periphrastic-causative section.
+- Kept FR-535's broader comparison of faire, laisser and lexical causatives in the canonical destination. Added the legacy-only lexical-`faire` contrast, omitted-agent example, tense series, distinct agreement examples and a short diagnostic check to FR-722; existing role, clitic, perception, laisser and passive treatments were not duplicated.
+- Retired `faire-infinitive.md` with the single destination FR-722; its route remains as a legacy page.
+- Outside-matrix inventory: **28 review / 26 deprecated** (54 files total). Exact-head QA is pending; no pass is claimed.
 
 ## Additional consolidation — FR-735 extraction overview (2026-12-06)
 
