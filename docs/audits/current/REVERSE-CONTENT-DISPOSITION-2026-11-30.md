@@ -8,8 +8,8 @@
 
 The generated matrix maps all 740 canonical IDs to 541 unique content paths, and all 541 paths exist. The reverse tree check finds 595 Markdown files, leaving **54 files outside the matrix**. A frontmatter census confirms:
 
-- **40** files have `status: review` and `canonical_ids: []`;
-- **14** files have `status: deprecated` and `canonical_ids: []`;
+- **39** files have `status: review` and `canonical_ids: []`;
+- **15** files have `status: deprecated` and `canonical_ids: []`;
 - all 54 are therefore currently invisible to the matrix's forward coverage metric.
 
 This is a reverse-disposition gap, not proof of 54 missing grammar topics. Many files are likely deeper explanations or historical duplicates of already mapped units. The task is to retain unique explanations/examples and consolidate them into the canonical owner, not to create 54 more topics or to attach duplicate IDs blindly.
@@ -39,7 +39,7 @@ The target paths below are **candidate canonical owners** based on the file's ti
 | `inversion.md` | review | `inversion-questions.md` (FR-426); `inversion-outside-questions.md` (FR-457) | Split question inversion from stylistic/information-structural inversion. |
 | `modality-reported.md` | deprecated | `reported-speech-modality.md` (FR-619) | Consolidated deontic/epistemic contrasts, pouvoir and vouloir, embedded subjonctif, temporal backshift and evidential conditionnel into FR-619; retained one canonical target. |
 | `movement-verbs-infinitive.md` | review | `verbal-periphrases.md` (FR-337–340); `infinitive-after-verb.md` (FR-508) | Compare with movement/periphrasis patterns; retain only unique construction contrasts in canonical article(s). |
-| `ne-dropping.md` | review | `spoken-ne-dropping.md` (FR-422) | Merge register, negation and spoken-corpus examples into the canonical spoken-negation article. |
+| `ne-dropping.md` | deprecated | `spoken-ne-dropping.md` (FR-422) | Consolidated full/spoken forms, negative-operator position, ne explétif distinction, register boundaries and Ukrainian learner algorithm into FR-422; retained one canonical target. |
 | `nominal-utterances.md` | review | `elliptical-utterances.md` (FR-734); `phrase-enonce.md` (FR-733); `ellipsis.md` (FR-458) | Consolidate phrase/utterance distinctions and ellipsis without duplicating the canonical definitions. |
 | `partitive-articles.md` | deprecated | `articles-partitive.md` (FR-082) | Preserve redirect; migrate any unique count/mass contrast. |
 | `passe-compose-vs-aspect.md` | review | `tense-vs-aspect.md` (FR-590); `tense-vs-aspect-ukrainian.md` (FR-705) | Merge aspectual contrasts and Ukrainian comparison into the two canonical layers. |
@@ -1664,3 +1664,11 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Removed the retired slug from the canonical page's prerequisite/contrast metadata and replaced its outbound legacy link with an in-page pointer. The old page is now deprecated, has no canonical IDs and points only to `pronouns-personal`.
 - Added regression coverage for the agreement distinction, explicit-subject examples, common errors and legacy disposition.
 - Outside-matrix inventory after FR-139: **40 review / 14 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+
+
+## Additional migration checkpoint — FR-422 (2026-12-06)
+
+- Compared `ne-dropping.md` with canonical FR-422 `spoken-ne-dropping.md`. The canonical page already explained frequent spoken omission and register; the support page added the negative-operator structure, the distinction from `ne explétif`, a fuller Ukrainian contrast and an explicit learner algorithm.
+- Reorganized FR-422 into a complete sequence: what is omitted, channel/register, different negative operators and their positions, `ne explétif`, Ukrainian contrast and a practical listening/writing algorithm. Kept **Personne ne répond** distinct from **Je ne vois personne** and avoided a universal claim that `ne` can simply be removed from every negative construction.
+- The old page is now deprecated, has no canonical IDs and points only to `spoken-ne-dropping`. Added regression coverage for the examples and legacy disposition.
+- Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
