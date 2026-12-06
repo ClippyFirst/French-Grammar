@@ -1672,3 +1672,12 @@ The legacy support page `control-infinitive.md` has been consolidated into canon
 - Reorganized FR-422 into a complete sequence: what is omitted, channel/register, different negative operators and their positions, `ne explétif`, Ukrainian contrast and a practical listening/writing algorithm. Kept **Personne ne répond** distinct from **Je ne vois personne** and avoided a universal claim that `ne` can simply be removed from every negative construction.
 - The old page is now deprecated, has no canonical IDs and points only to `spoken-ne-dropping`. Added regression coverage for the examples and legacy disposition.
 - Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). Exact-head QA is pending; this migration is not yet QA-green.
+
+
+## Additional migration checkpoint — FR-422 (2026-12-06)
+
+- Migrated the full `ne-dropping.md` learner explanation into canonical FR-422 `spoken-ne-dropping.md`: full vs spoken forms, the role of negative operators, the position contrast between `Personne ne répond` and `Je ne vois personne`, the distinction from `ne explétif`, register boundaries and a Ukrainian-L1 listening/writing algorithm.
+- Rewrote the canonical article as a coherent progression rather than appending duplicate headings. It avoids the overgeneralization that `ne` can simply be removed in every negative construction.
+- The legacy page is deprecated, has no canonical IDs and points only to `spoken-ne-dropping`; added regression coverage.
+- Outside-matrix inventory after FR-422: **39 review / 15 deprecated** (54 total). Exact-head QA is pending.
+- The preceding exact-head run on `bf2ad416d70d1ebbbf7addf1e4742703f7094341` passed 63/65 tests but found two regression-fixture mismatches: FR-619 expected a period after a list item, and FR-139's old page still had its historical multi-topic `related` list. The test punctuation and legacy redirect target have both been corrected in later commits. No content claims were weakened.
