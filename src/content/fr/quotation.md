@@ -79,7 +79,7 @@ tags: []
 
 Наприклад:
 
-*Il a écrit : « Elle m'a demandé : “Tu viens ?” ».*
+*Il a écrit : « Elle m'a demandé : “Tu viens ?” »*
 
 Тут зовнішня цитата містить іншу репліку.
 
