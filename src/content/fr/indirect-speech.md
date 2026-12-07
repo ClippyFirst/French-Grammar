@@ -199,6 +199,12 @@ variant: []
 
 → **Expliquez-moi comment vous faites.**
 
+Якщо пряме питання побудоване з **est-ce que**, ця формула не переноситься до непрямого питання. У питанні так/ні її замінює **si**; у спеціальному питанні зберігається питальне слово, а **est-ce que** опускається:
+
+> **Est-ce que tu viens ?** → **Je demande si tu viens.**
+>
+> **Où est-ce que tu habites ?** → **Je demande où tu habites.**
+
 ---
 
 # Послідовність часів
