@@ -44,9 +44,9 @@ Indicatif можливий залежно від інтерпретації та
 
 Subjonctif особливо поширений у relative після конструкцій, що виражають пошук, бажання, оцінку або неідентифікований/гіпотетичний референт:
 
-> **Je cherche un livre qui explique cette règle.**
+> **Je cherche un livre qui puisse expliquer cette règle.**
 
-У певних контекстах можливий і indicatif; mode змінює перспективу щодо референта.
+Порівняйте з indicatif у *Je cherche un livre qui explique cette règle*: мовець подає існування відповідного книжкового референта як реальне або очікуване. З *puisse expliquer* він формулює шукану властивість як бажану чи ще не встановлену.
 
 > **Je voudrais quelqu'un qui puisse m'aider.**  
 > Я хотів би когось, хто міг би мені допомогти.
