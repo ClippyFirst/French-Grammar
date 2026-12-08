@@ -58,7 +58,7 @@ tags: []
 
 ## 2. Межі словосполучень
 
-Під час аналізу довгого речення спочатку шукайте constituent boundaries.
+Під час аналізу довгого речення спочатку шукайте межі синтаксичних складників.
 
 > *J'ai rencontré le directeur de l'université de Lyon.*
 
@@ -76,16 +76,19 @@ tags: []
 
 > *le frère de la journaliste qui travaille à Lyon*
 
-Relative *qui travaille à Lyon* найприродніше приєднується до *la journaliste*.
+Relative *qui travaille à Lyon* найприродніше приєднується до найближчого іменника *la journaliste*, але в певному контексті можливе й приєднання до *le frère*.
 
-Якщо автор хоче однозначно описати брата, краще змінити структуру:
+Якщо йдеться про журналістку, можна усунути конкуренцію структур:
 
-> *le frère de la journaliste qui habite à Lyon*  
-> брат журналістки, яка живе в Ліоні
+> *le frère de la journaliste lyonnaise*  
+> брат ліонської журналістки
 
-або, якщо саме брат працює в Ліоні:
+Якщо в Ліоні працює саме брат, краще перебудувати речення:
 
-> *le frère de la journaliste, qui travaille à Lyon*.
+> *Le frère de la journaliste travaille à Lyon.*  
+> Брат журналістки працює в Ліоні.
+
+Кома в *le frère de la journaliste, qui travaille à Lyon* сама собою не робить *le frère* однозначним antecedent: найближчим іменником залишається *la journaliste*.
 
 Кома тут не просто «пересуває» relative: вона змінює тип інформаційного зв'язку і має відповідати задуманої структурі.
 
@@ -97,13 +100,13 @@ Relative *qui travaille à Lyon* найприродніше приєднуєть
 
 > *Paul a parlé aux étudiants et aux chercheurs de Paris.*
 
-Без контексту *de Paris* може бути прочитане як частина другої групи або як ширше обставинне уточнення.
+Без контексту *de Paris* може приєднуватися лише до другої координованої групи (*les chercheurs de Paris*) або до всієї координованої групи (*les étudiants et les chercheurs de Paris*). Це різні межі NP, а не обставинне приєднання до події.
 
-Щоб уникнути конкуренції структур, можна написати:
+Щоб однозначно сказати, що обидві групи — паризькі, можна повторити означення; щоб позначити місце розмови — винести обставину на початок:
 
-> *Paul a parlé aux étudiants et aux chercheurs qui travaillent à Paris.*
+> *Paul a parlé aux étudiants de Paris et aux chercheurs de Paris.*
 
-або:
+або, якщо йдеться про місце розмови:
 
 > *À Paris, Paul a parlé aux étudiants et aux chercheurs.*
 
