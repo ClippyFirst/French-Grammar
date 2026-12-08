@@ -42,10 +42,6 @@ tags: []
 |---|---|
 | додавання | *de plus, en outre, également* |
 | протиставлення | *cependant, toutefois, en revanche* |
-| Відношення | Типові засоби |
-|---|---|
-| додавання | *de plus, en outre, également* |
-| протиставлення | *cependant, toutefois, en revanche* |
 | пояснення / обґрунтування | *en effet* |
 | причина в підрядній частині | *parce que, puisque* |
 | причина в координованому висловленні | *car* |
