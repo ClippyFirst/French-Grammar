@@ -80,15 +80,15 @@ Relative *qui travaille à Lyon* найприродніше приєднуєть
 
 Якщо йдеться про журналістку, можна усунути конкуренцію структур:
 
-> *le frère de la journaliste lyonnaise*  
-> брат ліонської журналістки
+> *le frère de la journaliste, laquelle travaille à Lyon*  
+> брат журналістки, яка працює в Ліоні
 
 Якщо в Ліоні працює саме брат, краще перебудувати речення:
 
 > *Le frère de la journaliste travaille à Lyon.*  
 > Брат журналістки працює в Ліоні.
 
-Кома в *le frère de la journaliste, qui travaille à Lyon* сама собою не робить *le frère* однозначним antecedent: найближчим іменником залишається *la journaliste*.
+Кома в *le frère de la journaliste, qui travaille à Lyon* сама собою не робить *le frère* однозначним антецедент: найближчим іменником залишається *la journaliste*.
 
 Кома тут не просто «пересуває» relative: вона змінює тип інформаційного зв'язку і має відповідати задуманої структурі.
 
