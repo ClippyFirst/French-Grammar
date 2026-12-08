@@ -29,7 +29,7 @@ tags: []
 **À condition que** вводить необхідну умову.
 
 > **Je viendrai à condition que tu sois là.**
-> **Vous pouvez entrer à condition que vous soyez inscrit.**
+> **Les participants peuvent entrer à condition qu'ils soient inscrits.**
 
 Після конструкції вживається **subjonctif**.
 
