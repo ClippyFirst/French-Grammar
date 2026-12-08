@@ -28,3 +28,12 @@ test('does not change fenced code', () => {
   assert.equal(repaired, expected);
   assert.equal(repairSource(repaired).source, repaired);
 });
+
+test('keeps FR-445 prose as real Markdown paragraphs, not escaped newline text', async () => {
+  const fs = await import('node:fs/promises');
+  const source = await fs.readFile(new URL('../src/content/fr/cod-coi-cc-position.md', import.meta.url), 'utf8');
+  const body = source.slice(source.indexOf('\n---\n') + 5);
+  assert.ok(body.includes('\n## COD\n'));
+  assert.ok(body.includes('\n## COI\n'));
+  assert.equal(body.includes('\\n'), false);
+});

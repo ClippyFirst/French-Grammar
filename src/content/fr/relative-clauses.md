@@ -5,7 +5,7 @@ description_uk: "Системний довідник про будову від�
 category: complex
 order: 492
 prerequisites: [relative-pronouns, pronouns-subject, pronouns-cod]
-related: [relative-pronouns, subjonctif, punctuation, word-order, information-structure, sentence-structure]
+related: [relative-clause-structure]
 contrast: [relative-pronouns, ambiguous-attachment]
 next: [subjonctif]
 aliases: ["proposition subordonnée relative", "relative clause", "відносна підрядна", "antécédent", "référent"]
@@ -14,7 +14,7 @@ level: B1
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Académie française — Lequel employé sans être accordé — https://www.academie-francaise.fr/lequel-employe-sans-etre-accorde", "Académie française — Dont — https://www.academie-francaise.fr/dont", "Académie française — C’est dans cet hôpital où il travaille ou C’est dans cet hôpital qu’il travaille ? — https://www.academie-francaise.fr/cest-dans-cet-hopital-ou-il-travaille-ou-cest-dans-cet-hopital-quil-travaille", "Cambridge University Press — Advanced French Grammar, Chapter 32: Relative pronouns — https://www.cambridge.org/core/books/abs/advanced-french-grammar/relative-pronouns/627E28F6934A2676801A89E6A7159418", "Cambridge University Press — A Reference Grammar of French, Chapter 49: Relative pronouns — https://www.cambridge.org/core/books/reference-grammar-of-french/relative-pronounsles-pronoms-relatifs/690F750FA1717A5531B4638051ED7EBF"]
 formula: false
@@ -27,52 +27,52 @@ variant: []
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ (§§MDEMPH1§§) уточнює, описує або ідентифікує іменник, займенник, іменну групу або в окремих конструкціях ширший фрагмент висловлення.
+**Відносна підрядна** (*proposition subordonnée relative*) уточнює, описує або ідентифікує іменник, займенник, іменну групу або в окремих конструкціях ширший фрагмент висловлення.
 
-Її характерна ознака — §§MDEMPH0§§:
+Її характерна ознака — **відносний елемент не лише з’єднує частини речення, а й виконує синтаксичну функцію всередині relative**:
 
-- §§MDEMPH0§§ — §§MDEMPH1§§ є підметом §§MDEMPH2§§.
-- §§MDEMPH0§§ — §§MDEMPH1§§ є COD §§MDEMPH2§§.
-- §§MDEMPH0§§ — §§MDEMPH1§§ відповідає конструкції з §§MDEMPH2§§.
-- §§MDEMPH0§§ — §§MDEMPH1§§ входить до прийменникової групи §§MDEMPH2§§.
+- **La femme qui parle est ma collègue.** — *qui* є підметом *parle*.
+- **La femme que je vois est ma collègue.** — *que* є COD *vois*.
+- **La femme dont je parle est ma collègue.** — *dont* відповідає конструкції з *de*.
+- **La personne avec laquelle je travaille est française.** — *laquelle* входить до прийменникової групи *avec laquelle*.
 
-Тому relative не треба будувати через буквальний переклад українського «який / яка / яке / яку». Спочатку треба визначити §§MDEMPH0§§, §§MDEMPH1§§ та §§MDEMPH2§§.
+Тому relative не треба будувати через буквальний переклад українського «який / яка / яке / яку». Спочатку треба визначити **референт**, **функцію всередині relative** та **керування**.
 
 ---
 
 ## 1. Антецедент і референт
 
-Елемент, до якого відноситься relative, традиційно називають §§MDEMPH0§§ — антецедентом.
+Елемент, до якого відноситься relative, традиційно називають **antécédent** — антецедентом.
 
-> §§MDEMPH0§§
+> **Le livre que je lis est intéressant.**
 
-Антецедент: §§MDEMPH0§§.
+Антецедент: **le livre**.
 
-Relative: §§MDEMPH0§§.
+Relative: **que je lis**.
 
 Повна внутрішня структура:
 
-> Je lis §§MDEMPH0§§.
+> Je lis **le livre**.
 
-Оскільки §§MDEMPH1§§ у цій конструкції є COD, у relative з’являється §§MDEMPH0§§:
+Оскільки *le livre* у цій конструкції є COD, у relative з’являється **que**:
 
-> Le livre §§MDEMPH0§§.
+> Le livre **que je lis**.
 
 ### Антецедент і референт — не зовсім те саме
 
 Для навчання корисно розрізняти два поняття.
 
-§§MDEMPH0§§ — мовна форма, з якою пов’язаний відносний елемент:
+**Антецедент** — мовна форма, з якою пов’язаний відносний елемент:
 
-> §§MDEMPH0§§ qui parle
+> **la femme** qui parle
 
-§§MDEMPH0§§ — особа, предмет, місце, час або інша сутність, на яку ця форма посилається в конкретному контексті.
+**Референт** — особа, предмет, місце, час або інша сутність, на яку ця форма посилається в конкретному контексті.
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **La femme qui parle est ma sœur.**
 
-Антецедент — §§MDEMPH0§§. Референт — конкретна жінка, яку мовець має на увазі.
+Антецедент — *la femme*. Референт — конкретна жінка, яку мовець має на увазі.
 
 У більшості простих прикладів антецедент і референт легко збігаються, тому їх можна майже не розрізняти. Але в складніших конструкціях це розрізнення стає важливим: форма може бути граматично пов’язана з однією групою, тоді як контекст допомагає встановити, кого саме вона позначає.
 
@@ -83,27 +83,27 @@ Relative: §§MDEMPH0§§.
 3. Визначте, що саме позначає ця група в контексті.
 4. Відновіть повну пропозицію без relative.
 5. Визначте синтаксичну функцію антецедента всередині відновленої конструкції.
-6. Лише після цього вибирайте §§MDEMPH0§§ або іншу форму.
+6. Лише після цього вибирайте *qui, que, dont, où, lequel* або іншу форму.
 
 ---
 
 ## 2. Визначальна relative
 
-§§MDEMPH0§§ обмежує множину можливих референтів:
+**Relative déterminative** обмежує множину можливих референтів:
 
-> §§MDEMPH0§§
+> **Les étudiants qui travaillent régulièrement progressent plus vite.**
 
 Тут relative допомагає визначити, про яких саме студентів ідеться: про тих, хто регулярно працює.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Les étudiants travaillent régulièrement.**
 
-Тут §§MDEMPH0§§ — самостійна іменна група без relative.
+Тут *les étudiants* — самостійна іменна група без relative.
 
 Визначальна relative може бути семантично необхідною для ідентифікації:
 
-> §§MDEMPH0§§
+> **Le dossier qui contient les résultats est sur la table.**
 
 Серед можливих досьє потрібне саме те, що містить результати.
 
@@ -111,25 +111,25 @@ Relative: §§MDEMPH0§§.
 
 ## 3. Пояснювальна relative
 
-§§MDEMPH0§§ додає інформацію про вже визначений референт:
+**Relative explicative** додає інформацію про вже визначений референт:
 
-> §§MDEMPH0§§
+> **Paul, qui travaille à Lyon, vient demain.**
 
-Ім’я §§MDEMPH0§§ уже достатньо для ідентифікації особи; §§MDEMPH1§§ додає відомості.
+Ім’я **Paul** уже достатньо для ідентифікації особи; *qui travaille à Lyon* додає відомості.
 
 У письмовій французькій така конструкція зазвичай відокремлюється комами.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Les étudiants qui ont réussi l’examen recevront un certificat.**
 
 і
 
-> §§MDEMPH0§§
+> **Les étudiants, qui ont tous réussi l’examen, recevront un certificat.**
 
 У першому реченні relative може обмежувати множину студентів. У другому коми показують, що йдеться про вже визначену групу, а relative подає додаткову інформацію.
 
-Це не лише пунктуаційна різниця. Коми допомагають читачеві зрозуміти §§MDEMPH0§§.
+Це не лише пунктуаційна різниця. Коми допомагають читачеві зрозуміти **структуру референції**.
 
 ---
 
@@ -137,53 +137,53 @@ Relative: §§MDEMPH0§§.
 
 | Функція в relative | Форма | Приклад |
 |---|---|---|
-| підмет | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| COD | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| залежність від §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| місце / деякі часові значення | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| прийменникова конструкція | §§MDEMPH0§§ та форми | §§MDEMPH1§§ |
-| §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| §§MDEMPH0§§ у відповідних конструкціях | §§MDEMPH1§§ | §§MDEMPH2§§ |
-| без конкретного іменникового антецедента, підмет | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| без конкретного іменникового антецедента, COD | §§MDEMPH0§§ | §§MDEMPH1§§ |
-| без конкретного іменникового антецедента, залежність від §§MDEMPH0§§ | §§MDEMPH1§§ | §§MDEMPH2§§ |
+| підмет | **qui** | *La personne qui arrive* |
+| COD | **que / qu’** | *Le livre que je lis* |
+| залежність від **de** | **dont** | *Le livre dont je parle* |
+| місце / деякі часові значення | **où** | *La ville où je travaille* |
+| прийменникова конструкція | **lequel** та форми | *la table sur laquelle je travaille* |
+| **à + lequel** | **auquel / à laquelle / auxquels / auxquelles** | *le problème auquel je pense* |
+| **de + lequel** у відповідних конструкціях | **duquel / de laquelle / desquels / desquelles** | *le bâtiment près duquel je travaille* |
+| без конкретного іменникового антецедента, підмет | **ce qui** | *Ce qui m’intéresse* |
+| без конкретного іменникового антецедента, COD | **ce que** | *Ce que je cherche* |
+| без конкретного іменникового антецедента, залежність від **de** | **ce dont** | *Ce dont j’ai besoin* |
 
-Вибір форми визначається §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§, §§MDEMPH3§§ і структурою всього речення.
+Вибір форми визначається **функцією**, **керуванням**, **прийменником**, **типом антецедента** і структурою всього речення.
 
 ---
 
 ## 5. Антецедент — людина чи річ
 
-Для простих §§MDEMPH0§§ важливішою є синтаксична функція, ніж український переклад.
+Для простих **qui / que / dont / où** важливішою є синтаксична функція, ніж український переклад.
 
-> §§MDEMPH0§§
+> **La personne qui parle.**
 
-> §§MDEMPH0§§
+> **Le document qui manque.**
 
-В обох випадках §§MDEMPH0§§ є підметом relative.
+В обох випадках **qui** є підметом relative.
 
 Складені форми:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **lequel**
+- **laquelle**
+- **lesquels**
+- **lesquelles**
 
 узгоджуються з антецедентом за родом і числом.
 
-> §§MDEMPH0§§
+> **la personne avec laquelle je travaille**
 
-> §§MDEMPH0§§
+> **les documents sur lesquels nous travaillons**
 
-Académie française окремо наголошує, що складені relative зберігають варіацію за родом і числом; ця властивість може бути особливо корисною, коли relative не стоїть безпосередньо після свого антецедента і виникає ризик неоднозначності. Не слід робити §§MDEMPH0§§ невідмінюваним. 
+Académie française окремо наголошує, що складені relative зберігають варіацію за родом і числом; ця властивість може бути особливо корисною, коли relative не стоїть безпосередньо після свого антецедента і виникає ризик неоднозначності. Не слід робити *lequel* невідмінюваним. 
 
-Коли антецедент — людина, у певних прийменникових конструкціях можливі §§MDEMPH0§§ та §§MDEMPH1§§:
+Коли антецедент — людина, у певних прийменникових конструкціях можливі **qui** та **lequel**:
 
-> §§MDEMPH0§§
+> **la personne avec qui je travaille**
 
-> §§MDEMPH0§§
+> **la personne avec laquelle je travaille**
 
-Вибір залежить від конструкції, стилю та бажаного ступеня експліцитності. Для речей після прийменника складена форма §§MDEMPH0§§ та її форми є центральним способом побудови такої конструкції.
+Вибір залежить від конструкції, стилю та бажаного ступеня експліцитності. Для речей після прийменника складена форма *lequel* та її форми є центральним способом побудови такої конструкції.
 
 ---
 
@@ -191,23 +191,23 @@ Académie française окремо наголошує, що складені rela
 
 Якщо дієслово або інша конструкція вимагає прийменника, його не можна просто вилучити.
 
-> §§MDEMPH0§§
+> **C’est le problème auquel je pense.**
 
 Внутрішня структура:
 
-> Je pense §§MDEMPH0§§.
+> Je pense **à ce problème**.
 
 Тому:
 
-> §§MDEMPH0§§ = §§MDEMPH1§§.
+> **auquel** = *à + lequel*.
 
 Інші приклади:
 
-> §§MDEMPH0§§
+> **la personne avec laquelle je travaille**
 
-> §§MDEMPH0§§
+> **le sujet sur lequel nous travaillons**
 
-> §§MDEMPH0§§
+> **la raison pour laquelle il est parti**
 
 Вибір форми визначається не лише антецедентом, а й прийменником та керуванням.
 
@@ -215,83 +215,83 @@ Académie française окремо наголошує, що складені rela
 
 ## 7. Dont і подвійне вираження
 
-§§MDEMPH0§§ уже виражає залежність, пов’язану з §§MDEMPH1§§.
+**Dont** уже виражає залежність, пов’язану з **de**.
 
-> §§MDEMPH0§§
+> **Le livre dont je parle.**
 
 Не треба додавати зайвий елемент, який повторює той самий зв’язок:
 
-❌ §§MDEMPH0§§
+❌ *Le livre dont je parle de lui.*
 
 Порівняйте також:
 
-> §§MDEMPH0§§
+> **L’homme dont je connais les travaux.**
 
 а не:
 
-❌ §§MDEMPH0§§
+❌ *L’homme dont je connais ses travaux.*
 
-У таких конструкціях §§MDEMPH0§§ уже пов’язує relative з антецедентом.
+У таких конструкціях *dont* уже пов’язує relative з антецедентом.
 
-Académie française окремо описує цю проблему для §§MDEMPH0§§: додавання зайвого присвійного елемента може дублювати вже виражений зв’язок. 
+Académie française окремо описує цю проблему для *dont*: додавання зайвого присвійного елемента може дублювати вже виражений зв’язок. 
 
 Так само слід розрізняти:
 
-> §§MDEMPH0§§
+> **C’est l’affaire dont je parle.**
 
 і
 
-> §§MDEMPH0§§
+> **C’est de cette affaire que je parle.**
 
 а не:
 
-❌ §§MDEMPH0§§
+❌ *C’est de cette affaire dont je parle.*
 
 ---
 
 ## 8. Où: місце і час
 
-§§MDEMPH0§§ використовується для просторових і деяких часових відношень:
+**Où** використовується для просторових і деяких часових відношень:
 
-> §§MDEMPH0§§
+> **La ville où je travaille.**
 
-> §§MDEMPH0§§
+> **Le jour où nous sommes partis.**
 
-> §§MDEMPH0§§
+> **L’époque où nous habitions à Paris.**
 
-Але §§MDEMPH0§§ не можна механічно додавати до будь-якої іменної групи, що позначає місце.
+Але *où* не можна механічно додавати до будь-якої іменної групи, що позначає місце.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **C’est l’hôpital où il travaille.**
 
 і
 
-> §§MDEMPH0§§
+> **C’est dans cet hôpital qu’il travaille.**
 
 Не:
 
-❌ §§MDEMPH0§§
+❌ *C’est dans cet hôpital où il travaille.*
 
-У другій конструкції місцеве відношення вже виражене через §§MDEMPH0§§, тому §§MDEMPH1§§ дублює його. Académie française окремо фіксує цю конструкцію як ненормативну. 
+У другій конструкції місцеве відношення вже виражене через *dans cet hôpital*, тому *où* дублює його. Académie française окремо фіксує цю конструкцію як ненормативну. 
 
 ---
 
 ## 9. Ce qui / ce que / ce dont
 
-Коли немає конкретного іменника-попередника, використовуються конструкції з §§MDEMPH0§§:
+Коли немає конкретного іменника-попередника, використовуються конструкції з **ce**:
 
-> §§MDEMPH0§§
+> **Ce qui m’intéresse, c’est la linguistique.**
 
-> §§MDEMPH0§§
+> **Ce que je cherche, c’est une solution.**
 
-> §§MDEMPH0§§
+> **Ce dont j’ai besoin, c’est de temps.**
 
 Розрізняйте їх за функцією:
 
-- §§MDEMPH0§§ — підмет;
-- §§MDEMPH0§§ — COD;
-- §§MDEMPH0§§ — залежність від §§MDEMPH1§§.
+- **ce qui** — підмет;
+- **ce que** — COD;
+- **ce dont** — залежність від **de**.
 
 Це не три варіанти одного й того самого займенника, а різні синтаксичні конструкції.
 
@@ -303,21 +303,21 @@ Académie française окремо описує цю проблему для §§
 
 Для простого речення:
 
-> §§MDEMPH0§§
+> **Le livre que je lis est intéressant.**
 
 зв’язок прозорий:
 
-§§MDEMPH0§§
+**le livre → que**
 
 Але в довшому реченні між антецедентом і relative можуть стояти інші елементи:
 
-> §§MDEMPH0§§
+> **Le livre de mon professeur, que j’ai rencontré hier, est très intéressant.**
 
-Тут природне читання пов’язує §§MDEMPH0§§ з §§MDEMPH1§§, а не з §§MDEMPH2§§, тому що §§MDEMPH3§§ вимагає особового референта.
+Тут природне читання пов’язує **que j’ai rencontré hier** з **mon professeur**, а не з *le livre*, тому що *j’ai rencontré quelqu’un* вимагає особового референта.
 
 Цей приклад показує важливий принцип:
 
-> §§MDEMPH0§§
+> **Граматична близькість сама по собі не завжди достатня для встановлення референта.**
 
 Треба перевіряти:
 
@@ -331,17 +331,17 @@ Académie française окремо описує цю проблему для §§
 
 ## 11. Узгодження як сигнал референта
 
-Форми §§MDEMPH0§§ можуть допомагати читачеві встановити, до якого антецедента належить relative:
+Форми *lequel* можуть допомагати читачеві встановити, до якого антецедента належить relative:
 
-> §§MDEMPH0§§
+> **Une femme a parlé à un homme, lequel semblait très inquiet.**
 
-Форма §§MDEMPH0§§ вказує на чоловічий однинний референт.
+Форма **lequel** вказує на чоловічий однинний референт.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Une femme a parlé à deux collègues, lesquels semblaient très inquiets.**
 
-Тут §§MDEMPH0§§ сигналізує чоловічий або змішаний множинний референт.
+Тут **lesquels** сигналізує чоловічий або змішаний множинний референт.
 
 Це одна з причин, чому складені relative можуть бути корисними в конструкціях із віддаленим антецедентом: рід і число стають видимим структурним сигналом.
 
@@ -353,27 +353,27 @@ Académie française окремо описує цю проблему для §§
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **J’ai parlé à la directrice du projet, qui m’a répondu immédiatement.**
 
-У цьому реченні §§MDEMPH0§§ може бути зрозумілим у контексті, але без контексту виникає потенційне питання: relative відноситься до §§MDEMPH1§§ чи до ширшої групи §§MDEMPH2§§? Семантично це зазвичай одна і та сама іменна група, тому проблема незначна.
+У цьому реченні **qui** може бути зрозумілим у контексті, але без контексту виникає потенційне питання: relative відноситься до *la directrice* чи до ширшої групи *la directrice du projet*? Семантично це зазвичай одна і та сама іменна група, тому проблема незначна.
 
 Натомість у складнішій структурі:
 
-> §§MDEMPH0§§
+> **J’ai parlé au directeur du projet de l’entreprise, qui sera publié demain.**
 
-виникає реальна проблема: §§MDEMPH0§§ природно очікує неживий референт, але найближчий людський кандидат — §§MDEMPH1§§.
+виникає реальна проблема: *qui sera publié demain* природно очікує неживий референт, але найближчий людський кандидат — *le directeur*.
 
-Такі конструкції краще §§MDEMPH0§§, а не намагатися змусити читача відновлювати задуману референцію.
+Такі конструкції краще **перебудовувати**, а не намагатися змусити читача відновлювати задуману референцію.
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **J’ai parlé du projet de l’entreprise, qui sera publié demain.**
 
 або:
 
-> §§MDEMPH0§§
+> **Le directeur m’a parlé du projet de l’entreprise, qui sera publié demain.**
 
-У reference-граматиці важливо розрізняти §§MDEMPH0§§ і §§MDEMPH1§§ речення.
+У reference-граматиці важливо розрізняти **граматично можливе** і **структурно добре читане** речення.
 
 ---
 
@@ -383,13 +383,13 @@ Académie française окремо описує цю проблему для §§
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **La décision du comité, qui a été annoncée hier, a surpris tout le monde.**
 
-Relative може стосуватися §§MDEMPH0§§ як цілісної іменної групи.
+Relative може стосуватися **la décision du comité** як цілісної іменної групи.
 
 Тому при аналізі треба питати не «яке слово найближче?», а:
 
-> §§MDEMPH0§§
+> **Яка іменна група є антецедентом і який референт вона має в цьому контексті?**
 
 ---
 
@@ -397,24 +397,24 @@ Relative може стосуватися §§MDEMPH0§§ як цілісної �
 
 У деяких конструкціях relative може стосуватися не лише одного предмета, а цілого попереднього висловлення або ситуації.
 
-> §§MDEMPH0§§
+> **Il a refusé de venir, ce qui nous a surpris.**
 
-Тут §§MDEMPH0§§ не замінює один конкретний іменник. Воно посилається на попередню ситуацію §§MDEMPH1§§.
+Тут **ce qui** не замінює один конкретний іменник. Воно посилається на попередню ситуацію **il a refusé de venir**.
 
 Це важлива межа між:
 
 - relative з конкретним іменниковим антецедентом;
-- конструкціями типу §§MDEMPH0§§, що можуть узагальнювати попередню пропозицію або ситуацію.
+- конструкціями типу **ce qui / ce que**, що можуть узагальнювати попередню пропозицію або ситуацію.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Le refus qui nous a surpris était inattendu.**
 
-Тут є іменний антецедент §§MDEMPH0§§.
+Тут є іменний антецедент **le refus**.
 
-> §§MDEMPH0§§
+> **Il a refusé de venir, ce qui nous a surpris.**
 
-Тут §§MDEMPH0§§ відсилає до попередньої ситуації.
+Тут **ce qui** відсилає до попередньої ситуації.
 
 ---
 
@@ -424,15 +424,15 @@ Relative може стосуватися §§MDEMPH0§§ як цілісної �
 
 У складному реченні може бути кілька потенційних антецедентів:
 
-> §§MDEMPH0§§
+> **J’ai rencontré le frère de Paul qui travaille à Marseille.**
 
-Без додаткового контексту relative §§MDEMPH0§§ може бути інтерпретована як характеристика §§MDEMPH1§§ або, залежно від структури та контексту, як інформація, пов’язана з §§MDEMPH2§§.
+Без додаткового контексту relative **qui travaille à Marseille** може бути інтерпретована як характеристика *le frère* або, залежно від структури та контексту, як інформація, пов’язана з *Paul*.
 
-Проблема тут не в неправильній формі §§MDEMPH0§§. Форма граматично коректна.
+Проблема тут не в неправильній формі *qui*. Форма граматично коректна.
 
-Проблема — §§MDEMPH0§§.
+Проблема — **референційна неоднозначність**.
 
-Тому не кожну проблему relative треба виправляти заміною §§MDEMPH0§§ на §§MDEMPH1§§. Іноді потрібно змінити саму структуру речення.
+Тому не кожну проблему relative треба виправляти заміною *qui* на *lequel*. Іноді потрібно змінити саму структуру речення.
 
 ---
 
@@ -444,31 +444,31 @@ Relative може стосуватися §§MDEMPH0§§ як цілісної �
 
 Відновіть relative:
 
-> §§MDEMPH0§§
+> **qui travaille à Marseille**
 
-→ §§MDEMPH0§§
+→ *X travaille à Marseille.*
 
-Який кандидат може бути §§MDEMPH0§§?
+Який кандидат може бути **X**?
 
 ### Перевірка 2. Рід і число
 
-Для §§MDEMPH0§§ це видно безпосередньо:
+Для *lequel* це видно безпосередньо:
 
-> §§MDEMPH0§§ → жіночий однинний референт;
+> **laquelle** → жіночий однинний референт;
 
-> §§MDEMPH0§§ → чоловічий множинний або змішаний множинний референт.
+> **lesquels** → чоловічий множинний або змішаний множинний референт.
 
-Для §§MDEMPH0§§ та §§MDEMPH1§§ ця інформація не маркується формою, тому інші сигнали стають важливішими.
+Для **qui** та **que** ця інформація не маркується формою, тому інші сигнали стають важливішими.
 
 ### Перевірка 3. Семантична сумісність
 
-> §§MDEMPH0§§
+> **Le dossier de Marie, qui habite à Lyon, ...**
 
-Людина може §§MDEMPH0§§, тому §§MDEMPH1§§ семантично сумісна.
+Людина може *habiter à Lyon*, тому *Marie* семантично сумісна.
 
-> §§MDEMPH0§§
+> **Le dossier de Marie, qui contient trois tableaux, ...**
 
-§§MDEMPH0§§ семантично сумісний із §§MDEMPH1§§.
+*Le dossier* семантично сумісний із *contient trois tableaux*.
 
 Якщо обидва кандидати сумісні, неоднозначність залишається.
 
@@ -476,11 +476,11 @@ Relative може стосуватися §§MDEMPH0§§ як цілісної �
 
 Якщо читачеві потрібно здогадуватися, краще змінити речення:
 
-> §§MDEMPH0§§
+> **Le dossier de Marie, laquelle habite à Lyon, ...**
 
 або, ще ясніше:
 
-> §§MDEMPH0§§
+> **Marie, qui habite à Lyon, a envoyé son dossier.**
 
 ---
 
@@ -488,17 +488,17 @@ Relative може стосуватися §§MDEMPH0§§ як цілісної �
 
 Складені relative можуть зробити референт видимішим:
 
-> §§MDEMPH0§§
+> **J’ai parlé à Marie, laquelle travaille à Lyon.**
 
-Тут §§MDEMPH0§§ узгоджується з §§MDEMPH1§§.
+Тут **laquelle** узгоджується з *Marie*.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **J’ai parlé à Marie, qui travaille à Lyon.**
 
 Це теж граматично природно.
 
-Отже, §§MDEMPH0§§. Його перевага в конкретному контексті може полягати в тому, що форма за родом і числом допомагає встановити референт або чіткіше структурувати письмовий текст.
+Отже, **lequel не є автоматично «кращим» за qui**. Його перевага в конкретному контексті може полягати в тому, що форма за родом і числом допомагає встановити референт або чіткіше структурувати письмовий текст.
 
 Académie française зазначає, що складені форми можуть допомагати усунути неоднозначність, особливо коли relative не стоїть безпосередньо після антецедента. 
 
@@ -506,15 +506,15 @@ Académie française зазначає, що складені форми можу
 
 ## 18. Коли краще не використовувати lequel
 
-Не треба механічно замінювати кожне §§MDEMPH0§§ на §§MDEMPH1§§.
+Не треба механічно замінювати кожне **qui** на **lequel**.
 
 Природно:
 
-> §§MDEMPH0§§
+> **La femme qui parle est ma collègue.**
 
-> §§MDEMPH0§§
+> **Le collègue qui travaille avec moi habite à Lille.**
 
-> §§MDEMPH0§§
+> **La personne qui m’a appelé a laissé un message.**
 
 Складені форми особливо природні:
 
@@ -529,25 +529,25 @@ Académie française зазначає, що складені форми можу
 
 ## 19. Кілька antecedents і пунктуація
 
-Коми можуть показувати межі пояснювальної relative, але §§MDEMPH0§§.
+Коми можуть показувати межі пояснювальної relative, але **сама кома не вирішує будь-яку референційну неоднозначність**.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Paul a parlé à son frère, qui habite à Lyon.**
 
 Relative є пояснювальною, але без контексту може залишатися питання, кого саме вона описує.
 
 Якщо точність важлива, краще назвати референт прямо:
 
-> §§MDEMPH0§§
+> **Paul a parlé à son frère, lequel habite à Lyon.**
 
 або:
 
-> §§MDEMPH0§§
+> **Le frère de Paul, qui habite à Lyon, lui a répondu.**
 
 або перебудувати інформацію:
 
-> §§MDEMPH0§§
+> **Le frère de Paul habite à Lyon. Paul lui a parlé hier.**
 
 ---
 
@@ -555,16 +555,16 @@ Relative є пояснювальною, але без контексту мож�
 
 Погана стратегія:
 
-> «Є два іменники → поставлю §§MDEMPH0§§.»
+> «Є два іменники → поставлю *lequel*.»
 
 Правильніша стратегія:
 
 1. Визначити задуманий референт.
 2. Перевірити, чи дозволяє структура його однозначно відновити.
 3. Якщо ні — змінити порядок або структуру.
-4. Лише після цього вибирати між §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ та іншими формами.
+4. Лише після цього вибирати між *qui*, *que*, *lequel* та іншими формами.
 
-Relative — це частина §§MDEMPH0§§, а не ізольований вибір займенника.
+Relative — це частина **інформаційної структури речення**, а не ізольований вибір займенника.
 
 ---
 
@@ -572,13 +572,13 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 Українська часто має сильні морфологічні сигнали відмінка:
 
-> людина, §§MDEMPH0§§ працює;
+> людина, **яка** працює;
 
-> людину, §§MDEMPH0§§ я бачу;
+> людину, **яку** я бачу;
 
-> людина, §§MDEMPH0§§ я пишу;
+> людина, **якій** я пишу;
 
-> людина, §§MDEMPH0§§ я працюю.
+> людина, **з якою** я працюю.
 
 Французька розподіляє цю інформацію між:
 
@@ -591,9 +591,9 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 Тому для україномовного користувача корисний алгоритм:
 
-§§MDEMPH0§§
+**антецедент → задуманий референт → функція в relative → керування → форма relative → перевірка неоднозначності.**
 
-Особливо важливо не перекладати українське §§MDEMPH0§§ одним французьким займенником. Українське §§MDEMPH1§§ може відповідати §§MDEMPH2§§ або цілій перебудові речення залежно від синтаксичної ролі.
+Особливо важливо не перекладати українське **який** одним французьким займенником. Українське **який** може відповідати *qui, que, lequel, auquel, dont, où* або цілій перебудові речення залежно від синтаксичної ролі.
 
 ---
 
@@ -601,21 +601,21 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 ### Підмет / COD
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ є підметом.
+> **La femme qui parle.** — *la femme* є підметом.
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ є COD.
+> **La femme que je vois.** — *la femme* є COD.
 
 ### Конкретний антецедент / ширша ситуація
 
-> §§MDEMPH0§§ — relative описує §§MDEMPH1§§.
+> **La décision qui nous surprend est récente.** — relative описує *la décision*.
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ відсилає до попередньої ситуації.
+> **Il a changé de décision, ce qui nous a surpris.** — *ce qui* відсилає до попередньої ситуації.
 
 ### Однозначний / потенційно неоднозначний референт
 
-> §§MDEMPH0§§ — §§MDEMPH1§§ має очевидний людський антецедент.
+> **Marie, qui habite à Lyon, travaille ici.** — *qui* має очевидний людський антецедент.
 
-> §§MDEMPH0§§ — структура допускає різні інтерпретації залежно від контексту.
+> **Le frère de Marie qui habite à Lyon travaille ici.** — структура допускає різні інтерпретації залежно від контексту.
 
 Для другого типу, якщо точність важлива, краще перебудувати речення.
 
@@ -625,17 +625,17 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 Якщо треба швидко побудувати конструкцію:
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§ підмет, COD, залежність від §§MDEMPH1§§, місце, час, прийменникова група.
-5. §§MDEMPH0§§
-6. §§MDEMPH0§§
-7. §§MDEMPH0§§
-8. §§MDEMPH0§§
-9. §§MDEMPH0§§, якщо relative пояснювальна.
-10. §§MDEMPH0§§
-11. §§MDEMPH0§§
+1. **Знайдіть антецедент.**
+2. **Назвіть його референт.**
+3. **Побудуйте окреме просте речення з цим референтом.**
+4. **Визначте функцію:** підмет, COD, залежність від *de*, місце, час, прийменникова група.
+5. **Перевірте керування дієслова або іншого предиката.**
+6. **Виберіть relative.**
+7. **Не дублюйте антецедент зайвим займенником.**
+8. **Перевірте рід і число *lequel*-форм.**
+9. **Перевірте пунктуацію**, якщо relative пояснювальна.
+10. **Якщо є два можливі antecedents, перевірте референцію окремо.**
+11. **Якщо читач може зрозуміти речення двома способами, перебудуйте його.**
 
 ---
 
@@ -647,33 +647,33 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 Шукайте:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§ та його форми
-- §§MDEMPH0§§
+- *qui*
+- *que*
+- *dont*
+- *où*
+- *lequel* та його форми
+- *ce qui / ce que / ce dont*
 - прийменник + relative.
 
 ### Крок 2. Визначте внутрішню функцію
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **le projet auquel je participe**
 
 Відновлення:
 
-> je participe §§MDEMPH0§§
+> je participe **à ce projet**
 
-Отже, §§MDEMPH1§§ відповідає §§MDEMPH0§§.
+Отже, *auquel* відповідає **à + lequel**.
 
 ### Крок 3. Знайдіть антецедент
 
-> §§MDEMPH0§§ auquel je participe
+> **le projet** auquel je participe
 
 ### Крок 4. Перевірте референт
 
-Що саме називає §§MDEMPH0§§ у цьому контексті?
+Що саме називає *le projet* у цьому контексті?
 
 ### Крок 5. Перевірте альтернативні antecedents
 
@@ -689,79 +689,79 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 ### Неправильна функція relative
 
-❌ §§MDEMPH0§§
+❌ *Le livre qui je lis.*
 
-✅ §§MDEMPH0§§
+✅ **Le livre que je lis.**
 
 ### Зайвий займенник після dont
 
-❌ §§MDEMPH0§§
+❌ *Le livre dont je parle de lui.*
 
-✅ §§MDEMPH0§§
+✅ **Le livre dont je parle.**
 
 ### Подвійне вираження de
 
-❌ §§MDEMPH0§§
+❌ *C’est de cette affaire dont je parle.*
 
-✅ §§MDEMPH0§§
+✅ **C’est cette affaire dont je parle.**
 
 або:
 
-✅ §§MDEMPH0§§
+✅ **C’est de cette affaire que je parle.**
 
 ### Подвійне вираження місця
 
-❌ §§MDEMPH0§§
+❌ *C’est dans cet hôpital où il travaille.*
 
-✅ §§MDEMPH0§§
+✅ **C’est dans cet hôpital qu’il travaille.**
 
 або:
 
-✅ §§MDEMPH0§§
+✅ **C’est l’hôpital où il travaille.**
 
 ### Неузгоджений lequel
 
-❌ §§MDEMPH0§§
+❌ *Une femme a parlé, lequel était très inquiète.*
 
-✅ §§MDEMPH0§§
+✅ **Une femme a parlé, laquelle était très inquiète.**
 
 Складені relative узгоджуються з відповідним антецедентом за родом і числом.
 
 ### Вигадана «типова помилка»
 
-Не кожна незвична конструкція є помилкою. Якщо структура граматично можлива, але потенційно неоднозначна, точніше говорити про §§MDEMPH0§§ і запропонувати перебудову.
+Не кожна незвична конструкція є помилкою. Якщо структура граматично можлива, але потенційно неоднозначна, точніше говорити про **ambiguïté référentielle** і запропонувати перебудову.
 
 ---
 
 # 26. Міні-тест
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
-6. §§MDEMPH0§§
-7. §§MDEMPH0§§
-8. §§MDEMPH0§§
-9. §§MDEMPH0§§
-10. §§MDEMPH0§§
-11. §§MDEMPH0§§
-12. §§MDEMPH0§§
+1. **La personne ___ parle est ma sœur.**
+2. **Le livre ___ je lis est ancien.**
+3. **Le sujet ___ nous discutons est complexe.**
+4. **La ville ___ ils habitent est grande.**
+5. **La personne avec ___ je travaille est française.**
+6. **Le projet ___ il participe est ambitieux.**
+7. **Ce ___ m’intéresse, c’est la phonétique.**
+8. **Ce ___ tu dis est intéressant.**
+9. **Ce ___ j’ai besoin est difficile à trouver.**
+10. **La maison près de ___ je travaille est ancienne.**
+11. **Marie, ___ habite à Lyon, travaille ici.**
+12. **Une femme a parlé à deux collègues, ___ semblaient inquiets.**
 
 ### Відповіді
 
-1. §§MDEMPH0§§ — підмет.
-2. §§MDEMPH0§§ — COD.
-3. §§MDEMPH0§§ — §§MDEMPH1§§.
-4. §§MDEMPH0§§ — місце.
-5. §§MDEMPH0§§ — §§MDEMPH1§§.
-6. §§MDEMPH0§§ — §§MDEMPH1§§.
-7. §§MDEMPH0§§ — §§MDEMPH1§§.
-8. §§MDEMPH0§§ — §§MDEMPH1§§.
-9. §§MDEMPH0§§ — §§MDEMPH1§§.
-10. §§MDEMPH0§§ — §§MDEMPH1§§.
-11. §§MDEMPH0§§ — антецедент §§MDEMPH1§§.
-12. §§MDEMPH0§§ — чоловічий/змішаний множинний референт §§MDEMPH1§§.
+1. **qui** — підмет.
+2. **que** — COD.
+3. **dont** — *discuter de quelque chose*.
+4. **où** — місце.
+5. **laquelle** — *avec laquelle*.
+6. **auquel** — *participer à + lequel*.
+7. **qui** — *ce qui m’intéresse*.
+8. **que** — *ce que tu dis*.
+9. **dont** — *avoir besoin de*.
+10. **laquelle** — *près de laquelle*.
+11. **qui** — антецедент *Marie*.
+12. **lesquels** — чоловічий/змішаний множинний референт *deux collègues*.
 
 ---
 
@@ -769,22 +769,22 @@ Relative — це частина §§MDEMPH0§§, а не ізольований
 
 | Питання | Перевірка | Результат |
 |---|---|---|
-| Хто/що виконує дію в relative? | антецедент = підмет | §§MDEMPH0§§ |
-| На кого/що спрямована дія? | антецедент = COD | §§MDEMPH0§§ |
-| Чи вимагає конструкція §§MDEMPH0§§? | §§MDEMPH2§§ | §§MDEMPH1§§ у відповідних конструкціях |
-| Чи йдеться про місце/час? | локативний/часовий зв’язок | §§MDEMPH0§§ |
-| Чи є прийменник? | §§MDEMPH0§§ | прийменник + relative |
-| Чи треба показати рід/число? | складена форма | §§MDEMPH0§§ |
-| Немає конкретного іменникового антецедента? | узагальнене «те, що...» | §§MDEMPH0§§ |
+| Хто/що виконує дію в relative? | антецедент = підмет | **qui** |
+| На кого/що спрямована дія? | антецедент = COD | **que** |
+| Чи вимагає конструкція **de**? | *parler de, avoir besoin de...* | **dont** у відповідних конструкціях |
+| Чи йдеться про місце/час? | локативний/часовий зв’язок | **où** |
+| Чи є прийменник? | *avec, sur, pour, à...* | прийменник + relative |
+| Чи треба показати рід/число? | складена форма | **lequel / laquelle / lesquels / lesquelles** |
+| Немає конкретного іменникового антецедента? | узагальнене «те, що...» | **ce qui / ce que / ce dont** |
 | Є кілька кандидатів? | референційна неоднозначність | перевірити контекст / перебудувати |
 
 ---
 
 # 28. Куди далі
 
-- §§MDEMPH0§§ — детальний вибір §§MDEMPH1§§ та їхніх форм.
-- §§MDEMPH0§§ — вибір способу в деяких relative.
-- §§MDEMPH0§§ — коми та межі пояснювальних конструкцій.
-- §§MDEMPH0§§ — тема, рема та інформаційне виділення.
-- §§MDEMPH0§§ — ширша проблема синтаксичної неоднозначності.
-- §§MDEMPH0§§ — базова структура речення та позиція його компонентів.
+- **relative-pronouns** — детальний вибір *qui, que, dont, où, lequel* та їхніх форм.
+- **subjonctif** — вибір способу в деяких relative.
+- **punctuation** — коми та межі пояснювальних конструкцій.
+- **information-structure** — тема, рема та інформаційне виділення.
+- **ambiguous-attachment** — ширша проблема синтаксичної неоднозначності.
+- **sentence-structure** — базова структура речення та позиція його компонентів.

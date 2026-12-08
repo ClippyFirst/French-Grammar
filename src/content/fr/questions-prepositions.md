@@ -30,21 +30,21 @@ tags: []
 
 ## Особа
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Avec qui travailles-tu ?**
+> **À qui parles-tu ?**
 
 ## Річ
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **À quoi penses-tu ?**
+> **De quoi as-tu besoin ?**
 
 ## Lequel
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Avec lequel travailles-tu ?**
+> **À laquelle penses-tu ?**
 
 У формальному мовленні прийменник часто стоїть перед питальним словом. У живій мові можливі інші порядки, особливо в конструкціях із quoi:
 
-> §§MDEMPH0§§
+> **Tu penses à quoi ?**
 
 Для україномовного учня важливо не вилучати прийменник лише тому, що українське питання має іншу структуру.

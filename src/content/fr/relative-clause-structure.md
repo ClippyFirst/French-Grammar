@@ -28,49 +28,57 @@ tags: []
 ---
 # Відносне речення: структура
 
-Відносне речення (§§MDEMPH1§§) є підрядною конструкцією, яка пов'язана з іменником або іншою номінальною групою — §§MDEMPH0§§. Воно додає інформацію про цей референт або допомагає його ідентифікувати.
+Відносне речення (*proposition relative*) є підрядною конструкцією, яка пов'язана з іменником або іншою номінальною групою — **antecedent**. Воно додає інформацію про цей референт або допомагає його ідентифікувати.
 
 ## Базова схема
 
-> §§MDEMPH0§§
+> **[Nom + relative]**
 
-> §§MDEMPH0§§  
+> **J'ai lu le livre [que tu m'as recommandé].**  
 > Я прочитав книжку, яку ти мені рекомендував.
 
-§§MDEMPH0§§ — antecedent, а §§MDEMPH1§§ — relative.
+**Le livre** — antecedent, а **que tu m'as recommandé** — relative.
 
 ## Relative pronoun
 
 Відносний займенник виконує синтаксичну функцію всередині підрядної частини:
 
-> §§MDEMPH0§§
+> **La femme qui parle est ma collègue.**
 
-§§MDEMPH0§§ є підметом дієслова §§MDEMPH1§§.
+**qui** є підметом дієслова **parle**.
 
-> §§MDEMPH0§§
+> **La femme que je vois est ma collègue.**
 
-§§MDEMPH0§§ є прямим додатком до §§MDEMPH1§§.
+**que** є прямим додатком до **vois**.
 
 Отже, вибір займенника визначається не лише іменником перед ним, а насамперед його функцією в relative.
 
 ## Antecedent
 
-> §§MDEMPH0§§
+> **Le projet dont nous parlons avance bien.**
 
-Antecedent — §§MDEMPH0§§. Relative §§MDEMPH1§§ пов'язана з ним.
+Antecedent — **le projet**. Relative **dont nous parlons** пов'язана з ним.
 
 Antecedent може бути людиною або предметом:
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> **la personne qui arrive**  
+> **le document qui arrive**
 
 ## Relative без явно вираженого antecedent
 
-Французька також має конструкції з §§MDEMPH0§§:
+Не кожна відносна конструкція має окремий іменниковий antecedent. Французька має узагальнені форми **ce qui, ce que, ce dont**:
 
-> §§MDEMPH0§§
+> **Je comprends ce que tu veux.**
 
-Тут немає звичайного іменника-antecedent перед relative.
+Тут немає звичайного іменника-antecedent перед relative: **ce que tu veux** означає «те, що ти хочеш».
+
+Є також відносні конструкції субстантивного типу (*relatives substantives*), які самі виконують роль іменної групи:
+
+> **Qui veut peut.**
+
+> **Qui vivra verra.**
+
+У цих прикладах **qui** означає «той, хто / хто б не»; окремого лексичного іменника-антецедента немає.
 
 ## Основна функція
 
@@ -82,15 +90,15 @@ Relative може:
 
 ## Типові помилки
 
-❌ Вибирати §§MDEMPH0§§ лише за тим, чи antecedent — людина.
+❌ Вибирати **qui / que** лише за тим, чи antecedent — людина.
 
 → Потрібно визначити синтаксичну функцію займенника.
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **La personne que parle...**  
+✅ **La personne qui parle...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le livre qui je lis...**  
+✅ **Le livre que je lis...**
 
 ## Пов'язані теми
 
@@ -100,3 +108,22 @@ Relative може:
 - où;
 - lequel;
 - визначальні та пояснювальні relatives.
+
+
+## Додаткові структурні діагностики
+
+Відносний елемент одночасно пов'язує підрядну частину з антецедентом і виконує функцію всередині неї. Вибір форми залежить від внутрішньої структури: **qui** — підмет (*La femme qui parle*), **que** — COD (*Le livre que je lis*), **dont** — залежність від *de* (*Le livre dont je parle*), **où** — місце або час (*Le jour où nous sommes partis*), **lequel** — прийменникова група (*la table sur laquelle je travaille*).
+
+Не дублюйте вже виражене керування:
+
+- *Le livre dont je parle*, не *Le livre dont je parle de lui*;
+- *C’est cette affaire dont je parle* або *C’est de cette affaire que je parle*, не *C’est de cette affaire dont je parle*;
+- *C’est l’hôpital où il travaille* або *C’est dans cet hôpital qu’il travaille*.
+
+Узагальнені форми **ce qui / ce que / ce dont** не мають звичайного іменникового антецедента; **ce qui** може посилатися на цілу попередню ситуацію: *Il a refusé de venir, ce qui nous a surpris.*
+
+## Карта суміжних тем
+
+- [Визначальні relatives](./defining-relatives)
+- [Пояснювальні relatives](./nonrestrictive-relatives)
+- [Антецедент і референт](./relative-antecedent)

@@ -29,100 +29,100 @@ tags: []
 
 Кількісні слова не визначають число дієслова самі по собі:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Beaucoup d’étudiants travaillent.*  
+*Beaucoup de travail reste.*
 
 ## 1. Beaucoup de + множина
 
-§§MDEMPH0§§
+*Beaucoup d’étudiants sont partis.*
 
 Множинний іменник → множинне узгодження.
 
 ## 2. Beaucoup de + незлічуване
 
-§§MDEMPH0§§
+*Beaucoup de travail reste à faire.*
 
-§§MDEMPH0§§ — граматично однина.
+*travail* — граматично однина.
 
 ## 3. Peu de
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Peu de candidats ont répondu.*  
+*Peu de temps reste.*
 
 Число знову залежить від іменникової групи.
 
 ## 4. Trop de та assez de
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Trop de personnes parlent.*  
+*Assez de temps est disponible.*
 
 ## 5. Кількість як головний іменник
 
-§§MDEMPH0§§
+*Une grande quantité de données est disponible.*
 
-Головний компонент — §§MDEMPH0§§, тому однина є базовою. Узгодження за змістом може з'являтися в іншому дискурсивному оформленні.
+Головний компонент — *quantité*, тому однина є базовою. Узгодження за змістом може з'являтися в іншому дискурсивному оформленні.
 
 ## 6. Українська інтерференція
 
 Українське «багато» легко сприймати як множину. У французькій треба дивитися на структуру:
 
-§§MDEMPH0§§  
+*beaucoup de personnes sont...*  
 але  
-§§MDEMPH0§§
+*beaucoup de travail est...*
 
 ## Висновок
 
-Не узгоджуй дієслово автоматично з §§MDEMPH1§§. Визнач §§MDEMPH0§§ та число референта.
+Не узгоджуй дієслово автоматично з *beaucoup, peu, trop, assez*. Визнач **граматичний центр кількісної групи** та число референта.
 
 ## Розширений розбір
 
-### 1. §§MDEMPH0§§ не має власного числа для узгодження
+### 1. *Beaucoup de* не має власного числа для узгодження
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Beaucoup d’étudiants travaillent.*  
+*Beaucoup de travail reste.*
 
-Те саме §§MDEMPH0§§ поєднується з множинним іменником і з незлічуваним іменником в однині.
+Те саме *beaucoup de* поєднується з множинним іменником і з незлічуваним іменником в однині.
 
-### 2. §§MDEMPH0§§
+### 2. *Peu de*
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Peu de candidats ont répondu.*  
+*Peu de temps reste.*
 
 Важливо відрізняти число референта від кількісного значення «мало».
 
-### 3. §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§
+### 3. *Trop de*, *assez de*, *tant de*
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Trop de personnes parlent.*  
+*Assez de temps est disponible.*  
+*Tant de problèmes restent à résoudre.*
 
 Кількісний вираз не «передає» автоматично множину чи однину.
 
 ### 4. Кількісний іменник
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Une grande quantité de données est disponible.*  
+*Un grand nombre de candidats sont présents.*
 
-У першій конструкції центр — §§MDEMPH0§§. У другій формальна структура й референція до кандидатів взаємодіють, тому її не варто механічно прирівнювати до §§MDEMPH1§§.
+У першій конструкції центр — *quantité*. У другій формальна структура й референція до кандидатів взаємодіють, тому її не варто механічно прирівнювати до *une quantité de*.
 
-### 5. §§MDEMPH0§§
+### 5. *La plupart*
 
-§§MDEMPH0§§
+*La plupart des candidats sont présents.*
 
-Це не просто синонім §§MDEMPH0§§: множинна референція є центральною для конструкції.
+Це не просто синонім *un groupe de*: множинна референція є центральною для конструкції.
 
-### 6. §§MDEMPH0§§
+### 6. *Une partie*
 
-§§MDEMPH0§§
+*Une partie des documents est manquante.*
 
-У нейтральному письмі формальне узгодження з §§MDEMPH0§§ є надійною моделлю. Контекстуальне узгодження за членами групи потрібно розглядати окремо.
+У нейтральному письмі формальне узгодження з *partie* є надійною моделлю. Контекстуальне узгодження за членами групи потрібно розглядати окремо.
 
 ### 7. Прикметники
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Beaucoup de personnes sont présentes.*  
+*Beaucoup de travail est nécessaire.*
 
-§§MDEMPH0§§ узгоджується з §§MDEMPH1§§, §§MDEMPH2§§ — з §§MDEMPH3§§.
+*présentes* узгоджується з *personnes*, *nécessaire* — з *travail*.
 
 ### 8. Український контраст
 
@@ -134,16 +134,16 @@ tags: []
 2. Визнач модель після нього.
 3. Знайди іменникову групу.
 4. Встанови число її референта.
-5. Якщо кількісний компонент є іменником (§§MDEMPH0§§), проаналізуй його окремо.
+5. Якщо кількісний компонент є іменником (*quantité, nombre, partie*), проаналізуй його окремо.
 6. Перевір можливе смислове узгодження.
-7. Узгодь дієслово, прикметник або §§MDEMPH0§§.
+7. Узгодь дієслово, прикметник або *participe passé*.
 
 ### Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Beaucoup d’étudiants ___.* → **travaillent**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Beaucoup de travail ___.* → **reste**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Peu de temps ___ nécessaire.* → **est**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La plupart des documents ___ disponibles.* → **sont**.

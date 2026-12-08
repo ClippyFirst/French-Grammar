@@ -26,21 +26,21 @@ variant: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ — складена неособова форма:
+**Infinitif passé** — складена неособова форма:
 
-§§MDEMPH0§§
+**avoir / être à l’infinitif + participe passé**
 
-> §§MDEMPH0§§
+> *avoir parlé*
 
-> §§MDEMPH0§§
+> *être parti*
 
-Його головна функція — виражати §§MDEMPH0§§ інфінітивної дії щодо іншої часової точки, коли така інтерпретація доступна конкретній конструкції.
+Його головна функція — виражати **попередність** інфінітивної дії щодо іншої часової точки, коли така інтерпретація доступна конкретній конструкції.
 
-> §§MDEMPH0§§
+> *Après avoir mangé, ils sont partis.*
 
 → Спочатку вони поїли, потім пішли.
 
-> §§MDEMPH0§§
+> *Je regrette d’avoir oublié.*
 
 → Я шкодую, що забув.
 
@@ -48,29 +48,29 @@ Infinitif passé не означає «дуже давню» дію. Він ви
 
 ## 1. Формула
 
-Для дієслів із §§MDEMPH0§§:
+Для дієслів із *avoir*:
 
-> §§MDEMPH0§§
+> **avoir + participe passé**
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *avoir parlé*;
+- *avoir fini*;
+- *avoir pris*;
+- *avoir compris*.
 
-Для дієслів із §§MDEMPH0§§:
+Для дієслів із *être*:
 
-> §§MDEMPH0§§
+> **être + participe passé**
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- *être parti*;
+- *être arrivé*;
+- *être venu*;
+- *être né*.
 
-У конструкціях із §§MDEMPH0§§ participe passé може узгоджуватися:
+У конструкціях із *être* participe passé може узгоджуватися:
 
-> §§MDEMPH0§§
+> *Après être partie, Marie a appelé.*
 
-> §§MDEMPH0§§
+> *Après être partis, Paul et Marie ont appelé.*
 
 Отже, infinitif не скасовує правила узгодження participe passé.
 
@@ -78,14 +78,14 @@ Infinitif passé не означає «дуже давню» дію. Він ви
 
 Найвідоміша модель:
 
-> §§MDEMPH0§§
+> *Après avoir terminé le travail, elle est partie.*
 
 Послідовність:
 
 1. вона завершила роботу;
 2. вона пішла.
 
-Точка відліку — подія §§MDEMPH0§§.
+Точка відліку — подія *elle est partie*.
 
 Попередність не дорівнює давності: обидві події могли відбутися майже одна за одною.
 
@@ -95,25 +95,25 @@ Infinitif passé не означає «дуже давню» дію. Він ви
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Après avoir travaillé, il est rentré.*
 
-> §§MDEMPH0§§
+> *Après être arrivé, il a téléphoné.*
 
-Не можна вибирати §§MDEMPH0§§ або §§MDEMPH1§§ лише за українським перекладом.
+Не можна вибирати *avoir* або *être* лише за українським перекладом.
 
 ## 4. Infinitif passé в інших конструкціях
 
-Infinitif passé не обмежується §§MDEMPH0§§:
+Infinitif passé не обмежується *après*:
 
-> §§MDEMPH0§§
+> *Je regrette d’avoir parlé.*
 
 → Я шкодую, що сказав це.
 
-> §§MDEMPH0§§
+> *Il affirme avoir compris.*
 
 → Він стверджує, що зрозумів.
 
-> §§MDEMPH0§§
+> *Nous sommes heureux d’avoir réussi.*
 
 → Ми раді, що нам вдалося.
 
@@ -123,11 +123,11 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Je regrette de partir.*
 
 → Я шкодую, що йду / збираюся піти.
 
-> §§MDEMPH0§§
+> *Je regrette d’être parti.*
 
 → Я шкодую, що пішов.
 
@@ -137,11 +137,11 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 Прийменник перед формою визначається головним словом:
 
-> §§MDEMPH0§§
+> *Elle regrette d’avoir oublié le rendez-vous.*
 
-> §§MDEMPH0§§
+> *Il prétend avoir vu la scène.*
 
-У першому §§MDEMPH0§§ є частиною моделі §§MDEMPH1§§. У другому §§MDEMPH2§§ може безпосередньо керувати інфінітивом.
+У першому *de* є частиною моделі *regretter de + infinitif*. У другому *prétendre* може безпосередньо керувати інфінітивом.
 
 Отже, infinitif passé не створює нового універсального правила керування.
 
@@ -149,13 +149,13 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 Порівняй:
 
-> §§MDEMPH0§§
+> *Je regrette d’avoir oublié.*
 
-> §§MDEMPH0§§
+> *Je regrette que j’aie oublié.*
 
 В обох випадках зміст близький, але структура різна.
 
-У першій конструкції немає особового дієслова в інфінітивній частині. У другій §§MDEMPH0§§ виражає особу та число.
+У першій конструкції немає особового дієслова в інфінітивній частині. У другій *aie oublié* виражає особу та число.
 
 Це ще один приклад того, що інфінітив і підрядне речення не слід розглядати як механічні синоніми.
 
@@ -163,21 +163,21 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 У:
 
-> §§MDEMPH0§§
+> *Après être arrivée, Marie est partie.*
 
-§§MDEMPH0§§ узгоджується з §§MDEMPH1§§.
+*arrivée* узгоджується з *Marie*.
 
 У:
 
-> §§MDEMPH0§§
+> *Après être arrivés, Paul et Marie sont partis.*
 
 форма має множину.
 
 Водночас:
 
-> §§MDEMPH0§§
+> *Après avoir mangé, Marie est partie.*
 
-§§MDEMPH0§§ не узгоджується просто з наступним підметом §§MDEMPH1§§. Правило залежить від синтаксичної структури та допоміжного дієслова.
+*mangé* не узгоджується просто з наступним підметом *Marie*. Правило залежить від синтаксичної структури та допоміжного дієслова.
 
 ## 9. Український контраст
 
@@ -190,11 +190,11 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 Наприклад:
 
-> §§MDEMPH0§§
+> *Après avoir terminé, il est parti.*
 
 → Після того як він закінчив, він пішов.
 
-> §§MDEMPH0§§
+> *Je regrette d’avoir parlé.*
 
 → Я шкодую, що сказав це.
 
@@ -202,40 +202,40 @@ Infinitif passé не обмежується §§MDEMPH0§§:
 
 ## 10. Типові помилки
 
-❌ §§MDEMPH0§§
+❌ *Après avoir parti.*
 
-✅ §§MDEMPH0§§
+✅ *Après être parti.*
 
-❌ §§MDEMPH0§§, якщо йдеться про людину, яка поїла.
+❌ *Après être mangé*, якщо йдеться про людину, яка поїла.
 
-✅ §§MDEMPH0§§
+✅ *Après avoir mangé.*
 
-❌ §§MDEMPH0§§
+❌ *Après avoir mangée, Marie est partie.*
 
-✅ §§MDEMPH0§§
+✅ *Après avoir mangé, Marie est partie.*
 
-Останній приклад особливо важливий: наступний підмет не створює автоматичного узгодження participe passé з §§MDEMPH0§§.
+Останній приклад особливо важливий: наступний підмет не створює автоматичного узгодження participe passé з *avoir*.
 
 ## 11. Практичний алгоритм
 
-1. Знайди §§MDEMPH0§§ або §§MDEMPH1§§ в інфінітиві.
+1. Знайди *avoir* або *être* в інфінітиві.
 2. Визнач participe passé.
 3. Знайди головний компонент конструкції.
 4. Визнач часову точку відліку.
 5. Перевір, чи виражається попередність.
-6. Встанови вибір §§MDEMPH0§§.
-7. Якщо використано §§MDEMPH0§§, перевір узгодження.
-8. Порівняй із §§MDEMPH0§§, якщо потрібно пояснити структуру.
+6. Встанови вибір *avoir / être*.
+7. Якщо використано *être*, перевір узгодження.
+8. Порівняй із *que + особова форма*, якщо потрібно пояснити структуру.
 
 ## Практична перевірка
 
-1. Après §§MDEMPH0§§ (manger), ils sont partis.
-2. Après §§MDEMPH0§§ (arriver), Marie a téléphoné.
-3. Il regrette §§MDEMPH0§§ (oublier) le document.
-4. Elle affirme §§MDEMPH0§§ (comprendre) le problème.
-5. Après §§MDEMPH0§§ (finir) son travail, Paul est sorti.
+1. Après ___ (manger), ils sont partis.
+2. Après ___ (arriver), Marie a téléphoné.
+3. Il regrette ___ (oublier) le document.
+4. Elle affirme ___ (comprendre) le problème.
+5. Après ___ (finir) son travail, Paul est sorti.
 
-§§MDEMPH0§§ 1 — §§MDEMPH1§§, 2 — §§MDEMPH2§§, 3 — §§MDEMPH3§§, 4 — §§MDEMPH4§§, 5 — §§MDEMPH5§§.
+**Відповіді:** 1 — *avoir mangé*, 2 — *être arrivée*, 3 — *d’avoir oublié*, 4 — *avoir compris*, 5 — *avoir fini*.
 
 ## Куди далі
 

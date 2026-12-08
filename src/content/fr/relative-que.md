@@ -28,119 +28,119 @@ tags: []
 ---
 # Que як відносний займенник
 
-§§MDEMPH0§§ як відносний займенник у базовій конструкції без прийменника виконує функцію §§MDEMPH1§§. Його не слід вибирати за українським перекладом «який/яку»: визначальною є роль антецедента у французькій підрядній частині.
+**Que** як відносний займенник у базовій конструкції без прийменника виконує функцію **прямого додатка (COD)**. Його не слід вибирати за українським перекладом «який/яку»: визначальною є роль антецедента у французькій підрядній частині.
 
 ## Швидка відповідь
 
-> §§MDEMPH0§§
+> **Le film que nous regardons est excellent.**
 
 Відновлення:
 
-> §§MDEMPH0§§
+> **Nous regardons le film.**
 
-Отже, §§MDEMPH0§§ = COD.
+Отже, *que* = COD.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Le film qui commence à huit heures est excellent.**
 
-→ §§MDEMPH0§§
+→ **Le film commence.**
 
-Тут антецедент є підметом → §§MDEMPH0§§.
+Тут антецедент є підметом → *qui*.
 
 ## 1. Базова модель
 
-> §§MDEMPH0§§
+> **antecedent + que + sujet + verbe**
 
-> §§MDEMPH0§§
+> **Le livre que je lis est passionnant.**
 
-> §§MDEMPH0§§
+> **La chanson que nous avons entendue était nouvelle.**
 
-> §§MDEMPH0§§
+> **Les documents que vous avez envoyés sont complets.**
 
-Після §§MDEMPH0§§ вже є власний підмет: §§MDEMPH1§§. Антецедент займає позицію COD.
+Після *que* вже є власний підмет: *je, nous, vous*. Антецедент займає позицію COD.
 
-Перед голосною §§MDEMPH1§§ переходить у §§MDEMPH0§§:
+Перед голосною *que* переходить у **qu'**:
 
-> §§MDEMPH0§§
+> **Le livre qu'il lit est ancien.**
 
 Це лише орфографічна елізія.
 
 ## 2. Найкращий тест — відновлення
 
-> §§MDEMPH0§§
+> **La personne que nous avons invitée.**
 
-→ §§MDEMPH0§§
+→ **Nous avons invité la personne.**
 
-> §§MDEMPH0§§
+> **Les résultats que l'équipe analyse.**
 
-→ §§MDEMPH0§§
+→ **L'équipe analyse les résultats.**
 
-Якщо антецедент є прямим додатком, §§MDEMPH0§§ є відповідним відносним елементом.
+Якщо антецедент є прямим додатком, *que* є відповідним відносним елементом.
 
 ## 3. Que стосується і людей, і предметів
 
-> §§MDEMPH0§§
+> **La femme que j'ai rencontrée hier.**
 
-> §§MDEMPH0§§
+> **Le livre que j'ai acheté hier.**
 
-Одушевленість не визначає вибір §§MDEMPH0§§. У першому випадку людина є COD §§MDEMPH1§§, у другому предмет є COD §§MDEMPH2§§.
+Одушевленість не визначає вибір *que*. У першому випадку людина є COD *rencontrée*, у другому предмет є COD *acheté*.
 
 ## 4. Que та participe passé з avoir
 
 Це практично важливий наслідок синтаксичної функції:
 
-> §§MDEMPH0§§
+> **La chanson que j'ai écoutée.**
 
 Вихідна структура:
 
-> §§MDEMPH0§§
+> **J'ai écouté la chanson.**
 
-§§MDEMPH0§§ — COD і стоїть перед §§MDEMPH1§§, тому:
+*La chanson* — COD і стоїть перед *participe passé*, тому:
 
-> §§MDEMPH0§§
+> **écoutée**
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Les lettres que j'ai écrites.**
 
-> §§MDEMPH0§§
+> **Le livre que j'ai lu.**
 
-> §§MDEMPH0§§
+> **Les films que nous avons vus.**
 
-Не саме слово §§MDEMPH0§§ «вимагає» узгодження. Важливо, що воно представляє попередній прямий додаток.
+Не саме слово *que* «вимагає» узгодження. Важливо, що воно представляє попередній прямий додаток.
 
-## 5. Не плутайте §§MDEMPH0§§ з §§MDEMPH1§§
+## 5. Не плутайте *que* з *dont*
 
-> §§MDEMPH0§§
+> **Le livre que je lis.**
 
-→ §§MDEMPH0§§
+→ **Je lis le livre.**
 
-> §§MDEMPH0§§
+> **Le livre dont je parle.**
 
-→ §§MDEMPH0§§
+→ **Je parle de ce livre.**
 
-§§MDEMPH0§§ має прямий COD, тоді як §§MDEMPH1§§ у цій конструкції керує §§MDEMPH2§§.
+*Lire* має прямий COD, тоді як *parler* у цій конструкції керує *de*.
 
 Так само:
 
-> §§MDEMPH0§§
+> **Le problème que nous étudions.**
 
-> §§MDEMPH0§§
+> **Le problème dont nous discutons.**
 
 ## 6. Que проти прийменникових relatives
 
-§§MDEMPH0§§ не є універсальним замінником конструкцій із прийменником:
+*Que* не є універсальним замінником конструкцій із прийменником:
 
-> §§MDEMPH0§§
+> **Le projet sur lequel nous travaillons.**
 
 Вихідна структура:
 
-> §§MDEMPH0§§
+> **Nous travaillons sur le projet.**
 
 Не:
 
-> ❌ §§MDEMPH0§§
+> ❌ **Le projet sur que nous travaillons.**
 
 Прийменник належить до синтаксичної залежності й має бути правильно реалізований.
 
@@ -148,58 +148,58 @@ tags: []
 
 Українська:
 
-> §§MDEMPH0§§
+> **книга, яку я читаю**
 
-> §§MDEMPH0§§
+> **жінка, яку я бачу**
 
 Французька:
 
-> §§MDEMPH0§§
+> **le livre que je lis**
 
-> §§MDEMPH0§§
+> **la femme que je vois**
 
-Українська форма §§MDEMPH0§§ показує рід і відмінок. Французьке §§MDEMPH1§§ не змінюється за родом і числом. Тому українську форму не треба буквально «перекодовувати» у французьку.
+Українська форма *яку* показує рід і відмінок. Французьке *que* не змінюється за родом і числом. Тому українську форму не треба буквально «перекодовувати» у французьку.
 
 ## 8. Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le livre que est sur la table.**  
+✅ **Le livre qui est sur la table.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le livre qui je lis.**  
+✅ **Le livre que je lis.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le livre dont je lis.**  
+✅ **Le livre que je lis.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **La chanson que j'ai écouté.**  
+✅ **La chanson que j'ai écoutée.**
 
 ## 9. Алгоритм
 
 1. Знайдіть антецедент.
 2. Відновіть просте речення.
 3. Перевірте, чи антецедент є COD.
-4. Якщо так — §§MDEMPH0§§.
-5. Якщо підмет — §§MDEMPH0§§.
-6. Якщо залежність із §§MDEMPH0§§ — §§MDEMPH1§§.
-7. Якщо є інший прийменник — перевірте §§MDEMPH0§§.
-8. Після §§MDEMPH0§§ окремо перевірте узгодження §§MDEMPH1§§.
+4. Якщо так — *que*.
+5. Якщо підмет — *qui*.
+6. Якщо залежність із *de* — *dont*.
+7. Якщо є інший прийменник — перевірте *lequel / qui*.
+8. Після *avoir* окремо перевірте узгодження *participe passé*.
 
 ## Мінітест
 
-1. §§MDEMPH0§§
-2. §§MDEMPH0§§
-3. §§MDEMPH0§§
-4. §§MDEMPH0§§
-5. §§MDEMPH0§§
+1. **Le film ___ nous regardons est français.**
+2. **Le film ___ commence à huit heures est français.**
+3. **La lettre ___ j'ai écrite est longue.**
+4. **Le sujet ___ je parle est complexe.**
+5. **Le projet sur ___ nous travaillons est important.**
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§ + §§MDEMPH4§§; 4 §§MDEMPH5§§; 5 §§MDEMPH6§§ → §§MDEMPH7§§.
+**Відповіді:** 1 *que*; 2 *qui*; 3 *que* + *écrite*; 4 *dont*; 5 *lequel* → *sur lequel*.
 
 ## Короткий висновок
 
-> §§MDEMPH0§§ у базовій безприйменниковій relative = COD.
+> **Que** у базовій безприйменниковій relative = COD.
 
-Найнадійніший метод: §§MDEMPH0§§.
+Найнадійніший метод: **je lis le livre → le livre que je lis**.
 
 ## Пов'язані теми
 

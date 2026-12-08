@@ -28,84 +28,108 @@ tags: []
 ---
 # Уступка: exprimer la concession
 
-§§MDEMPH0§§ показує, що певний факт створює очікування одного результату, але фактичний результат інший.
+**Concession** показує, що певний факт створює очікування одного результату, але фактичний результат інший.
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit fatigué, il continue à travailler.**  
 > Хоча він втомлений, він продовжує працювати.
 
 ## Швидко
 
 Основні моделі:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **bien que + subjonctif**;
+- **quoique + subjonctif**;
+- **même si + indicatif**;
+- **malgré + GN**;
+- **en dépit de + GN**;
+- **avoir beau + infinitif**.
 
 ## Bien que
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit tard, nous continuons.**  
 > Хоча вже пізно, ми продовжуємо.
 
-> §§MDEMPH0§§  
+> **Bien qu'elle ait beaucoup travaillé, elle n'a pas terminé.**  
 > Хоча вона багато працювала, вона не закінчила.
 
-Після §§MDEMPH0§§ в стандартній конструкції вживається §§MDEMPH1§§.
+Після **bien que** в стандартній конструкції вживається **subjonctif**.
 
 ## Quoique
 
-> §§MDEMPH0§§  
+> **Quoique ce soit difficile, je vais essayer.**  
 > Хоча це складно, я спробую.
 
-§§MDEMPH0§§ близьке за значенням до §§MDEMPH1§§ і також керує subjonctif.
+**Quoique** близьке за значенням до **bien que** і також керує subjonctif.
 
 ## Même si
 
-> §§MDEMPH0§§  
+> **Même s'il est fatigué, il viendra.**  
 > Навіть якщо / навіть попри те, що він втомлений, він прийде.
 
-Після §§MDEMPH0§§ вживається §§MDEMPH1§§, а не subjonctif.
+Після **même si** вживається **indicatif**, а не subjonctif.
 
 ## Malgré / en dépit de
 
-> §§MDEMPH0§§  
+> **Malgré la pluie, nous sommes sortis.**  
 > Попри дощ, ми вийшли.
 
-> §§MDEMPH0§§  
+> **En dépit de ses difficultés, elle a continué.**  
 > Попри свої труднощі, вона продовжила.
 
 Після цих прийменникових конструкцій стоїть іменна група.
 
 ## Avoir beau
 
-> §§MDEMPH0§§  
+> **Il a beau être fatigué, il continue.**  
 > Хоч він і втомлений, він продовжує.
 
-§§MDEMPH0§§ підкреслює невідповідність між фактом і очікуваним результатом.
+**Avoir beau + infinitif** підкреслює невідповідність між фактом і очікуваним результатом.
+
+Часова перспектива виражається формою **avoir**, а не окремою часовою формою самої конструкції:
+
+> **J’ai beau chercher, je ne trouve rien.** — Хоч як я шукаю, нічого не знаходжу.
+>
+> **J’avais beau chercher, je ne trouvais rien.** — Хоч як я шукав/шукала, нічого не знаходив/знаходила.
+>
+> **J’aurai beau chercher, je ne trouverai pas la solution.** — Хоч як я шукатиму, рішення не знайду.
+
+Отже, інфінітив після **avoir beau** залишається інфінітивом, а часовий план задає відмінюване **avoir** разом із контекстом. Конструкція може передувати головній частині або стояти після неї; порядок не змінює базового значення поступки.
+
+Конструкція може стояти як перед головною частиною, так і після неї:
+
+> **J’ai beau expliquer, il ne comprend pas.** — Хоч як я пояснюю, він не розуміє.
+>
+> **Il ne comprend pas, j’ai beau expliquer.** — Він не розуміє, хоч як я пояснюю.
+>
+> **Elle a beau essayer, rien ne change.** — Скільки б вона не намагалася, нічого не змінюється.
+>
+> **Il a beau courir, il n’arrive pas à l’heure.** — Хоч як він біжить, він не приходить вчасно.
+
+У розмові й письмі порядок залежить від інформаційного акценту; перестановка не перетворює **avoir beau** на іншу граматичну конструкцію.
+
+Для україномовного читача важливо не переносити сполучник *що* всередину французької моделі: після **avoir beau** безпосередньо стоїть інфінітив (*J’ai beau travailler*), а не підрядне речення на зразок *J’ai beau que je travaille*. Слово *beau* тут не має звичайного прикметникового значення «гарний»: воно є невіддільною частиною сталої конструкції.
 
 ## Порівняння
 
 | Конструкція | Керування |
 |---|---|
-| §§MDEMPH0§§ | subjonctif |
-| §§MDEMPH0§§ | subjonctif |
-| §§MDEMPH0§§ | indicatif |
-| §§MDEMPH0§§ | іменна група |
-| §§MDEMPH0§§ | іменна група |
-| §§MDEMPH0§§ | infinitif |
+| **bien que** | subjonctif |
+| **quoique** | subjonctif |
+| **même si** | indicatif |
+| **malgré** | іменна група |
+| **en dépit de** | іменна група |
+| **avoir beau** | infinitif |
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Bien qu'il est fatigué...*  
+✅ **Bien qu'il soit fatigué...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Même s'il soit fatigué...*  
+✅ **Même s'il est fatigué...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§ / §§MDEMPH1§§
+❌ *Malgré il pleut...*  
+✅ **Malgré la pluie...** / **Bien qu'il pleuve...**
 
 ## Пов'язані теми
 
@@ -114,3 +138,21 @@ tags: []
 - condition;
 - avoir beau;
 - прийменники.
+
+
+## Діагностика та типові помилки з avoir beau
+
+Після **avoir beau** вживайте інфінітив без *que*:
+
+- ❌ *J’ai beau que je travaille.*
+- ✅ **J’ai beau travailler.**
+- ❌ *J’ai belle travailler.*
+- ✅ **J’ai beau travailler.**
+
+Перебудова зі збереженням поступки:
+
+> **Je travaille beaucoup, mais je n’arrive pas à finir.**
+>
+> **J’ai beau travailler beaucoup, je n’arrive pas à finir.**
+
+Не перекладайте конструкцію механічно через одне українське слово: обирайте «хоч як», «скільки б не», «дарма що» або інший відповідник відповідно до контексту.

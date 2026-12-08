@@ -28,43 +28,43 @@ tags: []
 ---
 # Референт відносного займенника
 
-Щоб правильно побудувати relative, потрібно розрізняти §§MDEMPH0§§ — елемент, із яким пов'язана relative, — та §§MDEMPH1§§ усередині підрядної частини.
+Щоб правильно побудувати relative, потрібно розрізняти **antecedent** — елемент, із яким пов'язана relative, — та **функцію relative pronoun** усередині підрядної частини.
 
 ## Antecedent не є функцією займенника
 
-> §§MDEMPH0§§
+> **Le livre que je lis.**
 
-§§MDEMPH0§§ — antecedent.
+**Le livre** — antecedent.
 
-§§MDEMPH0§§ — COD дієслова §§MDEMPH1§§.
+**Que** — COD дієслова **lis**.
 
-Не можна казати, що §§MDEMPH0§§ є підметом лише тому, що його antecedent стоїть перед дієсловом.
+Не можна казати, що **que** є підметом лише тому, що його antecedent стоїть перед дієсловом.
 
 ## Визначайте функцію в підрядній
 
 Поставте питання до дієслова:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **Qui parle ?** → **qui**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **Je lis quoi ?** → **que**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **Je parle de quoi ?** → **dont**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **Je pense à quoi ?** → **auquel / à laquelle...**
 
 ## Далека залежність
 
 Antecedent може бути відокремлений іншими словами:
 
-> §§MDEMPH0§§
+> **Le projet présenté hier, que nous avons longuement discuté, sera modifié.**
 
 У складних реченнях важливо перевіряти, до якого саме іменника належить relative.
 
 ## Неоднозначний antecedent
 
-> §§MDEMPH0§§
+> **J'ai parlé au directeur de l'entreprise qui vient de Paris.**
 
-§§MDEMPH0§§ може створити неоднозначність: хто походить із Парижа — директор чи підприємство? У таких випадках краще перебудувати речення.
+**Qui vient de Paris** може створити неоднозначність: хто походить із Парижа — директор чи підприємство? У таких випадках краще перебудувати речення.
 
 ## Практичний принцип
 
@@ -82,3 +82,32 @@ Antecedent може бути відокремлений іншими слова�
 - qui / que;
 - пунктуація;
 - узгодження.
+
+
+## Віддалений антецедент і конкуренція референтів
+
+Антецедент не обов'язково є найближчим іменником. Відновіть пропозицію relative та перевірте, який кандидат може виконувати її внутрішню функцію:
+
+> **Le livre de mon professeur, que j’ai rencontré hier, est très intéressant.**
+
+Тут *que j’ai rencontré* природно пов'язується з *mon professeur*, оскільки *rencontrer quelqu'un* вимагає особового референта.
+
+Складені форми **lequel / laquelle / lesquels / lesquelles** можуть давати додатковий сигнал роду й числа:
+
+> **Une femme a parlé à un homme, lequel semblait très inquiet.**
+
+> **Une femme a parlé à deux collègues, lesquels semblaient très inquiets.**
+
+Однак узгодження не усуває неоднозначність, якщо кілька можливих антецедентів мають однакові граматичні ознаки. Перевіряйте також семантичну сумісність і контекст.
+
+## Коли краще перебудувати речення
+
+> **J’ai rencontré le frère de Paul qui travaille à Marseille.**
+
+Без контексту relative може бути пов'язана з різними референтами. Якщо точність важлива, назвіть потрібного референта безпосередньо або перебудуйте речення. Форма **lequel** може уточнити референт, але не є автоматично кращою за **qui**.
+
+## Relative, що відсилає до цілої ситуації
+
+> **Il a refusé de venir, ce qui nous a surpris.**
+
+Тут **ce qui** відсилає не до одного іменника, а до попередньої події. Порівняйте: *Le refus qui nous a surpris était inattendu* — тут антецедентом є іменна група **le refus**.

@@ -26,53 +26,53 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§, §§MDEMPH1§§ та §§MDEMPH2§§ мають різні базові відношення:
+**Auprès de**, **autour de** та **parmi** мають різні базові відношення:
 
-- §§MDEMPH0§§ — біля, при, у середовищі/під опікою певної особи чи установи;
-- §§MDEMPH0§§ — навколо;
-- §§MDEMPH0§§ — серед множини.
+- *auprès de* — біля, при, у середовищі/під опікою певної особи чи установи;
+- *autour de* — навколо;
+- *parmi* — серед множини.
 
 ## 1. Auprès de
 
-§§MDEMPH0§§
+*Il travaille auprès du ministre.*
 
 Тут ідеться про близькість у професійному або інституційному середовищі.
 
 ## 2. Autour de
 
-§§MDEMPH0§§
+*Les enfants sont autour de la table.*
 
 Фізична конфігурація — об’єкт у центрі, інші навколо нього.
 
-§§MDEMPH0§§ має також абстрактні значення:
+**Autour de** має також абстрактні значення:
 
-§§MDEMPH0§§.
+*une discussion autour de ce thème*.
 
 ## 3. Parmi
 
-§§MDEMPH0§§
+*Parmi les candidats, trois ont réussi.*
 
 Елемент виділяється з множини.
 
 ## 4. Порівняння
 
-§§MDEMPH0§§ — у середовищі/при студентах залежно від контексту.
+*auprès des étudiants* — у середовищі/при студентах залежно від контексту.
 
-§§MDEMPH0§§ — навколо студентів.
+*autour des étudiants* — навколо студентів.
 
-§§MDEMPH0§§ — серед студентів.
+*parmi les étudiants* — серед студентів.
 
 ## Алгоритм
 
-1. Близькість/середовище → §§MDEMPH0§§.
-2. Просторове або тематичне «навколо» → §§MDEMPH0§§.
-3. Вибір із множини → §§MDEMPH0§§.
+1. Близькість/середовище → **auprès de**.
+2. Просторове або тематичне «навколо» → **autour de**.
+3. Вибір із множини → **parmi**.
 4. Перевір повну прийменникову групу, а не лише останнє слово.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*___ les candidats, deux ont été retenus.* → **Parmi**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les gens se rassemblent ___ la table.* → **autour de**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*un conseiller ___ du président* → **auprès**.

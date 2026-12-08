@@ -32,16 +32,24 @@ function protectInlineCode(line) {
   return { value, parts };
 }
 
-function protectValidEmphasis(value, parts) {
+function protectValidEmphasis(value, parts, tokenPrefix) {
   return value
-    .replace(/\*\*([^*\n]*?\S)\*\*/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!\*)\*([^*\n]*?\S)\*(?!\*)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/__([^_\n]*?\S)__/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; })
-    .replace(/(?<!_)_([^_\n]*?\S)_(?!_)/g, (full) => { const token = '§§MDEMPH' + parts.length + '§§'; parts.push(full); return token; });
+    .replace(/\*\*(\S(?:[^*\n]*?\S)?)\*\*/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/(?<!\*)\*(?!\*)(\S(?:[^*\n]*?\S)?)\*(?!\*)/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/__(\S(?:[^_\n]*?\S)?)__/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; })
+    .replace(/(?<!_)_(?!_)(\S(?:[^_\n]*?\S)?)_(?!_)/g, (full) => { const token = tokenPrefix + parts.length + '§§'; parts.push(full); return token; });
 }
 
 function restoreInlineCode(value, parts) {
   return value.replace(/§§MDINLINE(\d+)§§/g, (_, index) => parts[Number(index)]);
+}
+
+function restoreEmphasis(value, parts, tokenPrefix) {
+  const tokenPattern = new RegExp(tokenPrefix + '(\\d+)§§', 'g');
+  return value.replace(tokenPattern, (token, index) => {
+    const part = parts[Number(index)];
+    return part == null ? token : restoreEmphasis(part, parts, tokenPrefix);
+  });
 }
 
 function repairHtmlInline(line) {
@@ -60,7 +68,9 @@ function repairHtmlInline(line) {
 export function repairLine(line) {
   const protectedLine = protectInlineCode(line);
   const emphasisParts = [];
-  let value = protectValidEmphasis(protectedLine.value, emphasisParts);
+  let emphasisTokenPrefix = '§§MDEMPHINTERNAL';
+  while (protectedLine.value.includes(emphasisTokenPrefix)) emphasisTokenPrefix += 'X';
+  let value = protectValidEmphasis(protectedLine.value, emphasisParts, emphasisTokenPrefix);
   value = value
     .replace(/\*\*([ \t]+)([^*\n]*?)([ \t]+)\*\*/g, '**$2**')
     .replace(/\*\*([ \t]+)([^*\n]*?)\*\*/g, '**$2**')
@@ -74,6 +84,7 @@ export function repairLine(line) {
     .replace(/(?<!_)_([ \t]+)([^_\n]*?)([ \t]+)_(?!_)/g, '_$2_')
     .replace(/(?<!_)_([ \t]+)([^_\n]*?)_(?!_)/g, '_$2_')
     .replace(/(?<!_)_([^_\n]*?)([ \t]+)_(?!_)/g, '_$1_');
+  value = restoreEmphasis(value, emphasisParts, emphasisTokenPrefix);
   value = restoreInlineCode(value, protectedLine.parts);
   return repairHtmlInline(value);
 }
@@ -107,25 +118,25 @@ export function repairSource(source) {
   return { source: current, changes: totalChanges };
 }
 
-if (import.meta.url !== pathToFileURL(process.argv[1]).href) process.exit(0);
-
-const files = collect(contentDir);
-const changed = [];
-let totalChanges = 0;
-for (const file of files) {
-  const source = fs.readFileSync(file.absolute, 'utf8');
-  const result = repairSource(source);
-  if (result.changes) {
-    const display = path.posix.join('src/content/fr', file.relative);
-    changed.push({ path: display, changes: result.changes });
-    totalChanges += result.changes;
-    if (write) fs.writeFileSync(file.absolute, result.source);
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const files = collect(contentDir);
+  const changed = [];
+  let totalChanges = 0;
+  for (const file of files) {
+    const source = fs.readFileSync(file.absolute, 'utf8');
+    const result = repairSource(source);
+    if (result.changes) {
+      const display = path.posix.join('src/content/fr', file.relative);
+      changed.push({ path: display, changes: result.changes });
+      totalChanges += result.changes;
+      if (write) fs.writeFileSync(file.absolute, result.source);
+    }
   }
-}
 
-console.log('=== MARKDOWN EMPHASIS FORMAT AUDIT ===');
-console.log('Files scanned: ' + files.length);
-console.log('Files with repairs: ' + changed.length);
-console.log('Formatting repairs: ' + totalChanges);
-for (const item of changed) console.log('- ' + item.path + ' → ' + item.changes);
-if (!write && changed.length) { console.log('Dry run only. Use --write to apply these repairs.'); process.exitCode = 1; }
+  console.log('=== MARKDOWN EMPHASIS FORMAT AUDIT ===');
+  console.log('Files scanned: ' + files.length);
+  console.log('Files with repairs: ' + changed.length);
+  console.log('Formatting repairs: ' + totalChanges);
+  for (const item of changed) console.log('- ' + item.path + ' → ' + item.changes);
+  if (!write && changed.length) { console.log('Dry run only. Use --write to apply these repairs.'); process.exitCode = 1; }
+}

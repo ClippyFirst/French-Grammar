@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import { relatedFor, slugFromId } from '../../../lib/pages.mjs';
+import { deprecatedRedirectFor, relatedFor, slugFromId } from '../../../lib/pages.mjs';
 import { canonicalCategory } from '../../../data/categories.mjs';
 import MarkdownPage from '../../../layouts/MarkdownPage.astro';
 
@@ -16,6 +16,8 @@ export async function getStaticPaths() {
 }
 
 const { entry, allEntries } = Astro.props;
+const redirect = deprecatedRedirectFor(allEntries, entry);
+if (redirect) return Astro.redirect(redirect);
 const { Content, headings } = await render(entry);
 const relatedEntries = relatedFor(allEntries, entry.data.category, entry.data.related || []);
 ---

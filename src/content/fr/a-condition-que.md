@@ -26,17 +26,17 @@ tags: []
 ---
 # à condition que
 
-§§MDEMPH0§§ вводить необхідну умову.
+**À condition que** вводить необхідну умову.
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je viendrai à condition que tu sois là.**
+> **Les participants peuvent entrer à condition qu'ils soient inscrits.**
 
-Після конструкції вживається §§MDEMPH0§§.
+Після конструкції вживається **subjonctif**.
 
-Порівняйте з §§MDEMPH0§§:
+Порівняйте з **si**:
 
-> §§MDEMPH0§§
+> **Si tu viens, je partirai.**
 
-> §§MDEMPH0§§
+> **Je partirai à condition que tu viennes.**
 
-§§MDEMPH0§§ сильніше підкреслює вимогу до виконання головної дії, тоді як §§MDEMPH1§§ є ширшим умовним конектором.
+**À condition que** сильніше підкреслює вимогу до виконання головної дії, тоді як **si** є ширшим умовним конектором.

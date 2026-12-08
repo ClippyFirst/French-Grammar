@@ -26,32 +26,32 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ означає приблизно «те, про що / чого / з чим пов’язано» залежно від керування, коли вихідна конструкція містить §§MDEMPH1§§:
+**Ce dont** означає приблизно «те, про що / чого / з чим пов’язано» залежно від керування, коли вихідна конструкція містить **de**:
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Je sais ce dont tu parles.*  
+→ *Tu parles de quelque chose.*
 
 ## 1. Ce dont і дієслово
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Voilà ce dont j’ai besoin.*  
+→ *J’ai besoin de cela.*
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Je comprends ce dont il parle.*  
+→ *Il parle de cela.*
 
 ## 2. Ce dont і внутрішня залежність
 
-§§MDEMPH0§§
+*Ce dont l’importance est évidente...*
 
-Тут §§MDEMPH0§§ пов’язує §§MDEMPH1§§ з тим, про що говорять.
+Тут **dont** пов’язує *importance* з тим, про що говорять.
 
 ## 3. Ce dont vs ce que
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§.
+*Je sais ce que tu veux.*  
+→ *tu veux quelque chose*.
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§.
+*Je sais ce dont tu as besoin.*  
+→ *tu as besoin de quelque chose*.
 
 Керування дієслова визначає форму.
 
@@ -59,33 +59,33 @@ tags: []
 
 Українське «те, що» не розрізняє ці випадки:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*те, що ти хочеш*  
+*те, що тобі потрібно*
 
-Французька зберігає різницю між §§MDEMPH0§§ і §§MDEMPH1§§ через структуру керування.
+Французька зберігає різницю між **que** і **dont** через структуру керування.
 
 ## 5. Не плутати з dont + nom
 
-§§MDEMPH0§§
+*la femme dont le frère...*
 
 і:
 
-§§MDEMPH0§§
+*ce dont je parle*
 
-У першому випадку §§MDEMPH0§§ входить до іменникової групи; у другому — до конструкції §§MDEMPH1§§.
+У першому випадку **dont** входить до іменникової групи; у другому — до конструкції **ce dont**.
 
 ## Алгоритм
 
 1. Визнач, чи є конструкція «ce + relative».
 2. Віднови залежність без relative.
-3. Якщо вона має §§MDEMPH0§§, розглянь §§MDEMPH1§§.
-4. Якщо прямий додаток без §§MDEMPH1§§ → §§MDEMPH0§§.
+3. Якщо вона має **de**, розглянь **ce dont**.
+4. Якщо прямий додаток без *de* → **ce que**.
 5. Перевір керування конкретного дієслова.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je sais ___ tu parles.* → **ce dont**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je sais ___ tu veux.* → **ce que**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Voilà ___ j’ai besoin.* → **ce dont**.

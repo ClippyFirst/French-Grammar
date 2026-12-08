@@ -5,7 +5,7 @@ description_uk: "Системний довідник про базовий по�
 category: sentences
 order: 441
 prerequisites: [pronouns-personal, pronoun-order, present]
-related: [questions, negation, relative-clauses, adverbs, pronouns-toniques]
+related: [basic-word-order]
 contrast: [pronoun-order]
 next: [complex-sentences]
 aliases: ["ordre des mots", "word order", "порядок слів"]
@@ -14,7 +14,7 @@ level: B1
 depth: high
 register: neutral
 variety: [FR]
-status: review
+status: deprecated
 contrastive_uk: high
 sources: ["Académie française — Dictionnaire de l’Académie française"]
 formula: false
@@ -31,31 +31,31 @@ variant: []
 
 Базова модель для простого речення:
 
-§§MDEMPH0§§
+**підмет + дієслово + додаток**
 
-> §§MDEMPH0§§
+> **Marie lit le livre.**
 
-> §§MDEMPH0§§
+> **Nous préparons le rapport.**
 
 Але ця схема не охоплює позицію клитиків, прислівників, обставин, заперечення, питальних конструкцій та інформаційного виділення.
 
 ## 1. Базовий SVO
 
-> §§MDEMPH0§§
+> **Paul regarde le film.**
 
-- §§MDEMPH0§§ — підмет;
-- §§MDEMPH0§§ — дієслово;
-- §§MDEMPH0§§ — COD.
+- **Paul** — підмет;
+- **regarde** — дієслово;
+- **le film** — COD.
 
 У французькій не можна довільно переставляти ці компоненти так, як це іноді дозволяє українська.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Paul regarde Marie.**
 
 та
 
-> §§MDEMPH0§§
+> **Marie regarde Paul.**
 
 Зміна порядку змінює синтаксичні ролі й значення.
 
@@ -63,17 +63,17 @@ variant: []
 
 Типова конструкція:
 
-> §§MDEMPH0§§
+> **Je parle à Marie.**
 
-> §§MDEMPH0§§
+> **Nous écrivons à nos collègues.**
 
 Прийменниковий додаток зазвичай стоїть після дієслівної групи, але його точна позиція залежить від конструкції.
 
 При заміні на клитик:
 
-> §§MDEMPH0§§
+> **Je lui parle.**
 
-> §§MDEMPH0§§
+> **Nous leur écrivons.**
 
 Тут об’єктний займенник переходить у позицію перед дієсловом.
 
@@ -81,45 +81,45 @@ variant: []
 
 Клитики не ставляться у французькому реченні так само, як повні іменні групи:
 
-> §§MDEMPH0§§
+> **Je vois Marie.**
 
-→ §§MDEMPH0§§
+→ **Je la vois.**
 
-> §§MDEMPH0§§
+> **Je parle à Paul.**
 
-→ §§MDEMPH0§§
+→ **Je lui parle.**
 
 У складеному часі:
 
-> §§MDEMPH0§§
+> **Je l’ai vue.**
 
 Клитик стоїть перед допоміжним дієсловом, а не після participe passé.
 
-Детальна система порядку клитиків описана в §§MDEMPH0§§.
+Детальна система порядку клитиків описана в **pronoun-order**.
 
 ## 4. Заперечення
 
 У простій конструкції:
 
-> §§MDEMPH0§§
+> **Je ne comprends pas.**
 
 У passé composé:
 
-> §§MDEMPH0§§
+> **Je n’ai pas compris.**
 
 Заперечення обрамляє сполучену частину дієслівної групи.
 
 З клитиком:
 
-> §§MDEMPH0§§
+> **Je ne le vois pas.**
 
 Тут порядок:
 
-§§MDEMPH0§§
+**ne + clitique + verbe + pas**
 
 У складеному часі:
 
-> §§MDEMPH0§§
+> **Je ne l’ai pas vu.**
 
 ## 5. Прислівники
 
@@ -127,15 +127,15 @@ variant: []
 
 Короткі частотні прислівники часто стоять біля дієслова:
 
-> §§MDEMPH0§§
+> **Je travaille souvent ici.**
 
 У складеному часі вони можуть стояти між допоміжним дієсловом і participe passé:
 
-> §§MDEMPH0§§
+> **J’ai souvent travaillé ici.**
 
 Але довші прислівникові групи можуть займати інші позиції:
 
-> §§MDEMPH0§§
+> **Il travaille à Paris depuis trois ans.**
 
 Тому правило «прислівник завжди після дієслова» неправильне.
 
@@ -143,9 +143,9 @@ variant: []
 
 Французька дозволяє винести часову або просторову обставину вперед:
 
-> §§MDEMPH0§§
+> **Hier, nous avons travaillé jusqu’à minuit.**
 
-> §§MDEMPH0§§
+> **À Paris, je prends souvent le métro.**
 
 Це не обов’язково змінює базову синтаксичну структуру; компонент отримує позицію тематичного або рамкового уточнення.
 
@@ -155,7 +155,7 @@ variant: []
 
 У питанні:
 
-> §§MDEMPH0§§
+> **Vient-il demain ?**
 
 У літературних, презентаційних або інших спеціальних конструкціях можливі інші моделі.
 
@@ -165,9 +165,9 @@ variant: []
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **C’est mon frère.**
 
-> §§MDEMPH0§§
+> **Il est médecin.**
 
 Позиція іменної групи та прикметникового/іменного предиката пов’язана з різними конструкціями.
 
@@ -177,15 +177,15 @@ variant: []
 
 У конструкції з модальним або іншим дієсловом + інфінітивом:
 
-> §§MDEMPH0§§
+> **Je veux partir.**
 
-> §§MDEMPH0§§
+> **Nous devons travailler.**
 
 Клитики можуть належати до різних дієслівних центрів:
 
-> §§MDEMPH0§§
+> **Je veux le voir.**
 
-> §§MDEMPH0§§
+> **Je ne veux pas le voir.**
 
 Вибір позиції залежить від конструкції та значення.
 
@@ -193,31 +193,31 @@ variant: []
 
 Французька може змінювати порядок або використовувати спеціальні конструкції, щоб винести компонент у фокус:
 
-> §§MDEMPH0§§
+> **C’est Paul qui a téléphoné.**
 
-> §§MDEMPH0§§
+> **C’est ce livre que je cherche.**
 
 Це не звичайна перестановка слів. Це окрема синтаксична конструкція.
 
 Так само дислокація:
 
-> §§MDEMPH0§§
+> **Paul, je le connais bien.**
 
-Тут іменна група §§MDEMPH0§§ винесена, а займенник §§MDEMPH1§§ відновлює її функцію в реченні.
+Тут іменна група **Paul** винесена, а займенник **le** відновлює її функцію в реченні.
 
 ## 11. Українсько-французький контраст
 
 Українська допускає значно вільніший порядок слів завдяки відмінковому маркуванню:
 
-> §§MDEMPH0§§
+> *Марію бачить Павло.*
 
-> §§MDEMPH0§§
+> *Павло бачить Марію.*
 
 Французькі:
 
-> §§MDEMPH0§§
+> **Paul voit Marie.**
 
-> §§MDEMPH0§§
+> **Marie voit Paul.**
 
 мають інше співвідношення форм і позицій.
 
@@ -239,29 +239,29 @@ variant: []
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§
+❌ *Marie le voit Paul.*
 
 Якщо йдеться про звичайне речення «Марія бачить Павла»:
 
-✅ §§MDEMPH0§§
+✅ **Marie voit Paul.**
 
 або:
 
-✅ §§MDEMPH0§§
+✅ **Marie le voit.**
 
-❌ §§MDEMPH0§§ — у нейтральному письмі.
+❌ *Je vois pas le livre.* — у нейтральному письмі.
 
-✅ §§MDEMPH0§§
+✅ **Je ne vois pas le livre.**
 
-❌ §§MDEMPH0§§
+❌ *Je lui veux parler.*
 
-Для конструкції §§MDEMPH0§§:
+Для конструкції *vouloir parler à quelqu’un*:
 
-✅ §§MDEMPH0§§
+✅ **Je veux lui parler.**
 
 ## Куди далі
 
-- §§MDEMPH0§§ — точний порядок клитиків.
-- §§MDEMPH0§§ — порядок компонентів у відносних конструкціях.
-- §§MDEMPH0§§ — інверсія та інші моделі питання.
-- §§MDEMPH0§§ — порядок і зв’язок у складних реченнях.
+- **pronoun-order** — точний порядок клитиків.
+- **relative-clauses** — порядок компонентів у відносних конструкціях.
+- **questions** — інверсія та інші моделі питання.
+- **complex-sentences** — порядок і зв’язок у складних реченнях.

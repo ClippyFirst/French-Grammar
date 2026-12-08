@@ -26,35 +26,35 @@ tags: []
 ---
 ## Швидка відповідь
 
-Модель §§MDEMPH0§§ використовується для безособової оцінки:
+Модель **il est + adjectif** використовується для безособової оцінки:
 
-- §§MDEMPH0§§ — Важливо зрозуміти.
-- §§MDEMPH0§§ — Необхідно, щоб ти прийшов.
-- §§MDEMPH0§§ — Важко відповісти.
+- *Il est important de comprendre.* — Важливо зрозуміти.
+- *Il est nécessaire que tu viennes.* — Необхідно, щоб ти прийшов.
+- *Il est difficile de répondre.* — Важко відповісти.
 
-Тут §§MDEMPH0§§ часто є формальним/безособовим підметом.
+Тут *il* часто є формальним/безособовим підметом.
 
 ## 1. de + infinitif
 
-§§MDEMPH0§§
+*Il est important de vérifier les données.*
 
 Інфінітивна група передає зміст оцінки.
 
 ## 2. que + proposition
 
-§§MDEMPH0§§
+*Il est important que vous soyez prêts.*
 
 Коли потрібен явно виражений суб’єкт залежної дії, природною є особова конструкція.
 
-При багатьох оцінних прикметниках після §§MDEMPH1§§ вживається §§MDEMPH0§§, особливо за значення необхідності, бажаності або оцінки:
+При багатьох оцінних прикметниках після *que* вживається **subjonctif**, особливо за значення необхідності, бажаності або оцінки:
 
-§§MDEMPH0§§
+*Il est essentiel que tu comprennes.*
 
 ## 3. Прикметники безособової оцінки
 
 Типові:
 
-§§MDEMPH0§§.
+*important, nécessaire, essentiel, possible, impossible, difficile, facile, utile, préférable*.
 
 Але не всі прикметники однаково природно утворюють безособову модель.
 
@@ -62,17 +62,17 @@ tags: []
 
 Порівняй:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Il est difficile de comprendre ce texte.*  
+*Paul est difficile à comprendre.*
 
 Перша конструкція оцінює складність дії; друга характеризує особу як таку, яку важко зрозуміти.
 
 ## 5. Типові помилки
 
-§§MDEMPH0§§ ❌  
-§§MDEMPH0§§ ✓  
-§§MDEMPH0§§ ✓
+*Il est important que comprendre* ❌  
+*Il est important de comprendre* ✓  
+*Il est important que tu comprennes* ✓
 
 ## Висновок
 
-Модель §§MDEMPH2§§ треба аналізувати разом із типом доповнення: §§MDEMPH0§§, §§MDEMPH1§§ або іншою структурою. Вибір залежить від прикметника та від того, як виражено суб’єкта ситуації.
+Модель *il est + adjectif* треба аналізувати разом із типом доповнення: **de + infinitif**, **que + proposition** або іншою структурою. Вибір залежить від прикметника та від того, як виражено суб’єкта ситуації.

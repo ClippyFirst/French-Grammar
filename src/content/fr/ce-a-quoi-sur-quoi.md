@@ -26,53 +26,53 @@ tags: []
 ---
 ## Швидка відповідь
 
-Якщо вихідна конструкція вимагає прийменника, у конструкції §§MDEMPH0§§ прийменник зберігається:
+Якщо вихідна конструкція вимагає прийменника, у конструкції **ce + relative** прийменник зберігається:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*ce à quoi je pense*  
+*ce sur quoi je travaille*  
+*ce avec quoi je travaille*
 
 Вибір визначається керуванням, а не перекладом українського «що».
 
 ## 1. Ce à quoi
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§ — у відповідній структурі.
+*Je pense à quelque chose.*  
+→ *Je pense à ce à quoi...* — у відповідній структурі.
 
 Найпростіший приклад:
 
-§§MDEMPH0§§
+*Je ne comprends pas ce à quoi tu fais référence.*
 
-Тут §§MDEMPH1§§ вимагає §§MDEMPH0§§.
+Тут *faire référence à* вимагає **à**.
 
 ## 2. Ce sur quoi
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Je travaille sur ce problème.*  
+→ *ce sur quoi je travaille.*
 
-Прийменник §§MDEMPH0§§ зберігається.
+Прийменник **sur** зберігається.
 
 ## 3. Ce avec quoi
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*J’écris avec cet outil.*  
+→ *Voilà ce avec quoi j’écris.*
 
-Тут §§MDEMPH0§§ не можна вилучити.
+Тут **avec** не можна вилучити.
 
 ## 4. Ce de quoi
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§.
+*Je parle de ce sujet.*  
+→ *ce de quoi je parle*.
 
-У частині конструкцій це перетинається з §§MDEMPH0§§; вибір залежить від структури та стилістичної організації.
+У частині конструкцій це перетинається з **ce dont**; вибір залежить від структури та стилістичної організації.
 
 ## 5. Ce que vs ce à quoi
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§.
+*Je sais ce que tu fais.*  
+→ *faire quelque chose*.
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§.
+*Je sais ce à quoi tu penses.*  
+→ *penser à quelque chose*.
 
 Саме прийменникове керування розрізняє конструкції.
 
@@ -81,13 +81,13 @@ tags: []
 1. Віднови просте речення.
 2. Визнач керування дієслова.
 3. Якщо дієслово вимагає прийменник, збережи його.
-4. Побудуй §§MDEMPH0§§.
-5. Перевір, чи є спеціальна форма типу §§MDEMPH0§§.
+4. Побудуй **ce + préposition + quoi**.
+5. Перевір, чи є спеціальна форма типу **ce dont**.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je ne sais pas ___ tu penses.* → **ce à quoi**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Voilà ___ je travaille.* → **ce sur quoi**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Je sais ___ tu fais.* → **ce que**.

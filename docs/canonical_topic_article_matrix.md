@@ -618,7 +618,7 @@
 | `FR-598` | [Попередність у французькій: часові відношення, маркери та форми](../content/fr/anteriority.md) |
 | `FR-599` | [Наступність](../content/fr/posteriority.md) |
 | `FR-600` | [Sequence of tenses](../content/fr/sequence-of-tenses.md) |
-| `FR-601` | [Temporal concordance](../content/fr/temporal-concordance.md) |
+| `FR-601` | [Часова відповідність](../content/fr/temporal-concordance.md) |
 | `FR-602` | [Модальність можливості](../content/fr/modality-possibility.md) |
 | `FR-603` | [Модальність необхідності](../content/fr/modality-necessity.md) |
 | `FR-604` | [Модальність бажання](../content/fr/modality-desire.md) |
@@ -626,8 +626,8 @@
 | `FR-606` | [Модальність обов'язку](../content/fr/modality-obligation.md) |
 | `FR-607` | [Модальність дозволу](../content/fr/modality-permission.md) |
 | `FR-608` | [Евіденційна / дистанційна функція conditionnel](../content/fr/conditionnel-evidential.md) |
-| `FR-609` | [Узгодження після кількісних виразів](../content/fr/number-quantifier-agreement.md) |
-| `FR-610` | [Узгодження в конструкціях приблизної кількості](../content/fr/approximate-quantity-agreement.md) |
+| `FR-609` | [Пряма мова](../content/fr/direct-speech.md) |
+| `FR-610` | [Цитування](../content/fr/quotation.md) |
 | `FR-611` | [Непряма розповідь](../content/fr/reported-narrative.md) |
 | `FR-612` | [Непряме питання](../content/fr/indirect-question.md) |
 | `FR-613` | [Непрямий наказ і прохання](../content/fr/indirect-command-request.md) |
@@ -738,12 +738,12 @@
 | `FR-718` | [Усна французька ↔ українські усні синтаксичні моделі](../content/fr/oral-syntax.md) |
 | `FR-719` | [Дієслівні перифрази та складені дієслівні конструкції](../content/fr/verbal-periphrases.md) |
 | `FR-720` | [Дієслова руху + інфінітив](../content/fr/movement-infinitive.md) |
-| `FR-721` | [Дієслова сприйняття: інфінітив чи підрядне речення](../content/fr/perception-infinitive-complement.md) |
+| `FR-721` | [Дієслова сприйняття + інфінітив: учасник дії та підрядна альтернатива](../content/fr/perception-infinitive-complement.md) |
 | `FR-722` | [Faire + infinitif: каузативна конструкція](../content/fr/causative-faire-infinitive.md) |
 | `FR-723` | [Laisser + infinitif: дозволова конструкція](../content/fr/laisser-infinitive.md) |
 | `FR-724` | [Суб'єкт інфінітива та контроль](../content/fr/infinitive-control.md) |
 | `FR-725` | [Неповні дієслівні парадигми](../content/fr/defective-verbs.md) |
-| `FR-726` | [Присвійність, означений артикль і частини тіла](../content/fr/body-parts-definite-contrast.md) |
+| `FR-726` | [Присвійні детермінативи й означений артикль: тіло та одяг](../content/fr/body-parts-definite-contrast.md) |
 | `FR-727` | [Присвійність, означений артикль, частини тіла та одяг](../content/fr/possession-body-clothes.md) |
 | `FR-728` | [Французькі interrogatives ↔ українські способи формування питань](../content/fr/interrogative-adverbs.md) |
 | `FR-729` | [Окличні конструкції у французькій](../content/fr/exclamatives.md) |

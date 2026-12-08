@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { categories, canonicalCategory, categoryLayers } from '../src/data/categories.mjs';
-import { relatedFor, slugFromId, sectionsFor, catCountsFor } from '../src/lib/pages.mjs';
+import { relatedFor, slugFromId, sectionsFor, catCountsFor, topicsFor } from '../src/lib/pages.mjs';
 
 const all = [
   {
@@ -94,4 +94,23 @@ test('navigation helpers group legacy categories under canonical sections', () =
 test('category catalog and layers stay in sync', () => {
   assert.equal(new Set(categories.map((category) => category.key)).size, categories.length);
   assert.deepEqual(Object.keys(categoryLayers).sort(), categories.map((category) => category.key).sort());
+});
+
+
+test('deprecated articles stay routable for redirects but are omitted from active navigation', () => {
+  const entries = [
+    {
+      id: 'articles-definite.md',
+      data: { category: 'nouns', status: 'release-ready', order: 1, title_uk: 'Артиклі', description_uk: 'Канонічна стаття.' },
+    },
+    {
+      id: 'definite-articles.md',
+      data: { category: 'nouns', status: 'deprecated', order: 999, title_uk: 'Артиклі — застаріла сторінка', description_uk: 'Стара сторінка.' },
+    },
+  ];
+  const section = sectionsFor(entries, [{ key: 'nouns', uk: 'Іменники' }])[0];
+  assert.deepEqual(section.topics.map((topic) => topic.title), ['Артиклі']);
+  assert.equal(catCountsFor(entries).nouns, 1);
+  assert.deepEqual(topicsFor(entries, 'nouns').map((topic) => topic.title), ['Артиклі']);
+  assert.deepEqual(relatedFor(entries, 'nouns', ['definite-articles']), []);
 });

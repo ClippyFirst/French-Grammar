@@ -28,37 +28,37 @@ tags: []
 
 Після складеного прийменникового виразу треба зберігати його структуру:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*la maison à côté de laquelle...*  
+*le projet au sujet duquel...*  
+*la personne auprès de laquelle...*
 
-Не можна механічно замінювати весь вираз на просте §§MDEMPH0§§ або §§MDEMPH1§§.
+Не можна механічно замінювати весь вираз на просте **auquel** або **dont**.
 
 ## 1. À côté de
 
-§§MDEMPH0§§
+*La maison à côté de laquelle il habite.*
 
 Розбір:
 
-§§MDEMPH0§§.
+**à côté de + laquelle**.
 
 ## 2. Près de
 
-§§MDEMPH0§§
+*Le village près duquel nous travaillons.*
 
 Чоловічий однина:
 
-§§MDEMPH0§§.
+**près de + lequel → près duquel**.
 
 ## 3. Au sujet de
 
-§§MDEMPH0§§
+*Les questions au sujet desquelles nous discutons.*
 
-Тут §§MDEMPH0§§ — складений прийменниковий вираз.
+Тут *au sujet de* — складений прийменниковий вираз.
 
 ## 4. Auprès de
 
-§§MDEMPH0§§
+*La personne auprès de laquelle il travaille.*
 
 Прийменникова група не зникає після вибору relative.
 
@@ -66,37 +66,37 @@ tags: []
 
 З простим прийменником:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*avec lequel*  
+*sur laquelle*  
+*pour lesquels*
 
 Зі складеним:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§.
+*à côté duquel*  
+*près de laquelle*.
 
 Структуру потрібно аналізувати цілком.
 
 ## 6. Чому не завжди dont
 
-§§MDEMPH0§§ добре працює, коли залежність безпосередньо пов’язана з §§MDEMPH1§§:
+**Dont** добре працює, коли залежність безпосередньо пов’язана з **de**:
 
-§§MDEMPH0§§.
+*le livre dont je parle*.
 
-Але в §§MDEMPH0§§ прийменниковий вираз §§MDEMPH1§§ має власне значення, тому заміна на §§MDEMPH2§§ змінює структуру.
+Але в *la maison à côté de laquelle...* прийменниковий вираз *à côté de* має власне значення, тому заміна на *dont* змінює структуру.
 
 ## Алгоритм
 
 1. Виділи весь прийменниковий вираз.
 2. Не відкидай його початкову частину.
 3. Визнач рід і число антецедента.
-4. Узгодь §§MDEMPH0§§.
-5. Застосуй злиття §§MDEMPH0§§ тощо, якщо воно потрібне.
+4. Узгодь *lequel*.
+5. Застосуй злиття **de + lequel → duquel** тощо, якщо воно потрібне.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La table à côté de ___ je suis assis.* → **laquelle**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le bâtiment près de ___ ils travaillent.* → **duquel**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les sujets au sujet de ___ nous parlons.* → **desquels**.
