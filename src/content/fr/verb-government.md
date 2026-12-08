@@ -62,7 +62,7 @@ tags: []
 
 **réussir à + infinitif** → *Elle réussit à comprendre.*
 
-**avoir besoin de + nom** → *J'ai besoin de temps.*
+**avoir besoin de + nom** → *J'ai besoin de temps.* (окрема іменна конструкція з опорним дієсловом *avoir*, а не прийменникове керування лексичного дієслова).
 
 **attendre + COD** → *J'attends le bus.*
 
