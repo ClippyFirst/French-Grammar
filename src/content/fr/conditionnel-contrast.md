@@ -52,7 +52,7 @@ tags: []
 
 ## 2. Conditionnel passé
 
-> *J'aurais accepté si tu m'avais proposé.*
+> *J'aurais accepté si tu me l'avais proposé.*
 
 > *Я б погодився, якби ти запропонував.*
 
