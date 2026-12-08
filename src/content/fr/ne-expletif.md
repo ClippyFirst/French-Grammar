@@ -16,7 +16,7 @@ register: neutral
 variety: [FR]
 status: review
 contrastive_uk: high
-sources: ["Académie française — Questions de langue", "Académie française — « Je crains qu’il ne mente »"]
+sources: ["Académie française — « Sans que »: https://www.academie-francaise.fr/sans-que", "Académie française — Questions de langue", "Académie française — « Je crains qu’il ne mente »"]
 formula: false
 toc: true
 featured: false
@@ -89,15 +89,23 @@ variant: []
 
 ## 4. Sans que
 
-**Sans que** саме по собі не вимагає заперечення:
+**Sans que** саме по собі не вимагає *ne*:
 
 > **Il est parti sans que personne s’y oppose.**
 
-У контексті, де вже є заперечення, *ne explétif* може з’являтися в підрядній:
+За роз'ясненням Académie française, *ne explétif* у підрядній із **sans que** можливе, коли вся конструкція входить до заперечного контексту. Воно необов'язкове; вживання рекомендоване в підтримуваному / формальному регістрі:
 
-> **Il ne part jamais sans qu’on ne l’accompagne.**
+> **Il ne vient jamais sans qu’on l’en ait prié.**
+>
+> **Il ne vient jamais sans qu’on ne l’en ait prié.**
 
-Тут потрібно аналізувати всю конструкцію, а не сприймати кожне *ne* як окреме заперечення.
+Обидва варіанти правильні. Натомість у стверджувальному головному реченні додавати *ne* після **sans que** не слід:
+
+> **Il vient sans qu’on l’en ait prié.**
+>
+> ❌ *Il vient sans qu’on ne l’en ait prié.*
+
+Отже, визначайте не лише сполучник, а й полярність головної частини. [Académie française — « Sans que »](https://www.academie-francaise.fr/sans-que).
 
 ## 5. Українсько-французький контраст
 
