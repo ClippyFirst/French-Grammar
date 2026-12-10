@@ -446,17 +446,6 @@ Subjonctif passé не обмежується «минулим часом» у �
 - Коли підмети збігаються, часто природніший інфінітив.
 - Аналізуйте цілу конструкцію, а не перекладайте окреме українське слово.
 
-## Пов'язані теми
-
-- [Présent](./present)
-- [Conditionnel présent](./conditionnel-present)
-- [Si + temps: умовні конструкції](./si-clauses)
-- [Заперечення](./negation)
-- [Питання](./questions)
-- [Відносні речення](./relative-clauses)
-- [Підрядність](./complex-sentences)
-- [Інфінітив](./infinitive)
-
 ## Джерела й примітки
 
 - [Académie française — Faire que… suivi de l'indicatif ou du subjonctif ?](https://www.academie-francaise.fr/faire-que-suivi-de-lindicatif-ou-du-subjonctif)
