@@ -12,7 +12,7 @@ next: [imperative]
 aliases: [subjonctif, subjunctive, subjonctif présent, subjonctif passé, підрядний спосіб]
 tags: [subjonctif, підрядний спосіб, que, indicatif, mood, mode]
 level: B2
-depth: advanced
+depth: high
 register: neutral
 variety: [FR]
 contrastive_uk: high
