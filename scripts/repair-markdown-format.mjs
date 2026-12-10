@@ -44,6 +44,10 @@ function restoreInlineCode(value, parts) {
   return value.replace(/§§MDINLINE(\d+)§§/g, (_, index) => parts[Number(index)]);
 }
 
+function restoreEmphasis(value, parts) {
+  return value.replace(/§§MDEMPH(\d+)§§/g, (_, index) => parts[Number(index)]);
+}
+
 function repairHtmlInline(line) {
   return line.replace(/(<(?:p|span|div|li|td|th)(?:\s+[^>]*)?>)(.*?)(<\/(?:p|span|div|li|td|th)>)/g, (full, open, inner, close) => {
     if (!/[*_]{1,2}\S/.test(inner)) return full;
@@ -75,7 +79,8 @@ export function repairLine(line) {
     .replace(/(?<!_)_([ \t]+)([^_\n]*?)_(?!_)/g, '_$2_')
     .replace(/(?<!_)_([^_\n]*?)([ \t]+)_(?!_)/g, '_$1_');
   value = restoreInlineCode(value, protectedLine.parts);
-  return repairHtmlInline(value);
+  value = repairHtmlInline(value);
+  return restoreEmphasis(value, emphasisParts);
 }
 
 export function repairSource(source) {
