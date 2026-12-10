@@ -77,7 +77,7 @@ sources: []
 
 <div class="example">
   <p class="fr">la langue française — (не капіталізується)**</p>
-  <p class="uk"> *французька мова* — (не капіталізується)**</p>
+  <p class="uk"> undefined — (не капіталізується)**</p>
 </div>
 
 ### 4. Ролі та титули
@@ -86,13 +86,13 @@ sources: []
 
 <div class="example">
   <p class="fr">**Président** Macron — *Президент* Макрон</p>
-  <p class="uk"> **Le président** Macron — *le président* перед ім'яном**</p>
+  <p class="uk"> undefined Macron — undefined перед ім'яном**</p>
 </div>
 
 Але якщо роль використовується **не як ім'я**, вона не капіталізується:
 
 <div class="example">
-  <p class="fr">le **président** parle — *президент* розмовляє (не капіталізується)**</p>
+  <p class="fr">le undefined parle — undefined розмовляє (не капіталізується)**</p>
   <p class="uk"> *президент* *розмовляє* — *не* *капіталізується*</p>
 </div>
 
@@ -103,8 +103,8 @@ sources: []
 Назви книг, фільмів, пісень **завжди** капіталізуються:
 
 <div class="example">
-  <p class="fr">**Les Misérables** — роман Віктора Гюго.**</p>
-  <p class="uk"> *Бідні люди* — роман **Віктора Гюго**.**</p>
+  <p class="fr">undefined — роман Віктора Гюго.**</p>
+  <p class="uk"> undefined — роман undefined.**</p>
 </div>
 
 ### 2. В документах та офіційних текстах
@@ -113,14 +113,14 @@ sources: []
 
 <div class="example">
   <p class="fr">**Professeur** **Martin** enseigne le français.</p>
-  <p class="uk"> *Професор* *Мартін* *викладає* *французьку*.**</p>
+  <p class="uk"> undefined undefined undefined undefined.**</p>
 </div>
 
 ## Винятки
 
 > ⚠️ **Не капіталізуються**:
 > - Загальні назви (le **chat**, le **chien**)
-- Посади, коли вони стоять після імені: *Martin, **professeur**...*
+- Посади, коли вони стоять після імені: *Martin, §§MDEMPH0§§...*
 - Абстрактні 이론 (le **bonheur**, le **temps**)
 
 > 💡 У французькій **не капіталізується** назва **Речи** та **Біблії**, коли вони використовуються як **загальні назви**.
@@ -128,7 +128,7 @@ sources: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *le Professeur Martin* (капіталізація Professeur, коли вона стоїть після імені)**</p>
-  <p class="right">✅ *le professeur Martin* (без капіталізації)**</p>
+  <p class="wrong">❌ undefined (капіталізація Professeur, коли вона стоїть після імені)**</p>
+  <p class="right">✅ undefined (без капіталізації)**</p>
   <p class="why">У французькій роль капіталізується **тільки** коли стоїть **перед** ім'я. Якщо після, вона пишеся з малої літери.</p>
 </div>

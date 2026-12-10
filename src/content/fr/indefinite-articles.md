@@ -65,7 +65,7 @@ tags: []
 
 <div class="example">
   <p class="fr">**un** ami → **des** amis</p>
-  <p class="uk"> **один** друг → **кілька** друзів**</p>
+  <p class="uk"> undefined друг → undefined друзів**</p>
 </div>
 
 > ⚠️ Але після *de* (випадково, *des* стає *de* у розмовній мові через елізіон).
@@ -75,29 +75,29 @@ tags: []
 ### 1. Один невизначений предмет
 
 <div class="example">
-  <p class="fr">J'ai acheté **un livre**. → *Я купив **одну книгу**.* (номінатив)</p>
-  <p class="uk"> *Я купив **одну книгу**.* (без артикла у українській)**</p>
+  <p class="fr">J'ai acheté **un livre**. → *Я купив §§MDEMPH1§§.* (номінатив)</p>
+  <p class="uk"> undefined (без артикла у українській)**</p>
 </div>
 
 ### 2. Певність у розмові
 
 <div class="example">
-  <p class="fr">Je veux **une** tasse de thé. → *Я хочу **чашку** чаю.*</p>
-  <p class="uk"> *Я хочу **чашку** чаю.* (без артикла)**</p>
+  <p class="fr">Je veux **une** tasse de thé. → *Я хочу §§MDEMPH1§§ чаю.*</p>
+  <p class="uk"> undefined (без артикла)**</p>
 </div>
 
 ### 3. Професія та ролі
 
 <div class="example">
-  <p class="fr">C'est **un** professeur. → *Це **вчитель**.*</p>
-  <p class="uk"> *Це **вчитель**.* (в українській без артикла)**</p>
+  <p class="fr">C'est **un** professeur. → *Це §§MDEMPH1§§.*</p>
+  <p class="uk"> undefined (в українській без артикла)**</p>
 </div>
 
 ### 4. Одиниці вимірювання
 
 <div class="example">
-  <p class="fr">C'est **un** kilogramme de pommes. → *Це **один кілограм** яблук.*</p>
-  <p class="uk"> *Це **кілограм** яблук.* (в українській часто без артикла)**</p>
+  <p class="fr">C'est **un** kilogramme de pommes. → *Це §§MDEMPH1§§ яблук.*</p>
+  <p class="uk"> undefined (в українській часто без артикла)**</p>
 </div>
 
 ## Порівняння
@@ -122,15 +122,15 @@ tags: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *J'ai un amis* (не відповідність роду іменника та артикла)**</p>
-  <p class="right">✅ *J'ai **un** ami* (чоловічий рід → *un*) або *J'ai **des** amis* (множина)**</p>
+  <p class="wrong">❌ undefined (не відповідність роду іменника та артикла)**</p>
+  <p class="right">✅ undefined (чоловічий рід → undefined) або undefined (множина)**</p>
   <p class="why">Слово *ami* (друг) має **чоловічий рід**, тому перед ним стоїть *un*.
     Якщо кажете про кількох друзів, вживайте *des* (множина).**</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ *Une**s** livres* (намагання сформувати множину від *une*)**</p>
-  <p class="right">✅ *des livres* (множина від *un* чи *une* → *des*)**</p>
+  <p class="wrong">❌ undefined (намагання сформувати множину від undefined)**</p>
+  <p class="right">✅ undefined (множина від undefined чи undefined → undefined)**</p>
   <p class="why">У французькій неозначний артикл у множині завжди *des*,
     незалежно від роду у однині.</p>
 </div>

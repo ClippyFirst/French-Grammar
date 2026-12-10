@@ -55,11 +55,11 @@ sources: []
 Більшість міст називаються **без артикла**:
 
 <div class="example">
-  <p class="fr">à **Paris**, à **Lyon**, à **Marseille** (без артикла)**</p>
-  <p class="uk"> **у** Паріж, **у** Ліон, **у** Марсель (без артикла)**</p>
+  <p class="fr">à undefined, à undefined, à undefined (без артикла)**</p>
+  <p class="uk"> undefined Паріж, undefined Ліон, undefined Марсель (без артикла)**</p>
 </div>
 
-> ⚠️ Але деякі міста мають артикл: *le **Mans***, *la **Rochelle***, *la **Roche-sur-Yon***.
+> ⚠️ Але деякі міста мають артикл: *le §§MDEMPH0§§*, *la §§MDEMPH1§§*, *la §§MDEMPH2§§*.
 
 ### 2. Країни
 
@@ -79,8 +79,8 @@ sources: []
 Острови часто мають артикл:
 
 <div class="example">
-  <p class="fr">**l'** Île de **la** Cité (Острови **Святої** України... уявні назви)**</p>
-  <p class="uk"> **Острови** **Святої** **України**...**</p>
+  <p class="fr">undefined Île de undefined Cité (Острови undefined України... уявні назви)**</p>
+  <p class="uk"> undefined undefined undefined...**</p>
 </div>
 
 > ⚠️ *l'Île* (з великої літери) — це **l'** + *Île* (жіночий рід).
@@ -99,20 +99,20 @@ sources: []
 ### 1. Вираження "у/в" з приєднанням
 
 <div class="example">
-  <p class="fr">Je vais **à Paris**. → *Я іду **в** Паріж.*</p>
-  <p class="uk"> *Я іду **в** Паріж*</p>
+  <p class="fr">Je vais **à Paris**. → *Я іду §§MDEMPH1§§ Паріж.*</p>
+  <p class="uk"> *Я іду §§MDEMPH0§§ Паріж*</p>
 </div>
 
 <div class="example">
-  <p class="fr">Nous sommes **au Canada**. → *Ми **у** Канаді.*</p>
-  <p class="uk"> *Ми **у** Канаді* (**у** + артикл **au** = до + le)**</p>
+  <p class="fr">Nous sommes **au Canada**. → *Ми §§MDEMPH1§§ Канаді.*</p>
+  <p class="uk"> undefined (undefined + артикл undefined = до + le)**</p>
 </div>
 
 ### 2. Вирази "з" з приєднанням
 
 <div class="example">
-  <p class="fr">C'est **de la** France. → *Це **з** Франції.*</p>
-  <p class="uk"> *Це **з** Франції* (**de** + **la** = **de la**)**</p>
+  <p class="fr">C'est **de la** France. → *Це §§MDEMPH1§§ Франції.*</p>
+  <p class="uk"> undefined (undefined + undefined = undefined)**</p>
 </div>
 
 ## Порівняння
@@ -138,20 +138,20 @@ sources: []
 | La Baule | La |
 
 > ⚠️ Перед назвами островів у Південній Франції часто артикл опускається:
-> *à La Grande-Motte* → *à **La** Grande-Motte*
+> *à La Grande-Motte* → *à §§MDEMPH0§§ Grande-Motte*
 
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *à **la** Paris* (додавання жіночого артикла перед містом)**</p>
-  <p class="right">✅ *à **Paris***</p>
+  <p class="wrong">❌ undefined (додавання жіночого артикла перед містом)**</p>
+  <p class="right">✅ *à §§MDEMPH0§§*</p>
   <p class="why">Перед більшістю міст у французькій **не використовується** артикл.
     Слово *Paris* має чоловічий рід, але перед назвою міста артикл опускається.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ ***de** France* (опускання приєднання *en* перед Францією)**</p>
-  <p class="right">✅ ***en** France*</p>
+  <p class="wrong">❌ undefined (опускання приєднання undefined перед Францією)**</p>
+  <p class="right">✅ *§§MDEMPH0§§ France*</p>
   <p class="why">Перед назвами країн жіночого роду використовується **en**,
     а не просто *de* або жодне артикла. *En France* означає 'у Франції'.</p>
 </div>

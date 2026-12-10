@@ -69,7 +69,7 @@ tags: []
 
 <div class="example">
   <p class="fr">J'ai acheté **un livre**. **Le livre** est rouge.</p>
-  <p class="uk"> *Я купив **одну книгу**. **Ця книга** червона.*</p>
+  <p class="uk"> *Я купив §§MDEMPH0§§. §§MDEMPH1§§ червона.*</p>
 </div>
 
 > Українська може сказати просто *книга червона*, але у французькій артикл **обов'язковий**.
@@ -91,8 +91,8 @@ tags: []
 ### 4. Назви предметів загалом
 
 <div class="example">
-  <p class="fr">J'aime **les** pommes. (люблю яблука загалом, а не певні яблука)**</p>
-  <p class="uk"> *Люблю **яблука**.* (без артикла у українській)**</p>
+  <p class="fr">J'aime undefined pommes. (люблю яблука загалом, а не певні яблука)**</p>
+  <p class="uk"> undefined (без артикла у українській)**</p>
 </div>
 
 ## Порівняння
@@ -117,14 +117,14 @@ tags: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *Je aime le pomme* (намагання використати *le* з жіночим іменником)**</p>
-  <p class="right">✅ *J'aime **la** pomme.* (жіночий рід → *la*)</p>
+  <p class="wrong">❌ undefined (намагання використати undefined з жіночим іменником)**</p>
+  <p class="right">✅ *J'aime §§MDEMPH0§§ pomme.* (жіночий рід → *la*)</p>
   <p class="why">Слово *pomme* (яблуко) має **жіночий рід**, тому потрібен артикл *la*,
     а не *le*. Артикл повинен відповідати реду іменника.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ Український відповідник типу *книга червона* → *livre est rouge* (без артикла)**</p>
+  <p class="wrong">❌ Український відповідник типу undefined → undefined (без артикла)**</p>
   <p class="right">✅ *le livre est rouge*</p>
   <p class="why">У французькій артикл **обов'язковий** перед іменником навіть у другому
     випадку. його немає в українській, тому це типова помилка.</p>

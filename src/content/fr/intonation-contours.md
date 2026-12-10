@@ -58,7 +58,7 @@ tags: []
 
 Просодичне виділення може підкреслити контраст:
 
-> *Je veux le billet de **LUNDI**, pas de mardi.*
+> *Je veux le billet de §§MDEMPH0§§, pas de mardi.*
 
 Фокус може супроводжуватися змінами висоти, тривалості та інтенсивності.
 

@@ -79,7 +79,7 @@ tags: []
 
 <div class="example">
   <p class="fr">de + **eau** → **d'eau** [do] → **de l'eau** [də.lo] — *вода*</p>
-  <p class="uk"> *de + **вода** → **d'вода** → **de l'вода** — *вода*</p>
+  <p class="uk"> *de + undefined → undefined → undefined — undefined</p>
 </div>
 
 ### Множина: des
@@ -87,7 +87,7 @@ tags: []
 Перед множиною *de + les* → **des**:
 
 <div class="example">
-  <p class="fr">de + **les** amis → **des** amis — *друзі* (декілька)**</p>
+  <p class="fr">de + undefined amis → undefined amis — undefined (декілька)**</p>
   <p class="uk"> *de + **друзі** → **des** друзі — *друзі* (декілька)**</p>
 </div>
 
@@ -96,20 +96,20 @@ tags: []
 ### 1. З немодічними іменниками
 
 <div class="example">
-  <p class="fr">Je veux **du** fromage. → *Я хочу **трохи** сиру.*</p>
-  <p class="uk"> *Я хочу **трохи** сиру.* (без артикла у українській)**</p>
+  <p class="fr">Je veux **du** fromage. → *Я хочу §§MDEMPH1§§ сиру.*</p>
+  <p class="uk"> undefined (без артикла у українській)**</p>
 </div>
 
 <div class="example">
-  <p class="fr">Il n'y a pas **de** lait. → *Немає **молока**.*</p>
-  <p class="uk"> *Немає **молока**.*</p>
+  <p class="fr">Il n'y a pas **de** lait. → *Немає §§MDEMPH1§§.*</p>
+  <p class="uk"> *Немає §§MDEMPH0§§.*</p>
 </div>
 
 ### 2. З розделяними іменниками у невизначеній кількості
 
 <div class="example">
-  <p class="fr">Je mange **des** pommes. → *Я їм **декілька** яблук.* (а не всі)**</p>
-  <p class="uk"> *Я їм **декілька** яблук.*</p>
+  <p class="fr">Je mange undefined pommes. → undefined (а не всі)**</p>
+  <p class="uk"> *Я їм §§MDEMPH0§§ яблук.*</p>
 </div>
 
 ## Порівняння
@@ -125,24 +125,24 @@ tags: []
 ## Винятки
 
 > ⚠️ У розмовній мові *de* часто **випадає** перед партиційним артиклом:
-> *Je veux **du** fromage* → чути *Je veux **d'**fromage* або *Je veux fromage*.
+> *Je veux §§MDEMPH0§§ fromage* → чути *Je veux §§MDEMPH1§§fromage* або *Je veux fromage*.
 
 > ⚠️ Після **ні** (заперечення) партиційний артикл замінюється на **de**:
-> *Je ne veux **pas du** fromage* → *Je ne veux **pas de** fromage*.
+> *Je ne veux §§MDEMPH0§§ fromage* → *Je ne veux §§MDEMPH1§§ fromage*.
 > Це правило розглядається в темі: [Заперечення](/fr/negation/).
 
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *Je veux une fromage* (спроба використати *une* з немодічним іменником)**</p>
-  <p class="right">✅ *Je veux **du** fromage.* (немодічний іменник → *du*)</p>
+  <p class="wrong">❌ undefined (спроба використати undefined з немодічним іменником)**</p>
+  <p class="right">✅ *Je veux §§MDEMPH0§§ fromage.* (немодічний іменник → *du*)</p>
   <p class="why">Сірка (*fromage*) є **немодічним** іменником (не лічильним).
     Перед ним завжди використовується **du/du/de la/de l'**, а не *un/une*.</p>
 </div>
 
 <div class="mistake">
-  <p class="wrong">❌ *Je ne mange pas du fromage* (партиційний артикл після не в запереченні)**</p>
-  <p class="right">✅ *Je ne mange **pas de** fromage.* (після *pas* → *de*, а не *du*)</p>
+  <p class="wrong">❌ undefined (партиційний артикл після не в запереченні)**</p>
+  <p class="right">✅ *Je ne mange §§MDEMPH0§§ fromage.* (після *pas* → *de*, а не *du*)</p>
   <p class="why">У запереченні після *ne...pas* партиційний артикл завжди стає *de*.
     Це обов'язкове правило французької мови.</p>
 </div>

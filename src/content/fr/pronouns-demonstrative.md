@@ -65,8 +65,8 @@ aliases: []
 
 Порівняйте:
 
-- *Je prends **ce livre**.*
-- *Je prends **celui-ci**.*
+- *Je prends §§MDEMPH0§§.*
+- *Je prends §§MDEMPH0§§.*
 
 У першому реченні **ce** супроводжує іменник. У другому **celui** сам є займенником.
 
@@ -191,9 +191,9 @@ aliases: []
 
 Приклади:
 
-- *Je comprends **ce qui** se passe.*
-- *Je sais **ce que** tu veux.*
-- *Je sais **ce dont** tu as besoin.*
+- *Je comprends §§MDEMPH0§§ se passe.*
+- *Je sais §§MDEMPH0§§ tu veux.*
+- *Je sais §§MDEMPH0§§ tu as besoin.*
 
 Не перекладайте всі три форми одним українським «що»: визначайте синтаксичну функцію.
 
@@ -201,8 +201,8 @@ aliases: []
 
 Порівняйте:
 
-- *Je prends **celui qui** est sur la table.*
-- *Je comprends **ce qui** est important.*
+- *Je prends §§MDEMPH0§§ est sur la table.*
+- *Je comprends §§MDEMPH0§§ est important.*
 
 **Celui** відсилає до конкретного референта чоловічого роду:
 

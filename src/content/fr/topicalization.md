@@ -118,11 +118,11 @@ tags: []
 
 Фокус може бути на *hier*:
 
-> *Le rapport, Marie l’a lu **hier**.*
+> *Le rapport, Marie l’a lu §§MDEMPH0§§.*
 
 Якщо ж мовець виправляє особу:
 
-> *Le rapport, c’est **Paul** qui l’a lu.*
+> *Le rapport, c’est §§MDEMPH0§§ qui l’a lu.*
 
 тематична організація та фокус можуть співіснувати.
 

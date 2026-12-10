@@ -52,12 +52,12 @@ sources: []
 
 <div class="example">
   <p class="fr">Tu viens ? → (Ти прийдеш?)**</p>
-  <p class="uk"> *Ти прийдеш?* → (питальне)**</p>
+  <p class="uk"> undefined → (питальне)**</p>
 </div>
 
 <div class="example">
   <p class="fr">Quel spectaculaire ! → (Який гучний!)**</p>
-  <p class="uk"> *Який гучний спектакль!* → (екскламація)**</p>
+  <p class="uk"> undefined → (екскламація)**</p>
 </div>
 
 ### Кома та крапка з комою
@@ -88,7 +88,7 @@ sources: []
 
 <div class="example">
   <p class="fr">J'ai lu le livre de « Victor Hugo » hier.</p>
-  <p class="uk"> *Я прочитав книгу **Віктора Гюго** вчора.*</p>
+  <p class="uk"> *Я прочитав книгу §§MDEMPH0§§ вчора.*</p>
 </div>
 
 > 💡 Україномовному учню важливо: українська також використовує кутові лапки, але з іншими правилами щодо пробілів. У французькій **з переднього боку** ставиться пробіл, а з бокового боку — ні.
@@ -114,7 +114,7 @@ sources: []
 
 <div class="example">
   <p class="fr">Tu viens ? — Oui, je viens !</p>
-  <p class="uk"> *Ти прийдеш ? — Так, * — я прийду !*</p>
+  <p class="uk"> *Ти прийдеш ? — Так, undefined</p>
 </div>
 
 > ✍️ Це **не** застосовується в українській мові — українська не ставить пробіли перед цими знаками.
@@ -128,7 +128,7 @@ sources: []
 ## Типові помилки
 
 <div class="mistake">
-  <p class="wrong">❌ *Tu viens?* — пробіл перед *?* відсутній**</p>
-  <p class="right">✅ *Ти прийдеш ?* — пробіл є**</p>
+  <p class="wrong">❌ undefined — пробіл перед undefined відсутній**</p>
+  <p class="right">✅ undefined — пробіл є**</p>
   <p class="why">У французькій мові перед *?* та *!* завжди ставиться пробіл. Це необов'язкова правило типографії.</p>
 </div>

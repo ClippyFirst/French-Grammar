@@ -122,11 +122,11 @@ tags: []
 
 Фокус може бути **вузьким**, коли виділяється конкретний компонент:
 
-> *Qui a appelé ? — **Paul** a appelé.*
+> *Qui a appelé ? — §§MDEMPH0§§ a appelé.*
 
 Або **ширшим**, коли релевантною є ціла предикація:
 
-> *Qu’est-ce qui s’est passé ? — **Paul a appelé Marie hier**.*
+> *Qu’est-ce qui s’est passé ? — §§MDEMPH0§§.*
 
 Межі широкого фокусу залежать від контексту й просодії.
 
