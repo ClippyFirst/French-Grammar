@@ -32,24 +32,24 @@ tags: []
 
 Прямий додаток приєднується без прийменника:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je lis le livre.**
+> **J'attends le train.**
 
 ## COI
 
 Непрямий додаток вводиться прийменником:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Je parle à Marie.**
+> **Je parle de ce problème.**
 
 ## Valence frame
 
 Порівняйте:
 
-> §§MDEMPH0§§ — може не мати додатка;
-> §§MDEMPH0§§ — модель із COD;
-> §§MDEMPH0§§ — модель із à;
-> §§MDEMPH0§§ — два комплементи.
+> **dormir** — може не мати додатка;
+> **lire quelque chose** — модель із COD;
+> **répondre à quelqu'un** — модель із à;
+> **donner quelque chose à quelqu'un** — два комплементи.
 
 Отже, дієслово визначає не лише значення, а й синтаксичну рамку.
 

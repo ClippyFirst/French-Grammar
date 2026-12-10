@@ -26,65 +26,65 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ та споріднені форми походять від §§MDEMPH1§§:
+**Auquel** та споріднені форми походять від **à + lequel**:
 
-- §§MDEMPH0§§ = à + lequel;
-- §§MDEMPH0§§ = à + lesquels;
-- §§MDEMPH0§§ = à + lesquelles;
-- §§MDEMPH0§§ зберігається як окрема форма.
+- *auquel* = à + lequel;
+- *auxquels* = à + lesquels;
+- *auxquelles* = à + lesquelles;
+- *à laquelle* зберігається як окрема форма.
 
 Приклади:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Le projet auquel je pense...*  
+*Les projets auxquels je pense...*  
+*La question à laquelle je réponds...*
 
 ## 1. Чоловічий рід
 
 Однина:
 
-§§MDEMPH0§§
+*à + lequel → auquel*
 
-§§MDEMPH0§§
+*Le problème auquel je pense est complexe.*
 
 Множина:
 
-§§MDEMPH0§§
+*à + lesquels → auxquels*
 
-§§MDEMPH0§§
+*Les problèmes auxquels nous réfléchissons...*
 
 ## 2. Жіночий рід
 
 Однина:
 
-§§MDEMPH0§§
+*à laquelle*
 
-§§MDEMPH0§§
+*La question à laquelle je réponds...*
 
 Множина:
 
-§§MDEMPH0§§
+*auxquelles*
 
-§§MDEMPH0§§
+*Les questions auxquelles je réponds...*
 
 ## 3. Чому laquelle не стає «alaquelle»
 
-Скорочення стосується поєднання §§MDEMPH0§§, а не всіх форм §§MDEMPH1§§ однаково:
+Скорочення стосується поєднання **à + le/les**, а не всіх форм *lequel* однаково:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*auquel*  
+*auxquels*  
+*auxquelles*
 
 але:
 
-§§MDEMPH0§§.
+*à laquelle*.
 
 ## 4. Питання
 
 Форми можуть бути питальними:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Auquel penses-tu ?*  
+*Auxquels faites-vous référence ?*
 
 Референт має бути відомий із контексту.
 
@@ -92,33 +92,33 @@ tags: []
 
 Найчастіше в навчальних текстах зустрічаємо:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Le projet auquel je participe...*  
+*Les règles auxquelles il obéit...*
 
 Тут форма вводить відносну конструкцію.
 
 ## 6. Не плутати auquel і où
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*La ville où j’habite...*  
+*La ville à laquelle je pense...*
 
-Вибір визначається керуванням конкретної конструкції. Не можна замінювати §§MDEMPH0§§ на §§MDEMPH1§§ лише тому, що обидва можуть стосуватися місця або об'єкта.
+Вибір визначається керуванням конкретної конструкції. Не можна замінювати *auquel* на *où* лише тому, що обидва можуть стосуватися місця або об'єкта.
 
 ## Алгоритм
 
-1. Знайди конструкцію, яка вимагає §§MDEMPH0§§.
+1. Знайди конструкцію, яка вимагає **à**.
 2. Визнач референт.
-3. Чоловічий однина → §§MDEMPH0§§.
-4. Чоловічий множина → §§MDEMPH0§§.
-5. Жіночий однина → §§MDEMPH0§§.
-6. Жіночий множина → §§MDEMPH0§§.
+3. Чоловічий однина → **auquel**.
+4. Чоловічий множина → **auxquels**.
+5. Жіночий однина → **à laquelle**.
+6. Жіночий множина → **auxquelles**.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le principe auquel...* → **auquel**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les principes auxquels...* → **auxquels**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La règle à laquelle...* → **à laquelle**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les règles auxquelles...* → **auxquelles**.

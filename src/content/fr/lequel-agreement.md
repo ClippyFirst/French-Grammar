@@ -26,60 +26,60 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ узгоджується з референтом за §§MDEMPH1§§:
+**Lequel** узгоджується з референтом за **родом і числом**:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§.
+*le livre → lequel*  
+*la question → laquelle*  
+*les livres → lesquels*  
+*les questions → lesquelles*.
 
 Прийменник не змінює цього принципу.
 
 ## 1. Рід
 
-§§MDEMPH0§§
+*Laquelle des réponses est correcte ?*
 
-Референт §§MDEMPH1§§ жіночого роду → §§MDEMPH0§§.
+Референт *réponse* жіночого роду → **laquelle**.
 
-§§MDEMPH0§§
+*Lequel des livres préfères-tu ?*
 
-§§MDEMPH1§§ чоловічого роду → §§MDEMPH0§§.
+*livre* чоловічого роду → **lequel**.
 
 ## 2. Число
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Lesquels choisissez-vous ?*  
+*Lesquelles choisissez-vous ?*
 
 Форма множини вказує на кілька референтів.
 
 ## 3. Після прийменника
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Avec laquelle travailles-tu ?*  
+*Avec lesquels travailles-tu ?*
 
-Прийменник §§MDEMPH0§§ не визначає рід; його визначає референт.
+Прийменник **avec** не визначає рід; його визначає референт.
 
 ## 4. Злиті форми
 
-§§MDEMPH1§§ і §§MDEMPH2§§ поєднують прийменник §§MDEMPH0§§ з формами чоловічого роду.
+*auquel* і *auxquels* поєднують прийменник **à** з формами чоловічого роду.
 
-§§MDEMPH1§§ і §§MDEMPH2§§ поєднують §§MDEMPH0§§ з чоловічими формами.
+*duquel* і *desquels* поєднують **de** з чоловічими формами.
 
 Жіночі форми:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§.
+*à laquelle*  
+*de laquelle*  
+*auxquelles*  
+*desquelles*.
 
 ## 5. Антецедент і форма
 
 Порівняй:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*la proposition à laquelle...*  
+*les propositions auxquelles...*
 
-Не можна вибирати форму лише за найближчим словом, якщо воно не є референтом. Визнач, який саме іменник замінює §§MDEMPH0§§.
+Не можна вибирати форму лише за найближчим словом, якщо воно не є референтом. Визнач, який саме іменник замінює **lequel**.
 
 ## Алгоритм
 
@@ -87,12 +87,12 @@ tags: []
 2. Визнач його рід.
 3. Визнач число.
 4. Додай потрібний прийменник.
-5. Застосуй злиття для §§MDEMPH0§§, якщо потрібно.
+5. Застосуй злиття для **à/de**, якщо потрібно.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La règle selon ___...* → **laquelle**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les règles selon ___...* → **lesquelles**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le principe auquel...* → **auquel**.

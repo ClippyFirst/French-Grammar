@@ -28,84 +28,84 @@ tags: []
 ---
 # Уступка: exprimer la concession
 
-§§MDEMPH0§§ показує, що певний факт створює очікування одного результату, але фактичний результат інший.
+**Concession** показує, що певний факт створює очікування одного результату, але фактичний результат інший.
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit fatigué, il continue à travailler.**  
 > Хоча він втомлений, він продовжує працювати.
 
 ## Швидко
 
 Основні моделі:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **bien que + subjonctif**;
+- **quoique + subjonctif**;
+- **même si + indicatif**;
+- **malgré + GN**;
+- **en dépit de + GN**;
+- **avoir beau + infinitif**.
 
 ## Bien que
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit tard, nous continuons.**  
 > Хоча вже пізно, ми продовжуємо.
 
-> §§MDEMPH0§§  
+> **Bien qu'elle ait beaucoup travaillé, elle n'a pas terminé.**  
 > Хоча вона багато працювала, вона не закінчила.
 
-Після §§MDEMPH0§§ в стандартній конструкції вживається §§MDEMPH1§§.
+Після **bien que** в стандартній конструкції вживається **subjonctif**.
 
 ## Quoique
 
-> §§MDEMPH0§§  
+> **Quoique ce soit difficile, je vais essayer.**  
 > Хоча це складно, я спробую.
 
-§§MDEMPH0§§ близьке за значенням до §§MDEMPH1§§ і також керує subjonctif.
+**Quoique** близьке за значенням до **bien que** і також керує subjonctif.
 
 ## Même si
 
-> §§MDEMPH0§§  
+> **Même s'il est fatigué, il viendra.**  
 > Навіть якщо / навіть попри те, що він втомлений, він прийде.
 
-Після §§MDEMPH0§§ вживається §§MDEMPH1§§, а не subjonctif.
+Після **même si** вживається **indicatif**, а не subjonctif.
 
 ## Malgré / en dépit de
 
-> §§MDEMPH0§§  
+> **Malgré la pluie, nous sommes sortis.**  
 > Попри дощ, ми вийшли.
 
-> §§MDEMPH0§§  
+> **En dépit de ses difficultés, elle a continué.**  
 > Попри свої труднощі, вона продовжила.
 
 Після цих прийменникових конструкцій стоїть іменна група.
 
 ## Avoir beau
 
-> §§MDEMPH0§§  
+> **Il a beau être fatigué, il continue.**  
 > Хоч він і втомлений, він продовжує.
 
-§§MDEMPH0§§ підкреслює невідповідність між фактом і очікуваним результатом.
+**Avoir beau + infinitif** підкреслює невідповідність між фактом і очікуваним результатом.
 
 ## Порівняння
 
 | Конструкція | Керування |
 |---|---|
-| §§MDEMPH0§§ | subjonctif |
-| §§MDEMPH0§§ | subjonctif |
-| §§MDEMPH0§§ | indicatif |
-| §§MDEMPH0§§ | іменна група |
-| §§MDEMPH0§§ | іменна група |
-| §§MDEMPH0§§ | infinitif |
+| **bien que** | subjonctif |
+| **quoique** | subjonctif |
+| **même si** | indicatif |
+| **malgré** | іменна група |
+| **en dépit de** | іменна група |
+| **avoir beau** | infinitif |
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Bien qu'il est fatigué...*  
+✅ **Bien qu'il soit fatigué...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Même s'il soit fatigué...*  
+✅ **Même s'il est fatigué...**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§ / §§MDEMPH1§§
+❌ *Malgré il pleut...*  
+✅ **Malgré la pluie...** / **Bien qu'il pleuve...**
 
 ## Пов'язані теми
 

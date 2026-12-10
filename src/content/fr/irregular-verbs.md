@@ -30,18 +30,18 @@ variant: []
 
 Французькі «нерегулярні» дієслова не утворюють однієї граматичної групи. Нерегулярність може стосуватися основи, закінчень, чергування голосних і приголосних, participe passé, майбутньої основи або кількох рівнів одночасно.
 
-Тому ефективніше вчити не абстрактний список «неправильних дієслів», а §§MDEMPH0§§:
+Тому ефективніше вчити не абстрактний список «неправильних дієслів», а **моделі**:
 
-§§MDEMPH0§§.
+**дієслово → ключові основи → характерні форми → похідні → керування**.
 
 ## Що означає «нерегулярне»
 
 Наприклад:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **pouvoir → peux / pouvons / peuvent**;
+- **venir → viens / venons / viennent**;
+- **prendre → prends / prenons / prennent**;
+- **boire → bois / buvons / boivent**.
 
 У кожному випадку змінюється не одна й та сама частина слова.
 
@@ -49,35 +49,35 @@ variant: []
 
 ### 1. Кілька основ у présent
 
-> §§MDEMPH0§§
+> **venir → viens / venons / viennent**
 
-> §§MDEMPH0§§
+> **boire → bois / buvons / boivent**
 
 Тут різні форми потрібно засвоювати як частини однієї парадигми.
 
 ### 2. Нерегулярна основа futur
 
-> §§MDEMPH0§§
+> **venir → je viendrai**
 
-> §§MDEMPH0§§
+> **tenir → je tiendrai**
 
-> §§MDEMPH0§§
+> **aller → j’irai**
 
-> §§MDEMPH0§§
+> **pouvoir → je pourrai**
 
 Тому форма futur не завжди виводиться простим додаванням закінчення до інфінітива.
 
 ### 3. Нерегулярний participe passé
 
-> §§MDEMPH0§§
+> **prendre → pris**
 
-> §§MDEMPH0§§
+> **mettre → mis**
 
-> §§MDEMPH0§§
+> **voir → vu**
 
-> §§MDEMPH0§§
+> **boire → bu**
 
-> §§MDEMPH0§§
+> **écrire → écrit**
 
 У складених часах саме participe passé часто є окремою формою, яку потрібно запам'ятати.
 
@@ -85,11 +85,11 @@ variant: []
 
 Дієслова можуть утворювати сімейства:
 
-> §§MDEMPH0§§
+> **prendre → apprendre → comprendre → reprendre**
 
-> §§MDEMPH0§§
+> **mettre → permettre → promettre → transmettre**
 
-> §§MDEMPH0§§
+> **venir → devenir → revenir → parvenir**
 
 Це дає можливість вивчати не сотні окремих форм, а повторювані моделі.
 
@@ -99,7 +99,7 @@ variant: []
 
 III група містить дуже різні підмоделі.
 
-> §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§, §§MDEMPH3§§, §§MDEMPH4§§
+> **prendre**, **mettre**, **venir**, **voir**, **boire**
 
 усі належать до III групи, але не мають однієї парадигми.
 
@@ -126,7 +126,7 @@ III група містить дуже різні підмоделі.
 
 Наприклад:
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
+**venir** → *je viens, nous venons, ils viennent, venu, je viendrai*.
 
 ## Українська перспектива
 
@@ -134,27 +134,27 @@ III група містить дуже різні підмоделі.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *nous prennons*  
+✅ **nous prenons**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *j’ai prend*  
+✅ **j’ai pris**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *ils buvent*  
+✅ **ils boivent**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *j’allerai*  
+✅ **j’irai**
 
 ## Практична перевірка
 
 Для кожного нового дієслова назвіть:
 
-§§MDEMPH0§§
+**je — nous — ils — participe passé — futur**
 
 Наприклад:
 
-§§MDEMPH0§§
+**mettre → mets — mettons — mettent — mis — mettrai**
 
 Це швидше виявляє модель, ніж заучування лише інфінітива.
 

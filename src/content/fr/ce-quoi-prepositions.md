@@ -28,55 +28,55 @@ tags: []
 ---
 # Ce à quoi, ce sur quoi та інші конструкції
 
-Коли відносна конструкція не має звичайного іменника-antecedent, а залежність вимагає прийменника, використовуються моделі §§MDEMPH0§§ або усталені конструкції з §§MDEMPH1§§.
+Коли відносна конструкція не має звичайного іменника-antecedent, а залежність вимагає прийменника, використовуються моделі **ce + préposition + lequel/quoi** або усталені конструкції з **quoi**.
 
 ## Ce à quoi
 
-> §§MDEMPH0§§  
+> **Voilà ce à quoi je pense.**  
 > Ось про що я думаю.
 
 Вихідна конструкція:
 
-> §§MDEMPH0§§
+> **Je pense à quelque chose.**
 
-Тому використовується §§MDEMPH0§§.
+Тому використовується **à**.
 
 ## Ce sur quoi
 
-> §§MDEMPH0§§  
+> **C'est ce sur quoi nous travaillons.**  
 > Це те, над чим ми працюємо.
 
 Вихідна модель:
 
-> §§MDEMPH0§§
+> **Nous travaillons sur quelque chose.**
 
 ## Ce avec quoi
 
-> §§MDEMPH0§§  
+> **Voici ce avec quoi je travaille.**  
 > Ось те, за допомогою чого я працюю.
 
 ## Ce pour quoi
 
-> §§MDEMPH0§§  
+> **Je comprends ce pour quoi il se bat.**  
 > Я розумію, заради чого / за що він бореться.
 
 ## Вибір прийменника
 
 Не визначайте форму лише за українським «що». Спочатку встановіть французьке керування:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **penser à** → **ce à quoi**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **travailler sur** → **ce sur quoi**
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **avoir besoin de** → **ce dont**
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *ce à que je pense*  
+✅ **ce à quoi je pense**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *ce sur que nous travaillons*  
+✅ **ce sur quoi nous travaillons**
 
 ## Пов'язані теми
 

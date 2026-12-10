@@ -28,36 +28,36 @@ variant: []
 
 ## Швидко
 
-§§MDEMPH0§§ — нерегулярне дієслово III групи зі значенням «пити». У présent воно має різні основи:
+**Boire** — нерегулярне дієслово III групи зі значенням «пити». У présent воно має різні основи:
 
-§§MDEMPH0§§
+**boi- / buv- / boiv-**
 
-> §§MDEMPH0§§ — Я п'ю воду.
+> **Je bois de l’eau.** — Я п'ю воду.
 
-> §§MDEMPH0§§ — Ми п'ємо воду.
+> **Nous buvons de l’eau.** — Ми п'ємо воду.
 
-> §§MDEMPH0§§ — Вони п'ють воду.
+> **Ils boivent de l’eau.** — Вони п'ють воду.
 
 ## Présent
 
 | Особа | Форма |
 |---|---|
-| je | §§MDEMPH0§§ |
-| tu | §§MDEMPH0§§ |
-| il / elle / on | §§MDEMPH0§§ |
-| nous | §§MDEMPH0§§ |
-| vous | §§MDEMPH0§§ |
-| ils / elles | §§MDEMPH0§§ |
+| je | **bois** |
+| tu | **bois** |
+| il / elle / on | **boit** |
+| nous | **buvons** |
+| vous | **buvez** |
+| ils / elles | **boivent** |
 
 Це не помилки в написанні, а частини нормативної парадигми.
 
 ## Керування
 
-§§MDEMPH0§§:
+**Boire + COD**:
 
-> §§MDEMPH0§§ — Я п'ю воду.
+> **Je bois de l’eau.** — Я п'ю воду.
 
-> §§MDEMPH0§§ — Вона п'є каву.
+> **Elle boit un café.** — Вона п'є каву.
 
 З артиклями потрібно розрізняти загальну/невизначену кількість і конкретний об'єкт; див. сторінки про partitifs та articles.
 
@@ -65,40 +65,40 @@ variant: []
 
 Imparfait:
 
-> §§MDEMPH0§§
+> **je buvais**
 
 Futur simple:
 
-> §§MDEMPH0§§
+> **je boirai**
 
 Conditionnel:
 
-> §§MDEMPH0§§
+> **je boirais**
 
 Participe passé:
 
-> §§MDEMPH0§§
+> **bu**
 
-> §§MDEMPH0§§ — Я випив води.
+> **J’ai bu de l’eau.** — Я випив води.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-→ у présent: §§MDEMPH0§§.
+❌ *nous boissons*  
+→ у présent: **nous buvons**.
 
-❌ §§MDEMPH0§§  
-→ §§MDEMPH0§§.
+❌ *ils buvent*  
+→ **ils boivent**.
 
-❌ §§MDEMPH0§§  
-→ §§MDEMPH0§§.
+❌ *j’ai boire*  
+→ **j’ai bu**.
 
 ## Українська перспектива
 
 Українське «пити» має одну лексему для базової дії, тоді як французькі артиклі можуть змінювати оформлення об'єкта:
 
-> §§MDEMPH0§§ — Я п'ю воду.
+> **Je bois de l’eau.** — Я п'ю воду.
 
-> §§MDEMPH0§§ — Я п'ю цю / конкретну воду.
+> **Je bois l’eau.** — Я п'ю цю / конкретну воду.
 
 Тут вибір артикля є окремою граматичною проблемою.
 

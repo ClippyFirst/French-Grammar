@@ -26,90 +26,90 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ — відносний займенник, пов’язаний із конструкцією §§MDEMPH1§§:
+**Dont** — відносний займенник, пов’язаний із конструкцією **de + élément**:
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Je parle de ce livre.*  
+→ *le livre dont je parle.*
 
-Він може стосуватися не лише простого «про кого/що», а й інших залежностей із §§MDEMPH0§§.
+Він може стосуватися не лише простого «про кого/що», а й інших залежностей із **de**.
 
 ## 1. De + nom
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*J’ai besoin de ce document.*  
+→ *le document dont j’ai besoin.*
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§
+*Je parle de cette question.*  
+→ *la question dont je parle.*
 
 ## 2. Dont і присвійне значення
 
-§§MDEMPH0§§
+*La femme dont le frère habite ici...*
 
 Це можна розуміти як:
 
-§§MDEMPH0§§
+*le frère de cette femme*
 
-§§MDEMPH0§§ пов’язує антецедент із компонентом, залежним від §§MDEMPH1§§.
+**Dont** пов’язує антецедент із компонентом, залежним від *de*.
 
 ## 3. Dont з іменником
 
-§§MDEMPH0§§
+*Le film dont la fin est surprenante...*
 
-Тут §§MDEMPH0§§ не є прямим додатком дієслова §§MDEMPH1§§; воно вводить залежність §§MDEMPH2§§.
+Тут *dont* не є прямим додатком дієслова *est*; воно вводить залежність *la fin de ce film*.
 
 ## 4. Dont і прикметники/іменники
 
-§§MDEMPH0§§
+*une question dont l’importance est évidente*
 
-Залежність із §§MDEMPH0§§ може бути всередині іменникової групи.
+Залежність із *de* може бути всередині іменникової групи.
 
 Тому правило «dont = про який» надто вузьке.
 
 ## 5. Dont vs que
 
-§§MDEMPH0§§  
-→ §§MDEMPH0§§ → COD.
+*Le livre que je lis.*  
+→ *je lis le livre* → COD.
 
-§§MDEMPH0§§  
-→ §§MDEMPH1§§ → залежність із §§MDEMPH0§§.
+*Le livre dont je parle.*  
+→ *je parle du livre* → залежність із **de**.
 
 Функцію слід визначати через вихідну конструкцію.
 
 ## 6. Dont vs duquel
 
-У простій конструкції з §§MDEMPH0§§:
+У простій конструкції з **de**:
 
-§§MDEMPH0§§
+*le livre dont je parle*
 
 Після складеного прийменника:
 
-§§MDEMPH0§§
+*la maison près de laquelle...*
 
 Вибір залежить від структури прийменникової групи.
 
 ## 7. Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *le livre que je parle*  
+✅ *le livre dont je parle*
 
-❌ §§MDEMPH0§§ — якщо структура потребує §§MDEMPH1§§.
+❌ *la femme dont je parle avec* — якщо структура потребує *avec*.
 
 Потрібно спочатку відновити керування:
 
-§§MDEMPH0§§ → §§MDEMPH1§§
+*Je parle de la femme.* → *la femme dont je parle.*
 
 ## Алгоритм
 
 1. Віднови речення без relative.
-2. Знайди, чи є залежність із §§MDEMPH0§§.
-3. Якщо так, розглянь §§MDEMPH0§§.
-4. Перевір, чи це не складений прийменник типу §§MDEMPH0§§.
-5. Не вибирай §§MDEMPH0§§ за українським перекладом.
+2. Знайди, чи є залежність із **de**.
+3. Якщо так, розглянь **dont**.
+4. Перевір, чи це не складений прийменник типу *près de*.
+5. Не вибирай *dont* за українським перекладом.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le livre ___ je parle.* → **dont**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La femme ___ le fils travaille ici.* → **dont**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le livre ___ je lis.* → **que**.
