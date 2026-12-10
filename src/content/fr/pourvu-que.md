@@ -5,7 +5,7 @@ description_uk: "Побажальна та умовна конструкція p
 category: "Сполучники"
 canonical_ids: ["FR-285"]
 prerequisites: ["conjunctions"]
-related: ["subordinate-clauses", "discourse-connectors"]
+related: ["subordinate-clauses", "discourse-connectors", "a-condition-que", "a-moins-que"]
 level: B2
 depth: high
 register: neutral
