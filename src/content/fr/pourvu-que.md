@@ -88,10 +88,10 @@ tags: []
 ## Перевірте себе
 
 1. Умова: *Nous sortirons, pourvu qu'il ___ beau.* (*fasse / fait*)
-2. Побажання: *Pourvu qu'elle ___ à temps !* (*arrive / arrive*)
+2. Побажання: *Pourvu qu'elle ___ prête !* (*soit / est*)
 3. Яка конструкція означає «якщо тільки не»: *pourvu que* чи *à moins que*?
 
-**Відповіді:** 1. *fasse*; 2. *arrive* у subjonctif; 3. *à moins que*.
+**Відповіді:** 1. *fasse*; 2. *soit* у subjonctif; 3. *à moins que*.
 
 ## Джерела й подальше читання
 
