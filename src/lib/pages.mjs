@@ -1,8 +1,9 @@
 import { canonicalCategory } from '../data/categories.mjs';
 
-export function sitePath(path = '/') {
+export function sitePath(path = '/', baseUrl = import.meta.env?.BASE_URL ?? '/') {
   const clean = '/' + String(path).replace(/^\/+/, '');
-  const base = (import.meta.env?.BASE_URL ?? '/').replace(/\/$/, '');
+  const normalizedBase = '/' + String(baseUrl).replace(/^\/+|\/+$/g, '');
+  const base = normalizedBase === '/' ? '' : normalizedBase;
   return base + (clean === '/' ? '/' : clean);
 }
 

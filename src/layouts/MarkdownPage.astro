@@ -1,6 +1,6 @@
 ---
 import { getCategory, canonicalCategory } from '../data/categories.mjs';
-import { tocFromHeadings } from '../lib/pages.mjs';
+import { tocFromHeadings, sitePath } from '../lib/pages.mjs';
 import Base from './Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -14,9 +14,9 @@ const categoryKey = canonicalCategory(data.category);
 const cat = getCategory(categoryKey);
 
 const crumbs = [
-  { label: 'Головна', href: '/' },
-  { label: 'Всі теми', href: '/fr/' },
-  ...(cat ? [{ label: cat.uk, href: '/fr/' + categoryKey + '/' }] : []),
+  { label: 'Головна', href: sitePath('/') },
+  { label: 'Всі теми', href: sitePath('/fr/') },
+  ...(cat ? [{ label: cat.uk, href: sitePath('/fr/' + categoryKey + '/') }] : []),
   { label: data.title_uk, href: null },
 ];
 

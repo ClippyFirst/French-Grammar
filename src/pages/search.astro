@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SearchControl from '../components/SearchControl.astro';
 import { categories, canonicalCategory } from '../data/categories.mjs';
-import { slugFromId } from '../lib/pages.mjs';
+import { slugFromId, sitePath } from '../lib/pages.mjs';
 import { searchTopics } from '../utils/search.mjs';
 
 const entries = await getCollection('fr');
@@ -18,7 +18,7 @@ const catalog = entries.map((entry) => ({
   summary: entry.data.description_uk, aliases: entry.data.aliases ?? [], tags: entry.data.tags ?? [],
   category: canonicalCategory(entry.data.category), code: String(topicNumber.get(entry.id) ?? 0).padStart(3, '0'),
   level: entry.data.level, featured: entry.data.featured,
-  href: import.meta.env.BASE_URL + 'fr/' + canonicalCategory(entry.data.category) + '/' + slugFromId(entry.id) + '/',
+  href: sitePath('/fr/' + canonicalCategory(entry.data.category) + '/' + slugFromId(entry.id) + '/'),
 }));
 const initialQuery = Astro.url.searchParams.get('q')?.trim() ?? '';
 const initialHits = searchTopics(initialQuery, catalog, 30);
@@ -37,7 +37,7 @@ const initialHits = searchTopics(initialQuery, catalog, 30);
       <p class="lead">Шукайте українською або французькою: <em>теперішній час</em>, <em>présent</em>, <em>subjonctif</em> чи <em>«подобається»</em>.</p>
     </header>
     <div class="search-interface" id="search-interface">
-      <SearchControl id="search-input" action="/search/" value={initialQuery} label="ПОШУК ПО ТЕМАХ" hint="Назва теми, французький термін, українське формулювання, псевдонім або тег." />
+      <SearchControl id="search-input" action={sitePath('/search/')} value={initialQuery} label="ПОШУК ПО ТЕМАХ" hint="Назва теми, французький термін, українське формулювання, псевдонім або тег." />
       <p class="search-results-status" id="search-results-status" aria-live="polite"></p>
       <ol class="search-results" id="search-results">
         {initialHits.map(({ topic }) => <li class="search-result"><a class="search-result-link" href={topic.href}>

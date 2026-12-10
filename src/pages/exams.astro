@@ -5,6 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { canonicalCategory } from '../data/categories.mjs';
 import { examSections } from '../data/exam-topics.mjs';
+import { sitePath } from '../lib/pages.mjs';
 
 const entries = await getCollection('fr');
 const normalize = (value) => String(value ?? '')
@@ -106,7 +107,7 @@ const counts = {
           {section.topics.map(([title, category, exam]) => {
             const row = rows.find((item) => item.title === title);
             const topic = row?.topic;
-            const href = topic ? import.meta.env.BASE_URL + 'fr/' + topic.category + '/' + topic.slug + '/' : import.meta.env.BASE_URL + 'search/?q=' + encodeURIComponent(title);
+            const href = topic ? sitePath('/fr/' + topic.category + '/' + topic.slug + '/') : sitePath('/search/') + '?q=' + encodeURIComponent(title);
             const badge = row?.exam ?? exam;
             const badgeLabel = badge === 'both' ? 'НМТ + ЄВІ' : badge === 'evi' ? 'ЄВІ' : 'НМТ';
             return (
