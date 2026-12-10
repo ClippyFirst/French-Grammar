@@ -397,22 +397,22 @@
 | `FR-377` | [Умовні конструкції з si — повна система умов, гіпотез і альтернатив](../content/fr/si-clauses.md) |
 | `FR-378` | [Умовні конструкції з si — повна система умов, гіпотез і альтернатив](../content/fr/si-clauses.md) |
 | `FR-379` | [Умовні конструкції з si — повна система умов, гіпотез і альтернатив](../content/fr/si-clauses.md) |
-| `FR-380` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-381` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-382` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-383` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-384` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-385` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-386` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-387` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-388` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-389` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-390` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-391` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-392` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-393` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-394` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
-| `FR-395` | [Subjonctif — підрядний спосіб: утворення, керування та вибір способу](../content/fr/subjonctif.md) |
+| `FR-380` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-381` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-382` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-383` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-384` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-385` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-386` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-387` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-388` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-389` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-390` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-391` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-392` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-393` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-394` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
+| `FR-395` | [Subjonctif — утворення, значення та вибір способу](../content/fr/subjonctif.md) |
 | `FR-396` | [Impératif — наказовий спосіб: форми, займенники, заперечення та наказові конструкції](../content/fr/imperatif.md) |
 | `FR-397` | [Impératif — наказовий спосіб: форми, займенники, заперечення та наказові конструкції](../content/fr/imperatif.md) |
 | `FR-398` | [Impératif — наказовий спосіб: форми, займенники, заперечення та наказові конструкції](../content/fr/imperatif.md) |
