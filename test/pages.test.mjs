@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { categories, canonicalCategory, categoryLayers } from '../src/data/categories.mjs';
-import { relatedFor, slugFromId, sectionsFor, catCountsFor } from '../src/lib/pages.mjs';
+import { relatedFor, slugFromId, sectionsFor, catCountsFor, sitePath } from '../src/lib/pages.mjs';
 
 const all = [
   {
@@ -34,7 +34,6 @@ test('relatedFor preserves category/slug references for legacy content', () => {
   assert.deepEqual(result.map((item) => item.href), ['/fr/pronouns/pronouns-cod/']);
 });
 
-
 test('relatedFor does not silently resolve an ambiguous plain slug', () => {
   const ambiguous = [
     ...all,
@@ -52,7 +51,6 @@ test('relatedFor does not silently resolve an ambiguous plain slug', () => {
   assert.deepEqual(result, []);
 });
 
-
 test('canonicalCategory normalizes legacy site categories', () => {
   assert.equal(canonicalCategory('numbers'), 'quantification');
   assert.equal(canonicalCategory('punctuation'), 'orthography');
@@ -67,7 +65,6 @@ test('slugFromId normalizes extension and nested IDs', () => {
   assert.equal(slugFromId('topic.md'), 'topic');
   assert.equal(slugFromId('legacy/topic.mdx'), 'topic');
 });
-
 
 test('navigation helpers group legacy categories under canonical sections', () => {
   const legacyEntries = [
@@ -90,8 +87,18 @@ test('navigation helpers group legacy categories under canonical sections', () =
   assert.equal(catCountsFor(legacyEntries).orthography, 1);
 });
 
-
 test('category catalog and layers stay in sync', () => {
   assert.equal(new Set(categories.map((category) => category.key)).size, categories.length);
   assert.deepEqual(Object.keys(categoryLayers).sort(), categories.map((category) => category.key).sort());
+});
+
+test('sitePath inserts the base/path separator and keeps nested GitHub Pages paths', () => {
+  assert.equal(sitePath('/fr/', '/French-Grammar'), '/French-Grammar/fr/');
+  assert.equal(sitePath('search/', '/French-Grammar/'), '/French-Grammar/search/');
+  assert.equal(sitePath('/favicon.svg', '/French-Grammar'), '/French-Grammar/favicon.svg');
+});
+
+test('sitePath keeps root-host paths unchanged', () => {
+  assert.equal(sitePath('/fr/', '/'), '/fr/');
+  assert.equal(sitePath('/', '/'), '/');
 });
