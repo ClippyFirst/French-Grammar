@@ -30,21 +30,21 @@ tags: []
 
 ## 1. Adjectif + de
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **être fier de son travail**
+> **être capable de le faire**
+> **être content de venir**
 
-Після багатьох прикметників §§MDEMPH0§§ вводить об'єкт почуття, оцінки або зміст.
+Після багатьох прикметників **de** вводить об'єкт почуття, оцінки або зміст.
 
 ## 2. Adjectif + à
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **être prêt à partir**
+> **être habitué à travailler**
+> **être difficile à comprendre**
 
 В останньому типі інфінітивна конструкція може бути пов'язана з властивістю предмета:
 
-> §§MDEMPH0§§
+> **Ce texte est difficile à comprendre.**
 
 ## 3. Не кожен переклад передбачає той самий прийменник
 
@@ -54,8 +54,8 @@ tags: []
 
 Порівняйте:
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Il est prêt à partir.**
+> **Il est heureux de partir.**
 
 Вибір прийменника пов'язаний із лексичною моделлю прикметника.
 
@@ -65,12 +65,12 @@ tags: []
 
 Корисний словниковий запис:
 
-§§MDEMPH0§§
-§§MDEMPH0§§
-§§MDEMPH0§§
+**prêt à + infinitif**
+**capable de + infinitif**
+**fier de + nom / infinitif**
 
 ## Мінітест
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → §§MDEMPH1§§.
-§§MDEMPH0§§ → §§MDEMPH1§§.
+**Elle est prête ___ partir.** → **à**.
+**Il est fier ___ son résultat.** → **de**.
+**Ce problème est difficile ___ résoudre.** → **à**.

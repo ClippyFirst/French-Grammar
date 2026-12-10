@@ -26,176 +26,176 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ і §§MDEMPH1§§ виражають високу міру. Перед іменником вони утворюють:
+**Tellement** і **tant** виражають високу міру. Перед іменником вони утворюють:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **tellement de + nom**;
+- **tant de + nom**.
 
-Але перед прикметником і прислівником §§MDEMPH0§§:
+Але перед прикметником і прислівником **de не потрібне**:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§
+- *tellement intéressant*;
+- *tellement vite*;
+- *tant de travail*;
+- *Il travaille tant.*
 
-У конструкції §§MDEMPH0§§ можливе вираження наслідку:
+У конструкції **tellement/tant ... que** можливе вираження наслідку:
 
-> §§MDEMPH0§§
+> *Il y avait tellement de monde que nous sommes partis.*
 
 ## 1. Tellement de + іменник
 
-> §§MDEMPH0§§
+> *Il y a tellement de monde !*
 
-> §§MDEMPH0§§
+> *Elle a tellement de travail !*
 
-> §§MDEMPH0§§
+> *Nous recevons tellement de demandes.*
 
-§§MDEMPH0§§ не змінюється за родом або числом.
+*De* не змінюється за родом або числом.
 
 Перед голосним:
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> *tellement d'argent*  
+> *tellement d'informations*
 
 ## 2. Tant de + іменник
 
-> §§MDEMPH0§§
+> *Il a tant de travail.*
 
-> §§MDEMPH0§§
+> *Tant de personnes ont répondu.*
 
-§§MDEMPH0§§ може звучати більш книжно, риторично або виразно, особливо в окличних і стилістично підкреслених конструкціях:
+*Tant de* може звучати більш книжно, риторично або виразно, особливо в окличних і стилістично підкреслених конструкціях:
 
-> §§MDEMPH0§§
+> *Tant de choses restent à faire !*
 
-Це не означає, що §§MDEMPH0§§ автоматично є «літературним» у кожному контексті; регістр визначає конкретне речення.
+Це не означає, що *tant de* автоматично є «літературним» у кожному контексті; регістр визначає конкретне речення.
 
 ## 3. Без іменника: tellement / tant
 
-Якщо після прислівника немає іменника, §§MDEMPH0§§ не потрібне:
+Якщо після прислівника немає іменника, *de* не потрібне:
 
-> §§MDEMPH0§§
+> *Il travaille tellement !*
 
-> §§MDEMPH0§§
+> *Il travaille tant !*
 
-> §§MDEMPH0§§
+> *Elle parle tellement vite !*
 
-У §§MDEMPH0§§ слово §§MDEMPH1§§ визначає міру прислівника §§MDEMPH2§§.
+У *tellement vite* слово *tellement* визначає міру прислівника *vite*.
 
 Порівняй:
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> *tellement de bruit*  
+> *tellement bruyant*  
+> *tellement vite*
 
 ## 4. Tellement + adjectif
 
-> §§MDEMPH0§§
+> *Le film est tellement intéressant.*
 
-> §§MDEMPH0§§
+> *Elle est tellement fatiguée.*
 
 Це конструкція міри ознаки.
 
 Якщо додати наслідок:
 
-> §§MDEMPH0§§
+> *Le film est tellement intéressant que je l'ai regardé deux fois.*
 
-Тут §§MDEMPH0§§ пов'язує високий ступінь із результатом.
+Тут *tellement ... que* пов'язує високий ступінь із результатом.
 
 ## 5. Tant + verbe
 
-§§MDEMPH0§§ може визначати міру дії:
+*Tant* може визначати міру дії:
 
-> §§MDEMPH0§§
+> *Il travaille tant qu'il n'a plus de temps libre.*
 
-> §§MDEMPH0§§
+> *Elle parle tant !*
 
-У багатьох нейтральних сучасних контекстах для простого значення «дуже / багато» природнішими можуть бути інші форми, але §§MDEMPH0§§ залишається нормативною частиною системи.
+У багатьох нейтральних сучасних контекстах для простого значення «дуже / багато» природнішими можуть бути інші форми, але *tant* залишається нормативною частиною системи.
 
 ## 6. Tellement ... que і tant ... que
 
 Обидві конструкції можуть виражати наслідок:
 
-> §§MDEMPH0§§
+> *Il y avait tellement de monde que nous sommes partis.*
 
-> §§MDEMPH0§§
+> *Il avait tant travaillé qu'il était épuisé.*
 
-У першому випадку §§MDEMPH0§§ визначає іменник §§MDEMPH1§§, у другому §§MDEMPH2§§ визначає дію §§MDEMPH3§§.
+У першому випадку *tellement de* визначає іменник *monde*, у другому *tant* визначає дію *avait travaillé*.
 
 ## 7. Не плутай tellement із très
 
 Обидва можуть підсилювати прикметник:
 
-> §§MDEMPH0§§
+> *C'est très intéressant.*
 
-> §§MDEMPH0§§
+> *C'est tellement intéressant !*
 
-Але §§MDEMPH0§§ часто сильніше пов'язане з контекстом, емоційною мірою або подальшим наслідком:
+Але *tellement* часто сильніше пов'язане з контекстом, емоційною мірою або подальшим наслідком:
 
-> §§MDEMPH0§§
+> *C'était tellement intéressant que j'ai pris des notes.*
 
-Не варто механічно перекладати кожне §§MDEMPH0§§ одним українським словом.
+Не варто механічно перекладати кожне *tellement* одним українським словом.
 
 ## 8. Tant de і tellement de: не механічна заміна
 
 У нейтральному описі:
 
-> §§MDEMPH0§§
+> *Il y a tellement de bruit ici.*
 
 У виразному чи риторичному контексті:
 
-> §§MDEMPH0§§
+> *Tant de bruit pour rien !*
 
 Форми можуть бути близькими за значенням, але стилістична й дискурсивна функція різниться.
 
 ## 9. Українсько-французький контраст
 
-Українське §§MDEMPH0§§ може відповідати §§MDEMPH1§§, §§MDEMPH2§§ або конструкції з іншими кількісними словами.
+Українське **стільки** може відповідати *tant*, *tellement* або конструкції з іншими кількісними словами.
 
-> §§MDEMPH0§§ → §§MDEMPH1§§.
+> *стільки роботи* → *tellement de travail / tant de travail*.
 
-Українське §§MDEMPH0§§ часто передається §§MDEMPH1§§:
+Українське **так сильно / настільки** часто передається *tellement*:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§.
+> *настільки цікаво* → *tellement intéressant*.
 
-Українське §§MDEMPH0§§:
+Українське **дуже багато людей**:
 
-> §§MDEMPH0§§.
+> *tellement de personnes*.
 
-Не переносимо українське «стільки» буквально: визначай, чи йдеться про §§MDEMPH0§§, §§MDEMPH1§§ чи §§MDEMPH2§§.
+Не переносимо українське «стільки» буквально: визначай, чи йдеться про **кількість іменника**, **міру ознаки** чи **міру дії**.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✓ §§MDEMPH0§§
+❌ *tellement travaux*  
+✓ *tellement de travail*
 
-❌ §§MDEMPH0§§ у значенні звичайного підсилення прикметника  
-✓ §§MDEMPH0§§.
+❌ *tant intéressant* у значенні звичайного підсилення прикметника  
+✓ *tellement intéressant*.
 
-❌ §§MDEMPH0§§  
-✓ §§MDEMPH0§§
+❌ *Il travaille tellement de.*  
+✓ *Il travaille tellement.*
 
-❌ §§MDEMPH0§§ у звичайному значенні «стільки людей»  
-✓ §§MDEMPH0§§.
+❌ *tellement des personnes* у звичайному значенні «стільки людей»  
+✓ *tellement de personnes*.
 
 ## Алгоритм
 
-1. Якщо після quantifieur стоїть іменник → §§MDEMPH0§§.
-2. Якщо прикметник → §§MDEMPH0§§.
-3. Якщо прислівник → §§MDEMPH0§§.
-4. Якщо дієслово → §§MDEMPH0§§ залежно від потрібного відтінку.
-5. Перевір §§MDEMPH0§§ на значення наслідку.
-6. Для §§MDEMPH0§§ врахуй можливий риторичний або книжніший відтінок.
+1. Якщо після quantifieur стоїть іменник → **tellement/tant de**.
+2. Якщо прикметник → **tellement + adjectif**.
+3. Якщо прислівник → **tellement + adverbe**.
+4. Якщо дієслово → *tellement/tant + verbe* залежно від потрібного відтінку.
+5. Перевір *... que* на значення наслідку.
+6. Для *tant de* врахуй можливий риторичний або книжніший відтінок.
 
 ## Мінітест
 
-1. §§MDEMPH0§§  
-2. §§MDEMPH0§§  
-3. §§MDEMPH0§§  
-4. §§MDEMPH0§§  
-5. Чи потрібне §§MDEMPH0§§ в §§MDEMPH1§§?
+1. *___ de travail !*  
+2. *Il est ___ fatigué.*  
+3. *Elle court ___ vite.*  
+4. *Il avait ___ travaillé qu'il était épuisé.*  
+5. Чи потрібне *de* в *Il travaille tellement*?
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 §§MDEMPH2§§; 3 §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 ні.
+**Відповіді:** 1 *tellement de / tant de*; 2 *tellement*; 3 *tellement*; 4 *tant / tellement*; 5 ні.
 
 ## Підсумок
 
-Ключове розрізнення — §§MDEMPH0§§. Саме воно визначає, чи потрібне §§MDEMPH1§§.
+Ключове розрізнення — **кількість іменника проти міри ознаки або дії**. Саме воно визначає, чи потрібне *de*.

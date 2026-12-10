@@ -28,43 +28,43 @@ tags: []
 ---
 # Відносні речення з прийменниковим керуванням
 
-Відносний займенник має відтворювати зв'язок, який вимагає дієслово, прикметник або іменник. Тому перед вибором §§MDEMPH0§§ треба встановити керування.
+Відносний займенник має відтворювати зв'язок, який вимагає дієслово, прикметник або іменник. Тому перед вибором **que, dont, lequel** треба встановити керування.
 
 ## Дієслово + de
 
-> §§MDEMPH0§§
+> **Le sujet dont nous parlons.**
 
 Вихідна модель:
 
-> §§MDEMPH0§§
+> **Nous parlons de ce sujet.**
 
 ## Дієслово + à
 
-> §§MDEMPH0§§
+> **Le projet auquel je pense.**
 
 Вихідна модель:
 
-> §§MDEMPH0§§
+> **Je pense à ce projet.**
 
 ## Дієслово + sur
 
-> §§MDEMPH0§§
+> **Le projet sur lequel nous travaillons.**
 
 Вихідна модель:
 
-> §§MDEMPH0§§
+> **Nous travaillons sur ce projet.**
 
 ## Особа після прийменника
 
-> §§MDEMPH0§§
+> **La collègue avec qui je travaille.**
 
-Для особового референта §§MDEMPH0§§ часто є природною формою після прийменника.
+Для особового референта **qui** часто є природною формою після прийменника.
 
 ## Предмет після прийменника
 
-> §§MDEMPH0§§
+> **Le système avec lequel je travaille.**
 
-Тут §§MDEMPH0§§ узгоджується з §§MDEMPH1§§.
+Тут **lequel** узгоджується з **système**.
 
 ## Метод
 
@@ -75,14 +75,14 @@ tags: []
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le sujet que je parle.**  
+✅ **Le sujet dont je parle.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Le projet que je pense.**  
+✅ **Le projet auquel je pense.**
 
-❌ §§MDEMPH0§§  
-→ У нейтральному письмі: §§MDEMPH0§§.
+❌ **Le système qui je travaille avec.**  
+→ У нейтральному письмі: **le système avec lequel je travaille**.
 
 ## Пов'язані теми
 

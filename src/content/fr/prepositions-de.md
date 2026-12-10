@@ -21,165 +21,165 @@ aliases: []
 variety: []
 sources: []
 ---
-# Прийменник §§MDEMPH0§§
+# Прийменник **de**
 
 ## 1. Головна ідея
 
-§§MDEMPH0§§ має багато функцій:
+**de** має багато функцій:
 
-- §§MDEMPH0§§ — приїхати з Парижа;
-- §§MDEMPH0§§ — книжка Марії;
-- §§MDEMPH0§§ — говорити про політику;
-- §§MDEMPH0§§ — чашка кави;
-- §§MDEMPH0§§ — багато роботи;
-- §§MDEMPH0§§ — потребувати працювати.
+- **venir de Paris** — приїхати з Парижа;
+- **le livre de Marie** — книжка Марії;
+- **parler de politique** — говорити про політику;
+- **une tasse de café** — чашка кави;
+- **beaucoup de travail** — багато роботи;
+- **avoir besoin de travailler** — потребувати працювати.
 
-Не існує одного українського перекладу §§MDEMPH0§§.
+Не існує одного українського перекладу *de*.
 
 ## 2. Походження
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je viens de Kyiv.**
+- **Il revient de France.**
+- **Elle sort de la maison.**
 
 З артиклями:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **de + le → du**
+- **de + les → des**
+- **de + la → de la**
+- **de + l’ → de l’**
 
 Тому:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **du cinéma**
+- **des États-Unis**
+- **de la gare**
+- **de l’université**
 
 ## 3. Належність і відношення
 
-§§MDEMPH0§§ часто виражає відношення між двома іменниками:
+**de + іменник** часто виражає відношення між двома іменниками:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **le livre de Marie**
+- **la porte de la maison**
+- **le centre de Paris**
 
 Це не тотожне українському родовому відмінку в усіх випадках, але часто функціонально близьке до нього.
 
-## 4. Матеріал: не плутати з §§MDEMPH0§§
+## 4. Матеріал: не плутати з *en*
 
 У французькій:
 
-- §§MDEMPH0§§ — дерев’яний/із дерева стіл;
-- §§MDEMPH0§§ — скляна пляшка / пляшка зі скла.
+- **une table en bois** — дерев’яний/із дерева стіл;
+- **une bouteille de verre** — скляна пляшка / пляшка зі скла.
 
 Вибір залежить від конструкції та значення. Не створюйте правила «матеріал = de».
 
 ## 5. Тема
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **parler de politique**
+- **rêver de vacances**
+- **se souvenir de son enfance**
+- **avoir peur de quelque chose**
 
 Порівняйте:
 
-- §§MDEMPH0§§ — говорити з Полем;
-- §§MDEMPH0§§ — говорити про Поля.
+- **parler à Paul** — говорити з Полем;
+- **parler de Paul** — говорити про Поля.
 
 ## 6. Кількість
 
-Після кількісних слів і виразів зазвичай §§MDEMPH0§§:
+Після кількісних слів і виразів зазвичай **de/d’**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **beaucoup de livres**
+- **peu d’eau**
+- **trop de travail**
+- **assez de temps**
+- **un kilo de pommes**
+- **une bouteille d’eau**
 
 Не:
 
-❌ §§MDEMPH0§§ — якщо йдеться просто про велику кількість книжок.
+❌ *beaucoup des livres* — якщо йдеться просто про велику кількість книжок.
 
-Але §§MDEMPH0§§ можливе, коли §§MDEMPH1§§ і група конкретизована.
+Але **beaucoup des livres que j’ai lus** можливе, коли **des = de + les** і група конкретизована.
 
 ## 7. Заперечення
 
 Порівняйте:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **J’ai des amis. → Je n’ai pas d’amis.**
+- **Je bois du café. → Je ne bois pas de café.**
 
 Але визначений артикль зберігається:
 
-- §§MDEMPH0§§
+- **J’aime le café. → Je n’aime pas le café.**
 
-Тому §§MDEMPH0§§ після заперечення треба пояснювати через тип іменникової групи, а не як механічну частку заперечення.
+Тому *de* після заперечення треба пояснювати через тип іменникової групи, а не як механічну частку заперечення.
 
-## 8. §§MDEMPH0§§
+## 8. **de + infinitif**
 
-Багато дієслів і конструкцій керують §§MDEMPH0§§:
+Багато дієслів і конструкцій керують **de + infinitif**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **essayer de comprendre**
+- **décider de partir**
+- **oublier de fermer**
+- **avoir besoin de travailler**
+- **être heureux de venir**
 
-Але інші слова вимагають §§MDEMPH0§§ або нульової конструкції:
+Але інші слова вимагають **à** або нульової конструкції:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **réussir à comprendre**
+- **commencer à travailler**
+- **vouloir partir**
 
-Це потрібно вивчати як §§MDEMPH0§§.
+Це потрібно вивчати як **керування**.
 
 ## 9. Після прикметників
 
-Деякі прикметники мають конструкцію §§MDEMPH0§§:
+Деякі прикметники мають конструкцію **de + infinitif/іменник**:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **heureux de venir**
+- **capable de travailler**
+- **fier de son travail**
+- **difficile à comprendre**
 
-Порівняння §§MDEMPH0§§ та §§MDEMPH1§§ тут особливо важливе, бо воно часто не перекладається буквально українською.
+Порівняння **de** та **à** тут особливо важливе, бо воно часто не перекладається буквально українською.
 
 ## 10. Кількість без артикля
 
-Після §§MDEMPH0§§ в кількісній конструкції не додавайте автоматично §§MDEMPH1§§:
+Після **de** в кількісній конструкції не додавайте автоматично *le/la/des*:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **beaucoup de travail**
+- **un peu de sucre**
+- **trois litres d’eau**
 
 Але конкретизована група може мати визначений артикль:
 
-- §§MDEMPH0§§
+- **beaucoup des étudiants de cette classe**
 
-Тут §§MDEMPH0§§.
+Тут **des = de + les**.
 
 ## 11. Елізія
 
-Перед голосним або §§MDEMPH0§§:
+Перед голосним або *h muet*:
 
-§§MDEMPH0§§
+**de + voyelle → d’**
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **d’eau**
+- **d’amis**
+- **d’habitude**
 
 Це фонетико-графічна елізія, не окремий прийменник.
 
-## 12. §§MDEMPH0§§ чи §§MDEMPH1§§?
+## 12. **de** чи **à**?
 
 Мінімальні пари:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **venir de Paris / aller à Paris**
+- **parler de Paul / parler à Paul**
+- **se souvenir de Marie / téléphoner à Marie**
+- **avoir besoin de quelque chose / penser à quelque chose**
 
 Ці пари показують, чому прийменник треба вчити разом із керованим словом.
 
@@ -187,34 +187,34 @@ sources: []
 
 Українська може виражати те саме відношення відмінком:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **книжка Марії**
+- **говорити про Марію**
+- **приїхати з Києва**
+- **склянка води**
 
-Французька часто використовує §§MDEMPH0§§, але відповідність не механічна.
+Французька часто використовує **de**, але відповідність не механічна.
 
 ## 14. Алгоритм
 
 1. Знайдіть слово, яке керує групою.
-2. Перевірте його модель: §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§, §§MDEMPH3§§ тощо.
-3. Якщо це походження — перевірте §§MDEMPH0§§.
-4. Якщо це кількість — перевірте конструкцію §§MDEMPH0§§.
-5. Якщо це §§MDEMPH0§§, застосуйте §§MDEMPH1§§.
+2. Перевірте його модель: **de + nom**, **de + infinitif**, **à + nom**, **à + infinitif** тощо.
+3. Якщо це походження — перевірте **de**.
+4. Якщо це кількість — перевірте конструкцію **de + nom**.
+5. Якщо це **de + le/les**, застосуйте **du/des**.
 6. Якщо це заперечення, перевірте, чи група невизначена, чи визначена.
 
 ### Типові помилки
 
-❌ §§MDEMPH0§§ у значенні «багато книжок взагалі».  
-✅ §§MDEMPH0§§
+❌ *beaucoup des livres* у значенні «багато книжок взагалі».  
+✅ **beaucoup de livres**
 
-❌ §§MDEMPH0§§ у значенні походження.  
-✅ §§MDEMPH0§§
+❌ *Je viens à Paris* у значенні походження.  
+✅ **Je viens de Paris.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je décide à partir.*  
+✅ **Je décide de partir.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je réussis de comprendre.*  
+✅ **Je réussis à comprendre.**
 
-Головний принцип: §§MDEMPH0§§
+Головний принцип: **de — це не «родовий прийменник», а велика система конструкцій і керування.**

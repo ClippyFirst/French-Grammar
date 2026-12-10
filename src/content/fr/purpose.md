@@ -28,86 +28,86 @@ tags: []
 ---
 # Мета: exprimer le but
 
-Французька розрізняє способи вираження §§MDEMPH0§§ залежно від того, чи виконавець основної та цільової дії той самий.
+Французька розрізняє способи вираження **мети** залежно від того, чи виконавець основної та цільової дії той самий.
 
 ## Швидко
 
 Основні моделі:
 
-- §§MDEMPH0§§ — мета, коли зручно використовувати інфінітив;
-- §§MDEMPH0§§ — формальніший варіант;
-- §§MDEMPH0§§ — підрядне речення з власним підметом;
-- §§MDEMPH0§§ — формальніший варіант;
-- §§MDEMPH0§§ — запобігання небажаній події.
+- **pour + infinitif** — мета, коли зручно використовувати інфінітив;
+- **afin de + infinitif** — формальніший варіант;
+- **pour que + subjonctif** — підрядне речення з власним підметом;
+- **afin que + subjonctif** — формальніший варіант;
+- **de peur que / de crainte que + subjonctif** — запобігання небажаній події.
 
 ## Формула
 
-§§MDEMPH0§§
+**той самий виконавець → pour + infinitif**
 
-> §§MDEMPH0§§  
+> **Je travaille pour gagner de l'argent.**  
 > Я працюю, щоб заробляти гроші.
 
-§§MDEMPH0§§
+**різні виконавці → pour que + subjonctif**
 
-> §§MDEMPH0§§  
+> **Je parle lentement pour que tu comprennes.**  
 > Я говорю повільно, щоб ти зрозумів / зрозуміла.
 
 ## Використання
 
 ### 1. Pour + infinitif
 
-> §§MDEMPH0§§  
+> **Marie étudie pour réussir.**  
 > Марі навчається, щоб досягти успіху.
 
-> §§MDEMPH0§§  
+> **Nous sommes venus pour vous aider.**  
 > Ми прийшли, щоб вам допомогти.
 
 Інфінітивна конструкція особливо природна, коли суб'єкт цільової дії збігається із суб'єктом головної дії.
 
 ### 2. Pour que + subjonctif
 
-> §§MDEMPH0§§  
+> **Je ferme la porte pour que les enfants puissent dormir.**  
 > Я зачиняю двері, щоб діти могли спати.
 
-Після §§MDEMPH0§§ потрібна особова форма дієслова в §§MDEMPH1§§.
+Після **pour que** потрібна особова форма дієслова в **subjonctif**.
 
 ### 3. Afin de / afin que
 
-> §§MDEMPH0§§  
+> **Il vient tôt afin de préparer la salle.**  
 > Він приходить рано, щоб підготувати залу.
 
-> §§MDEMPH0§§  
+> **Il vient tôt afin que nous puissions commencer à huit heures.**  
 > Він приходить рано, щоб ми могли почати о восьмій.
 
-§§MDEMPH0§§ та §§MDEMPH1§§ часто трапляються у формальнішому письмовому стилі.
+**Afin de** та **afin que** часто трапляються у формальнішому письмовому стилі.
 
 ### 4. De peur que / de crainte que
 
-> §§MDEMPH0§§  
+> **Il parle doucement de peur que les enfants ne se réveillent.**  
 > Він говорить тихо, щоб діти не прокинулися.
 
-Тут §§MDEMPH0§§ може бути §§MDEMPH1§§, а не звичайним запереченням.
+Тут **ne** може бути **ne explétif**, а не звичайним запереченням.
 
 ## Порівняння
 
-> §§MDEMPH0§§  
+> **Je viens pour te voir.**  
 > Я приходжу, щоб побачити тебе.
 
-> §§MDEMPH0§§  
+> **Je viens pour que tu me voies.**  
 > Я приходжу, щоб ти мене побачив / побачила.
 
-Українське §§MDEMPH0§§ відповідає обом моделям, але французька розрізняє інфінітив і підрядне речення.
+Українське **щоб** відповідає обом моделям, але французька розрізняє інфінітив і підрядне речення.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je travaille pour que gagner de l'argent.*  
+✅ **Je travaille pour gagner de l'argent.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je parle pour que tu comprends.*  
+✅ **Je parle pour que tu comprennes.**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *pour que je comprendre*  
+✅ **pour que je comprenne**
 
 ## Пов'язані теми
 
