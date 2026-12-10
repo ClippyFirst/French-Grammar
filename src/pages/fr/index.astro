@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { categories } from '../../data/categories.mjs';
-import { sectionsFor } from '../../lib/pages.mjs';
+import { sectionsFor, sitePath } from '../../lib/pages.mjs';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -11,7 +11,7 @@ const all = await getCollection('fr');
 const sections = sectionsFor(all, categories);
 
 const crumbs = [
-  { label: 'Головна', href: '/' },
+  { label: 'Головна', href: sitePath('/') },
   { label: 'Всі теми', href: null },
 ];
 ---
@@ -35,7 +35,7 @@ const crumbs = [
         const cat = categories.find((c) => c.key === s.id.replace('h-', ''));
         return (
           <section class="category-section" aria-labelledby={s.id}>
-            <h2 id={s.id}><a href={import.meta.env.BASE_URL + 'fr/' + cat.key + '/'}><span class="category-title-uk">{cat.uk}</span><span class="category-title-fr">{cat.fr}</span></a></h2>
+            <h2 id={s.id}><a href={sitePath('/fr/' + cat.key + '/')}><span class="category-title-uk">{cat.uk}</span><span class="category-title-fr">{cat.fr}</span></a></h2>
             <p class="category-description">
               {cat.description}
             </p>
