@@ -28,83 +28,83 @@ tags: []
 ---
 # Протиставлення: exprimer l'opposition
 
-§§MDEMPH0§§ зіставляє два факти, властивості або дії, які розходяться між собою. Французька використовує сполучники, прислівники зв'язку та прийменникові конструкції.
+**Opposition** зіставляє два факти, властивості або дії, які розходяться між собою. Французька використовує сполучники, прислівники зв'язку та прийменникові конструкції.
 
 ## Швидко
 
-- §§MDEMPH0§§ — але;
-- §§MDEMPH0§§ — однак, проте;
-- §§MDEMPH0§§ — тоді як;
-- §§MDEMPH0§§ — на відміну від;
-- §§MDEMPH0§§ — навпаки.
+- **mais** — але;
+- **cependant / pourtant / toutefois** — однак, проте;
+- **alors que / tandis que** — тоді як;
+- **contrairement à** — на відміну від;
+- **au contraire** — навпаки.
 
 ## Формула
 
-§§MDEMPH0§§
+**mais + компонент / речення**
 
-> §§MDEMPH0§§  
+> **Je veux venir, mais je travaille.**  
 > Я хочу прийти, але працюю.
 
-§§MDEMPH0§§
+**alors que / tandis que + речення**
 
-> §§MDEMPH0§§  
+> **Paul travaille alors que Marie se repose.**  
 > Поль працює, тоді як Марі відпочиває.
 
-§§MDEMPH0§§
+**contrairement à + GN**
 
-> §§MDEMPH0§§  
+> **Contrairement à son frère, Paul aime travailler le matin.**  
 > На відміну від свого брата, Поль любить працювати вранці.
 
 ## Mais
 
-> §§MDEMPH0§§  
+> **Il est petit, mais très fort.**  
 > Він маленький, але дуже сильний.
 
-§§MDEMPH0§§ може поєднувати не лише два повні речення, а й менші компоненти.
+**Mais** може поєднувати не лише два повні речення, а й менші компоненти.
 
 ## Cependant, pourtant, toutefois
 
-> §§MDEMPH0§§  
+> **Il pleuvait. Cependant, nous sommes sortis.**  
 > Йшов дощ. Однак ми вийшли.
 
-> §§MDEMPH0§§  
+> **Il pleuvait ; pourtant, nous sommes sortis.**  
 > Йшов дощ; проте ми вийшли.
 
-Ці слова мають більшу синтаксичну свободу, ніж §§MDEMPH0§§, і часто організовують зв'язок між уже сформованими реченнями.
+Ці слова мають більшу синтаксичну свободу, ніж **mais**, і часто організовують зв'язок між уже сформованими реченнями.
 
 ## Alors que / tandis que
 
-> §§MDEMPH0§§  
+> **Je préfère le thé, tandis que mon frère préfère le café.**  
 > Я віддаю перевагу чаю, тоді як мій брат — каві.
 
 Залежно від контексту вони можуть виражати одночасність або контраст.
 
 ## Au contraire
 
-> §§MDEMPH0§§  
+> **Je ne suis pas fatigué. Au contraire, je suis plein d'énergie.**  
 > Я не втомився. Навпаки, я сповнений енергії.
 
-§§MDEMPH0§§ прямо коригує попереднє очікування; це не універсальний замінник §§MDEMPH1§§.
+**Au contraire** прямо коригує попереднє очікування; це не універсальний замінник **mais**.
 
 ## Opposition і concession
 
-> §§MDEMPH0§§  
+> **Paul travaille alors que Marie se repose.**  
 > Поль працює, тоді як Марі відпочиває.
 
 Це контраст.
 
-> §§MDEMPH0§§  
+> **Bien qu'il soit fatigué, Paul travaille.**  
 > Хоча Поль втомлений, він працює.
 
 Це уступка: факт втоми не запобігає результату.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Contrairement que son frère...*  
+✅ **Contrairement à son frère...**
 
-❌ Використовувати §§MDEMPH0§§ для будь-якого «але».  
-✅ Обирайте §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ або іншу конструкцію відповідно до зв'язку.
+❌ Використовувати **au contraire** для будь-якого «але».  
+✅ Обирайте **mais**, **cependant**, **pourtant** або іншу конструкцію відповідно до зв'язку.
 
 ## Пов'язані теми
 

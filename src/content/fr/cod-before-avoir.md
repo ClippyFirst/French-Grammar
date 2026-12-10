@@ -26,66 +26,66 @@ tags: []
 ---
 ## Швидка відповідь
 
-Якщо §§MDEMPH0§§, §§MDEMPH1§§ узгоджується з COD:
+Якщо **COD стоїть перед participe passé**, *participe passé* узгоджується з COD:
 
-§§MDEMPH0§§
+*Les lettres que j’ai écrites.*
 
-§§MDEMPH0§§ = §§MDEMPH1§§, тому §§MDEMPH2§§ — жіночий множинний рід.
+*que* = *les lettres*, тому *écrites* — жіночий множинний рід.
 
 ## 1. COD після
 
-§§MDEMPH0§§
+*J’ai écrit les lettres.*
 
-COD стоїть після дієприкметника → §§MDEMPH0§§.
+COD стоїть після дієприкметника → *écrit*.
 
 ## 2. COD перед
 
-§§MDEMPH0§§
+*Les lettres, je les ai écrites.*
 
-§§MDEMPH0§§ — прямий додаток і стоїть перед §§MDEMPH1§§ → узгодження.
+*les* — прямий додаток і стоїть перед *ai écrites* → узгодження.
 
 ## 3. Відносний займенник que
 
-§§MDEMPH0§§
+*Les chansons que nous avons écoutées.*
 
-§§MDEMPH0§§ є COD §§MDEMPH1§§, а його референт §§MDEMPH2§§ — жіночий множинний.
+*que* є COD *avons écouté*, а його референт *les chansons* — жіночий множинний.
 
 ## 4. Хто визначає узгодження?
 
 Не підмет:
 
-§§MDEMPH0§§
+*Marie a écrit les lettres.*
 
-Не §§MDEMPH0§§ визначає форму §§MDEMPH1§§. Якщо COD передує:
+Не *Marie* визначає форму *écrit*. Якщо COD передує:
 
-§§MDEMPH0§§
+*Marie les a écrites.*
 
-Тут форму визначає §§MDEMPH0§§ = §§MDEMPH1§§.
+Тут форму визначає *les* = *les lettres*.
 
 ## 5. Відрізняй COD від COI
 
-§§MDEMPH0§§
+*Les personnes à qui j’ai parlé.*
 
-§§MDEMPH0§§ — непрямий додаток, тому воно не створює такого узгодження, як COD.
+*à qui* — непрямий додаток, тому воно не створює такого узгодження, як COD.
 
 Це принципово: не кожен займенник перед дієприкметником є COD.
 
 ## 6. Алгоритм
 
-1. Знайди §§MDEMPH0§§.
+1. Знайди *avoir + participe passé*.
 2. Знайди прямий додаток.
 3. Перевір, чи стоїть він перед дієприкметником.
 4. Визнач рід і число COD.
-5. Узгодь §§MDEMPH0§§ за потреби.
+5. Узгодь *participe passé* за потреби.
 
 ## Типові помилки
 
-§§MDEMPH0§§ ❌  
-§§MDEMPH0§§ ✓
+*Les lettres que j’ai écrit.* ❌  
+*Les lettres que j’ai écrites.* ✓
 
-§§MDEMPH0§§ ❌  
-§§MDEMPH0§§ ✓
+*Les personnes à qui j’ai parlées.* ❌  
+*Les personnes à qui j’ai parlé.* ✓
 
 ## Висновок
 
-Ключове питання для §§MDEMPH1§§: §§MDEMPH0§§ Якщо він стоїть перед §§MDEMPH2§§, узгодження залежить від його роду й числа.
+Ключове питання для *avoir*: **де COD?** Якщо він стоїть перед *participe passé*, узгодження залежить від його роду й числа.

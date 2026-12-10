@@ -26,61 +26,61 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ та §§MDEMPH1§§ — форми §§MDEMPH2§§:
+**Duquel, desquels, desquelles** та **de laquelle** — форми **de + lequel**:
 
-- §§MDEMPH0§§ — чол. одн.;
-- §§MDEMPH0§§ — жін. одн.;
-- §§MDEMPH0§§ — чол. мн.;
-- §§MDEMPH0§§ — жін. мн.
+- *duquel* — чол. одн.;
+- *de laquelle* — жін. одн.;
+- *desquels* — чол. мн.;
+- *desquelles* — жін. мн.
 
 Особливо важливі вони після складених прийменників:
 
-§§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§.
+*près duquel*, *à côté de laquelle*, *au sujet desquels*.
 
 ## 1. Базове утворення
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*de + lequel → duquel*  
+*de + lesquels → desquels*  
+*de + lesquelles → desquelles*
 
 Жіноча однина:
 
-§§MDEMPH0§§.
+*de laquelle*.
 
 ## 2. Після простого de
 
 Форма може бути відносною:
 
-§§MDEMPH0§§
+*Le problème duquel il parle...*
 
-Але в багатьох конструкціях, де керування просто §§MDEMPH0§§, природнішим є §§MDEMPH1§§:
+Але в багатьох конструкціях, де керування просто **de**, природнішим є **dont**:
 
-§§MDEMPH0§§
+*Le problème dont il parle...*
 
-Тому §§MDEMPH0§§ не слід вважати універсальною заміною §§MDEMPH1§§.
+Тому **duquel** не слід вважати універсальною заміною *dont*.
 
 ## 3. Після складених прийменників
 
-Після §§MDEMPH0§§:
+Після *près de*:
 
-§§MDEMPH0§§
+*la maison près de laquelle il habite*
 
-Після §§MDEMPH0§§:
+Після *à côté de*:
 
-§§MDEMPH0§§
+*le bâtiment à côté duquel se trouve le musée*
 
-Після §§MDEMPH0§§:
+Після *au sujet de*:
 
-§§MDEMPH0§§
+*les questions au sujet desquelles nous discutons*
 
-Тут частина прийменникового виразу передує формі §§MDEMPH0§§.
+Тут частина прийменникового виразу передує формі **lequel**.
 
 ## 4. Рід і число
 
-§§MDEMPH0§§ ↔ чоловічий однина  
-§§MDEMPH0§§ ↔ жіночий однина  
-§§MDEMPH0§§ ↔ чоловічий множина  
-§§MDEMPH0§§ ↔ жіночий множина
+*duquel* ↔ чоловічий однина  
+*de laquelle* ↔ жіночий однина  
+*desquels* ↔ чоловічий множина  
+*desquelles* ↔ жіночий множина
 
 Рід визначає референт, а не прийменник.
 
@@ -88,23 +88,23 @@ tags: []
 
 Порівняй:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Le livre dont je parle.*  
+*La maison près de laquelle je travaille.*
 
-У першому випадку §§MDEMPH0§§ достатньо. У другому складений прийменник §§MDEMPH2§§ потребує збереження §§MDEMPH1§§ перед §§MDEMPH3§§.
+У першому випадку **dont** достатньо. У другому складений прийменник *près de* потребує збереження **de** перед *laquelle*.
 
 ## Алгоритм
 
 1. Знайди прийменниковий вираз.
-2. Визнач, чи він закінчується на §§MDEMPH0§§.
+2. Визнач, чи він закінчується на **de**.
 3. Визнач рід і число референта.
-4. Вибери §§MDEMPH0§§.
-5. Перевір, чи замість цього в простій конструкції не вживається §§MDEMPH0§§.
+4. Вибери *duquel/de laquelle/desquels/desquelles*.
+5. Перевір, чи замість цього в простій конструкції не вживається **dont**.
 
 ## Мінітест
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Le projet près ___ je travaille...* → **duquel**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*La maison à côté ___ je passe...* → **de laquelle**.
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*Les sujets au sujet ___ nous discutons...* → **desquels**.

@@ -30,23 +30,23 @@ tags: []
 
 ## Інтонаційне питання
 
-> §§MDEMPH0§§
+> **Tu viens demain ?**
 
 ## Est-ce que
 
-> §§MDEMPH0§§
+> **Est-ce que tu viens demain ?**
 
 ## Питальне слово + звичайний порядок
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Pourquoi tu pars ?**
+> **Où tu habites ?**
 
 Ці конструкції поширені в розмовному мовленні.
 
 ## Quoi final
 
-> §§MDEMPH0§§
-> §§MDEMPH0§§
+> **Tu fais quoi ?**
+> **Tu penses à quoi ?**
 
 Таке розташування питального слова не треба переносити без стилістичного аналізу у формальний текст.
 

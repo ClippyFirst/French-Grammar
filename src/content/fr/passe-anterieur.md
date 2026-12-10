@@ -27,39 +27,39 @@ variant: []
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ — складений минулий час, характерний насамперед для писемного, особливо літературного або історичного наративу.
+**Passé antérieur** — складений минулий час, характерний насамперед для писемного, особливо літературного або історичного наративу.
 
-Він утворюється з §§MDEMPH0§§ допоміжного §§MDEMPH1§§ або §§MDEMPH2§§ + §§MDEMPH3§§:
+Він утворюється з **passé simple** допоміжного **avoir** або **être** + **participe passé**:
 
-> §§MDEMPH0§§
+> **Quand il eut terminé, il sortit.**
 
-Подія §§MDEMPH0§§ відбулася перед §§MDEMPH1§§.
+Подія **eut terminé** відбулася перед **sortit**.
 
 Його не слід сприймати як звичайний розмовний аналог українського «закінчив був».
 
 ## 1. Формула
 
-§§MDEMPH0§§
+**passé simple de avoir / être + participe passé**
 
-> §§MDEMPH0§§
+> **j’eus parlé**
 
-> §§MDEMPH0§§
+> **il eut fini**
 
-> §§MDEMPH0§§
+> **elle fut arrivée**
 
-> §§MDEMPH0§§
+> **ils furent partis**
 
 Допоміжне дієслово стоїть у passé simple, а participe passé зберігає правила, пов’язані з відповідним допоміжним.
 
 ## 2. Основна функція
 
-Passé antérieur виражає дію, яка завершилася §§MDEMPH0§§, часто вираженої passé simple.
+Passé antérieur виражає дію, яка завершилася **до іншої минулої події**, часто вираженої passé simple.
 
-> §§MDEMPH0§§
+> **Lorsqu’il eut terminé son travail, il partit.**
 
 Часова вісь:
 
-§§MDEMPH0§§
+**termina → partit**
 
 Тобто:
 
@@ -70,17 +70,17 @@ Passé antérieur виражає дію, яка завершилася §§MDEMP
 
 Особливо характерні часові сполучники:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **quand**
+- **lorsque**
+- **dès que**
+- **aussitôt que**
+- **après que**
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **Dès qu’il eut reçu la lettre, il répondit.**
 
-> §§MDEMPH0§§
+> **Quand elle eut fini, elle quitta la salle.**
 
 Форма створює виразно писемний наративний регістр.
 
@@ -90,11 +90,11 @@ Passé antérieur виражає дію, яка завершилася §§MDEMP
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Quand il eut fini, il sortit.**
 
 і
 
-> §§MDEMPH0§§
+> **Quand il avait fini, il sortait.**
 
 У першому реченні passé antérieur працює разом із passé simple і є типовим для писемної оповіді.
 
@@ -106,49 +106,49 @@ Passé antérieur виражає дію, яка завершилася §§MDEMP
 
 У сучасному нейтральному мовленні аналогічну часову послідовність часто передають іншими формами:
 
-> §§MDEMPH0§§
+> **Quand il a terminé, il est parti.**
 
 У літературному наративі:
 
-> §§MDEMPH0§§
+> **Quand il eut terminé, il partit.**
 
 Зміна форми відображає не лише часовий порядок, а й жанр та регістр.
 
 ## 6. Утворення з être
 
-Для дієслів, які утворюють складені часи з §§MDEMPH0§§:
+Для дієслів, які утворюють складені часи з **être**:
 
-> §§MDEMPH0§§
+> **Quand elle fut arrivée, nous commençâmes.**
 
-> §§MDEMPH0§§
+> **Dès qu’ils furent partis, la salle devint silencieuse.**
 
 Participe passé узгоджується з підметом:
 
-> §§MDEMPH0§§
+> **elle fut arrivée**
 
-> §§MDEMPH0§§
+> **ils furent partis**
 
 ## 7. Утворення з avoir
 
-> §§MDEMPH0§§
+> **Quand il eut lu le rapport, il répondit.**
 
-> §§MDEMPH0§§
+> **Lorsqu’elle eut pris sa décision, elle téléphona.**
 
-Правила узгодження participe passé з §§MDEMPH0§§ залишаються актуальними.
+Правила узгодження participe passé з **avoir** залишаються актуальними.
 
 Наприклад:
 
-> §§MDEMPH0§§
+> **Les lettres qu’il eut écrites furent publiées.**
 
 ## 8. Не плутайте з futur antérieur
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Quand il aura fini, il partira.**
 
 → майбутнє: завершить → піде.
 
-> §§MDEMPH0§§
+> **Quand il eut fini, il partit.**
 
 → писемний наратив минулого: завершив → пішов.
 
@@ -158,11 +158,11 @@ Participe passé узгоджується з підметом:
 
 Український переклад часто використовує звичайний минулий час:
 
-> §§MDEMPH0§§
+> **Quand il eut fini, il partit.**
 
-→ §§MDEMPH0§§
+→ *Коли він закінчив, він пішов.*
 
-Тому форму §§MDEMPH0§§ треба розпізнавати не за перекладом, а за французькою морфологією та контекстом.
+Тому форму **passé antérieur** треба розпізнавати не за перекладом, а за французькою морфологією та контекстом.
 
 ## 10. Типові помилки
 
@@ -176,24 +176,24 @@ Participe passé узгоджується з підметом:
 
 ❌ Плутати:
 
-§§MDEMPH0§§ → futur antérieur
+**aura fini** → futur antérieur
 
-§§MDEMPH0§§ → passé antérieur
+**eut fini** → passé antérieur
 
 ## Практична перевірка
 
 Визначте часову вісь:
 
-> §§MDEMPH0§§
+> **Quand il eut ouvert la porte, il entra.**
 
-§§MDEMPH0§§ → раніше.
+**eut ouvert** → раніше.
 
-§§MDEMPH0§§ → пізніше.
+**entra** → пізніше.
 
 Якщо контекст — літературний/історичний наратив, passé antérieur є очікуваною формою для такого передування.
 
 ## Куди далі
 
-- §§MDEMPH0§§ — основний простий минулий час писемного наративу.
-- §§MDEMPH0§§ — передування в інших часових конфігураціях.
-- §§MDEMPH0§§ — сучасна нейтральна система минулого.
+- **passe-simple** — основний простий минулий час писемного наративу.
+- **plus-que-parfait** — передування в інших часових конфігураціях.
+- **passe-compose** — сучасна нейтральна система минулого.

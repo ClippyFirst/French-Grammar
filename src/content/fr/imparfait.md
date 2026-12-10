@@ -28,17 +28,17 @@ variant: []
 
 ## Швидка відповідь
 
-§§MDEMPH0§§ подає минулу ситуацію з §§MDEMPH1§§: як стан, фон, звичку, повторюваність або процес у певний момент.
+**Imparfait** подає минулу ситуацію з **внутрішньої перспективи**: як стан, фон, звичку, повторюваність або процес у певний момент.
 
 Тому визначення «незавершена дія» недостатнє.
 
-> §§MDEMPH0§§
+> **À cette époque, j’habitais à Paris.**
 
 Період життя в Парижі завершився, але мовець подає його як стан у межах минулої часової рамки.
 
 ## 1. Утворення
 
-Основа зазвичай походить від форми §§MDEMPH0§§ у présent без §§MDEMPH1§§.
+Основа зазвичай походить від форми **nous** у présent без **-ons**.
 
 Закінчення:
 
@@ -51,51 +51,51 @@ variant: []
 | vous | -iez |
 | ils/elles | -aient |
 
-> §§MDEMPH0§§
+> **nous parlons → je parlais**
 
-> §§MDEMPH0§§
+> **nous finissons → je finissais**
 
-Для §§MDEMPH0§§ використовується окрема основа §§MDEMPH1§§:
+Для **être** використовується окрема основа **ét-**:
 
-> §§MDEMPH0§§
+> **j’étais, tu étais, nous étions**
 
 ## 2. Фон
 
-> §§MDEMPH0§§
+> **Il pleuvait quand je suis sorti.**
 
-Дощ створює часовий фон, а §§MDEMPH0§§ подає окрему подію.
+Дощ створює часовий фон, а **je suis sorti** подає окрему подію.
 
-Вибір не визначається самим дієсловом §§MDEMPH0§§: в іншому контексті можливий інший час.
+Вибір не визначається самим дієсловом *pleuvoir*: в іншому контексті можливий інший час.
 
 ## 3. Стан або характеристика
 
-> §§MDEMPH0§§
+> **Elle était fatiguée.**
 
-> §§MDEMPH0§§
+> **Je connaissais déjà cette ville.**
 
 Мовець не подає стан як окрему подію, а описує ситуацію, актуальну в певний минулий момент.
 
 ## 4. Звичка та повторюваність
 
-> §§MDEMPH0§§
+> **Quand j’étais enfant, je lisais beaucoup.**
 
-> §§MDEMPH0§§
+> **Tous les étés, nous allions à la mer.**
 
 Imparfait природний, коли повторюваність є характеристикою певного минулого періоду.
 
-Але слова §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ не є автоматичними тригерами.
+Але слова **toujours**, **souvent**, **tous les jours** не є автоматичними тригерами.
 
 ## 5. Процес у момент іншої події
 
-> §§MDEMPH0§§
+> **Je travaillais quand tu m’as appelé.**
 
 Тут робота подана як процес, що був актуальним у момент дзвінка.
 
-Це не означає, що дієслово §§MDEMPH0§§ саме по собі вимагає imparfait.
+Це не означає, що дієслово *travailler* саме по собі вимагає imparfait.
 
 ## 6. Одночасні фонові ситуації
 
-> §§MDEMPH0§§
+> **Je lisais pendant qu’elle préparait le dîner.**
 
 Обидві ситуації можуть бути представлені як фонові процеси.
 
@@ -103,17 +103,17 @@ Imparfait природний, коли повторюваність є хара�
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **À cette époque, j’habitais à Paris.**
 
-> §§MDEMPH0§§
+> **J’ai habité à Paris pendant trois ans.**
 
 Обидва речення можуть стосуватися одного реального періоду. Різниця — у способі його подання.
 
 Ще одна пара:
 
-> §§MDEMPH0§§
+> **Je dormais quand le téléphone a sonné.**
 
-> §§MDEMPH0§§
+> **J’ai dormi pendant huit heures.**
 
 У першому випадку сон є фоном для іншої події; у другому — цілісним завершеним епізодом.
 
@@ -123,62 +123,62 @@ Imparfait природний, коли повторюваність є хара�
 
 Часті супутники:
 
-§§MDEMPH0§§.
+**à cette époque, souvent, d’habitude, tous les jours, pendant que**.
 
 Але маркер не замінює аналіз конструкції.
 
-> §§MDEMPH0§§
+> **J’ai toujours aimé cette ville.**
 
-Тут §§MDEMPH0§§ не змушує використовувати imparfait.
+Тут **toujours** не змушує використовувати imparfait.
 
 ## 9. Imparfait у si-конструкціях
 
 У типовій гіпотетичній конструкції:
 
-§§MDEMPH0§§
+**si + imparfait → conditionnel présent**
 
-> §§MDEMPH0§§
+> **Si j’avais plus de temps, je voyagerais davantage.**
 
-Тут §§MDEMPH0§§ не позначає звичайну минулу ситуацію. Imparfait є частиною модальної конструкції, яка створює дистанційовану/гіпотетичну умову.
+Тут **avais** не позначає звичайну минулу ситуацію. Imparfait є частиною модальної конструкції, яка створює дистанційовану/гіпотетичну умову.
 
 ## Для україномовного учня
 
 Український недоконаний вид часто збігається з контекстами imparfait:
 
-> §§MDEMPH0§§
+> **Я читав, коли він прийшов.**
 
-→ §§MDEMPH0§§
+→ **Je lisais quand il est arrivé.**
 
 Але відповідність не абсолютна. Український вид і французький час/аспектуальна перспектива організовані по-різному.
 
-Не перекладайте форму автоматично; аналізуйте §§MDEMPH0§§.
+Не перекладайте форму автоматично; аналізуйте **перспективу ситуації**.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§
+❌ *Quand j’étais enfant, j’ai joué au football tous les jours.*
 
 Для звичної повторюваності природніше:
 
-✅ §§MDEMPH0§§
+✅ **Quand j’étais enfant, je jouais au football tous les jours.**
 
 ❌ «pendant trois heures → завжди imparfait»
 
-✅ §§MDEMPH0§§
+✅ **J’ai travaillé pendant trois heures.**
 
 Тривалість сама по собі не визначає час.
 
 ## Міні-перевірка
 
-1. Quand j’étais enfant, je §§MDEMPH1§§ beaucoup. (§§MDEMPH0§§)
-2. Je §§MDEMPH1§§ quand tu m’as appelé. (§§MDEMPH0§§)
-3. Hier, j’§§MDEMPH1§§ pendant trois heures. (§§MDEMPH0§§)
-4. Si j’§§MDEMPH1§§ le temps, je voyagerais. (§§MDEMPH0§§)
+1. Quand j’étais enfant, je ___ beaucoup. (*lire*)
+2. Je ___ quand tu m’as appelé. (*travailler*)
+3. Hier, j’___ pendant trois heures. (*travailler*)
+4. Si j’___ le temps, je voyagerais. (*avoir*)
 
-§§MDEMPH0§§ 1. §§MDEMPH1§§; 2. §§MDEMPH2§§; 3. §§MDEMPH3§§; 4. §§MDEMPH4§§.
+**Відповіді:** 1. **lisais**; 2. **travaillais**; 3. **ai travaillé**; 4. **avais**.
 
 ## Куди далі
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Passé composé**
+- **Passé composé vs imparfait**
+- **Plus-que-parfait**
+- **Conditionnel présent**

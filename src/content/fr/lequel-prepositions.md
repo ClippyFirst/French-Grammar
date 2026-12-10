@@ -28,63 +28,63 @@ tags: []
 ---
 # Lequel після прийменника
 
-Після багатьох прийменників §§MDEMPH0§§ утворює відносну конструкцію з предметним або абстрактним antecedent.
+Після багатьох прийменників **lequel / laquelle / lesquels / lesquelles** утворює відносну конструкцію з предметним або абстрактним antecedent.
 
 ## Базова схема
 
-> §§MDEMPH0§§
+> **préposition + lequel**
 
-> §§MDEMPH0§§  
+> **Le projet sur lequel je travaille.**  
 > Проєкт, над яким я працюю.
 
-> §§MDEMPH0§§  
+> **La question à laquelle je réponds.**  
 > Питання, на яке я відповідаю.
 
 ## Злиття à і de
 
 Форми:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **à + lequel → auquel**;
+- **à + lesquels → auxquels**;
+- **à + lesquelles → auxquelles**;
+- **de + lequel → duquel**;
+- **de + lesquels → desquels**;
+- **de + lesquelles → desquelles**.
 
-Жіноча однина з §§MDEMPH0§§:
+Жіноча однина з **à**:
 
-> §§MDEMPH0§§
+> **à laquelle**
 
-а з §§MDEMPH0§§:
+а з **de**:
 
-> §§MDEMPH0§§.
+> **de laquelle**.
 
 ## Приклади
 
-> §§MDEMPH0§§  
+> **Le problème auquel je pense.**  
 > Проблема, про яку я думаю.
 
-> §§MDEMPH0§§  
+> **La personne à laquelle je parle.**  
 > Людина, з якою я розмовляю.
 
-> §§MDEMPH0§§  
+> **Les principes auxquels nous adhérons.**  
 > Принципи, яких ми дотримуємося.
 
 ## Не плутайте з dont
 
-§§MDEMPH0§§ відповідає керуванню §§MDEMPH1§§ в певних структурах, але не є універсальною заміною будь-якої конструкції з прийменником.
+**Dont** відповідає керуванню **de** в певних структурах, але не є універсальною заміною будь-якої конструкції з прийменником.
 
-> §§MDEMPH0§§
+> **Le livre dont je parle.**
 
-> §§MDEMPH0§§
+> **Le problème auquel je pense.**
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *le problème à lequel je pense*  
+✅ **le problème auquel je pense**
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *la question auquel...*  
+✅ **la question à laquelle...**
 
 ## Пов'язані теми
 

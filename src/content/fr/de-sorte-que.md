@@ -30,14 +30,14 @@ tags: []
 
 ## Результат
 
-> §§MDEMPH0§§
+> **Il a parlé si clairement, de sorte que tout le monde a compris.**
 
 Результат представлено як фактичний наслідок.
 
 ## Мета
 
-> §§MDEMPH0§§
+> **Il parle clairement, de façon que tout le monde puisse comprendre.**
 
-Тут ідеться про бажаний результат, тому природний §§MDEMPH0§§.
+Тут ідеться про бажаний результат, тому природний **subjonctif**.
 
 Отже, не перекладайте обидві моделі однаково: спочатку визначте, чи результат уже реалізувався, чи є цільовим.

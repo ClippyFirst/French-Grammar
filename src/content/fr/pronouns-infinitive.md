@@ -28,18 +28,18 @@ variant: []
 
 ## Швидка відповідь
 
-У конструкціях із §§MDEMPH0§§ французький клітичний займенник зазвичай стоїть §§MDEMPH1§§.
+У конструкціях із **дієсловом + інфінітивом** французький клітичний займенник зазвичай стоїть **безпосередньо перед тією дієслівною формою, до якої він синтаксично належить**.
 
 Порівняйте:
 
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
-- §§MDEMPH0§§
+- **Je vais voir Marie. → Je vais la voir.**
+- **Je veux parler à Paul. → Je veux lui parler.**
+- **Je dois prendre les livres. → Je dois les prendre.**
+- **Je veux parler de ce problème. → Je veux en parler.**
 
-Тому не достатньо побачити два дієслова й поставити займенник перед першим. Треба спочатку визначити, §§MDEMPH0§§.
+Тому не достатньо побачити два дієслова й поставити займенник перед першим. Треба спочатку визначити, **яке дієслово керує відповідним додатком**.
 
-> §§MDEMPH0§§ знайдіть дієслово, для якого займенник є COD, COI, y або en, і поставте клітик у його позицію.
+> **Головний принцип:** знайдіть дієслово, для якого займенник є COD, COI, y або en, і поставте клітик у його позицію.
 
 ---
 
@@ -47,30 +47,30 @@ variant: []
 
 Базова структура:
 
-§§MDEMPH0§§
+**дієслово + infinitif**
 
-> §§MDEMPH0§§  
+> **Je veux partir.**  
 > Я хочу піти.
 
-> §§MDEMPH0§§  
+> **Nous devons travailler.**  
 > Ми повинні працювати.
 
 Якщо додаток належить інфінітиву, займенник стоїть перед інфінітивом:
 
-> §§MDEMPH0§§
+> **Je veux voir Marie. → Je veux la voir.**
 
-> §§MDEMPH0§§
+> **Nous devons appeler nos amis. → Nous devons les appeler.**
 
-> §§MDEMPH0§§
+> **Elle veut parler à Paul. → Elle veut lui parler.**
 
-> §§MDEMPH0§§
+> **Je veux parler de ce problème. → Je veux en parler.**
 
 Тут:
 
-- §§MDEMPH1§§ → §§MDEMPH0§§ належить §§MDEMPH2§§;
-- §§MDEMPH1§§ → §§MDEMPH0§§ належить §§MDEMPH2§§;
-- §§MDEMPH1§§ → §§MDEMPH0§§ належить §§MDEMPH2§§;
-- §§MDEMPH1§§ → §§MDEMPH0§§ належить §§MDEMPH2§§.
+- *voir Marie* → **la** належить *voir*;
+- *appeler nos amis* → **les** належить *appeler*;
+- *parler à Paul* → **lui** належить *parler*;
+- *parler de ce problème* → **en** належить *parler*.
 
 ---
 
@@ -78,51 +78,51 @@ variant: []
 
 Порівняйте:
 
-> §§MDEMPH0§§  
+> **Je le veux.**  
 > Я цього хочу.
 
 і:
 
-> §§MDEMPH0§§  
+> **Je veux le voir.**  
 > Я хочу це побачити.
 
-У першому реченні §§MDEMPH0§§ є додатком §§MDEMPH1§§.
+У першому реченні **le** є додатком *veux*.
 
-У другому §§MDEMPH0§§ є додатком §§MDEMPH1§§.
+У другому **le** є додатком *voir*.
 
 Тому позиція визначається не перекладом «це», а синтаксичною структурою.
 
 Порівняйте також:
 
-> §§MDEMPH0§§ — Я з ним / до нього говорю.
+> **Je lui parle.** — Я з ним / до нього говорю.
 
-> §§MDEMPH0§§ — Я хочу з ним / до нього поговорити.
+> **Je veux lui parler.** — Я хочу з ним / до нього поговорити.
 
-У §§MDEMPH0§§ займенник не належить §§MDEMPH2§§: дієслово §§MDEMPH3§§ керує §§MDEMPH1§§.
+У **Je veux lui parler** займенник не належить *veux*: дієслово *parler* керує **à quelqu'un**.
 
 ---
 
 ## 3. Aller + infinitif
 
-У §§MDEMPH0§§ займенник, який належить інфінітиву, стоїть перед інфінітивом:
+У **aller + infinitif** займенник, який належить інфінітиву, стоїть перед інфінітивом:
 
-> §§MDEMPH0§§
+> **Je vais acheter le livre. → Je vais l'acheter.**
 
-> §§MDEMPH0§§
+> **Nous allons visiter Paris. → Nous allons le visiter.**
 
-> §§MDEMPH0§§
+> **Elle va parler à ses collègues. → Elle va leur parler.**
 
-> §§MDEMPH0§§
+> **Ils vont s'intéresser à ce projet. → Ils vont s'y intéresser.**
 
-Не ставте такий займенник перед §§MDEMPH0§§:
+Не ставте такий займенник перед *aller*:
 
-❌ §§MDEMPH0§§
+❌ *Je le vais acheter.*
 
 У нейтральній стандартній конструкції:
 
-✅ §§MDEMPH0§§
+✅ **Je vais l'acheter.**
 
-Це особливо важливо для §§MDEMPH0§§.
+Це особливо важливо для **futur proche**.
 
 ---
 
@@ -130,31 +130,31 @@ variant: []
 
 З модальними й іншими дієсловами, після яких стоїть інфінітив, той самий принцип працює дуже часто:
 
-> §§MDEMPH0§§
+> **Je peux le faire.**
 
-> §§MDEMPH0§§
+> **Elle doit lui répondre.**
 
-> §§MDEMPH0§§
+> **Nous voulons les voir.**
 
-> §§MDEMPH0§§
+> **Vous pouvez m'aider.**
 
-> §§MDEMPH0§§
+> **Il doit y aller.**
 
-> §§MDEMPH0§§
+> **Elle veut en parler.**
 
 Але аналізуйте керування кожного дієслова окремо. Те, що два дієслова стоять поруч, не означає, що всі займенники належать другому дієслову.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je lui demande de venir.**
 
-Тут §§MDEMPH0§§ належить §§MDEMPH1§§: §§MDEMPH2§§.
+Тут **lui** належить *demande*: *demander quelque chose à quelqu'un*.
 
 Натомість:
 
-> §§MDEMPH0§§
+> **Je veux lui parler.**
 
-Тут §§MDEMPH0§§ належить §§MDEMPH1§§: §§MDEMPH2§§.
+Тут **lui** належить *parler*: *parler à quelqu'un*.
 
 ---
 
@@ -162,19 +162,19 @@ variant: []
 
 У конструкції з двома дієсловами кожне дієслово може мати власну валентність.
 
-> §§MDEMPH0§§
+> **Je lui demande de me répondre.**
 
 Тут:
 
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§.
+- **lui** → *demander à quelqu'un*;
+- **me** → *répondre à quelqu'un*.
 
 Ще один приклад:
 
-> §§MDEMPH0§§
+> **Je leur conseille de le lire.**
 
-- §§MDEMPH0§§ → §§MDEMPH1§§;
-- §§MDEMPH0§§ → §§MDEMPH1§§.
+- **leur** → *conseiller quelque chose à quelqu'un*;
+- **le** → *lire quelque chose*.
 
 Тому не слід сприймати всю послідовність як один нерозкладний набір займенників.
 
@@ -184,24 +184,24 @@ variant: []
 
 Якщо кілька займенників належать інфінітиву, вони зберігають стандартний порядок клітиків:
 
-§§MDEMPH0§§
+**me / te / se / nous / vous → le / la / les → lui / leur → y → en**
 
-> §§MDEMPH0§§  
+> **Je vais le lui donner.**  
 > Я збираюся дати це йому.
 
-> §§MDEMPH0§§  
+> **Elle veut me le montrer.**  
 > Вона хоче показати мені це.
 
-> §§MDEMPH0§§  
+> **Nous allons vous en parler.**  
 > Ми збираємося поговорити з вами про це.
 
-> §§MDEMPH0§§  
+> **Ils vont s'y habituer.**  
 > Вони звикнуть до цього.
 
 Важливо розрізняти дві речі:
 
-1. §§MDEMPH0§§ відносно двох дієслів;
-2. §§MDEMPH0§§.
+1. **позицію блоку** відносно двох дієслів;
+2. **порядок займенників усередині блоку**.
 
 Спочатку визначте, до якого дієслова належить блок, а потім застосуйте звичайний порядок клітиків.
 
@@ -209,23 +209,23 @@ variant: []
 
 ## 7. Коли займенник належить першому дієслову
 
-Не всі займенники в конструкції §§MDEMPH0§§ стоять перед інфінітивом.
+Не всі займенники в конструкції **V + infinitif** стоять перед інфінітивом.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je lui demande de venir.**
 
-§§MDEMPH0§§ належить §§MDEMPH1§§.
+**lui** належить *demander*.
 
-> §§MDEMPH0§§
+> **Je veux lui parler.**
 
-§§MDEMPH0§§ належить §§MDEMPH1§§.
+**lui** належить *parler*.
 
 Те саме можна побачити з COD:
 
-> §§MDEMPH0§§
+> **Je le laisse partir.**
 
-Тут §§MDEMPH0§§ є додатком конструкції §§MDEMPH1§§: він стосується учасника, який виконує інфінітивну дію.
+Тут **le** є додатком конструкції *laisser quelqu'un partir*: він стосується учасника, який виконує інфінітивну дію.
 
 Тому механічне правило «з інфінітивом займенник завжди перед infinitif» занадто грубе.
 
@@ -233,94 +233,94 @@ variant: []
 
 ## 8. Faire + infinitif
 
-Каузативна конструкція §§MDEMPH0§§ потребує окремого синтаксичного аналізу.
+Каузативна конструкція **faire + infinitif** потребує окремого синтаксичного аналізу.
 
-> §§MDEMPH0§§  
+> **Je fais réparer la voiture.**  
 > Я віддаю машину в ремонт / доручаю відремонтувати машину.
 
-> §§MDEMPH0§§
+> **Je fais réparer la voiture par le mécanicien.**
 
-Коли в конструкції є займенники, їхня інтерпретація залежить від того, який учасник є об'єктом §§MDEMPH0§§ і який — учасником інфінітивної дії.
+Коли в конструкції є займенники, їхня інтерпретація залежить від того, який учасник є об'єктом *faire* і який — учасником інфінітивної дії.
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je le fais réparer.**
 
-Займенник §§MDEMPH0§§ може представляти те, що ремонтують.
+Займенник **le** може представляти те, що ремонтують.
 
 А в:
 
-> §§MDEMPH0§§
+> **Je lui fais réparer la voiture.**
 
-§§MDEMPH0§§ представляє особу, якій доручають / наказують виконати дію; сама структура потребує аналізу валентності §§MDEMPH1§§ та інфінітива.
+**lui** представляє особу, якій доручають / наказують виконати дію; сама структура потребує аналізу валентності *faire* та інфінітива.
 
-Для каузативних конструкцій не варто переносити механічно просту схему §§MDEMPH0§§.
+Для каузативних конструкцій не варто переносити механічно просту схему **V + COD**.
 
 ---
 
 ## 9. Laisser + infinitif
 
-§§MDEMPH0§§ також утворює конструкцію, у якій учасник інфінітивної дії може бути виражений займенником:
+**Laisser + infinitif** також утворює конструкцію, у якій учасник інфінітивної дії може бути виражений займенником:
 
-> §§MDEMPH0§§  
+> **Je le laisse partir.**  
 > Я дозволяю йому піти / залишаю його йти — залежно від контексту.
 
-> §§MDEMPH0§§  
+> **Laisse-moi entrer !**  
 > Дозволь мені увійти!
 
-Тут §§MDEMPH0§§ не є просто звичайним COD інфінітива на кшталт §§MDEMPH1§§. Вони пов'язані з учасником ситуації, який виконує дію §§MDEMPH2§§.
+Тут **le / moi** не є просто звичайним COD інфінітива на кшталт *le voir*. Вони пов'язані з учасником ситуації, який виконує дію *partir / entrer*.
 
-Це одна з причин, чому конструкції з §§MDEMPH0§§ треба аналізувати окремо від простого §§MDEMPH1§§.
+Це одна з причин, чому конструкції з **faire / laisser** треба аналізувати окремо від простого **vouloir + infinitif**.
 
 ---
 
 ## 10. Дієслова сприйняття + infinitif
 
-Конструкції з §§MDEMPH0§§ та ін. можуть поєднуватися з інфінітивом:
+Конструкції з **voir, regarder, entendre, écouter, sentir** та ін. можуть поєднуватися з інфінітивом:
 
-> §§MDEMPH0§§  
+> **Je vois Paul sortir.**  
 > Я бачу, як Поль виходить.
 
-> §§MDEMPH0§§  
+> **Je le vois sortir.**  
 > Я бачу, як він виходить.
 
-> §§MDEMPH0§§  
+> **J'entends Marie chanter.**  
 > Я чую, як Марі співає.
 
-> §§MDEMPH0§§  
+> **Je l'entends chanter.**  
 > Я чую, як вона співає.
 
 Тут займенник може представляти учасника інфінітивної дії, а не просто COD самого інфінітива.
 
-Тому конструкцію слід аналізувати як §§MDEMPH0§§, а не автоматично як звичайне дієслово з одним COD.
+Тому конструкцію слід аналізувати як **дієслово сприйняття + учасник + infinitif**, а не автоматично як звичайне дієслово з одним COD.
 
 ---
 
 ## 11. Заперечення
 
-Якщо займенник належить інфінітиву, §§MDEMPH0§§ також може стосуватися інфінітивної конструкції:
+Якщо займенник належить інфінітиву, **ne...pas** також може стосуватися інфінітивної конструкції:
 
-> §§MDEMPH0§§
+> **Je préfère ne pas le dire.**
 
-> §§MDEMPH0§§
+> **Elle décide de ne pas lui répondre.**
 
-> §§MDEMPH0§§
+> **Nous essayons de ne pas en parler.**
 
 Тут:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§;
-- §§MDEMPH0§§
+- *ne pas le dire*;
+- *ne pas lui répondre*;
+- *ne pas en parler*
 
 утворюють заперечені інфінітивні конструкції.
 
 Порівняйте з запереченням головного дієслова:
 
-> §§MDEMPH0§§
+> **Je ne veux pas le dire.**
 
-Тут §§MDEMPH0§§ заперечує §§MDEMPH2§§, а §§MDEMPH1§§ належить §§MDEMPH3§§.
+Тут **ne...pas** заперечує *veux*, а **le** належить *dire*.
 
-Отже, не плутайте §§MDEMPH0§§ із §§MDEMPH1§§.
+Отже, не плутайте **заперечення головного дієслова** із **запереченням інфінітива**.
 
 ---
 
@@ -328,25 +328,25 @@ variant: []
 
 Якщо інфінітив є прономінальним, займенник належить самому інфінітиву:
 
-> §§MDEMPH0§§
+> **Je vais me lever.**
 
-> §§MDEMPH0§§
+> **Elle veut se reposer.**
 
-> §§MDEMPH0§§
+> **Nous devons nous dépêcher.**
 
 Порівняйте:
 
-> §§MDEMPH0§§
+> **Je me prépare à partir.**
 
-Тут §§MDEMPH0§§ належить §§MDEMPH1§§, а §§MDEMPH2§§ є інфінітивною конструкцією.
+Тут **me** належить *prépare*, а *à partir* є інфінітивною конструкцією.
 
 Натомість:
 
-> §§MDEMPH0§§
+> **Je vais me préparer.**
 
-Тут §§MDEMPH0§§ належить §§MDEMPH1§§.
+Тут **me** належить *préparer*.
 
-Це корисний діагностичний контраст: знайдіть, яке дієслово має форму / значення з §§MDEMPH0§§.
+Це корисний діагностичний контраст: знайдіть, яке дієслово має форму / значення з **se**.
 
 ---
 
@@ -358,26 +358,26 @@ variant: []
 
 Наприклад:
 
-§§MDEMPH0§§
+**Je vais lui parler.**
 
-→ §§MDEMPH0§§ + §§MDEMPH1§§.
+→ *vais* + *parler*.
 
 ### Крок 2. Перевірте керування кожного
 
-- §§MDEMPH1§§ тут утворює §§MDEMPH0§§;
-- §§MDEMPH1§§ керує §§MDEMPH0§§.
+- *aller* тут утворює **aller + infinitif**;
+- *parler* керує **à quelqu'un**.
 
 ### Крок 3. Визначте функцію займенника
 
-§§MDEMPH0§§ = §§MDEMPH1§§ → він належить §§MDEMPH2§§.
+**lui** = *à quelqu'un* → він належить *parler*.
 
 ### Крок 4. Поставте клітик перед відповідною формою
 
-→ §§MDEMPH0§§
+→ **Je vais lui parler.**
 
 ### Крок 5. Якщо є кілька клітиків, застосуйте їхній внутрішній порядок
 
-> §§MDEMPH0§§
+> **Je vais le lui donner.**
 
 Цей алгоритм працює краще, ніж перекладати речення слово за словом.
 
@@ -389,15 +389,15 @@ variant: []
 
 Порівняйте:
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> **Я хочу поговорити з ним.**  
+> **Je veux lui parler.**
 
-> §§MDEMPH0§§  
-> §§MDEMPH0§§
+> **Я збираюся це йому показати.**  
+> **Je vais le lui montrer.**
 
-В українській порядок компонентів може сильніше залежати від інформаційної структури та контексту. У французькій §§MDEMPH0§§, §§MDEMPH1§§, §§MDEMPH2§§ та інші комбінації мають граматично обмежені позиції.
+В українській порядок компонентів може сильніше залежати від інформаційної структури та контексту. У французькій **le lui**, **lui en**, **le leur** та інші комбінації мають граматично обмежені позиції.
 
-Особливо важливо не переносити українське правило «поставити займенник перед дієсловом» на всю французьку конструкцію. Спочатку треба визначити, §§MDEMPH0§§.
+Особливо важливо не переносити українське правило «поставити займенник перед дієсловом» на всю французьку конструкцію. Спочатку треба визначити, **до якого дієслова належить займенник**.
 
 ---
 
@@ -405,26 +405,26 @@ variant: []
 
 ### 1. Ставити займенник перед aller
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ **Je le vais voir.**  
+✅ **Je vais le voir.**
 
 ### 2. Плутати керування двох дієслів
 
-❌ §§MDEMPH0§§  
-✅ §§MDEMPH0§§
+❌ *Je veux le parler.*  
+✅ **Je veux lui parler.**
 
-§§MDEMPH1§§ → §§MDEMPH0§§.
+*parler à quelqu'un* → **lui parler**.
 
 ### 3. Ігнорувати два різні рівні валентності
 
-❌ §§MDEMPH0§§  
-Якщо §§MDEMPH0§§ належить §§MDEMPH2§§, а §§MDEMPH1§§ — §§MDEMPH3§§:
+❌ *Je lui le conseille de lire.*  
+Якщо **lui** належить *conseiller*, а **le** — *lire*:
 
-✅ §§MDEMPH0§§
+✅ **Je lui conseille de le lire.**
 
 ### 4. Вважати всі конструкції V + infinitif однаковими
 
-§§MDEMPH0§§, §§MDEMPH1§§ і §§MDEMPH2§§ мають різну синтаксичну структуру. Позиція займенника пов'язана не лише з формою інфінітива, а й із валентністю всієї конструкції.
+**Je veux le voir**, **Je le laisse partir** і **Je le fais réparer** мають різну синтаксичну структуру. Позиція займенника пов'язана не лише з формою інфінітива, а й із валентністю всієї конструкції.
 
 ---
 
@@ -432,35 +432,35 @@ variant: []
 
 Вставте правильну форму.
 
-1. Je vais §§MDEMPH1§§ voir. (§§MDEMPH0§§)
-2. Nous voulons §§MDEMPH1§§ parler. (§§MDEMPH0§§)
-3. Elle doit §§MDEMPH1§§ acheter. (§§MDEMPH0§§)
-4. Je vais _§§MDEMPH1§§ donner. (§§MDEMPH0§§)
-5. Je lui conseille de §§MDEMPH1§§ lire. (§§MDEMPH0§§)
-6. Ils vont §§MDEMPH1§§ parler. (§§MDEMPH0§§)
-7. Je préfère ne pas §§MDEMPH1§§ dire. (§§MDEMPH0§§)
-8. Elle veut §§MDEMPH1§§ lever. (§§MDEMPH0§§)
-9. Je §§MDEMPH1§§ laisse partir. (§§MDEMPH0§§)
-10. Je §§MDEMPH1§§ fais réparer. (§§MDEMPH0§§)
+1. Je vais ___ voir. (*Marie*)
+2. Nous voulons ___ parler. (*à nos amis*)
+3. Elle doit ___ acheter. (*les billets*)
+4. Je vais ___ ___ donner. (*le + à Paul*)
+5. Je lui conseille de ___ lire. (*le livre*)
+6. Ils vont ___ parler. (*de ce problème*)
+7. Je préfère ne pas ___ dire. (*la vérité*)
+8. Elle veut ___ lever. (*se*)
+9. Je ___ laisse partir. (*Paul*)
+10. Je ___ fais réparer. (*la voiture*)
 
 ### Відповіді
 
-1. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-2. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-3. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-4. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-5. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-6. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-7. §§MDEMPH0§§ — §§MDEMPH2§§ → §§MDEMPH1§§.
-8. §§MDEMPH0§§ → §§MDEMPH1§§.
-9. §§MDEMPH0§§ — учасник конструкції §§MDEMPH1§§.
-10. §§MDEMPH0§§ — об'єкт каузативної конструкції §§MDEMPH1§§.
+1. **la** — *voir Marie* → **la voir**.
+2. **leur** — *parler à nos amis* → **leur parler**.
+3. **les** — *acheter les billets* → **les acheter**.
+4. **le lui** — *donner le livre à Paul* → **le lui donner**.
+5. **le** — *lire le livre* → **le lire**.
+6. **en** — *parler de ce problème* → **en parler**.
+7. **la** — *dire la vérité* → **ne pas la dire**.
+8. **se** → **se lever**.
+9. **le** — учасник конструкції *laisser Paul partir*.
+10. **la** — об'єкт каузативної конструкції *faire réparer la voiture*.
 
 ---
 
 ## Куди далі
 
-- §§MDEMPH0§§ — внутрішній порядок §§MDEMPH1§§.
-- §§MDEMPH0§§ — форма та керування інфінітивних конструкцій.
-- §§MDEMPH0§§ — каузативні конструкції §§MDEMPH1§§.
-- §§MDEMPH0§§ — §§MDEMPH1§§ та їхня валентність.
+- **Порядок об'єктних займенників** — внутрішній порядок *me/te/se → le/la/les → lui/leur → y → en*.
+- **Інфінітив** — форма та керування інфінітивних конструкцій.
+- **Faire** — каузативні конструкції *faire + infinitif*.
+- **Прономінальні дієслова** — *se + verbe* та їхня валентність.

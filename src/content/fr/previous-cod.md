@@ -28,17 +28,17 @@ tags: []
 
 ## Швидка відповідь
 
-Для §§MDEMPH0§§ діє правило:
+Для *avoir* діє правило:
 
-> §§MDEMPH0§§
+> **participe passé узгоджується з попереднім COD, якщо цей COD має рід і число.**
 
-§§MDEMPH0§§
+*Les lettres que j'ai écrites.*
 
-§§MDEMPH0§§ = §§MDEMPH1§§ → COD перед §§MDEMPH2§§ → §§MDEMPH3§§.
+*que* = *les lettres* → COD перед *ai écrites* → *écrites*.
 
 Якщо COD стоїть після дієприкметника:
 
-§§MDEMPH0§§
+*J'ai écrit les lettres.*
 
 узгодження за COD немає.
 
@@ -46,98 +46,98 @@ tags: []
 
 Не починай з питання «яке закінчення поставити?». Спочатку знайди об'єкт дії.
 
-§§MDEMPH0§§
+*J'ai écrit les lettres.*
 
-Що я написав? → §§MDEMPH0§§.
+Що я написав? → *les lettres*.
 
 Отже, це COD.
 
 ## 2. COD після participe passé
 
-§§MDEMPH0§§
+*J'ai écrit les lettres.*
 
 Порядок:
 
-§§MDEMPH0§§
+**avoir + participe passé + COD**
 
 Тому:
 
-§§MDEMPH0§§
+*écrit*
 
 Не:
 
-❌ §§MDEMPH0§§
+❌ *écrites*
 
 ## 3. COD перед participe passé
 
-§§MDEMPH0§§
+*Je les ai écrites.*
 
-§§MDEMPH0§§ = §§MDEMPH1§§.
+*les* = *les lettres*.
 
 Порядок:
 
-§§MDEMPH0§§
+**COD + avoir + participe passé**
 
 Отже:
 
-§§MDEMPH0§§ — жіночий рід, множина.
+*écrites* — жіночий рід, множина.
 
 ## 4. Відносний займенник que
 
-§§MDEMPH0§§
+*Les lettres que j'ai écrites.*
 
 Питання:
 
-§§MDEMPH0§§ → §§MDEMPH1§§.
+*j'ai écrit quoi ?* → *que*.
 
-Антецедент §§MDEMPH0§§ визначає рід і число форми §§MDEMPH1§§.
+Антецедент *les lettres* визначає рід і число форми *écrites*.
 
 Порівняй:
 
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§  
-§§MDEMPH0§§
+*Le livre que j'ai lu.*  
+*Les livres que j'ai lus.*  
+*La lettre que j'ai écrite.*  
+*Les lettres que j'ai écrites.*
 
 ## 5. COD чи COI
 
 Не кожен займенник перед дієприкметником викликає узгодження.
 
-§§MDEMPH0§§
+*Les personnes à qui j'ai parlé.*
 
-§§MDEMPH0§§ → §§MDEMPH1§§ є COI.
+*parler à quelqu'un* → *à qui* є COI.
 
 Тому:
 
-§§MDEMPH0§§, не ❌ §§MDEMPH1§§.
+*parlé*, не ❌ *parlées*.
 
 Порівняй:
 
-§§MDEMPH0§§ → §§MDEMPH1§§ = COD → §§MDEMPH2§§.
+*Les personnes que j'ai vues.* → *que* = COD → *vues*.
 
 ## 6. Два займенники
 
-§§MDEMPH0§§
+*Je les lui ai données.*
 
-- §§MDEMPH0§§ — COD;
-- §§MDEMPH0§§ — COI;
-- §§MDEMPH0§§ стоїть перед §§MDEMPH1§§;
-- §§MDEMPH0§§ узгоджується з §§MDEMPH1§§.
+- *les* — COD;
+- *lui* — COI;
+- *les* стоїть перед *ai données*;
+- *données* узгоджується з *les*.
 
 Це корисна діагностика для складних послідовностей займенників.
 
 ## 7. Не плутай із підметом
 
-У §§MDEMPH0§§ підмет дієслова §§MDEMPH1§§ — §§MDEMPH2§§, а не §§MDEMPH3§§.
+У *Les lettres que j'ai écrites* підмет дієслова *ai écrit* — *je*, а не *les lettres*.
 
-Форма §§MDEMPH0§§ визначається не підметом, а попереднім COD §§MDEMPH1§§, який відсилає до §§MDEMPH2§§.
+Форма *écrites* визначається не підметом, а попереднім COD *que*, який відсилає до *les lettres*.
 
 ## 8. Питання про COD
 
 Зручно застосовувати послідовність:
 
 1. знайди дієслово;
-2. постав §§MDEMPH0§§;
+2. постав *qui ? / quoi ?*;
 3. визнач COD;
 4. перевір його позицію щодо participe passé;
 5. якщо він передує — визнач рід і число;
@@ -151,33 +151,33 @@ tags: []
 
 Тому:
 
-§§MDEMPH0§§
+*Les lettres que j'ai écrites.*
 
-не слід аналізувати як кальку української конструкції. Потрібно спочатку встановити синтаксичну функцію §§MDEMPH0§§.
+не слід аналізувати як кальку української конструкції. Потрібно спочатку встановити синтаксичну функцію *que*.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§ → ✅ §§MDEMPH1§§  
-❌ §§MDEMPH0§§ → ✅ §§MDEMPH1§§  
+❌ *Les lettres que j'ai écrit.* → ✅ *Les lettres que j'ai écrites.*  
+❌ *Les personnes à qui j'ai parlées.* → ✅ *Les personnes à qui j'ai parlé.*  
 ❌ узгоджувати з підметом автоматично;  
-❌ узгоджувати з будь-яким займенником перед §§MDEMPH0§§.
+❌ узгоджувати з будь-яким займенником перед *avoir*.
 
 ## Практичний алгоритм
 
-§§MDEMPH0§§
+**дієслово → COD/COI → позиція COD → антецедент → рід/число → participe passé.**
 
 ## Мінітест
 
-1. §§MDEMPH0§§ (§§MDEMPH1§§)
-2. §§MDEMPH0§§ (§§MDEMPH1§§)
-3. §§MDEMPH0§§ (§§MDEMPH1§§, les = femmes)
+1. *Les photos que j'ai ______.* (*prendre*)
+2. *Les personnes à qui j'ai ______.* (*parler*)
+3. *Je les ai ______.* (*voir*, les = femmes)
 
-§§MDEMPH0§§ §§MDEMPH1§§.
+**Відповіді:** *prises; parlé; vues*.
 
 ## Пов'язані теми
 
-- §§MDEMPH0§§ + participe passé;
+- *avoir* + participe passé;
 - COD/COI;
 - відносні займенники;
 - узгодження participe passé;
-- §§MDEMPH0§§ та §§MDEMPH1§§.
+- *que* та *à qui*.

@@ -26,146 +26,146 @@ tags: []
 ---
 ## Швидка відповідь
 
-§§MDEMPH0§§ — прислівник міри зі значенням «достатньо». Перед іменником уживається §§MDEMPH1§§:
+**Suffisamment** — прислівник міри зі значенням «достатньо». Перед іменником уживається **suffisamment de + nom**:
 
-> §§MDEMPH0§§
+> *Nous avons suffisamment de temps.*
 
-Перед прикметником або прислівником §§MDEMPH0§§ немає:
+Перед прикметником або прислівником *de* немає:
 
-> §§MDEMPH0§§
+> *Le texte est suffisamment clair.*
 
-> §§MDEMPH0§§
+> *Elle travaille suffisamment rapidement.*
 
 Для вираження достатності щодо певного результату:
 
-> §§MDEMPH0§§
+> *Il est suffisamment expérimenté pour diriger l'équipe.*
 
 ## 1. Suffisamment de + іменник
 
-> §§MDEMPH0§§
+> *Il y a suffisamment de places.*
 
-> §§MDEMPH0§§
+> *Nous avons suffisamment d'informations.*
 
-> §§MDEMPH0§§
+> *Elle dispose de suffisamment de temps.*
 
-Форма §§MDEMPH0§§ не змінюється.
+Форма *suffisamment* не змінюється.
 
 Зверни увагу на вкладений прийменник:
 
-> §§MDEMPH0§§
+> *disposer de suffisamment de temps*
 
-Перший §§MDEMPH0§§ належить дієслову §§MDEMPH1§§, другий — кількісній конструкції §§MDEMPH2§§. Не слід намагатися вилучити один із них через механічне правило.
+Перший *de* належить дієслову *disposer de*, другий — кількісній конструкції *suffisamment de temps*. Не слід намагатися вилучити один із них через механічне правило.
 
 ## 2. Suffisamment + adjectif
 
-> §§MDEMPH0§§
+> *Le texte est suffisamment clair.*
 
-> §§MDEMPH0§§
+> *La réponse est suffisamment précise.*
 
-Тут §§MDEMPH0§§ визначає ступінь ознаки.
+Тут *suffisamment* визначає ступінь ознаки.
 
 Порівняй:
 
-> §§MDEMPH0§§ — достатньо точності;
+> *suffisamment de précision* — достатньо точності;
 
-> §§MDEMPH0§§ — достатньо точний.
+> *suffisamment précis* — достатньо точний.
 
 ## 3. Suffisamment + adverbe
 
-> §§MDEMPH0§§
+> *Il parle suffisamment clairement.*
 
-> §§MDEMPH0§§
+> *Elle répond suffisamment rapidement.*
 
-Знову немає §§MDEMPH0§§, бо §§MDEMPH1§§ визначає прислівник.
+Знову немає *de*, бо *suffisamment* визначає прислівник.
 
 ## 4. Suffisamment + verbe
 
 Можливе вживання з дієсловом:
 
-> §§MDEMPH0§§
+> *Il travaille suffisamment.*
 
 Тут ідеться про міру самої дії: працює достатньо / стільки, скільки потрібно.
 
 Якщо вказано об'єкт кількості, потрібна іменникова конструкція:
 
-> §§MDEMPH0§§
+> *Il travaille suffisamment d'heures.*
 
 ## 5. Suffisamment ... pour
 
 Ця конструкція показує, що досягнуто рівня, необхідного для певного результату:
 
-> §§MDEMPH0§§
+> *Elle est suffisamment forte pour porter cette valise.*
 
-> §§MDEMPH0§§
+> *Nous avons suffisamment de temps pour terminer.*
 
 Зверни увагу на різницю:
 
-- §§MDEMPH0§§ — достатньо сильна;
-- §§MDEMPH0§§ — достатньо сили;
-- §§MDEMPH0§§ — достатньо швидко.
+- *suffisamment forte* — достатньо сильна;
+- *suffisamment de force* — достатньо сили;
+- *suffisamment vite* — достатньо швидко.
 
 ## 6. Suffisamment ... que
 
-У французькій можливі складніші конструкції з §§MDEMPH1§§ і підрядним зв'язком, але для навчальної норми не слід переносити англійську модель §§MDEMPH2§§ механічно. Найпрозоріша продуктивна модель для мети — §§MDEMPH0§§ або відповідна конструкція з підрядним реченням залежно від синтаксису.
+У французькій можливі складніші конструкції з *suffisamment* і підрядним зв'язком, але для навчальної норми не слід переносити англійську модель *enough ... that* механічно. Найпрозоріша продуктивна модель для мети — **suffisamment ... pour + infinitif** або відповідна конструкція з підрядним реченням залежно від синтаксису.
 
 ## 7. Suffisamment і assez
 
 Обидва означають достатність:
 
-> §§MDEMPH0§§
+> *Nous avons assez de temps.*
 
-> §§MDEMPH0§§
+> *Nous avons suffisamment de temps.*
 
-У багатьох контекстах вони взаємозамінні. §§MDEMPH0§§ часто виразніше позначає досягнення необхідного порогу, тоді як §§MDEMPH1§§ має ширший спектр значень і може також означати «доволі».
+У багатьох контекстах вони взаємозамінні. *Suffisamment* часто виразніше позначає досягнення необхідного порогу, тоді як *assez* має ширший спектр значень і може також означати «доволі».
 
 З прикметником:
 
-> §§MDEMPH0§§
+> *C'est assez clair.*
 
-> §§MDEMPH0§§
+> *C'est suffisamment clair.*
 
 Перше може бути «досить / доволі зрозуміло», друге природніше читається як «достатньо зрозуміло для певної мети».
 
 ## 8. Українсько-французький контраст
 
-Українське §§MDEMPH0§§ не змінює структури залежного слова так само, як французьке §§MDEMPH1§§.
+Українське **достатньо** не змінює структури залежного слова так само, як французьке *suffisamment*.
 
-> §§MDEMPH0§§ → §§MDEMPH1§§;
+> *достатньо часу* → *suffisamment de temps*;
 
-> §§MDEMPH0§§ → §§MDEMPH1§§;
+> *достатньо точний* → *suffisamment précis*;
 
-> §§MDEMPH0§§ → §§MDEMPH1§§.
+> *достатньо швидко* → *suffisamment vite*.
 
-Отже, український переклад не підкаже автоматично, чи потрібне §§MDEMPH0§§. Треба визначити частину мови залежного компонента.
+Отже, український переклад не підкаже автоматично, чи потрібне *de*. Треба визначити частину мови залежного компонента.
 
 ## Типові помилки
 
-❌ §§MDEMPH0§§ → ✓ §§MDEMPH1§§.
+❌ *suffisamment des temps* → ✓ *suffisamment de temps*.
 
-❌ §§MDEMPH0§§ → ✓ §§MDEMPH1§§.
+❌ *suffisamment de clair* → ✓ *suffisamment clair*.
 
-❌ §§MDEMPH0§§ → ✓ §§MDEMPH1§§.
+❌ *suffisamment rapidement de* → ✓ *suffisamment rapidement*.
 
-❌ §§MDEMPH0§§ → ✓ §§MDEMPH1§§.
+❌ *suffisamment forte pour à porter* → ✓ *suffisamment forte pour porter*.
 
 ## Алгоритм
 
-1. Визнач, чи після §§MDEMPH0§§ стоїть іменник.
-2. Якщо так → §§MDEMPH0§§.
-3. Якщо прикметник/прислівник → §§MDEMPH0§§.
-4. Якщо йдеться про результат → перевір §§MDEMPH0§§.
-5. Перевір, чи додатковий §§MDEMPH0§§ належить керуванню попереднього дієслова.
+1. Визнач, чи після *suffisamment* стоїть іменник.
+2. Якщо так → **suffisamment de + nom**.
+3. Якщо прикметник/прислівник → *suffisamment + X*.
+4. Якщо йдеться про результат → перевір **pour + infinitif**.
+5. Перевір, чи додатковий *de* належить керуванню попереднього дієслова.
 
 ## Мінітест
 
-1. §§MDEMPH0§§  
-2. §§MDEMPH0§§  
-3. §§MDEMPH0§§  
-4. §§MDEMPH0§§  
-5. Чи завжди §§MDEMPH0§§ = §§MDEMPH1§§ у всіх стилістичних відтінках?
+1. *suffisamment ___ temps*  
+2. *suffisamment ___ clair*  
+3. *suffisamment ___ vite*  
+4. *suffisamment expérimenté ___ diriger*  
+5. Чи завжди *suffisamment* = *assez* у всіх стилістичних відтінках?
 
-§§MDEMPH0§§ 1 §§MDEMPH1§§; 2 без §§MDEMPH2§§; 3 без §§MDEMPH3§§; 4 §§MDEMPH4§§; 5 ні, хоча в багатьох нейтральних контекстах вони взаємозамінні.
+**Відповіді:** 1 *de*; 2 без *de*; 3 без *de*; 4 *pour*; 5 ні, хоча в багатьох нейтральних контекстах вони взаємозамінні.
 
 ## Підсумок
 
-Модель §§MDEMPH0§§ треба відрізняти від §§MDEMPH1§§. Це синтаксична, а не перекладацька різниця.
+Модель **suffisamment de + nom** треба відрізняти від **suffisamment + adjectif/adverbe**. Це синтаксична, а не перекладацька різниця.

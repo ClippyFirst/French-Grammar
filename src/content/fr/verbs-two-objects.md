@@ -30,9 +30,9 @@ variant: []
 
 Деякі дієслова можуть одночасно керувати двома залежними компонентами:
 
-> §§MDEMPH0§§
+> **Je donne le livre à Marie.**
 
-§§MDEMPH0§§ — COD, §§MDEMPH1§§ — COI.
+**le livre** — COD, **à Marie** — COI.
 
 Важливо розрізняти функцію компонента і його форму.
 
@@ -40,9 +40,9 @@ variant: []
 
 Типова модель:
 
-§§MDEMPH0§§
+**donner + chose + à + personne**
 
-> §§MDEMPH0§§
+> **Elle donne un cadeau à son frère.**
 
 Обидва компоненти залежать від одного дієслова, але їхні граматичні функції різні.
 
@@ -50,15 +50,15 @@ variant: []
 
 При заміні:
 
-> §§MDEMPH0§§
+> **Elle donne le livre à Marie.**
 
 можливі:
 
-> §§MDEMPH0§§
+> **Elle le donne à Marie.**
 
 або за відповідної конструкції:
 
-> §§MDEMPH0§§
+> **Elle lui donne le livre.**
 
 Комбінації двох клитик мають власний порядок.
 
@@ -66,15 +66,15 @@ variant: []
 
 Інші дієслова можуть мати складніші моделі:
 
-> §§MDEMPH0§§
+> **Il parle de son projet à ses collègues.**
 
-Тут §§MDEMPH0§§ та §§MDEMPH1§§ не слід механічно прирівнювати до COD + COI: функцію визначає вся конструкція.
+Тут **de son projet** та **à ses collègues** не слід механічно прирівнювати до COD + COI: функцію визначає вся конструкція.
 
 ## 4. Український контраст
 
 Українська відмінкова система може приховувати структурну різницю:
 
-> §§MDEMPH0§§ → §§MDEMPH1§§
+> **дати комусь щось** → **donner quelque chose à quelqu'un**
 
 Французький аналіз треба будувати на французьких формах.
 
@@ -88,10 +88,10 @@ variant: []
 
 ## Практична перевірка
 
-У §§MDEMPH0§§:
+У **Je donne le livre à Marie**:
 
-- §§MDEMPH0§§ → COD;
-- §§MDEMPH0§§ → COI.
+- **le livre** → COD;
+- **à Marie** → COI.
 
-У §§MDEMPH0§§ займенник §§MDEMPH1§§ замінює COD.
+У **Elle le donne à Marie** займенник **le** замінює COD.
 

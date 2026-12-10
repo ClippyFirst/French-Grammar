@@ -32,55 +32,55 @@ tags: []
 
 ## Основні моделі
 
-- §§MDEMPH0§§ — так / настільки..., що;
-- §§MDEMPH0§§ — такий / настільки..., що;
-- §§MDEMPH0§§ — стільки / так сильно..., що;
-- §§MDEMPH0§§ — стільки..., що;
-- §§MDEMPH0§§ — стільки..., що;
-- §§MDEMPH0§§ — до такої міри, що.
+- **tellement... que** — так / настільки..., що;
+- **si... que** — такий / настільки..., що;
+- **tant... que** — стільки / так сильно..., що;
+- **tellement de... que** — стільки..., що;
+- **tant de... que** — стільки..., що;
+- **au point que** — до такої міри, що.
 
 ## Прикметник
 
-> §§MDEMPH0§§  
+> **Il est tellement fatigué qu'il dort immédiatement.**  
 > Він настільки втомлений, що одразу засинає.
 
-> §§MDEMPH0§§  
+> **Elle est si heureuse qu'elle pleure.**  
 > Вона така щаслива, що плаче.
 
 ## Іменник
 
-> §§MDEMPH0§§  
+> **Il a tellement de travail qu'il ne sort plus.**  
 > У нього стільки роботи, що він більше не виходить.
 
-> §§MDEMPH0§§  
+> **Il y avait tant de monde qu'on ne pouvait pas entrer.**  
 > Було стільки людей, що ми не могли зайти.
 
 Розрізняйте:
 
-- §§MDEMPH0§§;
-- §§MDEMPH0§§.
+- **tellement + adjectif/adverbe**;
+- **tellement de + nom**.
 
 ## Дієслово
 
-> §§MDEMPH0§§  
+> **Il travaille tellement qu'il est épuisé.**  
 > Він так багато працює, що виснажується.
 
-Тут §§MDEMPH0§§ модифікує інтенсивність дії.
+Тут **tellement** модифікує інтенсивність дії.
 
 ## Au point que
 
-> §§MDEMPH0§§ — інша конструкція з інфінітивом.
+> **Il était au point de tomber.** — інша конструкція з інфінітивом.
 
-> §§MDEMPH0§§ — конструкція зі ступенем.
+> **Il était tellement fatigué au point qu'il ne répondait plus.** — конструкція зі ступенем.
 
-У реальному мовленні вибір між §§MDEMPH0§§, §§MDEMPH1§§ та іншими моделями залежить від того, що саме треба підкреслити.
+У реальному мовленні вибір між **tellement... que**, **au point que** та іншими моделями залежить від того, що саме треба підкреслити.
 
 ## Не плутайте
 
-§§MDEMPH0§§  
+**Il a beaucoup travaillé, donc il est fatigué.**  
 → логічний наслідок.
 
-§§MDEMPH0§§  
+**Il a tellement travaillé qu'il est fatigué.**  
 → ступінь роботи пов'язаний із результатом.
 
 ## Пов'язані теми
