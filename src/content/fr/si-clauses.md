@@ -17,7 +17,9 @@ register: neutral
 variety: [FR]
 status: review
 contrastive_uk: high
-sources: ["Académie française — Questions de langue", "Siepmann, D. et al., A comprehensive grammar of spoken and written French (2025)"]
+sources:
+  - "Office québécois de la langue française — Conditionnel dans les phrases hypothétiques. https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques"
+  - "Office québécois de la langue française — Mode verbal après si. https://vitrinelinguistique.oqlf.gouv.qc.ca/21324/la-grammaire/le-verbe/modes/concordance-des-temps/mode-verbal-apres-si"
 formula: false
 toc: true
 featured: false
@@ -237,11 +239,12 @@ variant: []
 
 **Je ne sais pas si tu viendras.**
 
-У другому випадку **si** вводить непряме питання. Тому після нього futur можливий:
+У другому випадку **si** вводить непряме питання. Тому після нього futur або conditionnel можливі:
 
-**Je me demande s'il viendra demain.**
+**Je me demande s'il viendra demain.**  
+**Je ne sais pas si je pourrais venir.**
 
-Не можна переносити правило умовних речень на всі випадки слова **si**.
+Правило «після умовного si не ставимо conditionnel» стосується саме **si = якщо**, яке вводить умову. Воно не поширюється на непрямі питання, а в окремих concessive-вживаннях можливі інші модальні форми. Тому спершу визначте функцію **si**, а вже потім вибирайте час.
 
 ---
 
