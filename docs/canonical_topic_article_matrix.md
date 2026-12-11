@@ -300,7 +300,7 @@
 | `FR-280` | [bien que / quoique](../content/fr/bien-que-quoique.md) |
 | `FR-281` | [pour que / afin que](../content/fr/pour-que-afin-que.md) |
 | `FR-282` | [avant que / jusqu'à ce que](../content/fr/avant-que-jusqua-ce-que.md) |
-| `FR-283` | [sans que](../content/fr/sans-que.md) |
+| `FR-283` | [Sans que — дія без супровідної події](../content/fr/sans-que.md) |
 | `FR-284` | [À moins que — виняткова умова й ne explétif](../content/fr/a-moins-que.md) |
 | `FR-285` | [pourvu que](../content/fr/pourvu-que.md) |
 | `FR-286` | [à condition que — необхідна умова й subjonctif](../content/fr/a-condition-que.md) |
