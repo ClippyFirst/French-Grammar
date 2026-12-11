@@ -542,3 +542,11 @@ Conditionnel потрібен, якщо є відповідна модальна
 **основа futur simple + закінчення imparfait**
 
 Але граматичне значення визначає не форма сама по собі, а **синтаксична конструкція та часово-модальна перспектива**.
+
+## Джерела й подальше читання
+
+- [OQLF — Généralités sur le conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24136/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/generalites-sur-le-conditionnel): класифікація conditionnel як часу indicatif або окремого способу в різних граматичних традиціях.
+- [OQLF — Formes du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24137/la-grammaire/le-verbe/conjugaison/formes-du-conditionnel): утворення й нерегулярні основи.
+- [OQLF — Conditionnel dans les phrases hypothétiques](https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques): гіпотетичні умови.
+- [OQLF — Valeur temporelle du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel): futur dans le passé та непряма мова.
+- [OQLF — Valeur modale du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24148/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-modale-du-conditionnel): припущення, дистанціювання й ввічливість.
