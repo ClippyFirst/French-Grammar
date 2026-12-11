@@ -13,7 +13,12 @@ register: neutral
 variety: [FR]
 contrastive_uk: high
 status: review
-sources: ["Académie française, Questions de langue"]
+sources:
+  - "Office québécois de la langue française — Généralités sur le conditionnel: modal values and the debate over its classification as a tense of the indicative or a separate mood. https://vitrinelinguistique.oqlf.gouv.qc.ca/24136/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/generalites-sur-le-conditionnel"
+  - "Office québécois de la langue française — Formes du conditionnel: endings and irregular stems. https://vitrinelinguistique.oqlf.gouv.qc.ca/24137/la-grammaire/le-verbe/conjugaison/formes-du-conditionnel"
+  - "Office québécois de la langue française — Conditionnel dans les phrases hypothétiques. https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques"
+  - "Office québécois de la langue française — Valeur temporelle du conditionnel: futur dans le passé and indirect speech. https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel"
+  - "Office québécois de la langue française — Valeur modale du conditionnel: uncertainty, reported information and politeness. https://vitrinelinguistique.oqlf.gouv.qc.ca/24148/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-modale-du-conditionnel"
 formula: false
 toc: true
 featured: false
@@ -28,6 +33,10 @@ aliases: []
 **Conditionnel présent** — форма, яка може виражати гіпотезу, наслідок умови, ввічливе прохання, бажання, пораду або майбутню подію, розглянуту з минулої точки відліку.
 
 Не зводьте його до українського **«би»**. Французький conditionnel має кілька функцій, а значення визначається конструкцією та контекстом.
+
+### Conditionnel: час чи спосіб?
+
+У традиційній навчальній граматиці **conditionnel** часто називають окремим способом. У сучасних описах його нерідко класифікують як час indicatif, який має виразні модальні значення. Це термінологічна відмінність між граматичними моделями, а не суперечка про самі форми: утворення та функції conditionnel залишаються тими самими.
 
 ## Швидкий огляд
 
@@ -533,3 +542,11 @@ Conditionnel потрібен, якщо є відповідна модальна
 **основа futur simple + закінчення imparfait**
 
 Але граматичне значення визначає не форма сама по собі, а **синтаксична конструкція та часово-модальна перспектива**.
+
+## Джерела й подальше читання
+
+- [OQLF — Généralités sur le conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24136/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/generalites-sur-le-conditionnel): класифікація conditionnel як часу indicatif або окремого способу в різних граматичних традиціях.
+- [OQLF — Formes du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24137/la-grammaire/le-verbe/conjugaison/formes-du-conditionnel): утворення й нерегулярні основи.
+- [OQLF — Conditionnel dans les phrases hypothétiques](https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques): гіпотетичні умови.
+- [OQLF — Valeur temporelle du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel): futur dans le passé та непряма мова.
+- [OQLF — Valeur modale du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24148/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-modale-du-conditionnel): припущення, дистанціювання й ввічливість.
