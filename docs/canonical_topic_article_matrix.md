@@ -303,7 +303,7 @@
 | `FR-283` | [sans que](../content/fr/sans-que.md) |
 | `FR-284` | [à moins que](../content/fr/a-moins-que.md) |
 | `FR-285` | [pourvu que](../content/fr/pourvu-que.md) |
-| `FR-286` | [à condition que](../content/fr/a-condition-que.md) |
+| `FR-286` | [à condition que — необхідна умова й subjonctif](../content/fr/a-condition-que.md) |
 | `FR-287` | [de sorte que / de façon que](../content/fr/de-sorte-que.md) |
 | `FR-288` | [au point que / tellement que](../content/fr/au-point-que-tellement-que.md) |
 | `FR-289` | [Сполучникові словосполучення](../content/fr/conjunction-phrases.md) |
