@@ -13,7 +13,12 @@ register: neutral
 variety: [FR]
 contrastive_uk: high
 status: review
-sources: ["Académie française, Questions de langue", "Siepmann, D. et al., A comprehensive grammar of spoken and written French (2025)"]
+sources:
+  - "Office québécois de la langue française — GDT: conditionnel passé, form and definition. https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26560290/conditionnel-passe"
+  - "Office québécois de la langue française — Conditionnel passé et plus-que-parfait du subjonctif: counterfactual conditions and literary second form. https://vitrinelinguistique.oqlf.gouv.qc.ca/24141/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-passe-et-plus-que-parfait-du-subjonctif"
+  - "Office québécois de la langue française — Valeur temporelle du conditionnel: futur du passé and indirect speech. https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel"
+  - "Office québécois de la langue française — Conditionnel dans les phrases hypothétiques. https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques"
+  - "Office québécois de la langue française — Valeur modale du conditionnel: uncertainty and reported information. https://vitrinelinguistique.oqlf.gouv.qc.ca/24148/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-modale-du-conditionnel"
 formula: false
 toc: true
 featured: false
@@ -466,6 +471,16 @@ Conditionnel passé не є «сильнішим минулим» і не зам
 У пунктах 4–6 одна й та сама морфологічна система conditionnel працює в різних функціях. Саме контекст, а не закінчення **-rait**, визначає інтерпретацію.
 
 ---
+
+
+
+## Джерела й подальше читання
+
+- [OQLF — Conditionnel passé](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26560290/conditionnel-passe): визначення й утворення складеної форми.
+- [OQLF — Conditionnel passé et plus-que-parfait du subjonctif](https://vitrinelinguistique.oqlf.gouv.qc.ca/24141/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-passe-et-plus-que-parfait-du-subjonctif): контрфактичні умови й літературна друга форма conditionnel passé.
+- [OQLF — Valeur temporelle du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel): futur du passé, futur antérieur vu depuis le passé та непряма мова.
+- [OQLF — Conditionnel dans les phrases hypothétiques](https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques): умова й наслідок у гіпотетичних періодах.
+- [OQLF — Valeur modale du conditionnel](https://vitrinelinguistique.oqlf.gouv.qc.ca/24148/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-modale-du-conditionnel): дистанційоване повідомлення, невизначеність і ввічливість.
 
 ## Короткий підсумок
 
