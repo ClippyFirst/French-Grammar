@@ -148,4 +148,4 @@ tags: ["subjonctif", "condition", "que"]
 
 - [Office québécois de la langue française — Subjonctif ou indicatif après les subordonnants composés](https://vitrinelinguistique.oqlf.gouv.qc.ca/24238/la-grammaire/le-verbe/modes/subjonctif/subjonctif-ou-indicatif-apres-les-subordonnants-composes): прямо класифікує *à condition que* як сполучник із subjonctif.
 - [Académie française — Dictionnaire, condition](https://www.dictionnaire-academie.fr/article/A9C3455): значення й приклади *à condition que*.
-- [Довідник про subjonctif](./subjonctif.md): форми та ширша система вибору способу.
+- [Довідник про subjonctif](https://clippyfirst.github.io/French-Grammar/fr/moods/subjonctif/): форми та ширша система вибору способу.
