@@ -280,7 +280,7 @@
 | `FR-260` | [Прийменники місця й напрямку](../content/fr/prepositions-place.md) |
 | `FR-261` | [Прийменники з назвами країн](../content/fr/prepositions-countries.md) |
 | `FR-262` | [Прийменники з назвами міст](../content/fr/prepositions-cities.md) |
-| `FR-263` | [Прийменники після дієслів](../content/fr/prepositions-after-verbs.md) |
+| `FR-263` | [Прийменники після дієслів: à, de або без прийменника](../content/fr/prepositions-after-verbs.md) |
 | `FR-264` | [Прийменники після прикметників](../content/fr/prepositions-after-adjectives.md) |
 | `FR-265` | [Прийменники після іменників](../content/fr/prepositions-after-nouns.md) |
 | `FR-266` | [de / à у складених конструкціях](../content/fr/de-a-compound-constructions.md) |
