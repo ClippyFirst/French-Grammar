@@ -521,3 +521,8 @@ imparfait створює гіпотетичну дистанцію, а не об
 - власну часову структуру наслідку.
 
 Саме така схема дозволяє читати й будувати французькі умовні речення без спрощення системи до трьох запам'ятованих формул.
+
+## Джерела й подальше читання
+
+- [Office québécois de la langue française — Conditionnel dans les phrases hypothétiques](https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques): співвідношення si + imparfait / plus-que-parfait із conditionnel présent та passé.
+- [Office québécois de la langue française — Mode verbal après si](https://vitrinelinguistique.oqlf.gouv.qc.ca/21324/la-grammaire/le-verbe/modes/concordance-des-temps/mode-verbal-apres-si): заборона conditionnel після si в умовному значенні та винятки для непрямого питання й concessive-вживання.
