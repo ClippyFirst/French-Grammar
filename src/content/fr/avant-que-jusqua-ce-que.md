@@ -130,15 +130,15 @@ Subjonctif passé особливо доречний, коли підрядна �
 
 ## 9. Типові помилки
 
-❌ *Pars avant qu’il arrive.* (якщо очікується експлетивне ne — воно не обов'язкове; саме речення правильне)  
-✅ **Pars avant qu’il arrive.** / **Pars avant qu’il n’arrive.**
+❌ **Pars avant qu’il va partir.**  
+✅ **Pars avant qu’il parte.**
 
-Обидва варіанти правильні; *ne* необов'язкове.
+Після *avant que* потрібен subjonctif, а не indicatif чи futur simple.
 
-❌ *Attends jusqu’à ce qu’il arrive.* (це не помилка)  
-✅ **Attends jusqu’à ce qu’il arrive.**
+❌ **Attends jusqu’à ce qu’il reviendra.**  
+✅ **Attends jusqu’à ce qu’il revienne.**
 
-Після *jusqu’à ce que* використовуйте subjonctif; у цьому прикладі форма *arrive* збігається з indicatif, тому орієнтуйтеся на синтаксичну модель.
+У стандартній навчальній моделі після *jusqu’à ce que* вживається subjonctif; форма *revienne* відрізняється від indicatif *revient*.
 
 ❌ *Après qu’il soit arrivé, nous sommes partis.*  
 ✅ **Après qu’il est arrivé, nous sommes partis.**
